@@ -187,7 +187,9 @@ fun SelectScope.SelectTextField(
             focusSelectorSettings = focusSelectorSettings,
             chipsContent = chipsContent,
             interactionSource = interactionSource,
-            onDecorationBoxClicked = { if (!readOnly) selectState.toggle() },
+            // Фокус или activation от первого нажатия уже могли открыть список.
+            // Открываем идемпотентно, чтобы это же нажатие не закрыло его снова.
+            onDecorationBoxClicked = { if (!readOnly) selectState.open() },
         )
     }
 }

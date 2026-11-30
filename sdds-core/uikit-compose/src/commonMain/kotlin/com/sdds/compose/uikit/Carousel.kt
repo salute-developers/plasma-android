@@ -230,7 +230,7 @@ private fun OuterStartButton(
     val interactionSource = remember { MutableInteractionSource() }
     val size = style.nextButtonStyle.dimensions.heightValues.getValue(interactionSource)
     Box(Modifier.size(size)) {
-        if (state.currentPage != 0) {
+        if (state.canScrollBackward) {
             StartButton(
                 paddings = paddings,
                 iconSource = prevIcon,
@@ -257,7 +257,7 @@ private fun InnerStartButton(
     val buttonsPlacement = style.buttonsPlacement
     val prevIcon = style.prevButtonIconSource
     if (buttonsPlacement == CarouselButtonsPlacement.Outer) return
-    if (prevIcon == null || !hasControls || state.currentPage == 0) return
+    if (prevIcon == null || !hasControls || !state.canScrollBackward) return
     val paddings = PaddingValues(start = style.dimensions.prevButtonPadding)
 
     StartButton(
@@ -313,7 +313,7 @@ private fun OuterEndButton(
     val interactionSource = remember { MutableInteractionSource() }
     val size = style.nextButtonStyle.dimensions.heightValues.getValue(interactionSource)
     Box(Modifier.size(size)) {
-        if (state.currentPage != state.pageCount - 1) {
+        if (state.hasNextPage) {
             EndButton(
                 paddings = paddings,
                 iconSource = nextIcon,
@@ -339,7 +339,7 @@ private fun InnerEndButton(
     val buttonsPlacement = style.buttonsPlacement
     val nextIcon = style.nextButtonIconSource
     if (buttonsPlacement == CarouselButtonsPlacement.Outer) return
-    if (nextIcon == null || !hasControls || state.currentPage == state.pageCount - 1) return
+    if (nextIcon == null || !hasControls || !state.hasNextPage) return
     val paddings = PaddingValues(end = style.dimensions.nextButtonPadding)
 
     EndButton(
@@ -400,3 +400,16 @@ private fun ControlButton(
         onClick = scrollAction,
     )
 }
+
+// При SnapPosition.Center и нескольких видимых страницах Foundation может оставить
+// canScrollForward=true, когда последняя страница уже точно совпадает с краем viewport.
+private val PagerState.hasNextPage: Boolean
+    get() {
+        // PageInfo.offset обновляется Foundation на месте без новой ссылки layoutInfo.
+        // Чтение позиции подписывает контрол на прокрутку даже при неизменном canScrollForward.
+        currentPageOffsetFraction
+        if (!canScrollForward) return false
+        val layout = layoutInfo
+        val last = layout.visiblePagesInfo.lastOrNull { it.index == pageCount - 1 } ?: return true
+        return last.offset + layout.pageSize > layout.viewportEndOffset - layout.afterContentPadding
+    }

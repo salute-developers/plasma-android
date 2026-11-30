@@ -41,7 +41,7 @@ internal object BasicButtonPreviewStyleFactory : GeneratedStyleFactory<ButtonSty
 
   public override val states: PreviewStateMap = PreviewStateMap()
 
-  public override val unsupportedProperties: Set<String> = setOf()
+  public override val unsupportedProperties: Set<String> = emptySet()
 
   public override val gradientUnsupportedProperties: Set<String> = setOf("spinnerColor")
 

@@ -1,10 +1,13 @@
 package com.sdds.compose.uikit.fixtures.stories.overlay
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -12,6 +15,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.unit.dp
 import com.sdds.compose.sandbox.ComposeBaseStory
@@ -55,24 +59,32 @@ object OverlayStory : ComposeBaseStory<OverlayUiState, OverlayStyle>(
         state: OverlayUiState,
     ) {
         var showOverlay by remember { mutableStateOf(false) }
-        Button(
-            label = "Show overlay",
-            onClick = {
-                showOverlay = true
-            },
-        )
-        if (showOverlay) {
-            Overlay(
-                modifier = Modifier.fillMaxSize(),
-                style = style,
+        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            // Контрастная подложка позволяет увидеть и светлый, и тёмный полупрозрачный overlay.
+            Box(
+                modifier = Modifier.size(240.dp).background(Color(0xFF118CDF)),
+                contentAlignment = Alignment.Center,
             ) {
-                IconButton(
-                    modifier = Modifier
-                        .align(Alignment.TopEnd)
-                        .padding(end = 8.dp, top = 8.dp),
-                    icon = rememberVectorPainter(SddsIcons.Close24),
-                    onClick = { showOverlay = false },
+                Button(
+                    label = "Show overlay",
+                    onClick = {
+                        showOverlay = true
+                    },
                 )
+            }
+            if (showOverlay) {
+                Overlay(
+                    modifier = Modifier.fillMaxSize(),
+                    style = style,
+                ) {
+                    IconButton(
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .padding(end = 8.dp, top = 8.dp),
+                        icon = rememberVectorPainter(SddsIcons.Close24),
+                        onClick = { showOverlay = false },
+                    )
+                }
             }
         }
     }

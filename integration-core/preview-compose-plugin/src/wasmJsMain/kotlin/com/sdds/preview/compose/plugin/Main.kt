@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -22,6 +23,7 @@ import com.sdds.compose.uikit.overlay.overlayManager
 import com.sdds.preview.compose.CachingLoadedFontFamilyFactory
 import com.sdds.preview.compose.CachingPreviewAssetResolver
 import com.sdds.preview.compose.ComposePreviewRuntime
+import com.sdds.preview.compose.LocalPreviewExampleChange
 import com.sdds.preview.compose.PreparedComposePreview
 import com.sdds.preview.compose.WasmLoadedFontFamilyFactory
 import com.sdds.preview.compose.generated.GeneratedPreviewStyleFactories
@@ -34,6 +36,9 @@ import kotlinx.browser.document
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.launch
 import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
 import kotlin.js.ExperimentalJsExport
 
 private sealed interface RenderState {
@@ -122,7 +127,18 @@ private fun PreviewViewport() {
                 OverlayHost(overlayManager = overlayManager(OverlayManagerLifecycle.ComposableScoped)) {
                     // OverlayHost кладёт содержимое в левый верхний угол, поэтому центрируем его внутри хоста.
                     Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        CrashCause { state.preview.Content() }
+                        CompositionLocalProvider(
+                            LocalPreviewExampleChange provides { props ->
+                                notifyExampleChange(
+                                    buildJsonObject {
+                                        put("requestId", state.preview.requestId)
+                                        put("props", JsonObject(props))
+                                    }.toString(),
+                                )
+                            },
+                        ) {
+                            CrashCause { state.preview.Content() }
+                        }
                     }
                 }
             }
@@ -162,3 +178,6 @@ private external fun notifyPreviewReady(protocolVersion: Int)
 
 @JsFun("(message, stack) => { globalThis.__sddsPreviewCrashCause = { message, stack }; }")
 private external fun reportCrashCause(message: String, stack: String)
+
+@JsFun("(change) => globalThis.__sddsPreviewExampleChange(change)")
+private external fun notifyExampleChange(change: String)

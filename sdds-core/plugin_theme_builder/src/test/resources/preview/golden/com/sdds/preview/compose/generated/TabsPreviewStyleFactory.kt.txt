@@ -19,11 +19,11 @@ import com.sdds.preview.compose.PreviewStyleContext
 import com.sdds.preview.compose.booleanValue
 import com.sdds.preview.compose.colorValue
 import com.sdds.preview.compose.dpValue
+import com.sdds.preview.compose.enumValue
 import com.sdds.preview.compose.hasGradient
 import com.sdds.preview.compose.iconValue
 import com.sdds.preview.compose.nestedStyle
 import com.sdds.preview.compose.shapeValue
-import com.sdds.preview.compose.stringValue
 import com.sdds.preview.compose.styleContext
 import com.sdds.preview.compose.toInteractiveColor
 import com.sdds.preview.compose.typographyValue
@@ -41,7 +41,7 @@ internal object TabsPreviewStyleFactory : GeneratedStyleFactory<TabsStyle> {
 
   public override val states: PreviewStateMap = PreviewStateMap()
 
-  public override val unsupportedProperties: Set<String> = setOf()
+  public override val unsupportedProperties: Set<String> = emptySet()
 
   public override val gradientUnsupportedProperties: Set<String> = setOf("backgroundColor",
       "disclosureColor", "indicatorColor", "overflowNextIconColor", "overflowPrevIconColor")
@@ -70,7 +70,7 @@ internal object TabsPreviewStyleFactory : GeneratedStyleFactory<TabsStyle> {
     properties["dropdownMenuStyle"]?.nestedStyle<DropdownMenuStyle>(theme, context)?.let { builder.dropdownMenuStyle(it) }
     properties["dividerEnabled"]?.booleanValue()?.let { builder.dividerEnabled(it) }
     properties["indicatorEnabled"]?.booleanValue()?.let { builder.indicatorEnabled(it) }
-    properties["orientation"]?.stringValue()?.let { name -> when (name.lowercase()) { "horizontal" -> TabsOrientation.Horizontal; "vertical" -> TabsOrientation.Vertical; else -> null } }?.let { builder.orientation(it) }
+    properties["orientation"]?.enumValue(mapOf("Horizontal" to TabsOrientation.Horizontal, "Vertical" to TabsOrientation.Vertical, ))?.let { builder.orientation(it) }
     properties["disclosureTextStyle"]?.typographyValue(theme)?.let { builder.disclosureTextStyle(it.base) }
     properties["overflowNextIcon"]?.iconValue(theme)?.let { builder.overflowNextIcon(it) }
     properties["overflowPrevIcon"]?.iconValue(theme)?.let { builder.overflowPrevIcon(it) }

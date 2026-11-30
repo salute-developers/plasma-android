@@ -42,7 +42,7 @@ internal object CheckBoxPreviewStyleFactory : GeneratedStyleFactory<CheckBoxStyl
       to CheckBoxStates.Checked, "indeterminate" to CheckBoxStates.Indeterminate, "error" to
       CheckBoxStates.Error, ))
 
-  public override val unsupportedProperties: Set<String> = setOf()
+  public override val unsupportedProperties: Set<String> = emptySet()
 
   public override val gradientUnsupportedProperties: Set<String> = setOf()
 

@@ -2,10 +2,6 @@ package com.sdds.compose.uikit.fixtures.stories.switcher
 
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import com.sdds.compose.sandbox.ComposeBaseStory
 import com.sdds.compose.uikit.Switch
 import com.sdds.compose.uikit.SwitchStyle
@@ -21,7 +17,8 @@ import com.sdds.sandbox.UiState
  *
  * @property label текст лэйбла
  * @property description текст описания
- * @property enabled включен ли switch
+ * @property active положение переключателя
+ * @property enabled доступен ли switch
  * @property toggleable может ли switch переключаться по нажатию
  */
 @StoryUiState
@@ -31,6 +28,7 @@ data class SwitchUiState(
     val label: String = "Label",
     val description: String = "Description",
     val enabled: Boolean = true,
+    val active: Boolean = false,
     val toggleable: Boolean = true,
 ) : UiState {
     override fun updateVariant(appearance: String, variant: String): UiState {
@@ -50,15 +48,14 @@ object SwitchStory : ComposeBaseStory<SwitchUiState, SwitchStyle>(
         style: SwitchStyle,
         state: SwitchUiState,
     ) {
-        var activeState by remember { mutableStateOf(false) }
         Switch(
-            active = activeState,
+            active = state.active,
             label = state.label.takeIf { it.isNotBlank() },
             style = style,
             description = state.description.takeIf { it.isNotBlank() },
             enabled = state.enabled,
             onActiveChanged = {
-                if (state.toggleable) activeState = it
+                if (state.toggleable) updateState(state.copy(active = it))
             },
         )
     }

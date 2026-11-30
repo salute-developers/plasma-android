@@ -11,6 +11,17 @@ class PreviewStateOwnerTest {
     }
 
     @Test
+    fun `only changed user state is reported`() {
+        val changes = mutableListOf<TestState>()
+        val owner = PreviewStateOwner(TestState(false), changes::add)
+        assertEquals(emptyList(), changes)
+        owner.updateState(TestState(false))
+        owner.updateState(TestState(true))
+        owner.updateState(TestState(true))
+        assertEquals(listOf(TestState(true)), changes)
+    }
+
+    @Test
     fun `starts from the prepared state`() {
         val owner = PreviewStateOwner(TestState(checked = false))
 

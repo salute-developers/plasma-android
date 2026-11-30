@@ -30,7 +30,7 @@ internal object AvatarGroupPreviewStyleFactory : GeneratedStyleFactory<AvatarGro
 
   public override val states: PreviewStateMap = PreviewStateMap()
 
-  public override val unsupportedProperties: Set<String> = setOf()
+  public override val unsupportedProperties: Set<String> = emptySet()
 
   public override val gradientUnsupportedProperties: Set<String> = setOf()
 
