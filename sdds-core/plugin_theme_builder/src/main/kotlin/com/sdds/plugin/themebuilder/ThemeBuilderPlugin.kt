@@ -691,6 +691,7 @@ internal class ThemeBuilderPlugin {
             "https://github.com/salute-developers/theme-converter/raw/main/themes/"
 
         const val BASE_COMPONENT_CONFIG_URL =
-            "https://github.com/salute-developers/theme-converter/raw/main/components/"
+            "file://localhost/Users/22584197/work/theme-converter/components/"
+//            "https://github.com/salute-developers/theme-converter/raw/main/components/"
     }
 }

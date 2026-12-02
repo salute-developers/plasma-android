@@ -7,9 +7,9 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeTypography
 import com.sdds.plugin.themebuilder.internal.utils.decapitalized
 
 internal class TypographyPropertyMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>,
     private val themeClassName: String,
-) : PropertyMapper<String, ComposeTypographyPropertyMeta, StringState, Typography>(stateEnum) {
+) : PropertyMapper<String, ComposeTypographyPropertyMeta, StringState, Typography>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

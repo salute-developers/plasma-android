@@ -7,11 +7,11 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 import com.sdds.plugin.themebuilder.internal.universal.compose.ImportCollector
 
 internal class ComponentStyleMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>?,
     private val importCollector: ImportCollector,
     private val themeStylesPackage: String,
     private val packageLookup: Map<String, String> = emptyMap(),
-) : PropertyMapper<String, ComposeComponentPropertyMeta, StringState, ComponentStyle<*>>(stateEnum) {
+) : PropertyMapper<String, ComposeComponentPropertyMeta, StringState, ComponentStyle<*>>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

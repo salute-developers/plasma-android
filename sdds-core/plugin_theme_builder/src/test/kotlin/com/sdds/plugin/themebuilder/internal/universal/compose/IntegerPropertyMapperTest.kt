@@ -58,10 +58,12 @@ class IntegerPropertyMapperTest {
     @Test
     fun `возвращает вызов билдера с кастомным stateEnum`() {
         val underTest = IntegerPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.ItemState",
-                simpleName = "ItemState",
-                values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.ItemState",
+                    simpleName = "ItemState",
+                    values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+                ),
             ),
         )
 

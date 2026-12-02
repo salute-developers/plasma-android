@@ -165,10 +165,12 @@ class ShapePropertyMapperTest {
     fun `возвращает shape с кастомным stateEnum`() {
         val underTest = mapper(
             dimensionsConfig = DimensionsConfig(fromResources = false, multiplier = 1f),
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.SomeState",
-                simpleName = "SomeState",
-                values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.SomeState",
+                    simpleName = "SomeState",
+                    values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+                ),
             ),
         )
 
@@ -219,9 +221,9 @@ class ShapePropertyMapperTest {
         importCollector: ImportCollector = mockk(relaxed = true),
         dimensAggregator: DimensAggregator = mockk(relaxed = true),
         resourceReferenceProvider: ResourceReferenceProvider = mockk(relaxed = true),
-        stateEnum: ComposeStateEnum? = null,
+        stateEnums: List<ComposeStateEnum> = emptyList(),
     ) = ShapePropertyMapper(
-        stateEnum = stateEnum,
+        stateEnums = stateEnums,
         importCollector = importCollector,
         themeClassName = "TestTheme",
         dimensAggregator = dimensAggregator,

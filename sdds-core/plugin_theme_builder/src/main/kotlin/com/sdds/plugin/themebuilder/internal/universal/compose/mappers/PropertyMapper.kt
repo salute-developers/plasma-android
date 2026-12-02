@@ -12,15 +12,19 @@ internal abstract class PropertyMapper<
     StateType : State<ValueType>,
     StatefulType : Stateful<ValueType, StateType>,
     >(
-    protected val stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>?,
 ) {
 
-    private val customStateValues: Map<String, String> = stateEnum
-        ?.values
-        ?.associate { value ->
-            value.configName.lowercase() to "${stateEnum.simpleName}.${value.name}"
+    // Имя состояния из конфига резолвится в ссылку на значение enum'а. Если два набора одного
+    // компонента объявили одно имя, побеждает первый набор — процессор API-меты предупреждает.
+    private val customStateValues: Map<String, String> = stateEnums
+        ?.flatMap { stateEnum ->
+            stateEnum.values.map { value ->
+                value.configName.lowercase() to "${stateEnum.simpleName}.${value.name}"
+            }
         }
-        ?: emptyMap()
+        ?.distinctBy { (configName, _) -> configName }
+        ?.toMap() ?:emptyMap()
 
     open fun map(meta: Meta, tokenValue: StatefulType, variationId: String): String {
         val stateFragment = tokenValue.asStatefulFragment(

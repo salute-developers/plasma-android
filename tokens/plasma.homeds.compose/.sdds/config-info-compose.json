@@ -10242,6 +10242,208 @@
          ]
       },
       {
+         "key": "calendar",
+         "coreName": "Calendar",
+         "styleName": "Calendar",
+         "props": [
+            {
+               "name": "size",
+               "values": [
+                  "l",
+                  "m",
+                  "s",
+                  "xs"
+               ],
+               "defaultValue": "m"
+            }
+         ],
+         "styleApi": {
+            "packageName": "com.sdds.plasma.homeds.styles.calendar",
+            "stylesClassName": "CalendarStyles",
+            "stylesClassQualifiedName": "com.sdds.plasma.homeds.styles.calendar.CalendarStyles",
+            "receiverClassName": "CalendarStyles.Companion",
+            "receiverClassQualifiedName": "com.sdds.plasma.homeds.styles.calendar.CalendarStyles.Companion",
+            "returnTypeName": "CalendarStyle",
+            "returnTypeQualifiedName": "com.sdds.compose.uikit.CalendarStyle",
+            "modifyReceiverTypeName": "CalendarStyleBuilder",
+            "modifyReceiverTypeQualifiedName": "com.sdds.compose.uikit.CalendarStyleBuilder",
+            "params": [
+               {
+                  "name": "size",
+                  "type": "enum",
+                  "required": false,
+                  "typeName": "CalendarSize",
+                  "typeQualifiedName": "com.sdds.plasma.homeds.styles.calendar.CalendarSize",
+                  "defaultValue": {
+                     "value": "m",
+                     "codeName": "M"
+                  },
+                  "values": [
+                     {
+                        "value": "l",
+                        "codeName": "L"
+                     },
+                     {
+                        "value": "m",
+                        "codeName": "M"
+                     },
+                     {
+                        "value": "s",
+                        "codeName": "S"
+                     },
+                     {
+                        "value": "xs",
+                        "codeName": "Xs"
+                     }
+                  ]
+               }
+            ]
+         },
+         "variations": [
+            {
+               "name": "l",
+               "composeReference": "Calendar.L",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "l"
+                  }
+               ]
+            },
+            {
+               "name": "m",
+               "composeReference": "Calendar.M",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "m"
+                  }
+               ]
+            },
+            {
+               "name": "s",
+               "composeReference": "Calendar.S",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "s"
+                  }
+               ]
+            },
+            {
+               "name": "xs",
+               "composeReference": "Calendar.Xs",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "key": "calendar-grid",
+         "coreName": "CalendarGrid",
+         "styleName": "CalendarGrid",
+         "props": [
+            {
+               "name": "size",
+               "values": [
+                  "l",
+                  "m",
+                  "s",
+                  "xs"
+               ],
+               "defaultValue": "m"
+            }
+         ],
+         "styleApi": {
+            "packageName": "com.sdds.plasma.homeds.styles.calendargrid",
+            "stylesClassName": "CalendarGridStyles",
+            "stylesClassQualifiedName": "com.sdds.plasma.homeds.styles.calendargrid.CalendarGridStyles",
+            "receiverClassName": "CalendarGridStyles.Companion",
+            "receiverClassQualifiedName": "com.sdds.plasma.homeds.styles.calendargrid.CalendarGridStyles.Companion",
+            "returnTypeName": "CalendarGridStyle",
+            "returnTypeQualifiedName": "com.sdds.compose.uikit.CalendarGridStyle",
+            "modifyReceiverTypeName": "CalendarGridStyleBuilder",
+            "modifyReceiverTypeQualifiedName": "com.sdds.compose.uikit.CalendarGridStyleBuilder",
+            "params": [
+               {
+                  "name": "size",
+                  "type": "enum",
+                  "required": false,
+                  "typeName": "CalendarGridSize",
+                  "typeQualifiedName": "com.sdds.plasma.homeds.styles.calendargrid.CalendarGridSize",
+                  "defaultValue": {
+                     "value": "m",
+                     "codeName": "M"
+                  },
+                  "values": [
+                     {
+                        "value": "l",
+                        "codeName": "L"
+                     },
+                     {
+                        "value": "m",
+                        "codeName": "M"
+                     },
+                     {
+                        "value": "s",
+                        "codeName": "S"
+                     },
+                     {
+                        "value": "xs",
+                        "codeName": "Xs"
+                     }
+                  ]
+               }
+            ]
+         },
+         "variations": [
+            {
+               "name": "l",
+               "composeReference": "CalendarGrid.L",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "l"
+                  }
+               ]
+            },
+            {
+               "name": "m",
+               "composeReference": "CalendarGrid.M",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "m"
+                  }
+               ]
+            },
+            {
+               "name": "s",
+               "composeReference": "CalendarGrid.S",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "s"
+                  }
+               ]
+            },
+            {
+               "name": "xs",
+               "composeReference": "CalendarGrid.Xs",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  }
+               ]
+            }
+         ]
+      },
+      {
          "key": "cell",
          "coreName": "Cell",
          "styleName": "Cell",

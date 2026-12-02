@@ -7,9 +7,9 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 import com.sdds.plugin.themebuilder.internal.utils.decapitalized
 
 internal class ShadowPropertyMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>,
     private val themeClassName: String,
-) : PropertyMapper<String, ComposeShadowPropertyMeta, StringState, Shadow>(stateEnum) {
+) : PropertyMapper<String, ComposeShadowPropertyMeta, StringState, Shadow>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

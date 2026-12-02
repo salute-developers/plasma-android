@@ -17,7 +17,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `все состояния экспортируемой меты преобразуются в Compose код включая сочетания`() {
         val states = ComposeInteractionStates.values
-        val mapper = ColorPropertyMapper(stateEnum = null, themeClassName = "TestTheme")
+        val mapper = ColorPropertyMapper(stateEnums = null, themeClassName = "TestTheme")
         for (keys in states.keys.map { listOf(it) } + listOf(states.keys.toList())) {
             val code = mapper.map(
                 meta = colorParam(methodName = "labelColor", paramQualifiedType = INTERACTIVE_COLOR_TYPE),
@@ -38,7 +38,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает SolidColor без состояний`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -54,7 +54,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает StatefulValue Brush даже при наличии InteractiveColor overload`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -79,7 +79,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает StatefulValue Color без обертки SolidColor`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -157,10 +157,12 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает StatefulValue Brush с кастомным состоянием`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.sdds.compose.uikit.SwitchStates",
-                simpleName = "SwitchStates",
-                values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.sdds.compose.uikit.SwitchStates",
+                    simpleName = "SwitchStates",
+                    values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+                ),
             ),
             themeClassName = "TestTheme",
         )
@@ -192,7 +194,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает SolidColor с alpha`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             themeClassName = "TestTheme",
         )
 
@@ -214,7 +216,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает Gradient как layered`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -233,7 +235,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает смешанный стэйт с цветом и градиентом`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -263,7 +265,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает color со state color и gradient`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -301,7 +303,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает gradient со state color и gradient`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -339,7 +341,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает InteractiveColor без состояний`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -355,7 +357,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает InteractiveColor с alpha`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -377,7 +379,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает InteractiveColor с состояниями`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -404,7 +406,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает Gradient с alpha без состояний`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -423,7 +425,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает Gradient с StatefulValue param без состояний`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -442,7 +444,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает SolidColor как обычный Color без состояний`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -465,7 +467,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает SolidColor как обычный Color с состояниями`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -494,10 +496,12 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает SolidColor как обычный Color с кастомным stateEnum`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.sdds.compose.uikit.AvatarStatus",
-                simpleName = "AvatarStatus",
-                values = listOf(ComposeEnumValueInfo(name = "Inactive", configName = "inactive")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.sdds.compose.uikit.AvatarStatus",
+                    simpleName = "AvatarStatus",
+                    values = listOf(ComposeEnumValueInfo(name = "Inactive", configName = "inactive")),
+                ),
             ),
             themeClassName = "TestTheme",
         )
@@ -527,10 +531,12 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает InteractiveColor с кастомным stateEnum`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.sdds.compose.uikit.SwitchStates",
-                simpleName = "SwitchStates",
-                values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.sdds.compose.uikit.SwitchStates",
+                    simpleName = "SwitchStates",
+                    values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+                ),
             ),
             themeClassName = "TestTheme",
         )
@@ -557,9 +563,91 @@ class ColorPropertyMapperTest {
     }
 
     @Test
+    fun `состояния из двух наборов одного компонента резолвятся в одном сете`() {
+        val underTest = ColorPropertyMapper(
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.sdds.compose.uikit.internal.grid.GridItemRole",
+                    simpleName = "GridItemRole",
+                    values = listOf(ComposeEnumValueInfo(name = "RangeStart", configName = "range-start")),
+                ),
+                ComposeStateEnum(
+                    qualifiedName = "com.sdds.compose.uikit.GridItemExtraState",
+                    simpleName = "GridItemExtraState",
+                    values = listOf(ComposeEnumValueInfo(name = "Current", configName = "current")),
+                ),
+            ),
+            themeClassName = "TestTheme",
+        )
+
+        val builderCall = underTest.map(
+            meta = colorParam(
+                methodName = "toggleTrackColor",
+                paramQualifiedType = STATEFUL_VALUE_TYPE,
+                valueQualifiedType = BRUSH_TYPE,
+                hasInteractiveColorOverload = true,
+                hasBrushOverload = true,
+            ),
+            tokenValue = SolidColor(
+                default = "surface.default.clear",
+                states = listOf(
+                    ColorState(state = listOf("range-start", "current"), value = "surface.default.accent"),
+                ),
+            ),
+            variationId = "",
+        )
+
+        assertEquals(
+            "toggleTrackColor(SolidColor(TestTheme.colors.surfaceDefaultClear).asStatefulValue(" +
+                "setOf(GridItemRole.RangeStart, GridItemExtraState.Current) " +
+                "to SolidColor(TestTheme.colors.surfaceDefaultAccent)))",
+            builderCall,
+        )
+    }
+
+    @Test
+    fun `при пересечении имён состояний между наборами побеждает первый набор`() {
+        val underTest = ColorPropertyMapper(
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.FirstState",
+                    simpleName = "FirstState",
+                    values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+                ),
+                ComposeStateEnum(
+                    qualifiedName = "com.test.SecondState",
+                    simpleName = "SecondState",
+                    values = listOf(ComposeEnumValueInfo(name = "Enabled", configName = "active")),
+                ),
+            ),
+            themeClassName = "TestTheme",
+        )
+
+        val builderCall = underTest.map(
+            meta = colorParam(
+                methodName = "trackColor",
+                paramQualifiedType = INTERACTIVE_COLOR_TYPE,
+            ),
+            tokenValue = SolidColor(
+                default = "surface.default.clear",
+                states = listOf(
+                    ColorState(state = listOf("active"), value = "surface.default.accent"),
+                ),
+            ),
+            variationId = "",
+        )
+
+        assertEquals(
+            "trackColor(TestTheme.colors.surfaceDefaultClear.asInteractive(" +
+                "setOf(FirstState.Active) to TestTheme.colors.surfaceDefaultAccent))",
+            builderCall,
+        )
+    }
+
+    @Test
     fun `getTokenRef оборачивает SolidColor в Brush и добавляет alpha`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -581,7 +669,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `getTokenRef возвращает Gradient как layered с alpha`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -603,7 +691,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает Gradient state без явного type как gradient`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -633,7 +721,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `возвращает InteractiveColor если valueQualifiedType пустой а param содержит InteractiveColor`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -653,7 +741,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `падает если state color type неизвестен`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -680,7 +768,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `getStateTokenRef использует color type по умолчанию для SolidColor`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -703,7 +791,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `getStateTokenRef использует gradient type по умолчанию для Gradient`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 
@@ -726,7 +814,7 @@ class ColorPropertyMapperTest {
     @Test
     fun `getStateTokenRef падает если state type неизвестен`() {
         val underTest = ColorPropertyMapper(
-            stateEnum = null,
+            stateEnums = null,
             themeClassName = "TestTheme",
         )
 

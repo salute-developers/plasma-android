@@ -91,7 +91,7 @@ internal class UniversalComposeVariationGenerator(
 
         with(ktFileBuilder) {
             addCommonImports()
-            componentMeta.stateEnum?.let { stateEnum ->
+            componentMeta.allStateEnums.forEach { stateEnum ->
                 val pkg = stateEnum.qualifiedName.substringBeforeLast(".")
                 addImport(pkg, listOf(stateEnum.simpleName))
             }

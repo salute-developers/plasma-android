@@ -6,8 +6,8 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeIntegerPro
 import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 
 internal class IntegerPropertyMapper(
-    stateEnum: ComposeStateEnum?,
-) : PropertyMapper<String, ComposeIntegerPropertyMeta, StringState, Value>(stateEnum) {
+    stateEnums: List<ComposeStateEnum>?,
+) : PropertyMapper<String, ComposeIntegerPropertyMeta, StringState, Value>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

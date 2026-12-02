@@ -27,7 +27,7 @@ class UniversalComposeVariationGeneratorTest {
 
     private fun createGenerator(
         params: List<ComposePropertyMeta>,
-        stateEnum: ComposeStateEnum? = null,
+        stateEnums: List<ComposeStateEnum> = emptyList(),
         multiplatform: Boolean = false,
         dimensionsConfig: DimensionsConfig = DimensionsConfig(fromResources = false, multiplier = 1f),
         dimensAggregator: DimensAggregator = mockk(relaxed = true),
@@ -36,7 +36,7 @@ class UniversalComposeVariationGeneratorTest {
             componentName = "Badge",
             qualifiedName = "com.sdds.Badge",
             resolvedTypes = emptyList(),
-            stateEnum = stateEnum,
+            stateEnums = stateEnums,
             params = params,
         )
         val registry = PropertyMapperRegistry(
@@ -286,10 +286,12 @@ class UniversalComposeVariationGeneratorTest {
     fun `state enum и dimension resources добавляют нужные imports`() {
         val generator = createGenerator(
             params = listOf(dimensionMeta("padding")),
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.BadgeState",
-                simpleName = "BadgeState",
-                values = listOf(ComposeEnumValueInfo(name = "Pressed", configName = "pressed")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.BadgeState",
+                    simpleName = "BadgeState",
+                    values = listOf(ComposeEnumValueInfo(name = "Pressed", configName = "pressed")),
+                ),
             ),
             dimensionsConfig = DimensionsConfig(fromResources = true, multiplier = 1f),
         )

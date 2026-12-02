@@ -8,9 +8,9 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeValuePrope
 import com.sdds.plugin.themebuilder.internal.universal.compose.ImportCollector
 
 internal class ValuePropertyMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>?,
     private val importCollector: ImportCollector,
-) : PropertyMapper<String, ComposeValuePropertyMeta, StringState, Value>(stateEnum) {
+) : PropertyMapper<String, ComposeValuePropertyMeta, StringState, Value>(stateEnums) {
 
     override fun map(meta: ComposeValuePropertyMeta, tokenValue: Value, variationId: String): String {
         if (meta.values.isNotEmpty() && resolveEnumValue(tokenValue.value, meta.values) == null) {

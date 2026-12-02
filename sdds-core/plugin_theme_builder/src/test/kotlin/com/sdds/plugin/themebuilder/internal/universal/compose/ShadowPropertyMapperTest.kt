@@ -11,7 +11,7 @@ class ShadowPropertyMapperTest {
     @Test
     fun `возвращает shadow без состояний`() {
         val underTest = ShadowPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             themeClassName = "TestTheme",
         )
 
@@ -30,7 +30,7 @@ class ShadowPropertyMapperTest {
     @Test
     fun `возвращает shadow с состояниями`() {
         val underTest = ShadowPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             themeClassName = "TestTheme",
         )
 
@@ -60,10 +60,12 @@ class ShadowPropertyMapperTest {
     @Test
     fun `возвращает shadow с кастомным stateEnum`() {
         val underTest = ShadowPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.CardState",
-                simpleName = "CardState",
-                values = listOf(ComposeEnumValueInfo(name = "Elevated", configName = "elevated")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.CardState",
+                    simpleName = "CardState",
+                    values = listOf(ComposeEnumValueInfo(name = "Elevated", configName = "elevated")),
+                ),
             ),
             themeClassName = "TestTheme",
         )

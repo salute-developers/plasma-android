@@ -187,10 +187,12 @@ class DimensionPropertyMapperTest {
             dimensionsConfig = DimensionsConfig(fromResources = false, multiplier = 1f),
             resourceReferenceProvider = mockk(relaxed = true),
             componentXmlPrefix = "test",
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.SliderState",
-                simpleName = "SliderState",
-                values = listOf(ComposeEnumValueInfo(name = "Dragging", configName = "dragging")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.SliderState",
+                    simpleName = "SliderState",
+                    values = listOf(ComposeEnumValueInfo(name = "Dragging", configName = "dragging")),
+                ),
             ),
         )
 
@@ -263,7 +265,7 @@ class DimensionPropertyMapperTest {
         dimensionsConfig = dimensionsConfig,
         resourceReferenceProvider = resourceReferenceProvider,
         componentXmlPrefix = "test",
-        stateEnum = null,
+        stateEnums = emptyList(),
     )
 
     private fun dimensionParam(

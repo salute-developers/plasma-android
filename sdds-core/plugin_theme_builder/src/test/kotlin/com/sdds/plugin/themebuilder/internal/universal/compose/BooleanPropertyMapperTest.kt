@@ -47,10 +47,12 @@ class BooleanPropertyMapperTest {
     @Test
     fun `возвращает вызов билдера с кастомным stateEnum`() {
         val underTest = BooleanPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.sdds.compose.uikit.SwitchStates",
-                simpleName = "SwitchStates",
-                values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.sdds.compose.uikit.SwitchStates",
+                    simpleName = "SwitchStates",
+                    values = listOf(ComposeEnumValueInfo(name = "Checked", configName = "checked")),
+                ),
             ),
         )
 

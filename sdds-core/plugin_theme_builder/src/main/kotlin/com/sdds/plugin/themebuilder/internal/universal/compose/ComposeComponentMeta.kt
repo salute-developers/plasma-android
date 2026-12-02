@@ -4,6 +4,13 @@ import com.sdds.plugin.themebuilder.internal.universal.StateSupport
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
+/**
+ * API Compose-компонента.
+ *
+ * @property stateEnum единственный набор состояний компонента — устаревшая форма меты. Читается,
+ *  если мету выпустил процессор, который про [stateEnums] ещё не знает.
+ * @property stateEnums все наборы состояний компонента, объявленные через `@ApiStateSet`.
+ */
 @Serializable
 internal data class ComposeComponentMeta(
     val componentName: String,
@@ -15,7 +22,15 @@ internal data class ComposeComponentMeta(
     val styleQualifiedName: String = "",
     val builderFunName: String = "",
     val stateSupport: StateSupport? = null,
+    val stateEnums: List<ComposeStateEnum> = emptyList(),
 )
+
+/**
+ * Все наборы состояний компонента в порядке меты: новый список [ComposeComponentMeta.stateEnums],
+ * а если мета старая — единственный набор из [ComposeComponentMeta.stateEnum].
+ */
+internal val ComposeComponentMeta.allStateEnums: List<ComposeStateEnum>
+    get() = stateEnums.ifEmpty { listOfNotNull(stateEnum) }
 
 @Serializable
 internal data class ComposeStateEnum(

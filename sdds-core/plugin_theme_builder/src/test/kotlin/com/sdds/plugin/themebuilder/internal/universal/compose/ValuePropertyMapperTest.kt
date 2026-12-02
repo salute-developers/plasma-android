@@ -58,12 +58,14 @@ class ValuePropertyMapperTest {
     fun `возвращает enum значение с кастомным state enum`() {
         val underTest = ValuePropertyMapper(
             importCollector = ImportCollector(),
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.TextFieldState",
-                simpleName = "TextFieldState",
-                values = listOf(
-                    ComposeEnumValueInfo(name = "Focused", configName = "activated"),
-                    ComposeEnumValueInfo(name = "Hovered", configName = "moved"),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.TextFieldState",
+                    simpleName = "TextFieldState",
+                    values = listOf(
+                        ComposeEnumValueInfo(name = "Focused", configName = "activated"),
+                        ComposeEnumValueInfo(name = "Hovered", configName = "moved"),
+                    ),
                 ),
             ),
         )

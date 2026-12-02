@@ -15,6 +15,7 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeTypography
 import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeValuePropertyMeta
 import com.sdds.plugin.themebuilder.internal.universal.compose.acceptsBrush
 import com.sdds.plugin.themebuilder.internal.universal.compose.acceptsInteractiveColor
+import com.sdds.plugin.themebuilder.internal.universal.compose.allStateEnums
 import com.squareup.kotlinpoet.AnnotationSpec
 import com.squareup.kotlinpoet.ClassName
 import com.squareup.kotlinpoet.CodeBlock
@@ -205,17 +206,22 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
             .joinToString(", ") { "\"$it\"" }
 
     private fun stateMapProperty(component: ComposeComponentMeta): PropertySpec {
-        val entries = CodeBlock.builder()
-        val stateEnum = component.stateEnum
-        if (stateEnum != null) {
+        // Имя состояния может быть объявлено в нескольких наборах одного компонента — побеждает первый.
+        val states = linkedMapOf<String, Pair<ClassName, String>>()
+        component.allStateEnums.forEach { stateEnum ->
             val enumClass = ClassName.bestGuess(stateEnum.qualifiedName)
             stateEnum.values.forEach { value ->
-                entries.add("%S to %T.%L, ", value.configName.lowercase(), enumClass, value.name)
+                states.putIfAbsent(value.configName.lowercase(), enumClass to value.name)
             }
+        }
+
+        val entries = CodeBlock.builder()
+        states.forEach { (configName, reference) ->
+            entries.add("%S to %T.%L, ", configName, reference.first, reference.second)
         }
         return PropertySpec.builder("states", STATE_MAP, KModifier.OVERRIDE)
             .initializer(
-                if (stateEnum != null) {
+                if (states.isEmpty()) {
                     CodeBlock.of("%T(mapOf<String, %T>(%L))", STATE_MAP, VALUE_STATE, entries.build())
                 } else {
                     CodeBlock.of("%T()", STATE_MAP)
