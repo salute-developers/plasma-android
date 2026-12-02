@@ -1,0 +1,102 @@
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/PropertyMapper.kt
+  s_512e53875c6343::t_6a443df6494f0c 15,18-24,26-27
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ComposeComponentMetaTest.kt
+  s_512e53875c6343::t_18acabed7b2018 99
+  s_512e53875c6343::t_247b11bc82e13b 1-98,100-112
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/IntegerPropertyMapper.kt
+  s_512e53875c6343::t_7b016a5e28d45e 9-10
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/ValuePropertyMapper.kt
+  s_512e53875c6343::t_d478562b8162c8 11,13
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/ShadowPropertyMapper.kt
+  s_512e53875c6343::t_362f8178b77cfb 10,12
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/ColorPropertyMapper.kt
+  s_512e53875c6343::t_525777c2213cd2 13,15
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ComponentStyleMapperTest.kt
+  s_512e53875c6343::t_46b3959c0e1334 18,41,65
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/ShapePropertyMapper.kt
+  s_512e53875c6343::t_ed4c23a46e77ee 16,23
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/DimensionPropertyMapper.kt
+  s_512e53875c6343::t_93d3aa6aad2b9c 19-20
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/BooleanPropertyMapperTest.kt
+  s_512e53875c6343::t_2aa2a30e0f630d 50-55
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/IntegerPropertyMapperTest.kt
+  s_512e53875c6343::t_b130d442b6ff31 61-66
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/DimensionPropertyMapperTest.kt
+  s_512e53875c6343::t_6d10f0263f0aab 268
+  s_512e53875c6343::t_180c98d60f3f28 190-195
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/IconPropertyMapper.kt
+  s_512e53875c6343::t_6af098b8f00a51 11,14
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/TypographyPropertyMapper.kt
+  s_512e53875c6343::t_892355bdb9cc6c 10,12
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/TypographyPropertyMapperTest.kt
+  s_512e53875c6343::t_48b774361474b9 14,30
+  s_512e53875c6343::t_3e18865b980c9a 57-62
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/PropertyMapperRegistry.kt
+  s_512e53875c6343::t_36d0d53d0bf672 37,39,46,48,50,58-64
+  s_512e53875c6343::t_ceaab53a814f1f 7
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/ComponentStyleMapper.kt
+  s_512e53875c6343::t_ad181dda7d61af 10,14
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ShapePropertyMapperTest.kt
+  s_512e53875c6343::t_6c78792e37b3f8 168-173
+  s_512e53875c6343::t_01b1aa4dc6d4b0 224,226
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/FloatPropertyMapperTest.kt
+  s_512e53875c6343::t_1f2247a536af89 50-55
+sdds-core/api-info-ksp/src/main/kotlin/com/sdds/api/info/ksp/internal/ApiInfoData.kt
+  s_512e53875c6343::t_2089510d925813 7-13,15-16,24
+  s_512e53875c6343::t_a1e64c448c3999 14
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ShadowPropertyMapperTest.kt
+  s_512e53875c6343::t_6876d8fb65d016 63-68
+  s_512e53875c6343::t_9ee845c55f32ec 14,33
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/FloatPropertyMapper.kt
+  s_512e53875c6343::t_31653b1d742d13 9-10
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/UniversalComposeVariationGenerator.kt
+  s_512e53875c6343::t_5ced60eca8b287 94
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ValuePropertyMapperTest.kt
+  s_512e53875c6343::t_7fc27e16342f97 61-68
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/IconPropertyMapperTest.kt
+  s_512e53875c6343::t_b897a47e83815c 54-59
+  s_512e53875c6343::t_b0b169abdae449 86,108,135
+sdds-core/api-info-ksp/src/main/kotlin/com/sdds/api/info/ksp/ApiInfoProcessorProvider.kt
+  s_512e53875c6343::t_56328ec79c2eab 118
+  s_512e53875c6343::t_39bb8c67687580 170,175-176,186-188,190-191,203,206-228
+  s_512e53875c6343::t_1106a9d0bf7cb7 189
+  s_512e53875c6343::t_32e254623f0e3a 229-231
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ColorPropertyMapperTest.kt
+  s_512e53875c6343::t_55ede794e520b8 20
+  s_512e53875c6343::t_efd3976127f34d 570
+  s_512e53875c6343::t_d58e677fb7d9f4 609
+  s_512e53875c6343::t_d669e368dd70c8 565-569,571-608,610-646
+  s_512e53875c6343::t_e3c670d6e27e46 534-539
+  s_512e53875c6343::t_494b3c569f5dfc 499-504
+  s_512e53875c6343::t_daf6dd3a1b8e49 41,57,82,197,219,238,268,306,344,360,382,409,428,447,470,650,672,694,724,744,771,794,817
+  s_512e53875c6343::t_4fb2b2a4f5ce70 160-165
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/mappers/BooleanPropertyMapper.kt
+  s_512e53875c6343::t_71b0f2d084ff50 9-10
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/ComposeComponentMeta.kt
+  s_512e53875c6343::t_3e6f3e02e5aea6 7-13,25,28-33
+  s_512e53875c6343::t_5098544a076e9f 34
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/preview/PreviewFactoryGenerator.kt
+  s_512e53875c6343::t_014c16fa6fe21a 18
+  s_512e53875c6343::t_53f2f2f1c8466f 209-211,214,217-221,224
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/api/info/compose/ApiInfo.kt
+  s_512e53875c6343::t_13b2bba775bc49 27-31
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/internal/universal/compose/UniversalComposeVariationGeneratorTest.kt
+  s_512e53875c6343::t_96335634514cb6 289-294
+  s_512e53875c6343::t_9feb807323c172 30,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "288e0f5ef8934610f60d285480361693ee368950",
+  "prompts": {},
+  "sessions": {
+    "s_512e53875c6343": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "6beabe09-95e6-47c7-9684-b761dee829c2",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
