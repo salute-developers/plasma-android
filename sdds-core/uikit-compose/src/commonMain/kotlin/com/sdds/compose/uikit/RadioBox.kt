@@ -13,6 +13,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import com.sdds.api.info.compose.ApiStateSet
+import com.sdds.compose.uikit.interactions.MutableSemanticStateSource
 import com.sdds.compose.uikit.interactions.ValueState
 import com.sdds.compose.uikit.interactions.getValue
 import com.sdds.compose.uikit.internal.DefaultVerticalArrangement
@@ -47,7 +48,10 @@ fun RadioBox(
     animationDuration: Int = Int.MIN_VALUE,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<RadioBoxMotionStyle> = rememberRadioBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberRadioBoxSemanticStateSource(checked),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     BaseRadioBox(
@@ -96,7 +100,10 @@ fun RadioBox(
     animationDuration: Int = Int.MIN_VALUE,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<RadioBoxMotionStyle> = rememberRadioBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberRadioBoxSemanticStateSource(checked),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     BaseRadioBox(
@@ -237,5 +244,20 @@ fun <T> RadioBoxGroupItemScope.isChecked(selection: MutableState<T>, key: T) =
 fun <T> RadioBoxGroupItemScope.updateSelection(selection: MutableState<T>, key: T) {
     if (selection.value != key) {
         selection.value = key
+    }
+}
+
+/**
+ * Запоминает источник семантических состояний [RadioBox], сразу выставляя [RadioBoxStates.Checked]
+ * в соответствии с начальным значением [checked].
+ *
+ * Так первый снимок состояния (initial/target в [com.sdds.compose.uikit.motion.MotionStateSnapshot])
+ * совпадает с текущим состоянием переключателя, и при появлении на экране с checked = true
+ * анимация переключения не проигрывается — она запускается только на реальном изменении checked.
+ */
+@Composable
+private fun rememberRadioBoxSemanticStateSource(checked: Boolean): MutableSemanticStateSource {
+    return remember {
+        MutableSemanticStateSource().apply { set(RadioBoxStates.Checked, checked) }
     }
 }
