@@ -1,16 +1,384 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.tokens
 
 import androidx.compose.ui.graphics.Color
+import kotlin.Suppress
 
 /**
  * Токены цвета для темной темы
  */
 public object DarkColorTokens {
     /**
+     * Основной фон на темном фоне
+     */
+    public val BackgroundDarkPrimary: Color = Color(0xFF080808)
+
+    /**
+     * Основной фон
+     */
+    public val BackgroundDefaultPrimary: Color = Color(0xFF080808)
+
+    /**
+     * Инвертированный основной фон
+     */
+    public val BackgroundInversePrimary: Color = Color(0xFFF9F9F9)
+
+    /**
+     * Основной фон на светлом фоне
+     */
+    public val BackgroundLightPrimary: Color = Color(0xFFF9F9F9)
+
+    /**
+     * Желтый цвет для данных
+     */
+    public val DataDefaultYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Минорный желтый цвет для данных
+     */
+    public val DataDefaultYellowMinor: Color = Color(0xFFA16B00)
+
+    /**
+     * Прозрачный желтый цвет для данных
+     */
+    public val DataDefaultYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Инвертированный желтый цвет для данных
+     */
+    public val DataInverseYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Инвертированный минорный желтый цвет для данных
+     */
+    public val DataInverseYellowMinor: Color = Color(0xFFFFD37A)
+
+    /**
+     * Инвертированный прозрачный желтый цвет для данных
+     */
+    public val DataInverseYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Желтый цвет для данных на темном фоне
+     */
+    public val DataOnDarkYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Минорный желтый цвет для данных на темном фоне
+     */
+    public val DataOnDarkYellowMinor: Color = Color(0xFFA16B00)
+
+    /**
+     * Прозрачный желтый цвет для данных на темном фоне
+     */
+    public val DataOnDarkYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Желтый цвет для данных на светлом фоне
+     */
+    public val DataOnLightYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Минорный желтый цвет для данных на светлом фоне
+     */
+    public val DataOnLightYellowMinor: Color = Color(0xFFFFD37A)
+
+    /**
+     * Прозрачный желтый цвет для данных на светлом фоне
+     */
+    public val DataOnLightYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val OutlineDefaultAccent: Color = Color(0xFF24B23E)
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val OutlineDefaultAccentActive: Color = Color(0xFF1F9835)
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val OutlineDefaultAccentHover: Color = Color(0xFF2ACB47)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultAccentMinor: Color = Color(0xFF095C18)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultAccentMinorActive: Color = Color(0xFF0C7920)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultAccentMinorHover: Color = Color(0xFF0F9527)
+
+    /**
+     * Бесцветная обводка
+     */
+    public val OutlineDefaultClear: Color = Color(0x00FFFFFF)
+
+    /**
+     * Бесцветная обводка
+     */
+    public val OutlineDefaultClearActive: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Бесцветная обводка
+     */
+    public val OutlineDefaultClearHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Цвет обводки информация
+     */
+    public val OutlineDefaultInfo: Color = Color(0xFF199AF0)
+
+    /**
+     * Цвет обводки информация
+     */
+    public val OutlineDefaultInfoActive: Color = Color(0xFF0E8ADD)
+
+    /**
+     * Цвет обводки информация
+     */
+    public val OutlineDefaultInfoHover: Color = Color(0xFF66BCF5)
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val OutlineDefaultInfoMinor: Color = Color(0xFF0D5382)
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val OutlineDefaultInfoMinorActive: Color = Color(0xFF10659E)
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val OutlineDefaultInfoMinorHover: Color = Color(0xFF1277BA)
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val OutlineDefaultNegative: Color = Color(0xFFFF3D51)
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeActive: Color = Color(0xFFFF1F35)
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeHover: Color = Color(0xFFFF5C6C)
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeMinor: Color = Color(0xFF9C1422)
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeMinorActive: Color = Color(0xFF83111C)
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeMinorHover: Color = Color(0xFFB91828)
+
+    /**
+     * Цвет обводки успех
+     */
+    public val OutlineDefaultPositive: Color = Color(0xFF24B23E)
+
+    /**
+     * Цвет обводки успех
+     */
+    public val OutlineDefaultPositiveActive: Color = Color(0xFF1F9835)
+
+    /**
+     * Цвет обводки успех
+     */
+    public val OutlineDefaultPositiveHover: Color = Color(0xFF2ACB47)
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val OutlineDefaultPositiveMinor: Color = Color(0xFF095C18)
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val OutlineDefaultPositiveMinorActive: Color = Color(0xFF0C7920)
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val OutlineDefaultPositiveMinorHover: Color = Color(0xFF0F9527)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val OutlineDefaultSolidDefault: Color = Color(0xFFF9F9F9)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val OutlineDefaultSolidDefaultActive: Color = Color(0xFFE0E0E0)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val OutlineDefaultSolidDefaultHover: Color = Color(0xFFC7C7C7)
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidPrimary: Color = Color(0xFF262626)
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidPrimaryActive: Color = Color(0xFFADADAD)
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidPrimaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidSecondary: Color = Color(0xFF4E4E4E)
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidSecondaryActive: Color = Color(0xFF8C8C8C)
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidSecondaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidTertiary: Color = Color(0xFF858585)
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidTertiaryActive: Color = Color(0xFF616161)
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidTertiaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val OutlineDefaultTransparentAccent: Color = Color(0x471A9E32)
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val OutlineDefaultTransparentAccentActive: Color = Color(0x5624B23E)
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val OutlineDefaultTransparentAccentHover: Color = Color(0xFF24B23E)
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val OutlineDefaultTransparentInfo: Color = Color(0x47118CDF)
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val OutlineDefaultTransparentInfoActive: Color = Color(0x56199AF0)
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val OutlineDefaultTransparentInfoHover: Color = Color(0xFF199AF0)
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val OutlineDefaultTransparentNegative: Color = Color(0x47FF293E)
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val OutlineDefaultTransparentNegativeActive: Color = Color(0x56FF3D51)
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val OutlineDefaultTransparentNegativeHover: Color = Color(0xFFFF3D51)
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val OutlineDefaultTransparentPositive: Color = Color(0x471A9E32)
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val OutlineDefaultTransparentPositiveActive: Color = Color(0x5624B23E)
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val OutlineDefaultTransparentPositiveHover: Color = Color(0xFF24B23E)
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentPrimary: Color = Color(0x1FF9F9F9)
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentPrimaryActive: Color = Color(0x25FFFFFF)
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentPrimaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentSecondary: Color = Color(0x47F9F9F9)
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentSecondaryActive: Color = Color(0x56FFFFFF)
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentSecondaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
      * Третичный прозрачный цвет обводки
      */
-    public val OutlineDefaultTransparentTertiary: Color = Color(0x8FFFFFFF)
+    public val OutlineDefaultTransparentTertiary: Color = Color(0x8FF9F9F9)
 
     /**
      * Третичный прозрачный цвет обводки
@@ -25,7 +393,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет обводки предупреждение
      */
-    public val OutlineDefaultTransparentWarning: Color = Color(0x47FF7024)
+    public val OutlineDefaultTransparentWarning: Color = Color(0x47FA5F05)
 
     /**
      * Прозрачный цвет обводки предупреждение
@@ -78,14 +446,9 @@ public object DarkColorTokens {
     public val OutlineInverseAccentActive: Color = Color(0xFF0D731E)
 
     /**
-     * Вторичный прозрачный цвет обводки
+     * Инвертированный акцентный цвет обводки
      */
-    public val OutlineDefaultTransparentSecondaryActive: Color = Color(0x56FFFFFF)
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentSecondaryHover: Color = Color(0xFFFFFFFF)
+    public val OutlineInverseAccentHover: Color = Color(0xFF13AA2C)
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -93,9 +456,9 @@ public object DarkColorTokens {
     public val OutlineInverseAccentMinor: Color = Color(0xFF28D247)
 
     /**
-     * Инвертированный акцентный цвет обводки
+     * Инвертированный акцентный минорный непрозрачный цвет обводки
      */
-    public val OutlineInverseAccentHover: Color = Color(0xFF13AA2C)
+    public val OutlineInverseAccentMinorActive: Color = Color(0xFF23B83E)
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -163,254 +526,24 @@ public object DarkColorTokens {
     public val OutlineInverseNegativeHover: Color = Color(0xFFF5384B)
 
     /**
-     * Инвертированный основной фон
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val BackgroundInversePrimary: Color = Color(0xFFF9F9F9)
+    public val OutlineInverseNegativeMinor: Color = Color(0xFFFF8F9A)
 
     /**
-     * Основной фон на светлом фоне
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val BackgroundLightPrimary: Color = Color(0xFFF9F9F9)
+    public val OutlineInverseNegativeMinorActive: Color = Color(0xFFFF707E)
 
     /**
-     * Желтый цвет для данных
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val DataDefaultYellow: Color = Color(0xFFF3A912)
+    public val OutlineInverseNegativeMinorHover: Color = Color(0xFFFFADB6)
 
     /**
-     * Инвертированный желтый цвет для данных
+     * Инвертированный цвет обводки успех
      */
-    public val DataInverseYellow: Color = Color(0xFFF3A912)
-
-    /**
-     * Инвертированный минорный желтый цвет для данных
-     */
-    public val DataInverseYellowMinor: Color = Color(0xFFFFD37A)
-
-    /**
-     * Инвертированный прозрачный желтый цвет для данных
-     */
-    public val DataInverseYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Основной фон
-     */
-    public val BackgroundDefaultPrimary: Color = Color(0xFF080808)
-
-    /**
-     * Минорный желтый цвет для данных на светлом фоне
-     */
-    public val DataOnLightYellowMinor: Color = Color(0xFFFFD37A)
-
-    /**
-     * Прозрачный желтый цвет для данных на светлом фоне
-     */
-    public val DataOnLightYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Прозрачный желтый цвет для данных на темном фоне
-     */
-    public val DataOnDarkYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Желтый цвет для данных на светлом фоне
-     */
-    public val DataOnLightYellow: Color = Color(0xFFF3A912)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultAccentMinorHover: Color = Color(0xFF0F9527)
-
-    /**
-     * Бесцветная обводка
-     */
-    public val OutlineDefaultClear: Color = Color(0x00FFFFFF)
-
-    /**
-     * Бесцветная обводка
-     */
-    public val OutlineDefaultClearActive: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Бесцветная обводка
-     */
-    public val OutlineDefaultClearHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Цвет обводки информация
-     */
-    public val OutlineDefaultInfo: Color = Color(0xFF199AF0)
-
-    /**
-     * Цвет обводки информация
-     */
-    public val OutlineDefaultInfoActive: Color = Color(0xFF0E8ADD)
-
-    /**
-     * Цвет обводки информация
-     */
-    public val OutlineDefaultInfoHover: Color = Color(0xFF66BCF5)
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val OutlineDefaultInfoMinor: Color = Color(0xFF0D5382)
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val OutlineDefaultInfoMinorActive: Color = Color(0xFF10659E)
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val OutlineDefaultInfoMinorHover: Color = Color(0xFF1277BA)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultAccentMinor: Color = Color(0xFF095C18)
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeHover: Color = Color(0xFFFF5C6C)
-
-    /**
-     * Цвет обводки успех
-     */
-    public val OutlineDefaultPositiveHover: Color = Color(0xFF2ACB47)
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val OutlineDefaultPositiveMinorActive: Color = Color(0xFF0C7920)
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val OutlineDefaultPositiveMinorHover: Color = Color(0xFF0F9527)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val OutlineDefaultSolidDefault: Color = Color(0xFFF9F9F9)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val OutlineDefaultSolidDefaultActive: Color = Color(0xFFE0E0E0)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val OutlineDefaultSolidDefaultHover: Color = Color(0xFFC7C7C7)
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidPrimary: Color = Color(0xFF262626)
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidPrimaryActive: Color = Color(0xFFADADAD)
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidPrimaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidSecondary: Color = Color(0xFF4E4E4E)
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidSecondaryActive: Color = Color(0xFF8C8C8C)
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidSecondaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidTertiary: Color = Color(0xFF858585)
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidTertiaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val OutlineDefaultTransparentAccent: Color = Color(0x4724B23E)
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val OutlineDefaultTransparentAccentActive: Color = Color(0x5624B23E)
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val OutlineDefaultTransparentAccentHover: Color = Color(0xFF24B23E)
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val OutlineDefaultTransparentInfo: Color = Color(0x47199AF0)
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val OutlineDefaultTransparentInfoActive: Color = Color(0x56199AF0)
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val OutlineDefaultTransparentInfoHover: Color = Color(0xFF199AF0)
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val OutlineDefaultTransparentNegative: Color = Color(0x47FF3D51)
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val OutlineDefaultTransparentNegativeActive: Color = Color(0x56FF3D51)
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val OutlineDefaultTransparentNegativeHover: Color = Color(0xFFFF3D51)
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val OutlineDefaultTransparentPositive: Color = Color(0x4724B23E)
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val OutlineDefaultTransparentPositiveActive: Color = Color(0x5624B23E)
-
-    /**
-     * Цвет обводки успех
-     */
-    public val OutlineDefaultPositive: Color = Color(0xFF24B23E)
-
-    /**
-     * Цвет обводки успех
-     */
-    public val OutlineDefaultPositiveActive: Color = Color(0xFF1F9835)
+    public val OutlineInversePositive: Color = Color(0xFF108E26)
 
     /**
      * Инвертированный цвет обводки успех
@@ -426,6 +559,11 @@ public object DarkColorTokens {
      * Инвертированный минорный цвет обводки успех
      */
     public val OutlineInversePositiveMinor: Color = Color(0xFF28D247)
+
+    /**
+     * Инвертированный минорный цвет обводки успех
+     */
+    public val OutlineInversePositiveMinorActive: Color = Color(0xFF23B83E)
 
     /**
      * Инвертированный минорный цвет обводки успех
@@ -523,14 +661,24 @@ public object DarkColorTokens {
     public val OutlineInverseTransparentInfoHover: Color = Color(0xFF0B7ECB)
 
     /**
-     * Инвертированный минорный цвет обводки ошибка
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val OutlineInverseNegativeMinorHover: Color = Color(0xFFFFADB6)
+    public val OutlineInverseTransparentNegative: Color = Color(0x33FF293E)
 
     /**
-     * Инвертированный цвет обводки успех
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val OutlineInversePositive: Color = Color(0xFF108E26)
+    public val OutlineInverseTransparentNegativeActive: Color = Color(0x3DF31B31)
+
+    /**
+     * Прозрачный инвертированный цвет обводки предупреждение
+     */
+    public val OutlineInverseTransparentNegativeHover: Color = Color(0xFFF31B31)
+
+    /**
+     * Прозрачный инвертированный цвет обводки успех
+     */
+    public val OutlineInverseTransparentPositive: Color = Color(0x33108E26)
 
     /**
      * Прозрачный инвертированный цвет обводки успех
@@ -545,7 +693,12 @@ public object DarkColorTokens {
     /**
      * Инвертированный основной прозрачный цвет обводки
      */
-    public val OutlineInverseTransparentPrimary: Color = Color(0x1E080808)
+    public val OutlineInverseTransparentPrimary: Color = Color(0x1F080808)
+
+    /**
+     * Инвертированный основной прозрачный цвет обводки
+     */
+    public val OutlineInverseTransparentPrimaryActive: Color = Color(0x25080808)
 
     /**
      * Инвертированный основной прозрачный цвет обводки
@@ -570,7 +723,7 @@ public object DarkColorTokens {
     /**
      * Инвертированный третичный прозрачный цвет обводки
      */
-    public val OutlineInverseTransparentTertiary: Color = Color(0x8E080808)
+    public val OutlineInverseTransparentTertiary: Color = Color(0x8F080808)
 
     /**
      * Инвертированный третичный прозрачный цвет обводки
@@ -616,6 +769,11 @@ public object DarkColorTokens {
      * Инвертированный минорный цвет обводки предупреждение
      */
     public val OutlineInverseWarningMinor: Color = Color(0xFFFD9C68)
+
+    /**
+     * Инвертированный минорный цвет обводки предупреждение
+     */
+    public val OutlineInverseWarningMinorActive: Color = Color(0xFFFC884A)
 
     /**
      * Инвертированный минорный цвет обводки предупреждение
@@ -668,9 +826,29 @@ public object DarkColorTokens {
     public val OutlineOnDarkClearHover: Color = Color(0xFFFFFFFF)
 
     /**
-     * Прозрачный инвертированный цвет обводки успех
+     * Цвет обводки информация на темном фоне
      */
-    public val OutlineInverseTransparentPositive: Color = Color(0x33108E26)
+    public val OutlineOnDarkInfo: Color = Color(0xFF199AF0)
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoActive: Color = Color(0xFF0E8ADD)
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoHover: Color = Color(0xFF66BCF5)
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoMinor: Color = Color(0xFF0D5382)
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoMinorActive: Color = Color(0xFF10659E)
 
     /**
      * Минорный цвет обводки информация на темном фоне
@@ -745,6 +923,11 @@ public object DarkColorTokens {
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
      */
+    public val OutlineOnDarkSolidDefaultActive: Color = Color(0xFFE0E0E0)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
+     */
     public val OutlineOnDarkSolidDefaultHover: Color = Color(0xFFC7C7C7)
 
     /**
@@ -765,7 +948,7 @@ public object DarkColorTokens {
     /**
      * Вторичный непрозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkSolidSecondary: Color = Color(0xFF363636)
+    public val OutlineOnDarkSolidSecondary: Color = Color(0xFF4E4E4E)
 
     /**
      * Вторичный непрозрачный цвет обводки на темном фоне
@@ -780,7 +963,12 @@ public object DarkColorTokens {
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkSolidTertiary: Color = Color(0xFF707070)
+    public val OutlineOnDarkSolidTertiary: Color = Color(0xFF858585)
+
+    /**
+     * Третичный непрозрачный цвет обводки на темном фоне
+     */
+    public val OutlineOnDarkSolidTertiaryActive: Color = Color(0xFF737373)
 
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
@@ -788,14 +976,29 @@ public object DarkColorTokens {
     public val OutlineOnDarkSolidTertiaryHover: Color = Color(0xFFFFFFFF)
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkInfoMinor: Color = Color(0xFF0D5382)
+    public val OutlineOnDarkTransparentAccent: Color = Color(0x471A9E32)
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkInfoMinorActive: Color = Color(0xFF10659E)
+    public val OutlineOnDarkTransparentAccentActive: Color = Color(0x5624B23E)
+
+    /**
+     * Прозрачный акцентный цвет обводки на темном фоне
+     */
+    public val OutlineOnDarkTransparentAccentHover: Color = Color(0xFF24B23E)
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkTransparentInfo: Color = Color(0x47118CDF)
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkTransparentInfoActive: Color = Color(0x56199AF0)
 
     /**
      * Прозрачный цвет обводки информация на темном фоне
@@ -805,7 +1008,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет обводки предупреждение на темном фоне
      */
-    public val OutlineOnDarkTransparentNegative: Color = Color(0x47FF3D51)
+    public val OutlineOnDarkTransparentNegative: Color = Color(0x47FF293E)
 
     /**
      * Прозрачный цвет обводки предупреждение на темном фоне
@@ -820,7 +1023,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет обводки успех на темном фоне
      */
-    public val OutlineOnDarkTransparentPositive: Color = Color(0x4724B23E)
+    public val OutlineOnDarkTransparentPositive: Color = Color(0x471A9E32)
 
     /**
      * Прозрачный цвет обводки успех на темном фоне
@@ -835,7 +1038,7 @@ public object DarkColorTokens {
     /**
      * Основной прозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkTransparentPrimary: Color = Color(0x1FFFFFFF)
+    public val OutlineOnDarkTransparentPrimary: Color = Color(0x1FF9F9F9)
 
     /**
      * Основной прозрачный цвет обводки на темном фоне
@@ -880,7 +1083,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет обводки предупреждение на темном фоне
      */
-    public val OutlineOnDarkTransparentWarning: Color = Color(0x47FF7024)
+    public val OutlineOnDarkTransparentWarning: Color = Color(0x47FA5F05)
 
     /**
      * Прозрачный цвет обводки предупреждение на темном фоне
@@ -938,14 +1141,24 @@ public object DarkColorTokens {
     public val OutlineOnLightAccentHover: Color = Color(0xFF13AA2C)
 
     /**
-     * Прозрачный акцентный цвет обводки на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnDarkTransparentAccentHover: Color = Color(0xFF24B23E)
+    public val OutlineOnLightAccentMinor: Color = Color(0xFF28D247)
 
     /**
-     * Прозрачный цвет обводки информация на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnDarkTransparentInfo: Color = Color(0x47199AF0)
+    public val OutlineOnLightAccentMinorActive: Color = Color(0xFF23B83E)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightAccentMinorHover: Color = Color(0xFF3EDA5B)
+
+    /**
+     * Бесцветная обводка на светлом фоне
+     */
+    public val OutlineOnLightClear: Color = Color(0x00FFFFFF)
 
     /**
      * Бесцветная обводка на светлом фоне
@@ -1040,6 +1253,11 @@ public object DarkColorTokens {
     /**
      * Минорный цвет обводки успех на светлом фоне
      */
+    public val OutlineOnLightPositiveMinorActive: Color = Color(0xFF23B83E)
+
+    /**
+     * Минорный цвет обводки успех на светлом фоне
+     */
     public val OutlineOnLightPositiveMinorHover: Color = Color(0xFF3EDA5B)
 
     /**
@@ -1053,6 +1271,11 @@ public object DarkColorTokens {
     public val OutlineOnLightSolidDefaultActive: Color = Color(0xFFC7C7C7)
 
     /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val OutlineOnLightSolidDefaultHover: Color = Color(0xFFFFFFFF)
+
+    /**
      * Основной непрозрачный цвет обводки на светлом фоне
      */
     public val OutlineOnLightSolidPrimary: Color = Color(0xFFDDDDDD)
@@ -1063,14 +1286,34 @@ public object DarkColorTokens {
     public val OutlineOnLightSolidPrimaryActive: Color = Color(0xFFC4C4C4)
 
     /**
-     * Бесцветная обводка на светлом фоне
+     * Основной непрозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnLightClear: Color = Color(0x00FFFFFF)
+    public val OutlineOnLightSolidPrimaryHover: Color = Color(0xFFABABAB)
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidSecondary: Color = Color(0xFF949494)
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidSecondaryActive: Color = Color(0xFF3D3D3D)
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidSecondaryHover: Color = Color(0xFFFFFFFF)
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
      */
     public val OutlineOnLightSolidTertiary: Color = Color(0xFF707070)
+
+    /**
+     * Третичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidTertiaryActive: Color = Color(0xFF737373)
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
@@ -1110,7 +1353,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
      */
-    public val OutlineOnLightTransparentNegative: Color = Color(0x33F31B31)
+    public val OutlineOnLightTransparentNegative: Color = Color(0x33FF293E)
 
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
@@ -1140,7 +1383,7 @@ public object DarkColorTokens {
     /**
      * Основной прозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnLightTransparentPrimary: Color = Color(0x1E080808)
+    public val OutlineOnLightTransparentPrimary: Color = Color(0x1F080808)
 
     /**
      * Основной прозрачный цвет обводки на светлом фоне
@@ -1170,7 +1413,7 @@ public object DarkColorTokens {
     /**
      * Третичный прозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnLightTransparentTertiary: Color = Color(0x8E080808)
+    public val OutlineOnLightTransparentTertiary: Color = Color(0x8F080808)
 
     /**
      * Третичный прозрачный цвет обводки на светлом фоне
@@ -1190,22 +1433,32 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
      */
+    public val OutlineOnLightTransparentWarningActive: Color = Color(0x3DE85702)
+
+    /**
+     * Прозрачный цвет обводки предупреждение на светлом фоне
+     */
     public val OutlineOnLightTransparentWarningHover: Color = Color(0xFFE85702)
 
     /**
-     * Минорный цвет информации
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val TextDefaultInfoMinorHover: Color = Color(0xFF1277BA)
+    public val OutlineOnLightWarning: Color = Color(0xFFE85702)
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val OutlineOnLightSolidSecondaryActive: Color = Color(0xFF3D3D3D)
+    public val OutlineOnLightWarningActive: Color = Color(0xFFCA4B02)
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val OutlineOnLightSolidSecondaryHover: Color = Color(0xFFFFFFFF)
+    public val OutlineOnLightWarningHover: Color = Color(0xFFFD650D)
+
+    /**
+     * Минорный цвет обводки предупреждение на светлом фоне
+     */
+    public val OutlineOnLightWarningMinor: Color = Color(0xFFFD9C68)
 
     /**
      * Минорный цвет обводки предупреждение на светлом фоне
@@ -1225,12 +1478,12 @@ public object DarkColorTokens {
     /**
      * Цвет фона паранжи темный
      */
-    public val OverlayDefaultHard: Color = Color(0xE5080808)
+    public val OverlayDefaultHard: Color = Color(0xE6080808)
 
     /**
      * Цвет фона паранжи светлый
      */
-    public val OverlayDefaultSoft: Color = Color(0x8E080808)
+    public val OverlayDefaultSoft: Color = Color(0x8F080808)
 
     /**
      * Инвертированный цвет фона паранжи размытый
@@ -1240,12 +1493,12 @@ public object DarkColorTokens {
     /**
      * Инвертированный цвет фона паранжи темный
      */
-    public val OverlayInverseHard: Color = Color(0xE5F9F9F9)
+    public val OverlayInverseHard: Color = Color(0xE6F9F9F9)
 
     /**
      * Инвертированный цвет фона паранжи светлый
      */
-    public val OverlayInverseSoft: Color = Color(0x8EF9F9F9)
+    public val OverlayInverseSoft: Color = Color(0x8FF9F9F9)
 
     /**
      * Цвет фона паранжи размытый на темном фоне
@@ -1255,12 +1508,12 @@ public object DarkColorTokens {
     /**
      * Цвет фона паранжи темный на темном фоне
      */
-    public val OverlayOnDarkHard: Color = Color(0xE5080808)
+    public val OverlayOnDarkHard: Color = Color(0xE6080808)
 
     /**
      * Цвет фона паранжи светлый на темном фоне
      */
-    public val OverlayOnDarkSoft: Color = Color(0x8E080808)
+    public val OverlayOnDarkSoft: Color = Color(0x8F080808)
 
     /**
      * Цвет фона паранжи размытый на светлом фоне
@@ -1270,17 +1523,22 @@ public object DarkColorTokens {
     /**
      * Цвет фона паранжи темный на светлом фоне
      */
-    public val OverlayOnLightHard: Color = Color(0xE5F9F9F9)
+    public val OverlayOnLightHard: Color = Color(0xE6F9F9F9)
 
     /**
      * Цвет фона паранжи светлый на светлом фоне
      */
-    public val OverlayOnLightSoft: Color = Color(0x8EF9F9F9)
+    public val OverlayOnLightSoft: Color = Color(0x8FF9F9F9)
 
     /**
      * Акцентный фон поверхности/контрола
      */
     public val SurfaceDefaultAccent: Color = Color(0xFF1A9E32)
+
+    /**
+     * Акцентный фон поверхности/контрола
+     */
+    public val SurfaceDefaultAccentActive: Color = Color(0xFF18952F)
 
     /**
      * Акцентный фон поверхности/контрола
@@ -1373,9 +1631,24 @@ public object DarkColorTokens {
     public val SurfaceDefaultNegativeMinorActive: Color = Color(0xFF410B11)
 
     /**
-     * Цвет обводки предупреждение на светлом фоне
+     * Минорный цвет фона поверхности/контрола ошибка
      */
-    public val OutlineOnLightWarningHover: Color = Color(0xFFFD650D)
+    public val SurfaceDefaultNegativeMinorHover: Color = Color(0xFF5B1018)
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val SurfaceDefaultPositive: Color = Color(0xFF1A9E32)
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val SurfaceDefaultPositiveActive: Color = Color(0xFF18952F)
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val SurfaceDefaultPositiveHover: Color = Color(0xFF1DAF37)
 
     /**
      * Минорный цвет фона поверхности/контрола успех
@@ -1415,6 +1688,11 @@ public object DarkColorTokens {
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию
      */
+    public val SurfaceDefaultSolidDefault: Color = Color(0xFFF9F9F9)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
     public val SurfaceDefaultSolidDefaultActive: Color = Color(0xFFF5F5F5)
 
     /**
@@ -1425,7 +1703,7 @@ public object DarkColorTokens {
     /**
      * Основной непрозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultSolidPrimary: Color = Color(0xFF657179)
+    public val SurfaceDefaultSolidPrimary: Color = Color(0xFF171717)
 
     /**
      * Основной непрозрачный фон поверхности/контрола
@@ -1490,7 +1768,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный фон для карточек
      */
-    public val SurfaceDefaultTransparentCard: Color = Color(0x0FFFFFFF)
+    public val SurfaceDefaultTransparentCard: Color = Color(0x0FF9F9F9)
 
     /**
      * Прозрачный фон для карточек
@@ -1508,14 +1786,24 @@ public object DarkColorTokens {
     public val SurfaceDefaultTransparentCardHover: Color = Color(0x1FFFFFFF)
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultPositiveActive: Color = Color(0xFF18952F)
+    public val SurfaceDefaultTransparentDeep: Color = Color(0xA3F9F9F9)
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultPositiveHover: Color = Color(0xFF1DAF37)
+    public val SurfaceDefaultTransparentDeepActive: Color = Color(0x94FFFFFF)
+
+    /**
+     * Глубокий прозрачный фон поверхности/контрола
+     */
+    public val SurfaceDefaultTransparentDeepHover: Color = Color(0xC2FFFFFF)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола информация
+     */
+    public val SurfaceDefaultTransparentInfo: Color = Color(0x33118CDF)
 
     /**
      * Прозрачный цвет фона поверхности/контрола информация
@@ -1526,6 +1814,11 @@ public object DarkColorTokens {
      * Прозрачный цвет фона поверхности/контрола информация
      */
     public val SurfaceDefaultTransparentInfoHover: Color = Color(0x52118CDF)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение
+     */
+    public val SurfaceDefaultTransparentNegative: Color = Color(0x33FF293E)
 
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение
@@ -1555,7 +1848,7 @@ public object DarkColorTokens {
     /**
      * Основной прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentPrimary: Color = Color(0x1AFFFFFF)
+    public val SurfaceDefaultTransparentPrimary: Color = Color(0x1AF9F9F9)
 
     /**
      * Основной прозрачный фон поверхности/контрола
@@ -1570,7 +1863,7 @@ public object DarkColorTokens {
     /**
      * Вторичный прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentSecondary: Color = Color(0x2EFFFFFF)
+    public val SurfaceDefaultTransparentSecondary: Color = Color(0x2EF9F9F9)
 
     /**
      * Вторичный прозрачный фон поверхности/контрола
@@ -1578,9 +1871,14 @@ public object DarkColorTokens {
     public val SurfaceDefaultTransparentSecondaryActive: Color = Color(0x1FFFFFFF)
 
     /**
+     * Вторичный прозрачный фон поверхности/контрола
+     */
+    public val SurfaceDefaultTransparentSecondaryHover: Color = Color(0x4DFFFFFF)
+
+    /**
      * Третичный прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentTertiary: Color = Color(0x33FFFFFF)
+    public val SurfaceDefaultTransparentTertiary: Color = Color(0x33F9F9F9)
 
     /**
      * Третичный прозрачный фон поверхности/контрола
@@ -1638,14 +1936,29 @@ public object DarkColorTokens {
     public val SurfaceDefaultWarningMinorHover: Color = Color(0xFF4F250D)
 
     /**
-     * Глубокий прозрачный фон поверхности/контрола
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentDeepActive: Color = Color(0x94FFFFFF)
+    public val SurfaceInverseAccent: Color = Color(0xFF1A9E32)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола информация
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentInfo: Color = Color(0x33118CDF)
+    public val SurfaceInverseAccentActive: Color = Color(0xFF18952F)
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола
+     */
+    public val SurfaceInverseAccentHover: Color = Color(0xFF1DAF37)
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val SurfaceInverseAccentMinor: Color = Color(0xFF9EFAAF)
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val SurfaceInverseAccentMinorActive: Color = Color(0xFF94F9A7)
 
     /**
      * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
@@ -1686,6 +1999,11 @@ public object DarkColorTokens {
      * Инвертированный минорный цвет фона поверхности/контрола информация
      */
     public val SurfaceInverseInfoMinor: Color = Color(0xFFCFECFF)
+
+    /**
+     * Инвертированный минорный цвет фона поверхности/контрола информация
+     */
+    public val SurfaceInverseInfoMinorActive: Color = Color(0xFFC7E9FF)
 
     /**
      * Инвертированный минорный цвет фона поверхности/контрола информация
@@ -1753,14 +2071,19 @@ public object DarkColorTokens {
     public val SurfaceInversePositiveMinorHover: Color = Color(0xFFB1FBBF)
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val SurfaceInverseAccentActive: Color = Color(0xFF18952F)
+    public val SurfaceInverseSolidCard: Color = Color(0xFFFFFFFF)
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val SurfaceInverseAccentHover: Color = Color(0xFF1DAF37)
+    public val SurfaceInverseSolidCardActive: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Инвертированный основной фон для карточек
+     */
+    public val SurfaceInverseSolidCardBrightness: Color = Color(0xFFFFFFFF)
 
     /**
      * Инвертированный основной фон для карточек
@@ -1810,6 +2133,11 @@ public object DarkColorTokens {
     /**
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
      */
+    public val SurfaceInverseSolidSecondaryActive: Color = Color(0xFFE8E8E8)
+
+    /**
+     * Инвертированный вторичный непрозрачный фон поверхности/контрола
+     */
     public val SurfaceInverseSolidSecondaryHover: Color = Color(0xFFF7F7F7)
 
     /**
@@ -1830,7 +2158,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный инвертированный акцентный фон поверхности/контрола
      */
-    public val SurfaceInverseTransparentAccent: Color = Color(0x1F1A9E32)
+    public val SurfaceInverseTransparentAccent: Color = Color(0x1F108E26)
 
     /**
      * Прозрачный инвертированный акцентный фон поверхности/контрола
@@ -1880,32 +2208,37 @@ public object DarkColorTokens {
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val SurfaceInverseTransparentInfo: Color = Color(0x1E118CDF)
+    public val SurfaceInverseTransparentInfo: Color = Color(0x1F0B7ECB)
 
     /**
-     * Цвет ошибки
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val TextDefaultNegative: Color = Color(0xFFFF3D51)
+    public val SurfaceInverseTransparentInfoActive: Color = Color(0x0F118CDF)
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val SurfaceInverseSolidCard: Color = Color(0xFFFFFFFF)
+    public val SurfaceInverseTransparentInfoHover: Color = Color(0x3D118CDF)
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val SurfaceInverseSolidCardActive: Color = Color(0xFFFFFFFF)
+    public val SurfaceInverseTransparentNegative: Color = Color(0x1FF31B31)
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val SurfaceInverseSolidCardBrightness: Color = Color(0xFFFFFFFF)
+    public val SurfaceInverseTransparentNegativeActive: Color = Color(0x0FFF293E)
+
+    /**
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     */
+    public val SurfaceInverseTransparentNegativeHover: Color = Color(0x3DFF293E)
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола успех
      */
-    public val SurfaceInverseTransparentPositive: Color = Color(0x1E1A9E32)
+    public val SurfaceInverseTransparentPositive: Color = Color(0x1F108E26)
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола успех
@@ -1940,6 +2273,11 @@ public object DarkColorTokens {
     /**
      * Инвертированный вторичный прозрачный фон поверхности/контрола
      */
+    public val SurfaceInverseTransparentSecondaryActive: Color = Color(0x0A080808)
+
+    /**
+     * Инвертированный вторичный прозрачный фон поверхности/контрола
+     */
     public val SurfaceInverseTransparentSecondaryHover: Color = Color(0x1F080808)
 
     /**
@@ -1960,7 +2298,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val SurfaceInverseTransparentWarning: Color = Color(0x1EFA5F05)
+    public val SurfaceInverseTransparentWarning: Color = Color(0x1FE85702)
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
@@ -2003,14 +2341,29 @@ public object DarkColorTokens {
     public val SurfaceInverseWarningMinorHover: Color = Color(0xFFFEE9DC)
 
     /**
-     * Цвет ошибки
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val TextDefaultNegativeActive: Color = Color(0xFFFF1F35)
+    public val SurfaceOnDarkAccent: Color = Color(0xFF1A9E32)
 
     /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceInverseTransparentNegativeHover: Color = Color(0x3DFF293E)
+    public val SurfaceOnDarkAccentActive: Color = Color(0xFF18952F)
+
+    /**
+     * Акцентный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkAccentHover: Color = Color(0xFF1DAF37)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkAccentMinor: Color = Color(0xFF0A2B10)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkAccentMinorActive: Color = Color(0xFF08210C)
 
     /**
      * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
@@ -2085,6 +2438,11 @@ public object DarkColorTokens {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на темном фоне
      */
+    public val SurfaceOnDarkNegativeMinorActive: Color = Color(0xFF410B11)
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
+     */
     public val SurfaceOnDarkNegativeMinorHover: Color = Color(0xFF5B1018)
 
     /**
@@ -2118,19 +2476,19 @@ public object DarkColorTokens {
     public val SurfaceOnDarkPositiveMinorHover: Color = Color(0xFF0E3A16)
 
     /**
-     * Цвет ошибки
+     * Основной фон для карточек на темном фоне
      */
-    public val TextDefaultNegativeHover: Color = Color(0xFFFF5C6C)
+    public val SurfaceOnDarkSolidCard: Color = Color(0xFF171717)
 
     /**
-     * Акцентный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val SurfaceOnDarkAccentHover: Color = Color(0xFF1DAF37)
+    public val SurfaceOnDarkSolidCardActive: Color = Color(0xFF121212)
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val SurfaceOnDarkAccentMinorActive: Color = Color(0xFF08210C)
+    public val SurfaceOnDarkSolidCardBrightness: Color = Color(0xFF262626)
 
     /**
      * Основной фон для карточек на темном фоне
@@ -2155,7 +2513,7 @@ public object DarkColorTokens {
     /**
      * Основной непрозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkSolidPrimary: Color = Color(0xFF657179)
+    public val SurfaceOnDarkSolidPrimary: Color = Color(0xFF171717)
 
     /**
      * Основной непрозрачный фон поверхности/контрола на темном фоне
@@ -2195,6 +2553,11 @@ public object DarkColorTokens {
     /**
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
      */
+    public val SurfaceOnDarkSolidTertiaryActive: Color = Color(0xFF303030)
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на темном фоне
+     */
     public val SurfaceOnDarkSolidTertiaryHover: Color = Color(0xFF404040)
 
     /**
@@ -2215,7 +2578,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный фон для карточек на темном фоне
      */
-    public val SurfaceOnDarkTransparentCard: Color = Color(0x0FFFFFFF)
+    public val SurfaceOnDarkTransparentCard: Color = Color(0x0FF9F9F9)
 
     /**
      * Прозрачный фон для карточек на темном фоне
@@ -2235,7 +2598,7 @@ public object DarkColorTokens {
     /**
      * Глубокий прозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkTransparentDeep: Color = Color(0xA3FFFFFF)
+    public val SurfaceOnDarkTransparentDeep: Color = Color(0xA3F9F9F9)
 
     /**
      * Глубокий прозрачный фон поверхности/контрола на темном фоне
@@ -2263,9 +2626,29 @@ public object DarkColorTokens {
     public val SurfaceOnDarkTransparentInfoHover: Color = Color(0x52118CDF)
 
     /**
-     * Основной фон для карточек на темном фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
      */
-    public val SurfaceOnDarkSolidCardActive: Color = Color(0xFF121212)
+    public val SurfaceOnDarkTransparentNegative: Color = Color(0x33FF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val SurfaceOnDarkTransparentNegativeActive: Color = Color(0x24FF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val SurfaceOnDarkTransparentNegativeHover: Color = Color(0x52FF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val SurfaceOnDarkTransparentPositive: Color = Color(0x331A9E32)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val SurfaceOnDarkTransparentPositiveActive: Color = Color(0x241A9E32)
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на темном фоне
@@ -2275,7 +2658,7 @@ public object DarkColorTokens {
     /**
      * Основной прозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkTransparentPrimary: Color = Color(0x1AFFFFFF)
+    public val SurfaceOnDarkTransparentPrimary: Color = Color(0x1AF9F9F9)
 
     /**
      * Основной прозрачный фон поверхности/контрола на темном фоне
@@ -2290,7 +2673,7 @@ public object DarkColorTokens {
     /**
      * Вторичный прозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkTransparentSecondary: Color = Color(0x2EFFFFFF)
+    public val SurfaceOnDarkTransparentSecondary: Color = Color(0x2EF9F9F9)
 
     /**
      * Вторичный прозрачный фон поверхности/контрола на темном фоне
@@ -2305,7 +2688,7 @@ public object DarkColorTokens {
     /**
      * Третичный прозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkTransparentTertiary: Color = Color(0x33FFFFFF)
+    public val SurfaceOnDarkTransparentTertiary: Color = Color(0x33F9F9F9)
 
     /**
      * Третичный прозрачный фон поверхности/контрола на темном фоне
@@ -2373,14 +2756,24 @@ public object DarkColorTokens {
     public val SurfaceOnLightAccentActive: Color = Color(0xFF18952F)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный фон поверхности/контрола на светлом фоне
      */
-    public val SurfaceOnDarkTransparentPositive: Color = Color(0x331A9E32)
+    public val SurfaceOnLightAccentHover: Color = Color(0xFF1DAF37)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
      */
-    public val SurfaceOnDarkTransparentPositiveActive: Color = Color(0x241A9E32)
+    public val SurfaceOnLightAccentMinor: Color = Color(0xFF9EFAAF)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightAccentMinorActive: Color = Color(0xFF94F9A7)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightAccentMinorHover: Color = Color(0xFFB1FBBF)
 
     /**
      * Фон поверхности/контрола без заливки на светлом фоне
@@ -2450,6 +2843,11 @@ public object DarkColorTokens {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
      */
+    public val SurfaceOnLightNegativeMinorActive: Color = Color(0xFFFFD6DA)
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
+     */
     public val SurfaceOnLightNegativeMinorHover: Color = Color(0xFFFFEBED)
 
     /**
@@ -2488,14 +2886,24 @@ public object DarkColorTokens {
     public val SurfaceOnLightSolidCard: Color = Color(0xFFFFFFFF)
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val SurfaceOnLightAccentMinorActive: Color = Color(0xFF94F9A7)
+    public val SurfaceOnLightSolidCardActive: Color = Color(0xFFFFFFFF)
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val SurfaceOnLightAccentMinorHover: Color = Color(0xFFB1FBBF)
+    public val SurfaceOnLightSolidCardBrightness: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Основной фон для карточек на светлом фоне
+     */
+    public val SurfaceOnLightSolidCardHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val SurfaceOnLightSolidDefault: Color = Color(0xFF080808)
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
@@ -2548,9 +2956,19 @@ public object DarkColorTokens {
     public val SurfaceOnLightSolidTertiary: Color = Color(0xFFDDDDDD)
 
     /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightSolidTertiaryActive: Color = Color(0xFFD9D9D9)
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightSolidTertiaryHover: Color = Color(0xFFE8E8E8)
+
+    /**
      * Прозрачный акцентный фон поверхности/контрола на светлом фоне
      */
-    public val SurfaceOnLightTransparentAccent: Color = Color(0x1F1A9E32)
+    public val SurfaceOnLightTransparentAccent: Color = Color(0x1F108E26)
 
     /**
      * Прозрачный акцентный фон поверхности/контрола на светлом фоне
@@ -2600,7 +3018,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет фона поверхности/контрола информация на светлом фоне
      */
-    public val SurfaceOnLightTransparentInfo: Color = Color(0x1E118CDF)
+    public val SurfaceOnLightTransparentInfo: Color = Color(0x1F0B7ECB)
 
     /**
      * Прозрачный цвет фона поверхности/контрола информация на светлом фоне
@@ -2615,17 +3033,27 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val SurfaceOnLightTransparentNegative: Color = Color(0x1EFF293E)
+    public val SurfaceOnLightTransparentNegative: Color = Color(0x1FF31B31)
 
     /**
-     * Основной фон для карточек на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val SurfaceOnLightSolidCardHover: Color = Color(0xFFFFFFFF)
+    public val SurfaceOnLightTransparentNegativeActive: Color = Color(0x0FFF293E)
 
     /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val SurfaceOnLightSolidDefault: Color = Color(0xFF080808)
+    public val SurfaceOnLightTransparentNegativeHover: Color = Color(0x3DFF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val SurfaceOnLightTransparentPositive: Color = Color(0x1F108E26)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val SurfaceOnLightTransparentPositiveActive: Color = Color(0x0F1A9E32)
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
@@ -2680,7 +3108,7 @@ public object DarkColorTokens {
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val SurfaceOnLightTransparentWarning: Color = Color(0x1EFA5F05)
+    public val SurfaceOnLightTransparentWarning: Color = Color(0x1FE85702)
 
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
@@ -2743,9 +3171,79 @@ public object DarkColorTokens {
     public val TextDefaultAccentMinor: Color = Color(0xFF095C18)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     * Акцентный минорный цвет
      */
-    public val SurfaceOnLightTransparentPositiveActive: Color = Color(0x0F1A9E32)
+    public val TextDefaultAccentMinorActive: Color = Color(0xFF0C7920)
+
+    /**
+     * Акцентный минорный цвет
+     */
+    public val TextDefaultAccentMinorHover: Color = Color(0xFF0F9527)
+
+    /**
+     * Цвет информации
+     */
+    public val TextDefaultInfo: Color = Color(0xFF199AF0)
+
+    /**
+     * Цвет информации
+     */
+    public val TextDefaultInfoActive: Color = Color(0xFF0E8ADD)
+
+    /**
+     * Цвет информации
+     */
+    public val TextDefaultInfoHover: Color = Color(0xFF66BCF5)
+
+    /**
+     * Минорный цвет информации
+     */
+    public val TextDefaultInfoMinor: Color = Color(0xFF0D5382)
+
+    /**
+     * Минорный цвет информации
+     */
+    public val TextDefaultInfoMinorActive: Color = Color(0xFF10659E)
+
+    /**
+     * Минорный цвет информации
+     */
+    public val TextDefaultInfoMinorHover: Color = Color(0xFF1277BA)
+
+    /**
+     * Цвет ошибки
+     */
+    public val TextDefaultNegative: Color = Color(0xFFFF3D51)
+
+    /**
+     * Цвет ошибки
+     */
+    public val TextDefaultNegativeActive: Color = Color(0xFFFF1F35)
+
+    /**
+     * Цвет ошибки
+     */
+    public val TextDefaultNegativeHover: Color = Color(0xFFFF5C6C)
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val TextDefaultNegativeMinor: Color = Color(0xFF9C1422)
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val TextDefaultNegativeMinorActive: Color = Color(0xFF83111C)
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val TextDefaultNegativeMinorHover: Color = Color(0xFFB91828)
+
+    /**
+     * Сплошной наборный текст
+     */
+    public val TextDefaultParagraph: Color = Color(0xCCFFFFFF)
 
     /**
      * Сплошной наборный текст
@@ -2771,6 +3269,11 @@ public object DarkColorTokens {
      * Цвет успеха
      */
     public val TextDefaultPositiveHover: Color = Color(0xFF2ACB47)
+
+    /**
+     * Минорный цвет успеха
+     */
+    public val TextDefaultPositiveMinor: Color = Color(0xFF095C18)
 
     /**
      * Минорный цвет успеха
@@ -2885,6 +3388,11 @@ public object DarkColorTokens {
     /**
      * Инвертированный минорный акцентный цвет
      */
+    public val TextInverseAccentMinorActive: Color = Color(0xFF23B83E)
+
+    /**
+     * Инвертированный минорный акцентный цвет
+     */
     public val TextInverseAccentMinorHover: Color = Color(0xFF3EDA5B)
 
     /**
@@ -2908,14 +3416,29 @@ public object DarkColorTokens {
     public val TextInverseInfoMinor: Color = Color(0xFF52BAFF)
 
     /**
-     * Минорный цвет ошибки
+     * Инвертированный минорный цвет информации
      */
-    public val TextDefaultNegativeMinorHover: Color = Color(0xFFB91828)
+    public val TextInverseInfoMinorActive: Color = Color(0xFF33ADFF)
 
     /**
-     * Сплошной наборный текст
+     * Инвертированный минорный цвет информации
      */
-    public val TextDefaultParagraph: Color = Color(0xCCFFFFFF)
+    public val TextInverseInfoMinorHover: Color = Color(0xFFA3DAFF)
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val TextInverseNegative: Color = Color(0xFFF31B31)
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val TextInverseNegativeActive: Color = Color(0xFFE40C22)
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val TextInverseNegativeHover: Color = Color(0xFFF5384B)
 
     /**
      * Инвертированный минорный цвет ошибки
@@ -2925,12 +3448,17 @@ public object DarkColorTokens {
     /**
      * Инвертированный минорный цвет ошибки
      */
+    public val TextInverseNegativeMinorActive: Color = Color(0xFFFF707E)
+
+    /**
+     * Инвертированный минорный цвет ошибки
+     */
     public val TextInverseNegativeMinorHover: Color = Color(0xFFFFADB6)
 
     /**
      * Инвертированный сплошной наборный текст
      */
-    public val TextInverseParagraph: Color = Color(0xCC171717)
+    public val TextInverseParagraph: Color = Color(0xCC080808)
 
     /**
      * Инвертированный сплошной наборный текст
@@ -2975,7 +3503,7 @@ public object DarkColorTokens {
     /**
      * Инвертированный основной цвет текста
      */
-    public val TextInversePrimary: Color = Color(0xF4171717)
+    public val TextInversePrimary: Color = Color(0xF5080808)
 
     /**
      * Инвертированный основной цвет текста
@@ -2995,7 +3523,7 @@ public object DarkColorTokens {
     /**
      * Инвертированный вторичный цвет текста
      */
-    public val TextInverseSecondary: Color = Color(0x8E171717)
+    public val TextInverseSecondary: Color = Color(0x8F080808)
 
     /**
      * Инвертированный вторичный цвет текста
@@ -3010,7 +3538,7 @@ public object DarkColorTokens {
     /**
      * Инвертированный третичный цвет текста
      */
-    public val TextInverseTertiary: Color = Color(0x47171717)
+    public val TextInverseTertiary: Color = Color(0x47080808)
 
     /**
      * Инвертированный третичный цвет текста
@@ -3058,14 +3586,24 @@ public object DarkColorTokens {
     public val TextOnDarkAccent: Color = Color(0xFF24B23E)
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val TextInverseNegativeActive: Color = Color(0xFFE40C22)
+    public val TextOnDarkAccentActive: Color = Color(0xFF1F9835)
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val TextInverseNegativeHover: Color = Color(0xFFF5384B)
+    public val TextOnDarkAccentHover: Color = Color(0xFF2ACB47)
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val TextOnDarkAccentMinor: Color = Color(0xFF095C18)
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val TextOnDarkAccentMinorActive: Color = Color(0xFF0C7920)
 
     /**
      * Акцентный минорный цвет на темном фоне
@@ -3086,6 +3624,11 @@ public object DarkColorTokens {
      * Цвет информации на темном фоне
      */
     public val TextOnDarkInfoHover: Color = Color(0xFF66BCF5)
+
+    /**
+     * Минорный цвет информации на темном фоне
+     */
+    public val TextOnDarkInfoMinor: Color = Color(0xFF0D5382)
 
     /**
      * Минорный цвет информации на темном фоне
@@ -3116,6 +3659,11 @@ public object DarkColorTokens {
      * Минорный цвет ошибки на темном фоне
      */
     public val TextOnDarkNegativeMinor: Color = Color(0xFF9C1422)
+
+    /**
+     * Минорный цвет ошибки на темном фоне
+     */
+    public val TextOnDarkNegativeMinorActive: Color = Color(0xFF83111C)
 
     /**
      * Минорный цвет ошибки на темном фоне
@@ -3208,14 +3756,24 @@ public object DarkColorTokens {
     public val TextOnDarkTertiary: Color = Color(0x47FFFFFF)
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val TextOnDarkAccentMinor: Color = Color(0xFF095C18)
+    public val TextOnDarkTertiaryActive: Color = Color(0x56FFFFFF)
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val TextOnDarkAccentMinorActive: Color = Color(0xFF0C7920)
+    public val TextOnDarkTertiaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val TextOnDarkWarning: Color = Color(0xFFFF7024)
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val TextOnDarkWarningActive: Color = Color(0xFFFF5D05)
 
     /**
      * Цвет предупреждения на темном фоне
@@ -3226,6 +3784,11 @@ public object DarkColorTokens {
      * Минорный цвет предупреждения на темном фоне
      */
     public val TextOnDarkWarningMinor: Color = Color(0xFF85380C)
+
+    /**
+     * Минорный цвет предупреждения на темном фоне
+     */
+    public val TextOnDarkWarningMinorActive: Color = Color(0xFF9F440F)
 
     /**
      * Минорный цвет предупреждения на темном фоне
@@ -3325,7 +3888,12 @@ public object DarkColorTokens {
     /**
      * Сплошной наборный текст на светлом фоне
      */
-    public val TextOnLightParagraph: Color = Color(0xCC171717)
+    public val TextOnLightParagraph: Color = Color(0xCC080808)
+
+    /**
+     * Сплошной наборный текст на светлом фоне
+     */
+    public val TextOnLightParagraphActive: Color = Color(0xA3171717)
 
     /**
      * Сплошной наборный текст на светлом фоне
@@ -3365,7 +3933,7 @@ public object DarkColorTokens {
     /**
      * Основной цвет текста на светлом фоне
      */
-    public val TextOnLightPrimary: Color = Color(0xF5171717)
+    public val TextOnLightPrimary: Color = Color(0xF5080808)
 
     /**
      * Основной цвет текста на светлом фоне
@@ -3383,19 +3951,14 @@ public object DarkColorTokens {
     public val TextOnLightPrimaryHover: Color = Color(0x93171717)
 
     /**
-     * Цвет предупреждения на темном фоне
+     * Вторичный цвет текста на светлом фоне
      */
-    public val TextOnDarkWarning: Color = Color(0xFFFF7024)
-
-    /**
-     * Цвет предупреждения на темном фоне
-     */
-    public val TextOnDarkWarningActive: Color = Color(0xFFFF5D05)
+    public val TextOnLightSecondary: Color = Color(0x8F080808)
 
     /**
      * Вторичный цвет текста на светлом фоне
      */
-    public val TextOnLightSecondary: Color = Color(0x8E171717)
+    public val TextOnLightSecondaryActive: Color = Color(0xAB171717)
 
     /**
      * Вторичный цвет текста на светлом фоне
@@ -3405,7 +3968,12 @@ public object DarkColorTokens {
     /**
      * Третичный цвет текста на светлом фоне
      */
-    public val TextOnLightTertiary: Color = Color(0x47171717)
+    public val TextOnLightTertiary: Color = Color(0x47080808)
+
+    /**
+     * Третичный цвет текста на светлом фоне
+     */
+    public val TextOnLightTertiaryActive: Color = Color(0x56171717)
 
     /**
      * Третичный цвет текста на светлом фоне
@@ -3441,571 +4009,6 @@ public object DarkColorTokens {
      * Минорный цвет предупреждения на светлом фоне
      */
     public val TextOnLightWarningMinorHover: Color = Color(0xFFFDB086)
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val OutlineDefaultAccentActive: Color = Color(0xFF1F9835)
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val OutlineDefaultNegative: Color = Color(0xFFFF3D51)
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeMinor: Color = Color(0xFF9C1422)
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeMinorActive: Color = Color(0xFF83111C)
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val OutlineInverseNegativeMinor: Color = Color(0xFFFF8F9A)
-
-    /**
-     * Инвертированный минорный цвет обводки успех
-     */
-    public val OutlineInversePositiveMinorActive: Color = Color(0xFF23B83E)
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val OutlineInverseTransparentNegative: Color = Color(0x33F31B31)
-
-    /**
-     * Инвертированный минорный цвет обводки предупреждение
-     */
-    public val OutlineInverseWarningMinorActive: Color = Color(0xFFFC884A)
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkInfoActive: Color = Color(0xFF0E8ADD)
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val OutlineOnDarkTransparentAccent: Color = Color(0x4724B23E)
-
-    /**
-     * Прозрачный цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkTransparentInfoActive: Color = Color(0x56199AF0)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightAccentMinor: Color = Color(0xFF28D247)
-
-    /**
-     * Минорный желтый цвет для данных
-     */
-    public val DataDefaultYellowMinor: Color = Color(0xFFA16B00)
-
-    /**
-     * Желтый цвет для данных на темном фоне
-     */
-    public val DataOnDarkYellow: Color = Color(0xFFF3A912)
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val OutlineDefaultAccent: Color = Color(0xFF24B23E)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val SurfaceInverseTransparentInfoHover: Color = Color(0x3D118CDF)
-
-    /**
-     * Акцентный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightAccentHover: Color = Color(0xFF1DAF37)
-
-    /**
-     * Инвертированный минорный акцентный цвет
-     */
-    public val TextInverseAccentMinorActive: Color = Color(0xFF23B83E)
-
-    /**
-     * Инвертированный минорный цвет ошибки
-     */
-    public val TextInverseNegativeMinorActive: Color = Color(0xFFFF707E)
-
-    /**
-     * Минорный цвет информации на темном фоне
-     */
-    public val TextOnDarkInfoMinor: Color = Color(0xFF0D5382)
-
-    /**
-     * Третичный цвет текста на светлом фоне
-     */
-    public val TextOnLightTertiaryActive: Color = Color(0x56171717)
-
-    /**
-     * Основной непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightSolidPrimaryHover: Color = Color(0xFFABABAB)
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка
-     */
-    public val SurfaceDefaultNegativeMinorHover: Color = Color(0xFF5B1018)
-
-    /**
-     * Вторичный прозрачный фон поверхности/контрола
-     */
-    public val SurfaceDefaultTransparentSecondaryHover: Color = Color(0x4DFFFFFF)
-
-    /**
-     * Третичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightSolidTertiaryActive: Color = Color(0xFF737373)
-
-    /**
-     * Акцентный фон поверхности/контрола
-     */
-    public val SurfaceDefaultAccentActive: Color = Color(0xFF18952F)
-
-    /**
-     * Основной фон на темном фоне
-     */
-    public val BackgroundDarkPrimary: Color = Color(0xFF080808)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val SurfaceDefaultSolidDefault: Color = Color(0xFFF9F9F9)
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
-     */
-    public val SurfaceOnLightNegativeMinorActive: Color = Color(0xFFFFD6DA)
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val SurfaceOnLightSolidCardActive: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightSolidTertiaryHover: Color = Color(0xFFE8E8E8)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val SurfaceOnLightTransparentNegativeActive: Color = Color(0x0FFF293E)
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val TextOnDarkTertiaryActive: Color = Color(0x56FFFFFF)
-
-    /**
-     * Сплошной наборный текст на светлом фоне
-     */
-    public val TextOnLightParagraphActive: Color = Color(0xA3171717)
-
-    /**
-     * Инвертированный вторичный прозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseTransparentSecondaryActive: Color = Color(0x0A080808)
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkAccentMinor: Color = Color(0xFF0A2B10)
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val SurfaceDefaultTransparentDeep: Color = Color(0xA3FFFFFF)
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола
-     */
-    public val SurfaceInverseAccent: Color = Color(0xFF1A9E32)
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkSolidTertiaryActive: Color = Color(0xFF303030)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val SurfaceOnDarkTransparentNegative: Color = Color(0x33FF293E)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val SurfaceOnDarkTransparentNegativeHover: Color = Color(0x52FF293E)
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val TextDefaultNegativeMinor: Color = Color(0xFF9C1422)
-
-    /**
-     * Минорный цвет успеха
-     */
-    public val TextDefaultPositiveMinor: Color = Color(0xFF095C18)
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val TextInverseInfoMinorHover: Color = Color(0xFFA3DAFF)
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val TextOnDarkAccentActive: Color = Color(0xFF1F9835)
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkAccent: Color = Color(0xFF1A9E32)
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val OutlineDefaultAccentHover: Color = Color(0xFF2ACB47)
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeActive: Color = Color(0xFFFF1F35)
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeMinorHover: Color = Color(0xFFB91828)
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val OutlineDefaultPositiveMinor: Color = Color(0xFF095C18)
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidTertiaryActive: Color = Color(0xFF616161)
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val OutlineDefaultTransparentPositiveHover: Color = Color(0xFF24B23E)
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentPrimary: Color = Color(0x1FFFFFFF)
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentPrimaryActive: Color = Color(0x25FFFFFF)
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentPrimaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentSecondary: Color = Color(0x47FFFFFF)
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val OutlineInverseNegativeMinorActive: Color = Color(0xFFFF707E)
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val OutlineInverseTransparentNegativeActive: Color = Color(0x3DF31B31)
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val OutlineInverseTransparentNegativeHover: Color = Color(0xFFF31B31)
-
-    /**
-     * Инвертированный основной прозрачный цвет обводки
-     */
-    public val OutlineInverseTransparentPrimaryActive: Color = Color(0x25080808)
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkInfo: Color = Color(0xFF199AF0)
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkInfoHover: Color = Color(0xFF66BCF5)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
-     */
-    public val OutlineOnDarkSolidDefaultActive: Color = Color(0xFFE0E0E0)
-
-    /**
-     * Третичный непрозрачный цвет обводки на темном фоне
-     */
-    public val OutlineOnDarkSolidTertiaryActive: Color = Color(0xFF737373)
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val OutlineOnDarkTransparentAccentActive: Color = Color(0x5624B23E)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightAccentMinorActive: Color = Color(0xFF23B83E)
-
-    /**
-     * Минорный цвет обводки успех на светлом фоне
-     */
-    public val OutlineOnLightPositiveMinorActive: Color = Color(0xFF23B83E)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
-     */
-    public val OutlineOnLightSolidDefaultHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightSolidSecondary: Color = Color(0xFFB3B3B3)
-
-    /**
-     * Прозрачный цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightTransparentWarningActive: Color = Color(0x3DE85702)
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightWarning: Color = Color(0xFFE85702)
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightWarningActive: Color = Color(0xFFCA4B02)
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseAccentMinorActive: Color = Color(0xFF94F9A7)
-
-    /**
-     * Инвертированный минорный цвет фона поверхности/контрола информация
-     */
-    public val SurfaceInverseInfoMinorActive: Color = Color(0xFFC7E9FF)
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkAccentActive: Color = Color(0xFF18952F)
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
-     */
-    public val SurfaceOnDarkNegativeMinorActive: Color = Color(0xFF410B11)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val SurfaceOnDarkTransparentNegativeActive: Color = Color(0x24FF293E)
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val TextDefaultAccentMinorActive: Color = Color(0xFF0C7920)
-
-    /**
-     * Цвет информации
-     */
-    public val TextDefaultInfoActive: Color = Color(0xFF0E8ADD)
-
-    /**
-     * Минорный цвет информации
-     */
-    public val TextDefaultInfoMinorActive: Color = Color(0xFF10659E)
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val TextDefaultNegativeMinorActive: Color = Color(0xFF83111C)
-
-    /**
-     * Инвертированный цвет ошибки
-     */
-    public val TextInverseNegative: Color = Color(0xFFF31B31)
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val TextOnDarkAccentHover: Color = Color(0xFF2ACB47)
-
-    /**
-     * Минорный цвет предупреждения на темном фоне
-     */
-    public val TextOnDarkWarningMinorActive: Color = Color(0xFF9F440F)
-
-    /**
-     * Минорный желтый цвет для данных на темном фоне
-     */
-    public val DataOnDarkYellowMinor: Color = Color(0xFFA16B00)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultAccentMinorActive: Color = Color(0xFF0C7920)
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineInverseAccentMinorActive: Color = Color(0xFF23B83E)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val SurfaceInverseTransparentInfoActive: Color = Color(0x0F118CDF)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val SurfaceInverseTransparentNegativeActive: Color = Color(0x0FFF293E)
-
-    /**
-     * Цвет фона поверхности/контрола успех
-     */
-    public val SurfaceDefaultPositive: Color = Color(0xFF1A9E32)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение
-     */
-    public val SurfaceDefaultTransparentNegative: Color = Color(0x33FF293E)
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseAccentMinor: Color = Color(0xFF9EFAAF)
-
-    /**
-     * Инвертированный вторичный непрозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseSolidSecondaryActive: Color = Color(0xFFE8E8E8)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val SurfaceInverseTransparentNegative: Color = Color(0x1EFF293E)
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val SurfaceOnDarkSolidCard: Color = Color(0xFF171717)
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightAccentMinor: Color = Color(0xFF9EFAAF)
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightSolidTertiaryActive: Color = Color(0xFFD9D9D9)
-
-    /**
-     * Цвет информации
-     */
-    public val TextDefaultInfo: Color = Color(0xFF199AF0)
-
-    /**
-     * Минорный цвет информации
-     */
-    public val TextDefaultInfoMinor: Color = Color(0xFF0D5382)
-
-    /**
-     * Минорный цвет ошибки на темном фоне
-     */
-    public val TextOnDarkNegativeMinorActive: Color = Color(0xFF83111C)
-
-    /**
-     * Минорный цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightWarningMinor: Color = Color(0xFFFD9C68)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
-     */
-    public val SurfaceOnLightTransparentPositive: Color = Color(0x1E1A9E32)
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val SurfaceDefaultTransparentDeepHover: Color = Color(0xC2FFFFFF)
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val SurfaceOnDarkSolidCardBrightness: Color = Color(0xFF262626)
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val SurfaceOnLightSolidCardBrightness: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val SurfaceOnLightTransparentNegativeHover: Color = Color(0x3DFF293E)
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val TextDefaultAccentMinorHover: Color = Color(0xFF0F9527)
-
-    /**
-     * Цвет информации
-     */
-    public val TextDefaultInfoHover: Color = Color(0xFF66BCF5)
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val TextInverseInfoMinorActive: Color = Color(0xFF33ADFF)
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val TextOnDarkTertiaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Вторичный цвет текста на светлом фоне
-     */
-    public val TextOnLightSecondaryActive: Color = Color(0xAB171717)
-
-    /**
-     * Прозрачный желтый цвет для данных
-     */
-    public val DataDefaultYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightAccentMinorHover: Color = Color(0xFF3EDA5B)
 }
 
 /**
@@ -4013,9 +4016,374 @@ public object DarkColorTokens {
  */
 public object LightColorTokens {
     /**
+     * Основной фон на темном фоне
+     */
+    public val BackgroundDarkPrimary: Color = Color(0xFF080808)
+
+    /**
+     * Основной фон
+     */
+    public val BackgroundDefaultPrimary: Color = Color(0xFFF9F9F9)
+
+    /**
+     * Инвертированный основной фон
+     */
+    public val BackgroundInversePrimary: Color = Color(0xFF080808)
+
+    /**
+     * Основной фон на светлом фоне
+     */
+    public val BackgroundLightPrimary: Color = Color(0xFFF9F9F9)
+
+    /**
+     * Желтый цвет для данных
+     */
+    public val DataDefaultYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Минорный желтый цвет для данных
+     */
+    public val DataDefaultYellowMinor: Color = Color(0xFFFFD37A)
+
+    /**
+     * Прозрачный желтый цвет для данных
+     */
+    public val DataDefaultYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Инвертированный желтый цвет для данных
+     */
+    public val DataInverseYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Инвертированный минорный желтый цвет для данных
+     */
+    public val DataInverseYellowMinor: Color = Color(0xFFA16B00)
+
+    /**
+     * Инвертированный прозрачный желтый цвет для данных
+     */
+    public val DataInverseYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Желтый цвет для данных на темном фоне
+     */
+    public val DataOnDarkYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Минорный желтый цвет для данных на темном фоне
+     */
+    public val DataOnDarkYellowMinor: Color = Color(0xFFA16B00)
+
+    /**
+     * Прозрачный желтый цвет для данных на темном фоне
+     */
+    public val DataOnDarkYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Желтый цвет для данных на светлом фоне
+     */
+    public val DataOnLightYellow: Color = Color(0xFFF3A912)
+
+    /**
+     * Минорный желтый цвет для данных на светлом фоне
+     */
+    public val DataOnLightYellowMinor: Color = Color(0xFFFFD37A)
+
+    /**
+     * Прозрачный желтый цвет для данных на светлом фоне
+     */
+    public val DataOnLightYellowTransparent: Color = Color(0x8FF3A912)
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val OutlineDefaultAccent: Color = Color(0xFF108E26)
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val OutlineDefaultAccentActive: Color = Color(0xFF0C6A1B)
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val OutlineDefaultAccentHover: Color = Color(0xFF14B32E)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultAccentMinor: Color = Color(0xFF28D247)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultAccentMinorActive: Color = Color(0xFF21B03C)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultAccentMinorHover: Color = Color(0xFF47DC62)
+
+    /**
+     * Бесцветная обводка
+     */
+    public val OutlineDefaultClear: Color = Color(0x00FFFFFF)
+
+    /**
+     * Бесцветная обводка
+     */
+    public val OutlineDefaultClearActive: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Бесцветная обводка
+     */
+    public val OutlineDefaultClearHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Цвет обводки информация
+     */
+    public val OutlineDefaultInfo: Color = Color(0xFF0B7ECB)
+
+    /**
+     * Цвет обводки информация
+     */
+    public val OutlineDefaultInfoActive: Color = Color(0xFF0966A5)
+
+    /**
+     * Цвет обводки информация
+     */
+    public val OutlineDefaultInfoHover: Color = Color(0xFF0D96F2)
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val OutlineDefaultInfoMinor: Color = Color(0xFF52BAFF)
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val OutlineDefaultInfoMinorActive: Color = Color(0xFF29A9FF)
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val OutlineDefaultInfoMinorHover: Color = Color(0xFF7ACAFF)
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val OutlineDefaultNegative: Color = Color(0xFFF31B31)
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeActive: Color = Color(0xFFDA0B20)
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeHover: Color = Color(0xFFF54254)
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeMinor: Color = Color(0xFFFF8F9A)
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeMinorActive: Color = Color(0xFFFF6675)
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val OutlineDefaultNegativeMinorHover: Color = Color(0xFFFFB8BF)
+
+    /**
+     * Цвет обводки успех
+     */
+    public val OutlineDefaultPositive: Color = Color(0xFF108E26)
+
+    /**
+     * Цвет обводки успех
+     */
+    public val OutlineDefaultPositiveActive: Color = Color(0xFF0C6A1B)
+
+    /**
+     * Цвет обводки успех
+     */
+    public val OutlineDefaultPositiveHover: Color = Color(0xFF14B32E)
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val OutlineDefaultPositiveMinor: Color = Color(0xFF28D247)
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val OutlineDefaultPositiveMinorActive: Color = Color(0xFF21B03C)
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val OutlineDefaultPositiveMinorHover: Color = Color(0xFF47DC62)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val OutlineDefaultSolidDefault: Color = Color(0xFF080808)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val OutlineDefaultSolidDefaultActive: Color = Color(0xFF303030)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val OutlineDefaultSolidDefaultHover: Color = Color(0xFF595959)
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidPrimary: Color = Color(0xFFDDDDDD)
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidPrimaryActive: Color = Color(0xFFB3B3B3)
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidPrimaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidSecondary: Color = Color(0xFF949494)
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidSecondaryActive: Color = Color(0xFF757575)
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidSecondaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidTertiary: Color = Color(0xFF707070)
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidTertiaryActive: Color = Color(0xFF595959)
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val OutlineDefaultSolidTertiaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val OutlineDefaultTransparentAccent: Color = Color(0x33108E26)
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val OutlineDefaultTransparentAccentActive: Color = Color(0x3D108E25)
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val OutlineDefaultTransparentAccentHover: Color = Color(0xFF108E25)
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val OutlineDefaultTransparentInfo: Color = Color(0x330B7ECB)
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val OutlineDefaultTransparentInfoActive: Color = Color(0x3D0B7ECB)
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val OutlineDefaultTransparentInfoHover: Color = Color(0xFF0B7ECB)
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val OutlineDefaultTransparentNegative: Color = Color(0x1FFF293E)
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val OutlineDefaultTransparentNegativeActive: Color = Color(0x25FF293E)
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val OutlineDefaultTransparentNegativeHover: Color = Color(0xFFFF293E)
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val OutlineDefaultTransparentPositive: Color = Color(0x33108E26)
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val OutlineDefaultTransparentPositiveActive: Color = Color(0x3D108E25)
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val OutlineDefaultTransparentPositiveHover: Color = Color(0xFF108E25)
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentPrimary: Color = Color(0x1F080808)
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentPrimaryActive: Color = Color(0x25080808)
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentPrimaryHover: Color = Color(0xFF080808)
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentSecondary: Color = Color(0x47080808)
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentSecondaryActive: Color = Color(0x56080808)
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val OutlineDefaultTransparentSecondaryHover: Color = Color(0xFF080808)
+
+    /**
      * Третичный прозрачный цвет обводки
      */
-    public val OutlineDefaultTransparentTertiary: Color = Color(0x8E080808)
+    public val OutlineDefaultTransparentTertiary: Color = Color(0x8F080808)
 
     /**
      * Третичный прозрачный цвет обводки
@@ -4083,14 +4451,9 @@ public object LightColorTokens {
     public val OutlineInverseAccentActive: Color = Color(0xFF1D9032)
 
     /**
-     * Вторичный прозрачный цвет обводки
+     * Инвертированный акцентный цвет обводки
      */
-    public val OutlineDefaultTransparentSecondaryActive: Color = Color(0x56080808)
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentSecondaryHover: Color = Color(0xFF080808)
+    public val OutlineInverseAccentHover: Color = Color(0xFF2BD44A)
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -4098,9 +4461,9 @@ public object LightColorTokens {
     public val OutlineInverseAccentMinor: Color = Color(0xFF095C18)
 
     /**
-     * Инвертированный акцентный цвет обводки
+     * Инвертированный акцентный минорный непрозрачный цвет обводки
      */
-    public val OutlineInverseAccentHover: Color = Color(0xFF2BD44A)
+    public val OutlineInverseAccentMinorActive: Color = Color(0xFF0D8222)
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -4168,254 +4531,24 @@ public object LightColorTokens {
     public val OutlineInverseNegativeHover: Color = Color(0xFFFF6675)
 
     /**
-     * Инвертированный основной фон
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val BackgroundInversePrimary: Color = Color(0xFF080808)
+    public val OutlineInverseNegativeMinor: Color = Color(0xFF9C1422)
 
     /**
-     * Основной фон на светлом фоне
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val BackgroundLightPrimary: Color = Color(0xFFF9F9F9)
+    public val OutlineInverseNegativeMinorActive: Color = Color(0xFF7A101A)
 
     /**
-     * Желтый цвет для данных
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val DataDefaultYellow: Color = Color(0xFFF3A912)
+    public val OutlineInverseNegativeMinorHover: Color = Color(0xFFC2192A)
 
     /**
-     * Инвертированный желтый цвет для данных
+     * Инвертированный цвет обводки успех
      */
-    public val DataInverseYellow: Color = Color(0xFFF3A912)
-
-    /**
-     * Инвертированный минорный желтый цвет для данных
-     */
-    public val DataInverseYellowMinor: Color = Color(0xFFA16B00)
-
-    /**
-     * Инвертированный прозрачный желтый цвет для данных
-     */
-    public val DataInverseYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Основной фон
-     */
-    public val BackgroundDefaultPrimary: Color = Color(0xFFF9F9F9)
-
-    /**
-     * Минорный желтый цвет для данных на светлом фоне
-     */
-    public val DataOnLightYellowMinor: Color = Color(0xFFFFD37A)
-
-    /**
-     * Прозрачный желтый цвет для данных на светлом фоне
-     */
-    public val DataOnLightYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Прозрачный желтый цвет для данных на темном фоне
-     */
-    public val DataOnDarkYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Желтый цвет для данных на светлом фоне
-     */
-    public val DataOnLightYellow: Color = Color(0xFFF3A912)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultAccentMinorHover: Color = Color(0xFF47DC62)
-
-    /**
-     * Бесцветная обводка
-     */
-    public val OutlineDefaultClear: Color = Color(0x00FFFFFF)
-
-    /**
-     * Бесцветная обводка
-     */
-    public val OutlineDefaultClearActive: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Бесцветная обводка
-     */
-    public val OutlineDefaultClearHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Цвет обводки информация
-     */
-    public val OutlineDefaultInfo: Color = Color(0xFF0B7ECB)
-
-    /**
-     * Цвет обводки информация
-     */
-    public val OutlineDefaultInfoActive: Color = Color(0xFF0966A5)
-
-    /**
-     * Цвет обводки информация
-     */
-    public val OutlineDefaultInfoHover: Color = Color(0xFF0D96F2)
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val OutlineDefaultInfoMinor: Color = Color(0xFF52BAFF)
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val OutlineDefaultInfoMinorActive: Color = Color(0xFF29A9FF)
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val OutlineDefaultInfoMinorHover: Color = Color(0xFF7ACAFF)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultAccentMinor: Color = Color(0xFF28D247)
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeHover: Color = Color(0xFFF54254)
-
-    /**
-     * Цвет обводки успех
-     */
-    public val OutlineDefaultPositiveHover: Color = Color(0xFF14B32E)
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val OutlineDefaultPositiveMinorActive: Color = Color(0xFF21B03C)
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val OutlineDefaultPositiveMinorHover: Color = Color(0xFF47DC62)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val OutlineDefaultSolidDefault: Color = Color(0xFF080808)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val OutlineDefaultSolidDefaultActive: Color = Color(0xFF303030)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val OutlineDefaultSolidDefaultHover: Color = Color(0xFF595959)
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidPrimary: Color = Color(0xFFDDDDDD)
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidPrimaryActive: Color = Color(0xFFB3B3B3)
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidPrimaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidSecondary: Color = Color(0xFF949494)
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidSecondaryActive: Color = Color(0xFF757575)
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidSecondaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidTertiary: Color = Color(0xFF707070)
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidTertiaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val OutlineDefaultTransparentAccent: Color = Color(0x33108E26)
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val OutlineDefaultTransparentAccentActive: Color = Color(0x3D108E25)
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val OutlineDefaultTransparentAccentHover: Color = Color(0xFF108E25)
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val OutlineDefaultTransparentInfo: Color = Color(0x330B7ECB)
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val OutlineDefaultTransparentInfoActive: Color = Color(0x3D0B7ECB)
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val OutlineDefaultTransparentInfoHover: Color = Color(0xFF0B7ECB)
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val OutlineDefaultTransparentNegative: Color = Color(0x1FFF293E)
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val OutlineDefaultTransparentNegativeActive: Color = Color(0x25FF293E)
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val OutlineDefaultTransparentNegativeHover: Color = Color(0xFFFF293E)
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val OutlineDefaultTransparentPositive: Color = Color(0x33108E26)
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val OutlineDefaultTransparentPositiveActive: Color = Color(0x3D108E25)
-
-    /**
-     * Цвет обводки успех
-     */
-    public val OutlineDefaultPositive: Color = Color(0xFF108E26)
-
-    /**
-     * Цвет обводки успех
-     */
-    public val OutlineDefaultPositiveActive: Color = Color(0xFF0C6A1B)
+    public val OutlineInversePositive: Color = Color(0xFF24B23E)
 
     /**
      * Инвертированный цвет обводки успех
@@ -4431,6 +4564,11 @@ public object LightColorTokens {
      * Инвертированный минорный цвет обводки успех
      */
     public val OutlineInversePositiveMinor: Color = Color(0xFF095C18)
+
+    /**
+     * Инвертированный минорный цвет обводки успех
+     */
+    public val OutlineInversePositiveMinorActive: Color = Color(0xFF0D8222)
 
     /**
      * Инвертированный минорный цвет обводки успех
@@ -4470,7 +4608,7 @@ public object LightColorTokens {
     /**
      * Инвертированный вторичный непрозрачный цвет обводки
      */
-    public val OutlineInverseSolidSecondary: Color = Color(0xFF363636)
+    public val OutlineInverseSolidSecondary: Color = Color(0xFF4E4E4E)
 
     /**
      * Инвертированный вторичный непрозрачный цвет обводки
@@ -4485,7 +4623,7 @@ public object LightColorTokens {
     /**
      * Инвертированный третичный непрозрачный цвет обводки
      */
-    public val OutlineInverseSolidTertiary: Color = Color(0xFF707070)
+    public val OutlineInverseSolidTertiary: Color = Color(0xFF858585)
 
     /**
      * Инвертированный третичный непрозрачный цвет обводки
@@ -4528,14 +4666,24 @@ public object LightColorTokens {
     public val OutlineInverseTransparentInfoHover: Color = Color(0xFF118CDF)
 
     /**
-     * Инвертированный минорный цвет обводки ошибка
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val OutlineInverseNegativeMinorHover: Color = Color(0xFFC2192A)
+    public val OutlineInverseTransparentNegative: Color = Color(0x47FF293E)
 
     /**
-     * Инвертированный цвет обводки успех
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val OutlineInversePositive: Color = Color(0xFF24B23E)
+    public val OutlineInverseTransparentNegativeActive: Color = Color(0x56FF293E)
+
+    /**
+     * Прозрачный инвертированный цвет обводки предупреждение
+     */
+    public val OutlineInverseTransparentNegativeHover: Color = Color(0xFFFF293E)
+
+    /**
+     * Прозрачный инвертированный цвет обводки успех
+     */
+    public val OutlineInverseTransparentPositive: Color = Color(0x471A9E32)
 
     /**
      * Прозрачный инвертированный цвет обводки успех
@@ -4551,6 +4699,11 @@ public object LightColorTokens {
      * Инвертированный основной прозрачный цвет обводки
      */
     public val OutlineInverseTransparentPrimary: Color = Color(0x1FF9F9F9)
+
+    /**
+     * Инвертированный основной прозрачный цвет обводки
+     */
+    public val OutlineInverseTransparentPrimaryActive: Color = Color(0x25FAFAFA)
 
     /**
      * Инвертированный основной прозрачный цвет обводки
@@ -4625,6 +4778,11 @@ public object LightColorTokens {
     /**
      * Инвертированный минорный цвет обводки предупреждение
      */
+    public val OutlineInverseWarningMinorActive: Color = Color(0xFFA84710)
+
+    /**
+     * Инвертированный минорный цвет обводки предупреждение
+     */
     public val OutlineInverseWarningMinorHover: Color = Color(0xFFCD5713)
 
     /**
@@ -4673,9 +4831,29 @@ public object LightColorTokens {
     public val OutlineOnDarkClearHover: Color = Color(0xFFFFFFFF)
 
     /**
-     * Прозрачный инвертированный цвет обводки успех
+     * Цвет обводки информация на темном фоне
      */
-    public val OutlineInverseTransparentPositive: Color = Color(0x471A9E32)
+    public val OutlineOnDarkInfo: Color = Color(0xFF199AF0)
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoActive: Color = Color(0xFF0D84D3)
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoHover: Color = Color(0xFF3FABF3)
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoMinor: Color = Color(0xFF0D5382)
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkInfoMinorActive: Color = Color(0xFF116BA7)
 
     /**
      * Минорный цвет обводки информация на темном фоне
@@ -4750,6 +4928,11 @@ public object LightColorTokens {
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
      */
+    public val OutlineOnDarkSolidDefaultActive: Color = Color(0xFFC7C7C7)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
+     */
     public val OutlineOnDarkSolidDefaultHover: Color = Color(0xFFFFFFFF)
 
     /**
@@ -4770,7 +4953,7 @@ public object LightColorTokens {
     /**
      * Вторичный непрозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkSolidSecondary: Color = Color(0xFF363636)
+    public val OutlineOnDarkSolidSecondary: Color = Color(0xFF4E4E4E)
 
     /**
      * Вторичный непрозрачный цвет обводки на темном фоне
@@ -4785,7 +4968,12 @@ public object LightColorTokens {
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkSolidTertiary: Color = Color(0xFF707070)
+    public val OutlineOnDarkSolidTertiary: Color = Color(0xFF858585)
+
+    /**
+     * Третичный непрозрачный цвет обводки на темном фоне
+     */
+    public val OutlineOnDarkSolidTertiaryActive: Color = Color(0xFF595959)
 
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
@@ -4793,14 +4981,29 @@ public object LightColorTokens {
     public val OutlineOnDarkSolidTertiaryHover: Color = Color(0xFFFFFFFF)
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkInfoMinor: Color = Color(0xFF0D5382)
+    public val OutlineOnDarkTransparentAccent: Color = Color(0x471A9E32)
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkInfoMinorActive: Color = Color(0xFF116BA7)
+    public val OutlineOnDarkTransparentAccentActive: Color = Color(0x561A9E32)
+
+    /**
+     * Прозрачный акцентный цвет обводки на темном фоне
+     */
+    public val OutlineOnDarkTransparentAccentHover: Color = Color(0xFF1A9E32)
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkTransparentInfo: Color = Color(0x47118CDF)
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val OutlineOnDarkTransparentInfoActive: Color = Color(0x56118CDF)
 
     /**
      * Прозрачный цвет обводки информация на темном фоне
@@ -4855,7 +5058,7 @@ public object LightColorTokens {
     /**
      * Вторичный прозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkTransparentSecondary: Color = Color(0x47FFFFFF)
+    public val OutlineOnDarkTransparentSecondary: Color = Color(0x47F9F9F9)
 
     /**
      * Вторичный прозрачный цвет обводки на темном фоне
@@ -4870,7 +5073,7 @@ public object LightColorTokens {
     /**
      * Третичный прозрачный цвет обводки на темном фоне
      */
-    public val OutlineOnDarkTransparentTertiary: Color = Color(0x8FFFFFFF)
+    public val OutlineOnDarkTransparentTertiary: Color = Color(0x8FF9F9F9)
 
     /**
      * Третичный прозрачный цвет обводки на темном фоне
@@ -4943,14 +5146,24 @@ public object LightColorTokens {
     public val OutlineOnLightAccentHover: Color = Color(0xFF14B32E)
 
     /**
-     * Прозрачный акцентный цвет обводки на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnDarkTransparentAccentHover: Color = Color(0xFF1A9E32)
+    public val OutlineOnLightAccentMinor: Color = Color(0xFF28D247)
 
     /**
-     * Прозрачный цвет обводки информация на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnDarkTransparentInfo: Color = Color(0x47118CDF)
+    public val OutlineOnLightAccentMinorActive: Color = Color(0xFF21B03C)
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightAccentMinorHover: Color = Color(0xFF47DC62)
+
+    /**
+     * Бесцветная обводка на светлом фоне
+     */
+    public val OutlineOnLightClear: Color = Color(0x00FFFFFF)
 
     /**
      * Бесцветная обводка на светлом фоне
@@ -5045,6 +5258,11 @@ public object LightColorTokens {
     /**
      * Минорный цвет обводки успех на светлом фоне
      */
+    public val OutlineOnLightPositiveMinorActive: Color = Color(0xFF21B03C)
+
+    /**
+     * Минорный цвет обводки успех на светлом фоне
+     */
     public val OutlineOnLightPositiveMinorHover: Color = Color(0xFF47DC62)
 
     /**
@@ -5058,6 +5276,11 @@ public object LightColorTokens {
     public val OutlineOnLightSolidDefaultActive: Color = Color(0xFF303030)
 
     /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val OutlineOnLightSolidDefaultHover: Color = Color(0xFF595959)
+
+    /**
      * Основной непрозрачный цвет обводки на светлом фоне
      */
     public val OutlineOnLightSolidPrimary: Color = Color(0xFFDDDDDD)
@@ -5068,14 +5291,34 @@ public object LightColorTokens {
     public val OutlineOnLightSolidPrimaryActive: Color = Color(0xFFB3B3B3)
 
     /**
-     * Бесцветная обводка на светлом фоне
+     * Основной непрозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnLightClear: Color = Color(0x00FFFFFF)
+    public val OutlineOnLightSolidPrimaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidSecondary: Color = Color(0xFF949494)
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidSecondaryActive: Color = Color(0xFF757575)
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidSecondaryHover: Color = Color(0xFFFFFFFF)
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
      */
     public val OutlineOnLightSolidTertiary: Color = Color(0xFF707070)
+
+    /**
+     * Третичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val OutlineOnLightSolidTertiaryActive: Color = Color(0xFF595959)
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
@@ -5145,7 +5388,7 @@ public object LightColorTokens {
     /**
      * Основной прозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnLightTransparentPrimary: Color = Color(0x1E080808)
+    public val OutlineOnLightTransparentPrimary: Color = Color(0x1F080808)
 
     /**
      * Основной прозрачный цвет обводки на светлом фоне
@@ -5175,7 +5418,7 @@ public object LightColorTokens {
     /**
      * Третичный прозрачный цвет обводки на светлом фоне
      */
-    public val OutlineOnLightTransparentTertiary: Color = Color(0x8E080808)
+    public val OutlineOnLightTransparentTertiary: Color = Color(0x8F080808)
 
     /**
      * Третичный прозрачный цвет обводки на светлом фоне
@@ -5195,22 +5438,32 @@ public object LightColorTokens {
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
      */
+    public val OutlineOnLightTransparentWarningActive: Color = Color(0x3DE85702)
+
+    /**
+     * Прозрачный цвет обводки предупреждение на светлом фоне
+     */
     public val OutlineOnLightTransparentWarningHover: Color = Color(0xFFE85702)
 
     /**
-     * Минорный цвет информации
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val TextDefaultInfoMinorHover: Color = Color(0xFF7ACAFF)
+    public val OutlineOnLightWarning: Color = Color(0xFFE85702)
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val OutlineOnLightSolidSecondaryActive: Color = Color(0xFF757575)
+    public val OutlineOnLightWarningActive: Color = Color(0xFFC04802)
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val OutlineOnLightSolidSecondaryHover: Color = Color(0xFFFFFFFF)
+    public val OutlineOnLightWarningHover: Color = Color(0xFFFD6B17)
+
+    /**
+     * Минорный цвет обводки предупреждение на светлом фоне
+     */
+    public val OutlineOnLightWarningMinor: Color = Color(0xFFFD9C68)
 
     /**
      * Минорный цвет обводки предупреждение на светлом фоне
@@ -5230,12 +5483,12 @@ public object LightColorTokens {
     /**
      * Цвет фона паранжи темный
      */
-    public val OverlayDefaultHard: Color = Color(0xE5F9F9F9)
+    public val OverlayDefaultHard: Color = Color(0xE6F9F9F9)
 
     /**
      * Цвет фона паранжи светлый
      */
-    public val OverlayDefaultSoft: Color = Color(0x8EF9F9F9)
+    public val OverlayDefaultSoft: Color = Color(0x8FF9F9F9)
 
     /**
      * Инвертированный цвет фона паранжи размытый
@@ -5245,12 +5498,12 @@ public object LightColorTokens {
     /**
      * Инвертированный цвет фона паранжи темный
      */
-    public val OverlayInverseHard: Color = Color(0xE5080808)
+    public val OverlayInverseHard: Color = Color(0xE6080808)
 
     /**
      * Инвертированный цвет фона паранжи светлый
      */
-    public val OverlayInverseSoft: Color = Color(0x8E080808)
+    public val OverlayInverseSoft: Color = Color(0x8F080808)
 
     /**
      * Цвет фона паранжи размытый на темном фоне
@@ -5260,12 +5513,12 @@ public object LightColorTokens {
     /**
      * Цвет фона паранжи темный на темном фоне
      */
-    public val OverlayOnDarkHard: Color = Color(0xE5080808)
+    public val OverlayOnDarkHard: Color = Color(0xE6080808)
 
     /**
      * Цвет фона паранжи светлый на темном фоне
      */
-    public val OverlayOnDarkSoft: Color = Color(0x8E080808)
+    public val OverlayOnDarkSoft: Color = Color(0x8F080808)
 
     /**
      * Цвет фона паранжи размытый на светлом фоне
@@ -5275,17 +5528,22 @@ public object LightColorTokens {
     /**
      * Цвет фона паранжи темный на светлом фоне
      */
-    public val OverlayOnLightHard: Color = Color(0xE5F9F9F9)
+    public val OverlayOnLightHard: Color = Color(0xE6F9F9F9)
 
     /**
      * Цвет фона паранжи светлый на светлом фоне
      */
-    public val OverlayOnLightSoft: Color = Color(0x8EF9F9F9)
+    public val OverlayOnLightSoft: Color = Color(0x8FF9F9F9)
 
     /**
      * Акцентный фон поверхности/контрола
      */
     public val SurfaceDefaultAccent: Color = Color(0xFF1A9E32)
+
+    /**
+     * Акцентный фон поверхности/контрола
+     */
+    public val SurfaceDefaultAccentActive: Color = Color(0xFF178C2C)
 
     /**
      * Акцентный фон поверхности/контрола
@@ -5378,9 +5636,24 @@ public object LightColorTokens {
     public val SurfaceDefaultNegativeMinorActive: Color = Color(0xFFFFD6DA)
 
     /**
-     * Цвет обводки предупреждение на светлом фоне
+     * Минорный цвет фона поверхности/контрола ошибка
      */
-    public val OutlineOnLightWarningHover: Color = Color(0xFFFD6B17)
+    public val SurfaceDefaultNegativeMinorHover: Color = Color(0xFFFFF5F6)
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val SurfaceDefaultPositive: Color = Color(0xFF1A9E32)
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val SurfaceDefaultPositiveActive: Color = Color(0xFF178C2C)
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val SurfaceDefaultPositiveHover: Color = Color(0xFF1EB83A)
 
     /**
      * Минорный цвет фона поверхности/контрола успех
@@ -5416,6 +5689,11 @@ public object LightColorTokens {
      * Основной фон для карточек
      */
     public val SurfaceDefaultSolidCardHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val SurfaceDefaultSolidDefault: Color = Color(0xFF080808)
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию
@@ -5513,14 +5791,24 @@ public object LightColorTokens {
     public val SurfaceDefaultTransparentCardHover: Color = Color(0xFFFFFFFF)
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultPositiveActive: Color = Color(0xFF178C2C)
+    public val SurfaceDefaultTransparentDeep: Color = Color(0xA3080808)
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val SurfaceDefaultPositiveHover: Color = Color(0xFF1EB83A)
+    public val SurfaceDefaultTransparentDeepActive: Color = Color(0xAD080808)
+
+    /**
+     * Глубокий прозрачный фон поверхности/контрола
+     */
+    public val SurfaceDefaultTransparentDeepHover: Color = Color(0x8F080808)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола информация
+     */
+    public val SurfaceDefaultTransparentInfo: Color = Color(0x1F0B7ECB)
 
     /**
      * Прозрачный цвет фона поверхности/контрола информация
@@ -5531,6 +5819,11 @@ public object LightColorTokens {
      * Прозрачный цвет фона поверхности/контрола информация
      */
     public val SurfaceDefaultTransparentInfoHover: Color = Color(0x0A0B7ECB)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение
+     */
+    public val SurfaceDefaultTransparentNegative: Color = Color(0x1FF31B31)
 
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение
@@ -5581,6 +5874,11 @@ public object LightColorTokens {
      * Вторичный прозрачный фон поверхности/контрола
      */
     public val SurfaceDefaultTransparentSecondaryActive: Color = Color(0x1A080808)
+
+    /**
+     * Вторичный прозрачный фон поверхности/контрола
+     */
+    public val SurfaceDefaultTransparentSecondaryHover: Color = Color(0x05080808)
 
     /**
      * Третичный прозрачный фон поверхности/контрола
@@ -5643,14 +5941,29 @@ public object LightColorTokens {
     public val SurfaceDefaultWarningMinorHover: Color = Color(0xFFFEEFE6)
 
     /**
-     * Глубокий прозрачный фон поверхности/контрола
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentDeepActive: Color = Color(0xAD080808)
+    public val SurfaceInverseAccent: Color = Color(0xFF1A9E32)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола информация
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val SurfaceDefaultTransparentInfo: Color = Color(0x1F0B7ECB)
+    public val SurfaceInverseAccentActive: Color = Color(0xFF178C2C)
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола
+     */
+    public val SurfaceInverseAccentHover: Color = Color(0xFF1EB83A)
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val SurfaceInverseAccentMinor: Color = Color(0xFF0A2B10)
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val SurfaceInverseAccentMinorActive: Color = Color(0xFF061909)
 
     /**
      * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
@@ -5691,6 +6004,11 @@ public object LightColorTokens {
      * Инвертированный минорный цвет фона поверхности/контрола информация
      */
     public val SurfaceInverseInfoMinor: Color = Color(0xFF0C283B)
+
+    /**
+     * Инвертированный минорный цвет фона поверхности/контрола информация
+     */
+    public val SurfaceInverseInfoMinorActive: Color = Color(0xFF091D2A)
 
     /**
      * Инвертированный минорный цвет фона поверхности/контрола информация
@@ -5758,14 +6076,19 @@ public object LightColorTokens {
     public val SurfaceInversePositiveMinorHover: Color = Color(0xFF0E3A16)
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val SurfaceInverseAccentActive: Color = Color(0xFF178C2C)
+    public val SurfaceInverseSolidCard: Color = Color(0xFF171717)
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val SurfaceInverseAccentHover: Color = Color(0xFF1EB83A)
+    public val SurfaceInverseSolidCardActive: Color = Color(0xFF0D0D0D)
+
+    /**
+     * Инвертированный основной фон для карточек
+     */
+    public val SurfaceInverseSolidCardBrightness: Color = Color(0xFF262626)
 
     /**
      * Инвертированный основной фон для карточек
@@ -5790,7 +6113,7 @@ public object LightColorTokens {
     /**
      * Инвертированный основной непрозрачный фон поверхности/контрола
      */
-    public val SurfaceInverseSolidPrimary: Color = Color(0xFF657179)
+    public val SurfaceInverseSolidPrimary: Color = Color(0xFF171717)
 
     /**
      * Инвертированный основной непрозрачный фон поверхности/контрола
@@ -5811,6 +6134,11 @@ public object LightColorTokens {
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
      */
     public val SurfaceInverseSolidSecondary: Color = Color(0xFF262626)
+
+    /**
+     * Инвертированный вторичный непрозрачный фон поверхности/контрола
+     */
+    public val SurfaceInverseSolidSecondaryActive: Color = Color(0xFF1C1C1C)
 
     /**
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
@@ -5888,24 +6216,29 @@ public object LightColorTokens {
     public val SurfaceInverseTransparentInfo: Color = Color(0x33118CDF)
 
     /**
-     * Цвет ошибки
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val TextDefaultNegative: Color = Color(0xFFF31B31)
+    public val SurfaceInverseTransparentInfoActive: Color = Color(0x3D118CDF)
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val SurfaceInverseSolidCard: Color = Color(0xFF171717)
+    public val SurfaceInverseTransparentInfoHover: Color = Color(0x1F118CDF)
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val SurfaceInverseSolidCardActive: Color = Color(0xFF0D0D0D)
+    public val SurfaceInverseTransparentNegative: Color = Color(0x33FF293E)
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val SurfaceInverseSolidCardBrightness: Color = Color(0xFF262626)
+    public val SurfaceInverseTransparentNegativeActive: Color = Color(0x3DFF293E)
+
+    /**
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     */
+    public val SurfaceInverseTransparentNegativeHover: Color = Color(0x1FFF293E)
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола успех
@@ -5941,6 +6274,11 @@ public object LightColorTokens {
      * Инвертированный вторичный прозрачный фон поверхности/контрола
      */
     public val SurfaceInverseTransparentSecondary: Color = Color(0x2EF9F9F9)
+
+    /**
+     * Инвертированный вторичный прозрачный фон поверхности/контрола
+     */
+    public val SurfaceInverseTransparentSecondaryActive: Color = Color(0x1FFAFAFA)
 
     /**
      * Инвертированный вторичный прозрачный фон поверхности/контрола
@@ -6008,14 +6346,29 @@ public object LightColorTokens {
     public val SurfaceInverseWarningMinorHover: Color = Color(0xFF58290E)
 
     /**
-     * Цвет ошибки
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val TextDefaultNegativeActive: Color = Color(0xFFDA0B20)
+    public val SurfaceOnDarkAccent: Color = Color(0xFF1A9E32)
 
     /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceInverseTransparentNegativeHover: Color = Color(0x1FFF293E)
+    public val SurfaceOnDarkAccentActive: Color = Color(0xFF178C2C)
+
+    /**
+     * Акцентный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkAccentHover: Color = Color(0xFF1EB83A)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkAccentMinor: Color = Color(0xFF0A2B10)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkAccentMinorActive: Color = Color(0xFF061909)
 
     /**
      * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
@@ -6090,6 +6443,11 @@ public object LightColorTokens {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на темном фоне
      */
+    public val SurfaceOnDarkNegativeMinorActive: Color = Color(0xFF380A0F)
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
+     */
     public val SurfaceOnDarkNegativeMinorHover: Color = Color(0xFF64121A)
 
     /**
@@ -6123,19 +6481,19 @@ public object LightColorTokens {
     public val SurfaceOnDarkPositiveMinorHover: Color = Color(0xFF0E3A16)
 
     /**
-     * Цвет ошибки
+     * Основной фон для карточек на темном фоне
      */
-    public val TextDefaultNegativeHover: Color = Color(0xFFF54254)
+    public val SurfaceOnDarkSolidCard: Color = Color(0xFF171717)
 
     /**
-     * Акцентный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val SurfaceOnDarkAccentHover: Color = Color(0xFF1EB83A)
+    public val SurfaceOnDarkSolidCardActive: Color = Color(0xFF0D0D0D)
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val SurfaceOnDarkAccentMinorActive: Color = Color(0xFF061909)
+    public val SurfaceOnDarkSolidCardBrightness: Color = Color(0xFF262626)
 
     /**
      * Основной фон для карточек на темном фоне
@@ -6160,7 +6518,7 @@ public object LightColorTokens {
     /**
      * Основной непрозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkSolidPrimary: Color = Color(0xFF657179)
+    public val SurfaceOnDarkSolidPrimary: Color = Color(0xFF171717)
 
     /**
      * Основной непрозрачный фон поверхности/контрола на темном фоне
@@ -6196,6 +6554,11 @@ public object LightColorTokens {
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
      */
     public val SurfaceOnDarkSolidTertiary: Color = Color(0xFF363636)
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val SurfaceOnDarkSolidTertiaryActive: Color = Color(0xFF2B2B2B)
 
     /**
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
@@ -6268,9 +6631,29 @@ public object LightColorTokens {
     public val SurfaceOnDarkTransparentInfoHover: Color = Color(0x1F118CDF)
 
     /**
-     * Основной фон для карточек на темном фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
      */
-    public val SurfaceOnDarkSolidCardActive: Color = Color(0xFF0D0D0D)
+    public val SurfaceOnDarkTransparentNegative: Color = Color(0x33FF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val SurfaceOnDarkTransparentNegativeActive: Color = Color(0x3DFF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val SurfaceOnDarkTransparentNegativeHover: Color = Color(0x1FFF293E)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val SurfaceOnDarkTransparentPositive: Color = Color(0x331A9E32)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val SurfaceOnDarkTransparentPositiveActive: Color = Color(0x3D1A9E32)
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на темном фоне
@@ -6295,7 +6678,7 @@ public object LightColorTokens {
     /**
      * Вторичный прозрачный фон поверхности/контрола на темном фоне
      */
-    public val SurfaceOnDarkTransparentSecondary: Color = Color(0x2EF9F9F9)
+    public val SurfaceOnDarkTransparentSecondary: Color = Color(0x1FF9F9F9)
 
     /**
      * Вторичный прозрачный фон поверхности/контрола на темном фоне
@@ -6378,14 +6761,24 @@ public object LightColorTokens {
     public val SurfaceOnLightAccentActive: Color = Color(0xFF178C2C)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный фон поверхности/контрола на светлом фоне
      */
-    public val SurfaceOnDarkTransparentPositive: Color = Color(0x331A9E32)
+    public val SurfaceOnLightAccentHover: Color = Color(0xFF1EB83A)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
      */
-    public val SurfaceOnDarkTransparentPositiveActive: Color = Color(0x3D1A9E32)
+    public val SurfaceOnLightAccentMinor: Color = Color(0xFF9EFAAF)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightAccentMinorActive: Color = Color(0xFF8BF99F)
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightAccentMinorHover: Color = Color(0xFFB1FBBF)
 
     /**
      * Фон поверхности/контрола без заливки на светлом фоне
@@ -6455,6 +6848,11 @@ public object LightColorTokens {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
      */
+    public val SurfaceOnLightNegativeMinorActive: Color = Color(0xFFFFD6DA)
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
+     */
     public val SurfaceOnLightNegativeMinorHover: Color = Color(0xFFFFF5F6)
 
     /**
@@ -6493,14 +6891,24 @@ public object LightColorTokens {
     public val SurfaceOnLightSolidCard: Color = Color(0xFFFFFFFF)
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val SurfaceOnLightAccentMinorActive: Color = Color(0xFF8BF99F)
+    public val SurfaceOnLightSolidCardActive: Color = Color(0xFFFFFFFF)
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val SurfaceOnLightAccentMinorHover: Color = Color(0xFFB1FBBF)
+    public val SurfaceOnLightSolidCardBrightness: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Основной фон для карточек на светлом фоне
+     */
+    public val SurfaceOnLightSolidCardHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val SurfaceOnLightSolidDefault: Color = Color(0xFF080808)
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
@@ -6551,6 +6959,16 @@ public object LightColorTokens {
      * Третичный непрозрачный фон поверхности/контрола на светлом фоне
      */
     public val SurfaceOnLightSolidTertiary: Color = Color(0xFFDDDDDD)
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightSolidTertiaryActive: Color = Color(0xFFD4D4D4)
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val SurfaceOnLightSolidTertiaryHover: Color = Color(0xFFEDEDED)
 
     /**
      * Прозрачный акцентный фон поверхности/контрола на светлом фоне
@@ -6623,14 +7041,24 @@ public object LightColorTokens {
     public val SurfaceOnLightTransparentNegative: Color = Color(0x1FF31B31)
 
     /**
-     * Основной фон для карточек на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val SurfaceOnLightSolidCardHover: Color = Color(0xFFFFFFFF)
+    public val SurfaceOnLightTransparentNegativeActive: Color = Color(0x29F31B31)
 
     /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val SurfaceOnLightSolidDefault: Color = Color(0xFF080808)
+    public val SurfaceOnLightTransparentNegativeHover: Color = Color(0x0AF31B31)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val SurfaceOnLightTransparentPositive: Color = Color(0x1F108E26)
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val SurfaceOnLightTransparentPositiveActive: Color = Color(0x29108E25)
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
@@ -6748,9 +7176,79 @@ public object LightColorTokens {
     public val TextDefaultAccentMinor: Color = Color(0xFF28D247)
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     * Акцентный минорный цвет
      */
-    public val SurfaceOnLightTransparentPositiveActive: Color = Color(0x29108E25)
+    public val TextDefaultAccentMinorActive: Color = Color(0xFF21B03C)
+
+    /**
+     * Акцентный минорный цвет
+     */
+    public val TextDefaultAccentMinorHover: Color = Color(0xFF47DC62)
+
+    /**
+     * Цвет информации
+     */
+    public val TextDefaultInfo: Color = Color(0xFF0B7ECB)
+
+    /**
+     * Цвет информации
+     */
+    public val TextDefaultInfoActive: Color = Color(0xFF0966A5)
+
+    /**
+     * Цвет информации
+     */
+    public val TextDefaultInfoHover: Color = Color(0xFF0D96F2)
+
+    /**
+     * Минорный цвет информации
+     */
+    public val TextDefaultInfoMinor: Color = Color(0xFF52BAFF)
+
+    /**
+     * Минорный цвет информации
+     */
+    public val TextDefaultInfoMinorActive: Color = Color(0xFF29A9FF)
+
+    /**
+     * Минорный цвет информации
+     */
+    public val TextDefaultInfoMinorHover: Color = Color(0xFF7ACAFF)
+
+    /**
+     * Цвет ошибки
+     */
+    public val TextDefaultNegative: Color = Color(0xFFF31B31)
+
+    /**
+     * Цвет ошибки
+     */
+    public val TextDefaultNegativeActive: Color = Color(0xFFDA0B20)
+
+    /**
+     * Цвет ошибки
+     */
+    public val TextDefaultNegativeHover: Color = Color(0xFFF54254)
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val TextDefaultNegativeMinor: Color = Color(0xFFFF8F9A)
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val TextDefaultNegativeMinorActive: Color = Color(0xFFFF6675)
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val TextDefaultNegativeMinorHover: Color = Color(0xFFFFB8BF)
+
+    /**
+     * Сплошной наборный текст
+     */
+    public val TextDefaultParagraph: Color = Color(0xCC080808)
 
     /**
      * Сплошной наборный текст
@@ -6776,6 +7274,11 @@ public object LightColorTokens {
      * Цвет успеха
      */
     public val TextDefaultPositiveHover: Color = Color(0xFF14B32E)
+
+    /**
+     * Минорный цвет успеха
+     */
+    public val TextDefaultPositiveMinor: Color = Color(0xFF28D247)
 
     /**
      * Минорный цвет успеха
@@ -6890,6 +7393,11 @@ public object LightColorTokens {
     /**
      * Инвертированный минорный акцентный цвет
      */
+    public val TextInverseAccentMinorActive: Color = Color(0xFF0D8222)
+
+    /**
+     * Инвертированный минорный акцентный цвет
+     */
     public val TextInverseAccentMinorHover: Color = Color(0xFF11A72C)
 
     /**
@@ -6913,19 +7421,39 @@ public object LightColorTokens {
     public val TextInverseInfoMinor: Color = Color(0xFF0D5382)
 
     /**
-     * Минорный цвет ошибки
+     * Инвертированный минорный цвет информации
      */
-    public val TextDefaultNegativeMinorHover: Color = Color(0xFFFFB8BF)
+    public val TextInverseInfoMinorActive: Color = Color(0xFF116BA7)
 
     /**
-     * Сплошной наборный текст
+     * Инвертированный минорный цвет информации
      */
-    public val TextDefaultParagraph: Color = Color(0xCC080808)
+    public val TextInverseInfoMinorHover: Color = Color(0xFF1483CC)
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val TextInverseNegative: Color = Color(0xFFFF3D51)
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val TextInverseNegativeActive: Color = Color(0xFFFF142C)
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val TextInverseNegativeHover: Color = Color(0xFFFF6675)
 
     /**
      * Инвертированный минорный цвет ошибки
      */
     public val TextInverseNegativeMinor: Color = Color(0xFF9C1422)
+
+    /**
+     * Инвертированный минорный цвет ошибки
+     */
+    public val TextInverseNegativeMinorActive: Color = Color(0xFF7A101A)
 
     /**
      * Инвертированный минорный цвет ошибки
@@ -7063,14 +7591,24 @@ public object LightColorTokens {
     public val TextOnDarkAccent: Color = Color(0xFF24B23E)
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val TextInverseNegativeActive: Color = Color(0xFFFF142C)
+    public val TextOnDarkAccentActive: Color = Color(0xFF1D9032)
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val TextInverseNegativeHover: Color = Color(0xFFFF6675)
+    public val TextOnDarkAccentHover: Color = Color(0xFF2BD44A)
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val TextOnDarkAccentMinor: Color = Color(0xFF095C18)
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val TextOnDarkAccentMinorActive: Color = Color(0xFF0D8222)
 
     /**
      * Акцентный минорный цвет на темном фоне
@@ -7091,6 +7629,11 @@ public object LightColorTokens {
      * Цвет информации на темном фоне
      */
     public val TextOnDarkInfoHover: Color = Color(0xFF3FABF3)
+
+    /**
+     * Минорный цвет информации на темном фоне
+     */
+    public val TextOnDarkInfoMinor: Color = Color(0xFF0D5382)
 
     /**
      * Минорный цвет информации на темном фоне
@@ -7121,6 +7664,11 @@ public object LightColorTokens {
      * Минорный цвет ошибки на темном фоне
      */
     public val TextOnDarkNegativeMinor: Color = Color(0xFF9C1422)
+
+    /**
+     * Минорный цвет ошибки на темном фоне
+     */
+    public val TextOnDarkNegativeMinorActive: Color = Color(0xFF7A101A)
 
     /**
      * Минорный цвет ошибки на темном фоне
@@ -7213,14 +7761,24 @@ public object LightColorTokens {
     public val TextOnDarkTertiary: Color = Color(0x47FFFFFF)
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val TextOnDarkAccentMinor: Color = Color(0xFF095C18)
+    public val TextOnDarkTertiaryActive: Color = Color(0x56FFFFFF)
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val TextOnDarkAccentMinorActive: Color = Color(0xFF0D8222)
+    public val TextOnDarkTertiaryHover: Color = Color(0xFFFFFFFF)
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val TextOnDarkWarning: Color = Color(0xFFFF7024)
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val TextOnDarkWarningActive: Color = Color(0xFFFA5700)
 
     /**
      * Цвет предупреждения на темном фоне
@@ -7231,6 +7789,11 @@ public object LightColorTokens {
      * Минорный цвет предупреждения на темном фоне
      */
     public val TextOnDarkWarningMinor: Color = Color(0xFF85380C)
+
+    /**
+     * Минорный цвет предупреждения на темном фоне
+     */
+    public val TextOnDarkWarningMinorActive: Color = Color(0xFFA84710)
 
     /**
      * Минорный цвет предупреждения на темном фоне
@@ -7335,6 +7898,11 @@ public object LightColorTokens {
     /**
      * Сплошной наборный текст на светлом фоне
      */
+    public val TextOnLightParagraphActive: Color = Color(0xA3080808)
+
+    /**
+     * Сплошной наборный текст на светлом фоне
+     */
     public val TextOnLightParagraphHover: Color = Color(0x7A080808)
 
     /**
@@ -7388,19 +7956,14 @@ public object LightColorTokens {
     public val TextOnLightPrimaryHover: Color = Color(0x93080808)
 
     /**
-     * Цвет предупреждения на темном фоне
+     * Вторичный цвет текста на светлом фоне
      */
-    public val TextOnDarkWarning: Color = Color(0xFFFF7024)
-
-    /**
-     * Цвет предупреждения на темном фоне
-     */
-    public val TextOnDarkWarningActive: Color = Color(0xFFFA5700)
+    public val TextOnLightSecondary: Color = Color(0x8F080808)
 
     /**
      * Вторичный цвет текста на светлом фоне
      */
-    public val TextOnLightSecondary: Color = Color(0x8F080808)
+    public val TextOnLightSecondaryActive: Color = Color(0xAB080808)
 
     /**
      * Вторичный цвет текста на светлом фоне
@@ -7411,6 +7974,11 @@ public object LightColorTokens {
      * Третичный цвет текста на светлом фоне
      */
     public val TextOnLightTertiary: Color = Color(0x47080808)
+
+    /**
+     * Третичный цвет текста на светлом фоне
+     */
+    public val TextOnLightTertiaryActive: Color = Color(0x56080808)
 
     /**
      * Третичный цвет текста на светлом фоне
@@ -7446,569 +8014,4 @@ public object LightColorTokens {
      * Минорный цвет предупреждения на светлом фоне
      */
     public val TextOnLightWarningMinorHover: Color = Color(0xFFFDB790)
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val OutlineDefaultAccentActive: Color = Color(0xFF0C6A1B)
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val OutlineDefaultNegative: Color = Color(0xFFF31B31)
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeMinor: Color = Color(0xFFFF8F9A)
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeMinorActive: Color = Color(0xFFFF6675)
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val OutlineInverseNegativeMinor: Color = Color(0xFF9C1422)
-
-    /**
-     * Инвертированный минорный цвет обводки успех
-     */
-    public val OutlineInversePositiveMinorActive: Color = Color(0xFF0D8222)
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val OutlineInverseTransparentNegative: Color = Color(0x47FF293E)
-
-    /**
-     * Инвертированный минорный цвет обводки предупреждение
-     */
-    public val OutlineInverseWarningMinorActive: Color = Color(0xFFA84710)
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkInfoActive: Color = Color(0xFF0D84D3)
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val OutlineOnDarkTransparentAccent: Color = Color(0x471A9E32)
-
-    /**
-     * Прозрачный цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkTransparentInfoActive: Color = Color(0x56118CDF)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightAccentMinor: Color = Color(0xFF28D247)
-
-    /**
-     * Минорный желтый цвет для данных
-     */
-    public val DataDefaultYellowMinor: Color = Color(0xFFFFD37A)
-
-    /**
-     * Желтый цвет для данных на темном фоне
-     */
-    public val DataOnDarkYellow: Color = Color(0xFFF3A912)
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val OutlineDefaultAccent: Color = Color(0xFF108E26)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val SurfaceInverseTransparentInfoHover: Color = Color(0x1F118CDF)
-
-    /**
-     * Акцентный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightAccentHover: Color = Color(0xFF1EB83A)
-
-    /**
-     * Инвертированный минорный акцентный цвет
-     */
-    public val TextInverseAccentMinorActive: Color = Color(0xFF0D8222)
-
-    /**
-     * Инвертированный минорный цвет ошибки
-     */
-    public val TextInverseNegativeMinorActive: Color = Color(0xFF7A101A)
-
-    /**
-     * Минорный цвет информации на темном фоне
-     */
-    public val TextOnDarkInfoMinor: Color = Color(0xFF0D5382)
-
-    /**
-     * Третичный цвет текста на светлом фоне
-     */
-    public val TextOnLightTertiaryActive: Color = Color(0x56080808)
-
-    /**
-     * Основной непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightSolidPrimaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка
-     */
-    public val SurfaceDefaultNegativeMinorHover: Color = Color(0xFFFFF5F6)
-
-    /**
-     * Вторичный прозрачный фон поверхности/контрола
-     */
-    public val SurfaceDefaultTransparentSecondaryHover: Color = Color(0x05080808)
-
-    /**
-     * Третичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightSolidTertiaryActive: Color = Color(0xFF595959)
-
-    /**
-     * Акцентный фон поверхности/контрола
-     */
-    public val SurfaceDefaultAccentActive: Color = Color(0xFF178C2C)
-
-    /**
-     * Основной фон на темном фоне
-     */
-    public val BackgroundDarkPrimary: Color = Color(0xFF080808)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val SurfaceDefaultSolidDefault: Color = Color(0xFF080808)
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
-     */
-    public val SurfaceOnLightNegativeMinorActive: Color = Color(0xFFFFD6DA)
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val SurfaceOnLightSolidCardActive: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightSolidTertiaryHover: Color = Color(0xFFEDEDED)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val SurfaceOnLightTransparentNegativeActive: Color = Color(0x29F31B31)
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val TextOnDarkTertiaryActive: Color = Color(0x56FFFFFF)
-
-    /**
-     * Сплошной наборный текст на светлом фоне
-     */
-    public val TextOnLightParagraphActive: Color = Color(0xA3080808)
-
-    /**
-     * Инвертированный вторичный прозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseTransparentSecondaryActive: Color = Color(0x1FFAFAFA)
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkAccentMinor: Color = Color(0xFF0A2B10)
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val SurfaceDefaultTransparentDeep: Color = Color(0xA3080808)
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола
-     */
-    public val SurfaceInverseAccent: Color = Color(0xFF1A9E32)
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkSolidTertiaryActive: Color = Color(0xFF2B2B2B)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val SurfaceOnDarkTransparentNegative: Color = Color(0x33FF293E)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val SurfaceOnDarkTransparentNegativeHover: Color = Color(0x1FFF293E)
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val TextDefaultNegativeMinor: Color = Color(0xFFFF8F9A)
-
-    /**
-     * Минорный цвет успеха
-     */
-    public val TextDefaultPositiveMinor: Color = Color(0xFF28D247)
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val TextInverseInfoMinorHover: Color = Color(0xFF1483CC)
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val TextOnDarkAccentActive: Color = Color(0xFF1D9032)
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkAccent: Color = Color(0xFF1A9E32)
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val OutlineDefaultAccentHover: Color = Color(0xFF14B32E)
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeActive: Color = Color(0xFFDA0B20)
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val OutlineDefaultNegativeMinorHover: Color = Color(0xFFFFB8BF)
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val OutlineDefaultPositiveMinor: Color = Color(0xFF28D247)
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultSolidTertiaryActive: Color = Color(0xFF595959)
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val OutlineDefaultTransparentPositiveHover: Color = Color(0xFF108E25)
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentPrimary: Color = Color(0x1E080808)
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentPrimaryActive: Color = Color(0x25080808)
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentPrimaryHover: Color = Color(0xFF080808)
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val OutlineDefaultTransparentSecondary: Color = Color(0x47080808)
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val OutlineInverseNegativeMinorActive: Color = Color(0xFF7A101A)
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val OutlineInverseTransparentNegativeActive: Color = Color(0x56FF293E)
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val OutlineInverseTransparentNegativeHover: Color = Color(0xFFFF293E)
-
-    /**
-     * Инвертированный основной прозрачный цвет обводки
-     */
-    public val OutlineInverseTransparentPrimaryActive: Color = Color(0x25FAFAFA)
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkInfo: Color = Color(0xFF199AF0)
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val OutlineOnDarkInfoHover: Color = Color(0xFF3FABF3)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
-     */
-    public val OutlineOnDarkSolidDefaultActive: Color = Color(0xFFC7C7C7)
-
-    /**
-     * Третичный непрозрачный цвет обводки на темном фоне
-     */
-    public val OutlineOnDarkSolidTertiaryActive: Color = Color(0xFF595959)
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val OutlineOnDarkTransparentAccentActive: Color = Color(0x561A9E32)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightAccentMinorActive: Color = Color(0xFF21B03C)
-
-    /**
-     * Минорный цвет обводки успех на светлом фоне
-     */
-    public val OutlineOnLightPositiveMinorActive: Color = Color(0xFF21B03C)
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
-     */
-    public val OutlineOnLightSolidDefaultHover: Color = Color(0xFF595959)
-
-    /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightSolidSecondary: Color = Color(0xFF949494)
-
-    /**
-     * Прозрачный цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightTransparentWarningActive: Color = Color(0x3DE85702)
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightWarning: Color = Color(0xFFE85702)
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightWarningActive: Color = Color(0xFFC04802)
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseAccentMinorActive: Color = Color(0xFF061909)
-
-    /**
-     * Инвертированный минорный цвет фона поверхности/контрола информация
-     */
-    public val SurfaceInverseInfoMinorActive: Color = Color(0xFF091D2A)
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val SurfaceOnDarkAccentActive: Color = Color(0xFF178C2C)
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
-     */
-    public val SurfaceOnDarkNegativeMinorActive: Color = Color(0xFF380A0F)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val SurfaceOnDarkTransparentNegativeActive: Color = Color(0x3DFF293E)
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val TextDefaultAccentMinorActive: Color = Color(0xFF21B03C)
-
-    /**
-     * Цвет информации
-     */
-    public val TextDefaultInfoActive: Color = Color(0xFF0966A5)
-
-    /**
-     * Минорный цвет информации
-     */
-    public val TextDefaultInfoMinorActive: Color = Color(0xFF29A9FF)
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val TextDefaultNegativeMinorActive: Color = Color(0xFFFF6675)
-
-    /**
-     * Инвертированный цвет ошибки
-     */
-    public val TextInverseNegative: Color = Color(0xFFFF3D51)
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val TextOnDarkAccentHover: Color = Color(0xFF2BD44A)
-
-    /**
-     * Минорный цвет предупреждения на темном фоне
-     */
-    public val TextOnDarkWarningMinorActive: Color = Color(0xFFA84710)
-
-    /**
-     * Минорный желтый цвет для данных на темном фоне
-     */
-    public val DataOnDarkYellowMinor: Color = Color(0xFFA16B00)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineDefaultAccentMinorActive: Color = Color(0xFF21B03C)
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный цвет обводки
-     */
-    public val OutlineInverseAccentMinorActive: Color = Color(0xFF0D8222)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val SurfaceInverseTransparentInfoActive: Color = Color(0x3D118CDF)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val SurfaceInverseTransparentNegativeActive: Color = Color(0x3DFF293E)
-
-    /**
-     * Цвет фона поверхности/контрола успех
-     */
-    public val SurfaceDefaultPositive: Color = Color(0xFF1A9E32)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение
-     */
-    public val SurfaceDefaultTransparentNegative: Color = Color(0x1FF31B31)
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseAccentMinor: Color = Color(0xFF0A2B10)
-
-    /**
-     * Инвертированный вторичный непрозрачный фон поверхности/контрола
-     */
-    public val SurfaceInverseSolidSecondaryActive: Color = Color(0xFF1C1C1C)
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val SurfaceInverseTransparentNegative: Color = Color(0x33FF293E)
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val SurfaceOnDarkSolidCard: Color = Color(0xFF171717)
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightAccentMinor: Color = Color(0xFF9EFAAF)
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val SurfaceOnLightSolidTertiaryActive: Color = Color(0xFFD4D4D4)
-
-    /**
-     * Цвет информации
-     */
-    public val TextDefaultInfo: Color = Color(0xFF0B7ECB)
-
-    /**
-     * Минорный цвет информации
-     */
-    public val TextDefaultInfoMinor: Color = Color(0xFF52BAFF)
-
-    /**
-     * Минорный цвет ошибки на темном фоне
-     */
-    public val TextOnDarkNegativeMinorActive: Color = Color(0xFF7A101A)
-
-    /**
-     * Минорный цвет обводки предупреждение на светлом фоне
-     */
-    public val OutlineOnLightWarningMinor: Color = Color(0xFFFD9C68)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
-     */
-    public val SurfaceOnLightTransparentPositive: Color = Color(0x1F108E26)
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val SurfaceDefaultTransparentDeepHover: Color = Color(0x8F080808)
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val SurfaceOnDarkSolidCardBrightness: Color = Color(0xFF262626)
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val SurfaceOnLightSolidCardBrightness: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val SurfaceOnLightTransparentNegativeHover: Color = Color(0x0AF31B31)
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val TextDefaultAccentMinorHover: Color = Color(0xFF47DC62)
-
-    /**
-     * Цвет информации
-     */
-    public val TextDefaultInfoHover: Color = Color(0xFF0D96F2)
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val TextInverseInfoMinorActive: Color = Color(0xFF116BA7)
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val TextOnDarkTertiaryHover: Color = Color(0xFFFFFFFF)
-
-    /**
-     * Вторичный цвет текста на светлом фоне
-     */
-    public val TextOnLightSecondaryActive: Color = Color(0xAB080808)
-
-    /**
-     * Прозрачный желтый цвет для данных
-     */
-    public val DataDefaultYellowTransparent: Color = Color(0x8EF3A912)
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val OutlineOnLightAccentMinorHover: Color = Color(0xFF47DC62)
 }

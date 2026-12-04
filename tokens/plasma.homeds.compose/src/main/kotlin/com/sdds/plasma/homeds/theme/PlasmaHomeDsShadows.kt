@@ -1,4 +1,6 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.theme
 
 import androidx.compose.runtime.Immutable
@@ -15,6 +17,30 @@ import kotlin.Suppress
  */
 @Immutable
 public data class PlasmaHomeDsShadows(
+    /**
+     * Shadows/Center/Hard L; Figma
+     */
+    public val centerHardL: ShadowAppearance = ShadowAppearance(),
+    /**
+     * Shadows/Center/Hard M; Figma
+     */
+    public val centerHardM: ShadowAppearance = ShadowAppearance(),
+    /**
+     * Shadows/Center/Hard S; Figma
+     */
+    public val centerHardS: ShadowAppearance = ShadowAppearance(),
+    /**
+     * Shadows/Center/Soft L; Figma
+     */
+    public val centerSoftL: ShadowAppearance = ShadowAppearance(),
+    /**
+     * Shadows/Center/Soft M; Figma
+     */
+    public val centerSoftM: ShadowAppearance = ShadowAppearance(),
+    /**
+     * Shadows/Center/Soft S; Figma
+     */
+    public val centerSoftS: ShadowAppearance = ShadowAppearance(),
     /**
      * shadow down hard l
      */
@@ -75,6 +101,110 @@ internal val LocalPlasmaHomeDsShadows: ProvidableCompositionLocal<PlasmaHomeDsSh
  */
 @Suppress("LongMethod")
 public fun defaultPlasmaHomeDsShadows(): PlasmaHomeDsShadows = PlasmaHomeDsShadows(
+    centerHardL = ShadowAppearance(
+        listOf(
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterHardL.offsetX,
+                    y = ShadowTokens.CenterHardL.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterHardL.spreadRadius,
+                blurRadius = ShadowTokens.CenterHardL.blurRadius,
+                color = ShadowTokens.CenterHardL.color,
+                fallbackElevation = ShadowTokens.CenterHardL.fallbackElevation,
+            ),
+        ),
+    ),
+    centerHardM = ShadowAppearance(
+        listOf(
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterHardM.offsetX,
+                    y = ShadowTokens.CenterHardM.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterHardM.spreadRadius,
+                blurRadius = ShadowTokens.CenterHardM.blurRadius,
+                color = ShadowTokens.CenterHardM.color,
+                fallbackElevation = ShadowTokens.CenterHardM.fallbackElevation,
+            ),
+        ),
+    ),
+    centerHardS = ShadowAppearance(
+        listOf(
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterHardSLayer1.offsetX,
+                    y = ShadowTokens.CenterHardSLayer1.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterHardSLayer1.spreadRadius,
+                blurRadius = ShadowTokens.CenterHardSLayer1.blurRadius,
+                color = ShadowTokens.CenterHardSLayer1.color,
+                fallbackElevation = ShadowTokens.CenterHardSLayer1.fallbackElevation,
+            ),
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterHardSLayer2.offsetX,
+                    y = ShadowTokens.CenterHardSLayer2.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterHardSLayer2.spreadRadius,
+                blurRadius = ShadowTokens.CenterHardSLayer2.blurRadius,
+                color = ShadowTokens.CenterHardSLayer2.color,
+                fallbackElevation = ShadowTokens.CenterHardSLayer2.fallbackElevation,
+            ),
+        ),
+    ),
+    centerSoftL = ShadowAppearance(
+        listOf(
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterSoftL.offsetX,
+                    y = ShadowTokens.CenterSoftL.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterSoftL.spreadRadius,
+                blurRadius = ShadowTokens.CenterSoftL.blurRadius,
+                color = ShadowTokens.CenterSoftL.color,
+                fallbackElevation = ShadowTokens.CenterSoftL.fallbackElevation,
+            ),
+        ),
+    ),
+    centerSoftM = ShadowAppearance(
+        listOf(
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterSoftM.offsetX,
+                    y = ShadowTokens.CenterSoftM.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterSoftM.spreadRadius,
+                blurRadius = ShadowTokens.CenterSoftM.blurRadius,
+                color = ShadowTokens.CenterSoftM.color,
+                fallbackElevation = ShadowTokens.CenterSoftM.fallbackElevation,
+            ),
+        ),
+    ),
+    centerSoftS = ShadowAppearance(
+        listOf(
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterSoftSLayer1.offsetX,
+                    y = ShadowTokens.CenterSoftSLayer1.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterSoftSLayer1.spreadRadius,
+                blurRadius = ShadowTokens.CenterSoftSLayer1.blurRadius,
+                color = ShadowTokens.CenterSoftSLayer1.color,
+                fallbackElevation = ShadowTokens.CenterSoftSLayer1.fallbackElevation,
+            ),
+            ShadowLayer(
+                offset = DpOffset(
+                    x = ShadowTokens.CenterSoftSLayer2.offsetX,
+                    y = ShadowTokens.CenterSoftSLayer2.offsetY,
+                ),
+                spreadRadius = ShadowTokens.CenterSoftSLayer2.spreadRadius,
+                blurRadius = ShadowTokens.CenterSoftSLayer2.blurRadius,
+                color = ShadowTokens.CenterSoftSLayer2.color,
+                fallbackElevation = ShadowTokens.CenterSoftSLayer2.fallbackElevation,
+            ),
+        ),
+    ),
     downHardL = ShadowAppearance(
         listOf(
             ShadowLayer(

@@ -1,4 +1,6 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.theme
 
 import androidx.compose.runtime.Composable
@@ -54,6 +56,11 @@ public class PlasmaHomeDsGradients(
      * Инвертированный акцентный цвет обводки с градиентом
      */
     public val outlineInverseAccentGradientActive: List<ShaderBrush> by gradients
+
+    /**
+     * Инвертированный акцентный цвет обводки с градиентом
+     */
+    public val outlineInverseAccentGradientHover: List<ShaderBrush> by gradients
 
     /**
      * Акцентный цвет обводки с градиентом на темном фоне
@@ -151,9 +158,34 @@ public class PlasmaHomeDsGradients(
     public val surfaceDefaultSkeletonDeepGradientActive: List<ShaderBrush> by gradients
 
     /**
+     * Яркий фон для скелетона
+     */
+    public val surfaceDefaultSkeletonDeepGradientHover: List<ShaderBrush> by gradients
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradient: List<ShaderBrush> by gradients
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradientActive: List<ShaderBrush> by gradients
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradientHover: List<ShaderBrush> by gradients
+
+    /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
      */
     public val surfaceInverseAccentGradient: List<ShaderBrush> by gradients
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     */
+    public val surfaceInverseAccentGradientActive: List<ShaderBrush> by gradients
 
     /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
@@ -191,14 +223,9 @@ public class PlasmaHomeDsGradients(
     public val surfaceInverseSkeletonGradientHover: List<ShaderBrush> by gradients
 
     /**
-     * Фон для скелетона
+     * Акцентный фон поверхности/контрола с градиентом на темном фоне
      */
-    public val surfaceDefaultSkeletonGradientActive: List<ShaderBrush> by gradients
-
-    /**
-     * Фон для скелетона
-     */
-    public val surfaceDefaultSkeletonGradientHover: List<ShaderBrush> by gradients
+    public val surfaceOnDarkAccentGradient: List<ShaderBrush> by gradients
 
     /**
      * Акцентный фон поверхности/контрола с градиентом на темном фоне
@@ -251,9 +278,9 @@ public class PlasmaHomeDsGradients(
     public val surfaceOnLightAccentGradientActive: List<ShaderBrush> by gradients
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на темном фоне
+     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
      */
-    public val surfaceOnDarkAccentGradient: List<ShaderBrush> by gradients
+    public val surfaceOnLightAccentGradientHover: List<ShaderBrush> by gradients
 
     /**
      * Яркий фон для скелетона
@@ -303,6 +330,16 @@ public class PlasmaHomeDsGradients(
     /**
      * Инвертированный акцентный цвет с градиентом
      */
+    public val textInverseAccentGradient: List<ShaderBrush> by gradients
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
+    public val textInverseAccentGradientActive: List<ShaderBrush> by gradients
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
     public val textInverseAccentGradientHover: List<ShaderBrush> by gradients
 
     /**
@@ -334,41 +371,6 @@ public class PlasmaHomeDsGradients(
      * Акцентный цвет с градиентом на светлом фоне
      */
     public val textOnLightAccentGradientHover: List<ShaderBrush> by gradients
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public val textInverseAccentGradient: List<ShaderBrush> by gradients
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public val textInverseAccentGradientActive: List<ShaderBrush> by gradients
-
-    /**
-     * Яркий фон для скелетона
-     */
-    public val surfaceDefaultSkeletonDeepGradientHover: List<ShaderBrush> by gradients
-
-    /**
-     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
-     */
-    public val surfaceOnLightAccentGradientHover: List<ShaderBrush> by gradients
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола с градиентом
-     */
-    public val surfaceInverseAccentGradientActive: List<ShaderBrush> by gradients
-
-    /**
-     * Инвертированный акцентный цвет обводки с градиентом
-     */
-    public val outlineInverseAccentGradientHover: List<ShaderBrush> by gradients
-
-    /**
-     * Фон для скелетона
-     */
-    public val surfaceDefaultSkeletonGradient: List<ShaderBrush> by gradients
 
     /**
      * Возвращает копию [PlasmaHomeDsGradients]. Предоставляет возможность переопределять градиенты.
@@ -431,6 +433,11 @@ public class GradientOverrideScope {
     public val outlineInverseAccentGradientActive: String = "outlineInverseAccentGradientActive"
 
     /**
+     * Инвертированный акцентный цвет обводки с градиентом
+     */
+    public val outlineInverseAccentGradientHover: String = "outlineInverseAccentGradientHover"
+
+    /**
      * Акцентный цвет обводки с градиентом на темном фоне
      */
     public val outlineOnDarkAccentGradient: String = "outlineOnDarkAccentGradient"
@@ -527,9 +534,35 @@ public class GradientOverrideScope {
         "surfaceDefaultSkeletonDeepGradientActive"
 
     /**
+     * Яркий фон для скелетона
+     */
+    public val surfaceDefaultSkeletonDeepGradientHover: String =
+        "surfaceDefaultSkeletonDeepGradientHover"
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradient: String = "surfaceDefaultSkeletonGradient"
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradientActive: String = "surfaceDefaultSkeletonGradientActive"
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradientHover: String = "surfaceDefaultSkeletonGradientHover"
+
+    /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
      */
     public val surfaceInverseAccentGradient: String = "surfaceInverseAccentGradient"
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     */
+    public val surfaceInverseAccentGradientActive: String = "surfaceInverseAccentGradientActive"
 
     /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
@@ -569,14 +602,9 @@ public class GradientOverrideScope {
     public val surfaceInverseSkeletonGradientHover: String = "surfaceInverseSkeletonGradientHover"
 
     /**
-     * Фон для скелетона
+     * Акцентный фон поверхности/контрола с градиентом на темном фоне
      */
-    public val surfaceDefaultSkeletonGradientActive: String = "surfaceDefaultSkeletonGradientActive"
-
-    /**
-     * Фон для скелетона
-     */
-    public val surfaceDefaultSkeletonGradientHover: String = "surfaceDefaultSkeletonGradientHover"
+    public val surfaceOnDarkAccentGradient: String = "surfaceOnDarkAccentGradient"
 
     /**
      * Акцентный фон поверхности/контрола с градиентом на темном фоне
@@ -631,9 +659,9 @@ public class GradientOverrideScope {
     public val surfaceOnLightAccentGradientActive: String = "surfaceOnLightAccentGradientActive"
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на темном фоне
+     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
      */
-    public val surfaceOnDarkAccentGradient: String = "surfaceOnDarkAccentGradient"
+    public val surfaceOnLightAccentGradientHover: String = "surfaceOnLightAccentGradientHover"
 
     /**
      * Яркий фон для скелетона
@@ -685,6 +713,16 @@ public class GradientOverrideScope {
     /**
      * Инвертированный акцентный цвет с градиентом
      */
+    public val textInverseAccentGradient: String = "textInverseAccentGradient"
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
+    public val textInverseAccentGradientActive: String = "textInverseAccentGradientActive"
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
     public val textInverseAccentGradientHover: String = "textInverseAccentGradientHover"
 
     /**
@@ -716,42 +754,6 @@ public class GradientOverrideScope {
      * Акцентный цвет с градиентом на светлом фоне
      */
     public val textOnLightAccentGradientHover: String = "textOnLightAccentGradientHover"
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public val textInverseAccentGradient: String = "textInverseAccentGradient"
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public val textInverseAccentGradientActive: String = "textInverseAccentGradientActive"
-
-    /**
-     * Яркий фон для скелетона
-     */
-    public val surfaceDefaultSkeletonDeepGradientHover: String =
-        "surfaceDefaultSkeletonDeepGradientHover"
-
-    /**
-     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
-     */
-    public val surfaceOnLightAccentGradientHover: String = "surfaceOnLightAccentGradientHover"
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола с градиентом
-     */
-    public val surfaceInverseAccentGradientActive: String = "surfaceInverseAccentGradientActive"
-
-    /**
-     * Инвертированный акцентный цвет обводки с градиентом
-     */
-    public val outlineInverseAccentGradientHover: String = "outlineInverseAccentGradientHover"
-
-    /**
-     * Фон для скелетона
-     */
-    public val surfaceDefaultSkeletonGradient: String = "surfaceDefaultSkeletonGradient"
 
     /**
      * Переопределяет аттрибут градиента.
@@ -796,6 +798,11 @@ public class GradientAttrOverrideScope {
     public val outlineInverseAccentGradientActive: String = "outlineInverseAccentGradientActive"
 
     /**
+     * Инвертированный акцентный цвет обводки с градиентом
+     */
+    public val outlineInverseAccentGradientHover: String = "outlineInverseAccentGradientHover"
+
+    /**
      * Акцентный цвет обводки с градиентом на темном фоне
      */
     public val outlineOnDarkAccentGradient: String = "outlineOnDarkAccentGradient"
@@ -892,9 +899,35 @@ public class GradientAttrOverrideScope {
         "surfaceDefaultSkeletonDeepGradientActive"
 
     /**
+     * Яркий фон для скелетона
+     */
+    public val surfaceDefaultSkeletonDeepGradientHover: String =
+        "surfaceDefaultSkeletonDeepGradientHover"
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradient: String = "surfaceDefaultSkeletonGradient"
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradientActive: String = "surfaceDefaultSkeletonGradientActive"
+
+    /**
+     * Фон для скелетона
+     */
+    public val surfaceDefaultSkeletonGradientHover: String = "surfaceDefaultSkeletonGradientHover"
+
+    /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
      */
     public val surfaceInverseAccentGradient: String = "surfaceInverseAccentGradient"
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     */
+    public val surfaceInverseAccentGradientActive: String = "surfaceInverseAccentGradientActive"
 
     /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
@@ -934,14 +967,9 @@ public class GradientAttrOverrideScope {
     public val surfaceInverseSkeletonGradientHover: String = "surfaceInverseSkeletonGradientHover"
 
     /**
-     * Фон для скелетона
+     * Акцентный фон поверхности/контрола с градиентом на темном фоне
      */
-    public val surfaceDefaultSkeletonGradientActive: String = "surfaceDefaultSkeletonGradientActive"
-
-    /**
-     * Фон для скелетона
-     */
-    public val surfaceDefaultSkeletonGradientHover: String = "surfaceDefaultSkeletonGradientHover"
+    public val surfaceOnDarkAccentGradient: String = "surfaceOnDarkAccentGradient"
 
     /**
      * Акцентный фон поверхности/контрола с градиентом на темном фоне
@@ -996,9 +1024,9 @@ public class GradientAttrOverrideScope {
     public val surfaceOnLightAccentGradientActive: String = "surfaceOnLightAccentGradientActive"
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на темном фоне
+     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
      */
-    public val surfaceOnDarkAccentGradient: String = "surfaceOnDarkAccentGradient"
+    public val surfaceOnLightAccentGradientHover: String = "surfaceOnLightAccentGradientHover"
 
     /**
      * Яркий фон для скелетона
@@ -1050,6 +1078,16 @@ public class GradientAttrOverrideScope {
     /**
      * Инвертированный акцентный цвет с градиентом
      */
+    public val textInverseAccentGradient: String = "textInverseAccentGradient"
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
+    public val textInverseAccentGradientActive: String = "textInverseAccentGradientActive"
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
     public val textInverseAccentGradientHover: String = "textInverseAccentGradientHover"
 
     /**
@@ -1081,42 +1119,6 @@ public class GradientAttrOverrideScope {
      * Акцентный цвет с градиентом на светлом фоне
      */
     public val textOnLightAccentGradientHover: String = "textOnLightAccentGradientHover"
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public val textInverseAccentGradient: String = "textInverseAccentGradient"
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public val textInverseAccentGradientActive: String = "textInverseAccentGradientActive"
-
-    /**
-     * Яркий фон для скелетона
-     */
-    public val surfaceDefaultSkeletonDeepGradientHover: String =
-        "surfaceDefaultSkeletonDeepGradientHover"
-
-    /**
-     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
-     */
-    public val surfaceOnLightAccentGradientHover: String = "surfaceOnLightAccentGradientHover"
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола с градиентом
-     */
-    public val surfaceInverseAccentGradientActive: String = "surfaceInverseAccentGradientActive"
-
-    /**
-     * Инвертированный акцентный цвет обводки с градиентом
-     */
-    public val outlineInverseAccentGradientHover: String = "outlineInverseAccentGradientHover"
-
-    /**
-     * Фон для скелетона
-     */
-    public val surfaceDefaultSkeletonGradient: String = "surfaceDefaultSkeletonGradient"
 
     /**
      * Переопределяет аттрибут градиента.
@@ -1161,24 +1163,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "outlineDefaultAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineDefaultAccentGradientActive.colors,
-                LightGradientTokens.OutlineDefaultAccentGradientActive.positions,
-                LightGradientTokens.OutlineDefaultAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineDefaultAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "outlineDefaultAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineDefaultAccentGradientHover.colors,
-                LightGradientTokens.OutlineDefaultAccentGradientHover.positions,
-                LightGradientTokens.OutlineDefaultAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineDefaultAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1194,13 +1184,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "outlineInverseAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineInverseAccentGradientActive.colors,
-                LightGradientTokens.OutlineInverseAccentGradientActive.positions,
-                LightGradientTokens.OutlineInverseAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineInverseAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseAccentGradientHover",
+        listOf(singleColor(LightGradientTokens.OutlineInverseAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1216,24 +1205,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "outlineOnDarkAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineOnDarkAccentGradientActive.colors,
-                LightGradientTokens.OutlineOnDarkAccentGradientActive.positions,
-                LightGradientTokens.OutlineOnDarkAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineOnDarkAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "outlineOnDarkAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineOnDarkAccentGradientHover.colors,
-                LightGradientTokens.OutlineOnDarkAccentGradientHover.positions,
-                LightGradientTokens.OutlineOnDarkAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineOnDarkAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1249,24 +1226,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "outlineOnLightAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineOnLightAccentGradientActive.colors,
-                LightGradientTokens.OutlineOnLightAccentGradientActive.positions,
-                LightGradientTokens.OutlineOnLightAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineOnLightAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "outlineOnLightAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineOnLightAccentGradientHover.colors,
-                LightGradientTokens.OutlineOnLightAccentGradientHover.positions,
-                LightGradientTokens.OutlineOnLightAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.OutlineOnLightAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1370,24 +1335,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceDefaultAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceDefaultAccentGradientActive.colors,
-                LightGradientTokens.SurfaceDefaultAccentGradientActive.positions,
-                LightGradientTokens.SurfaceDefaultAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceDefaultAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceDefaultAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceDefaultAccentGradientHover.colors,
-                LightGradientTokens.SurfaceDefaultAccentGradientHover.positions,
-                LightGradientTokens.SurfaceDefaultAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceDefaultAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1403,13 +1356,33 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceDefaultSkeletonDeepGradientActive",
+        listOf(singleColor(LightGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonDeepGradientHover",
+        listOf(singleColor(LightGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.background)),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonGradient",
         listOf(
             linearGradient(
-                LightGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.colors,
-                LightGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.positions,
-                LightGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.angle,
+                LightGradientTokens.SurfaceDefaultSkeletonGradient.colors,
+                LightGradientTokens.SurfaceDefaultSkeletonGradient.positions,
+                LightGradientTokens.SurfaceDefaultSkeletonGradient.angle,
             ),
         ),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonGradientActive",
+        listOf(singleColor(LightGradientTokens.SurfaceDefaultSkeletonGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonGradientHover",
+        listOf(singleColor(LightGradientTokens.SurfaceDefaultSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1424,14 +1397,13 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
         overwrite,
     )
     initial.add(
+        "surfaceInverseAccentGradientActive",
+        listOf(singleColor(LightGradientTokens.SurfaceInverseAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
         "surfaceInverseAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceInverseAccentGradientHover.colors,
-                LightGradientTokens.SurfaceInverseAccentGradientHover.positions,
-                LightGradientTokens.SurfaceInverseAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceInverseAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1447,24 +1419,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceInverseSkeletonDeepGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceInverseSkeletonDeepGradientActive.colors,
-                LightGradientTokens.SurfaceInverseSkeletonDeepGradientActive.positions,
-                LightGradientTokens.SurfaceInverseSkeletonDeepGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceInverseSkeletonDeepGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceInverseSkeletonDeepGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceInverseSkeletonDeepGradientHover.colors,
-                LightGradientTokens.SurfaceInverseSkeletonDeepGradientHover.positions,
-                LightGradientTokens.SurfaceInverseSkeletonDeepGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceInverseSkeletonDeepGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1480,68 +1440,33 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceInverseSkeletonGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceInverseSkeletonGradientActive.colors,
-                LightGradientTokens.SurfaceInverseSkeletonGradientActive.positions,
-                LightGradientTokens.SurfaceInverseSkeletonGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceInverseSkeletonGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceInverseSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceInverseSkeletonGradientHover.colors,
-                LightGradientTokens.SurfaceInverseSkeletonGradientHover.positions,
-                LightGradientTokens.SurfaceInverseSkeletonGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceInverseSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
-        "surfaceDefaultSkeletonGradientActive",
+        "surfaceOnDarkAccentGradient",
         listOf(
             linearGradient(
-                LightGradientTokens.SurfaceDefaultSkeletonGradientActive.colors,
-                LightGradientTokens.SurfaceDefaultSkeletonGradientActive.positions,
-                LightGradientTokens.SurfaceDefaultSkeletonGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceDefaultSkeletonGradientHover.colors,
-                LightGradientTokens.SurfaceDefaultSkeletonGradientHover.positions,
-                LightGradientTokens.SurfaceDefaultSkeletonGradientHover.angle,
+                LightGradientTokens.SurfaceOnDarkAccentGradient.colors,
+                LightGradientTokens.SurfaceOnDarkAccentGradient.positions,
+                LightGradientTokens.SurfaceOnDarkAccentGradient.angle,
             ),
         ),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkAccentGradientActive.colors,
-                LightGradientTokens.SurfaceOnDarkAccentGradientActive.positions,
-                LightGradientTokens.SurfaceOnDarkAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnDarkAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkAccentGradientHover.colors,
-                LightGradientTokens.SurfaceOnDarkAccentGradientHover.positions,
-                LightGradientTokens.SurfaceOnDarkAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnDarkAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1557,24 +1482,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceOnDarkSkeletonDeepGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.colors,
-                LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.positions,
-                LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkSkeletonDeepGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.colors,
-                LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.positions,
-                LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1590,24 +1503,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceOnDarkSkeletonGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkSkeletonGradientActive.colors,
-                LightGradientTokens.SurfaceOnDarkSkeletonGradientActive.positions,
-                LightGradientTokens.SurfaceOnDarkSkeletonGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnDarkSkeletonGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkSkeletonGradientHover.colors,
-                LightGradientTokens.SurfaceOnDarkSkeletonGradientHover.positions,
-                LightGradientTokens.SurfaceOnDarkSkeletonGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnDarkSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1623,24 +1524,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceOnLightAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnLightAccentGradientActive.colors,
-                LightGradientTokens.SurfaceOnLightAccentGradientActive.positions,
-                LightGradientTokens.SurfaceOnLightAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnLightAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
-        "surfaceOnDarkAccentGradient",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnDarkAccentGradient.colors,
-                LightGradientTokens.SurfaceOnDarkAccentGradient.positions,
-                LightGradientTokens.SurfaceOnDarkAccentGradient.angle,
-            ),
-        ),
+        "surfaceOnLightAccentGradientHover",
+        listOf(singleColor(LightGradientTokens.SurfaceOnLightAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1656,24 +1545,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceOnLightSkeletonDeepGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.colors,
-                LightGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.positions,
-                LightGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnLightSkeletonDeepGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.colors,
-                LightGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.positions,
-                LightGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1689,24 +1566,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "surfaceOnLightSkeletonGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnLightSkeletonGradientActive.colors,
-                LightGradientTokens.SurfaceOnLightSkeletonGradientActive.positions,
-                LightGradientTokens.SurfaceOnLightSkeletonGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnLightSkeletonGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnLightSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnLightSkeletonGradientHover.colors,
-                LightGradientTokens.SurfaceOnLightSkeletonGradientHover.positions,
-                LightGradientTokens.SurfaceOnLightSkeletonGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.SurfaceOnLightSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1722,101 +1587,12 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "textDefaultAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextDefaultAccentGradientActive.colors,
-                LightGradientTokens.TextDefaultAccentGradientActive.positions,
-                LightGradientTokens.TextDefaultAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.TextDefaultAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "textDefaultAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextDefaultAccentGradientHover.colors,
-                LightGradientTokens.TextDefaultAccentGradientHover.positions,
-                LightGradientTokens.TextDefaultAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textInverseAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextInverseAccentGradientHover.colors,
-                LightGradientTokens.TextInverseAccentGradientHover.positions,
-                LightGradientTokens.TextInverseAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnDarkAccentGradient",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextOnDarkAccentGradient.colors,
-                LightGradientTokens.TextOnDarkAccentGradient.positions,
-                LightGradientTokens.TextOnDarkAccentGradient.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnDarkAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextOnDarkAccentGradientActive.colors,
-                LightGradientTokens.TextOnDarkAccentGradientActive.positions,
-                LightGradientTokens.TextOnDarkAccentGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnDarkAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextOnDarkAccentGradientHover.colors,
-                LightGradientTokens.TextOnDarkAccentGradientHover.positions,
-                LightGradientTokens.TextOnDarkAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnLightAccentGradient",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextOnLightAccentGradient.colors,
-                LightGradientTokens.TextOnLightAccentGradient.positions,
-                LightGradientTokens.TextOnLightAccentGradient.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnLightAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextOnLightAccentGradientActive.colors,
-                LightGradientTokens.TextOnLightAccentGradientActive.positions,
-                LightGradientTokens.TextOnLightAccentGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnLightAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.TextOnLightAccentGradientHover.colors,
-                LightGradientTokens.TextOnLightAccentGradientHover.positions,
-                LightGradientTokens.TextOnLightAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(LightGradientTokens.TextDefaultAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1832,68 +1608,54 @@ public fun lightPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.(
     )
     initial.add(
         "textInverseAccentGradientActive",
+        listOf(singleColor(LightGradientTokens.TextInverseAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "textInverseAccentGradientHover",
+        listOf(singleColor(LightGradientTokens.TextInverseAccentGradientHover.background)),
+        overwrite,
+    )
+    initial.add(
+        "textOnDarkAccentGradient",
         listOf(
             linearGradient(
-                LightGradientTokens.TextInverseAccentGradientActive.colors,
-                LightGradientTokens.TextInverseAccentGradientActive.positions,
-                LightGradientTokens.TextInverseAccentGradientActive.angle,
+                LightGradientTokens.TextOnDarkAccentGradient.colors,
+                LightGradientTokens.TextOnDarkAccentGradient.positions,
+                LightGradientTokens.TextOnDarkAccentGradient.angle,
             ),
         ),
         overwrite,
     )
     initial.add(
-        "surfaceDefaultSkeletonDeepGradientHover",
+        "textOnDarkAccentGradientActive",
+        listOf(singleColor(LightGradientTokens.TextOnDarkAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "textOnDarkAccentGradientHover",
+        listOf(singleColor(LightGradientTokens.TextOnDarkAccentGradientHover.background)),
+        overwrite,
+    )
+    initial.add(
+        "textOnLightAccentGradient",
         listOf(
             linearGradient(
-                LightGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.colors,
-                LightGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.positions,
-                LightGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.angle,
+                LightGradientTokens.TextOnLightAccentGradient.colors,
+                LightGradientTokens.TextOnLightAccentGradient.positions,
+                LightGradientTokens.TextOnLightAccentGradient.angle,
             ),
         ),
         overwrite,
     )
     initial.add(
-        "surfaceOnLightAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceOnLightAccentGradientHover.colors,
-                LightGradientTokens.SurfaceOnLightAccentGradientHover.positions,
-                LightGradientTokens.SurfaceOnLightAccentGradientHover.angle,
-            ),
-        ),
+        "textOnLightAccentGradientActive",
+        listOf(singleColor(LightGradientTokens.TextOnLightAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
-        "surfaceInverseAccentGradientActive",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceInverseAccentGradientActive.colors,
-                LightGradientTokens.SurfaceInverseAccentGradientActive.positions,
-                LightGradientTokens.SurfaceInverseAccentGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseAccentGradientHover",
-        listOf(
-            linearGradient(
-                LightGradientTokens.OutlineInverseAccentGradientHover.colors,
-                LightGradientTokens.OutlineInverseAccentGradientHover.positions,
-                LightGradientTokens.OutlineInverseAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultSkeletonGradient",
-        listOf(
-            linearGradient(
-                LightGradientTokens.SurfaceDefaultSkeletonGradient.colors,
-                LightGradientTokens.SurfaceDefaultSkeletonGradient.positions,
-                LightGradientTokens.SurfaceDefaultSkeletonGradient.angle,
-            ),
-        ),
+        "textOnLightAccentGradientHover",
+        listOf(singleColor(LightGradientTokens.TextOnLightAccentGradientHover.background)),
         overwrite,
     )
     return PlasmaHomeDsGradients(initial)
@@ -1921,24 +1683,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "outlineDefaultAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineDefaultAccentGradientActive.colors,
-                DarkGradientTokens.OutlineDefaultAccentGradientActive.positions,
-                DarkGradientTokens.OutlineDefaultAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineDefaultAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "outlineDefaultAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineDefaultAccentGradientHover.colors,
-                DarkGradientTokens.OutlineDefaultAccentGradientHover.positions,
-                DarkGradientTokens.OutlineDefaultAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineDefaultAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1954,13 +1704,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "outlineInverseAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineInverseAccentGradientActive.colors,
-                DarkGradientTokens.OutlineInverseAccentGradientActive.positions,
-                DarkGradientTokens.OutlineInverseAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineInverseAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseAccentGradientHover",
+        listOf(singleColor(DarkGradientTokens.OutlineInverseAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -1976,24 +1725,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "outlineOnDarkAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineOnDarkAccentGradientActive.colors,
-                DarkGradientTokens.OutlineOnDarkAccentGradientActive.positions,
-                DarkGradientTokens.OutlineOnDarkAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineOnDarkAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "outlineOnDarkAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineOnDarkAccentGradientHover.colors,
-                DarkGradientTokens.OutlineOnDarkAccentGradientHover.positions,
-                DarkGradientTokens.OutlineOnDarkAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineOnDarkAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2009,24 +1746,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "outlineOnLightAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineOnLightAccentGradientActive.colors,
-                DarkGradientTokens.OutlineOnLightAccentGradientActive.positions,
-                DarkGradientTokens.OutlineOnLightAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineOnLightAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "outlineOnLightAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineOnLightAccentGradientHover.colors,
-                DarkGradientTokens.OutlineOnLightAccentGradientHover.positions,
-                DarkGradientTokens.OutlineOnLightAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.OutlineOnLightAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2130,24 +1855,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceDefaultAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceDefaultAccentGradientActive.colors,
-                DarkGradientTokens.SurfaceDefaultAccentGradientActive.positions,
-                DarkGradientTokens.SurfaceDefaultAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceDefaultAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceDefaultAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceDefaultAccentGradientHover.colors,
-                DarkGradientTokens.SurfaceDefaultAccentGradientHover.positions,
-                DarkGradientTokens.SurfaceDefaultAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceDefaultAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2163,13 +1876,33 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceDefaultSkeletonDeepGradientActive",
+        listOf(singleColor(DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonDeepGradientHover",
+        listOf(singleColor(DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.background)),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonGradient",
         listOf(
             linearGradient(
-                DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.colors,
-                DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.positions,
-                DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientActive.angle,
+                DarkGradientTokens.SurfaceDefaultSkeletonGradient.colors,
+                DarkGradientTokens.SurfaceDefaultSkeletonGradient.positions,
+                DarkGradientTokens.SurfaceDefaultSkeletonGradient.angle,
             ),
         ),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonGradientActive",
+        listOf(singleColor(DarkGradientTokens.SurfaceDefaultSkeletonGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSkeletonGradientHover",
+        listOf(singleColor(DarkGradientTokens.SurfaceDefaultSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2184,14 +1917,13 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
         overwrite,
     )
     initial.add(
+        "surfaceInverseAccentGradientActive",
+        listOf(singleColor(DarkGradientTokens.SurfaceInverseAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
         "surfaceInverseAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceInverseAccentGradientHover.colors,
-                DarkGradientTokens.SurfaceInverseAccentGradientHover.positions,
-                DarkGradientTokens.SurfaceInverseAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceInverseAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2207,24 +1939,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceInverseSkeletonDeepGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceInverseSkeletonDeepGradientActive.colors,
-                DarkGradientTokens.SurfaceInverseSkeletonDeepGradientActive.positions,
-                DarkGradientTokens.SurfaceInverseSkeletonDeepGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceInverseSkeletonDeepGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceInverseSkeletonDeepGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceInverseSkeletonDeepGradientHover.colors,
-                DarkGradientTokens.SurfaceInverseSkeletonDeepGradientHover.positions,
-                DarkGradientTokens.SurfaceInverseSkeletonDeepGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceInverseSkeletonDeepGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2240,68 +1960,33 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceInverseSkeletonGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceInverseSkeletonGradientActive.colors,
-                DarkGradientTokens.SurfaceInverseSkeletonGradientActive.positions,
-                DarkGradientTokens.SurfaceInverseSkeletonGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceInverseSkeletonGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceInverseSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceInverseSkeletonGradientHover.colors,
-                DarkGradientTokens.SurfaceInverseSkeletonGradientHover.positions,
-                DarkGradientTokens.SurfaceInverseSkeletonGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceInverseSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
-        "surfaceDefaultSkeletonGradientActive",
+        "surfaceOnDarkAccentGradient",
         listOf(
             linearGradient(
-                DarkGradientTokens.SurfaceDefaultSkeletonGradientActive.colors,
-                DarkGradientTokens.SurfaceDefaultSkeletonGradientActive.positions,
-                DarkGradientTokens.SurfaceDefaultSkeletonGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceDefaultSkeletonGradientHover.colors,
-                DarkGradientTokens.SurfaceDefaultSkeletonGradientHover.positions,
-                DarkGradientTokens.SurfaceDefaultSkeletonGradientHover.angle,
+                DarkGradientTokens.SurfaceOnDarkAccentGradient.colors,
+                DarkGradientTokens.SurfaceOnDarkAccentGradient.positions,
+                DarkGradientTokens.SurfaceOnDarkAccentGradient.angle,
             ),
         ),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkAccentGradientActive.colors,
-                DarkGradientTokens.SurfaceOnDarkAccentGradientActive.positions,
-                DarkGradientTokens.SurfaceOnDarkAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnDarkAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkAccentGradientHover.colors,
-                DarkGradientTokens.SurfaceOnDarkAccentGradientHover.positions,
-                DarkGradientTokens.SurfaceOnDarkAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnDarkAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2317,24 +2002,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceOnDarkSkeletonDeepGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.colors,
-                DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.positions,
-                DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkSkeletonDeepGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.colors,
-                DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.positions,
-                DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnDarkSkeletonDeepGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2350,24 +2023,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceOnDarkSkeletonGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkSkeletonGradientActive.colors,
-                DarkGradientTokens.SurfaceOnDarkSkeletonGradientActive.positions,
-                DarkGradientTokens.SurfaceOnDarkSkeletonGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnDarkSkeletonGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnDarkSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkSkeletonGradientHover.colors,
-                DarkGradientTokens.SurfaceOnDarkSkeletonGradientHover.positions,
-                DarkGradientTokens.SurfaceOnDarkSkeletonGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnDarkSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2383,24 +2044,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceOnLightAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnLightAccentGradientActive.colors,
-                DarkGradientTokens.SurfaceOnLightAccentGradientActive.positions,
-                DarkGradientTokens.SurfaceOnLightAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnLightAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
-        "surfaceOnDarkAccentGradient",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnDarkAccentGradient.colors,
-                DarkGradientTokens.SurfaceOnDarkAccentGradient.positions,
-                DarkGradientTokens.SurfaceOnDarkAccentGradient.angle,
-            ),
-        ),
+        "surfaceOnLightAccentGradientHover",
+        listOf(singleColor(DarkGradientTokens.SurfaceOnLightAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2416,24 +2065,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceOnLightSkeletonDeepGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.colors,
-                DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.positions,
-                DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnLightSkeletonDeepGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.colors,
-                DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.positions,
-                DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnLightSkeletonDeepGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2449,24 +2086,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "surfaceOnLightSkeletonGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnLightSkeletonGradientActive.colors,
-                DarkGradientTokens.SurfaceOnLightSkeletonGradientActive.positions,
-                DarkGradientTokens.SurfaceOnLightSkeletonGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnLightSkeletonGradientActive.background)),
         overwrite,
     )
     initial.add(
         "surfaceOnLightSkeletonGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnLightSkeletonGradientHover.colors,
-                DarkGradientTokens.SurfaceOnLightSkeletonGradientHover.positions,
-                DarkGradientTokens.SurfaceOnLightSkeletonGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.SurfaceOnLightSkeletonGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2482,101 +2107,12 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "textDefaultAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextDefaultAccentGradientActive.colors,
-                DarkGradientTokens.TextDefaultAccentGradientActive.positions,
-                DarkGradientTokens.TextDefaultAccentGradientActive.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.TextDefaultAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
         "textDefaultAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextDefaultAccentGradientHover.colors,
-                DarkGradientTokens.TextDefaultAccentGradientHover.positions,
-                DarkGradientTokens.TextDefaultAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textInverseAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextInverseAccentGradientHover.colors,
-                DarkGradientTokens.TextInverseAccentGradientHover.positions,
-                DarkGradientTokens.TextInverseAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnDarkAccentGradient",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextOnDarkAccentGradient.colors,
-                DarkGradientTokens.TextOnDarkAccentGradient.positions,
-                DarkGradientTokens.TextOnDarkAccentGradient.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnDarkAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextOnDarkAccentGradientActive.colors,
-                DarkGradientTokens.TextOnDarkAccentGradientActive.positions,
-                DarkGradientTokens.TextOnDarkAccentGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnDarkAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextOnDarkAccentGradientHover.colors,
-                DarkGradientTokens.TextOnDarkAccentGradientHover.positions,
-                DarkGradientTokens.TextOnDarkAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnLightAccentGradient",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextOnLightAccentGradient.colors,
-                DarkGradientTokens.TextOnLightAccentGradient.positions,
-                DarkGradientTokens.TextOnLightAccentGradient.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnLightAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextOnLightAccentGradientActive.colors,
-                DarkGradientTokens.TextOnLightAccentGradientActive.positions,
-                DarkGradientTokens.TextOnLightAccentGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "textOnLightAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.TextOnLightAccentGradientHover.colors,
-                DarkGradientTokens.TextOnLightAccentGradientHover.positions,
-                DarkGradientTokens.TextOnLightAccentGradientHover.angle,
-            ),
-        ),
+        listOf(singleColor(DarkGradientTokens.TextDefaultAccentGradientHover.background)),
         overwrite,
     )
     initial.add(
@@ -2592,68 +2128,54 @@ public fun darkPlasmaHomeDsGradients(overrideGradients: GradientOverrideScope.()
     )
     initial.add(
         "textInverseAccentGradientActive",
+        listOf(singleColor(DarkGradientTokens.TextInverseAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "textInverseAccentGradientHover",
+        listOf(singleColor(DarkGradientTokens.TextInverseAccentGradientHover.background)),
+        overwrite,
+    )
+    initial.add(
+        "textOnDarkAccentGradient",
         listOf(
             linearGradient(
-                DarkGradientTokens.TextInverseAccentGradientActive.colors,
-                DarkGradientTokens.TextInverseAccentGradientActive.positions,
-                DarkGradientTokens.TextInverseAccentGradientActive.angle,
+                DarkGradientTokens.TextOnDarkAccentGradient.colors,
+                DarkGradientTokens.TextOnDarkAccentGradient.positions,
+                DarkGradientTokens.TextOnDarkAccentGradient.angle,
             ),
         ),
         overwrite,
     )
     initial.add(
-        "surfaceDefaultSkeletonDeepGradientHover",
+        "textOnDarkAccentGradientActive",
+        listOf(singleColor(DarkGradientTokens.TextOnDarkAccentGradientActive.background)),
+        overwrite,
+    )
+    initial.add(
+        "textOnDarkAccentGradientHover",
+        listOf(singleColor(DarkGradientTokens.TextOnDarkAccentGradientHover.background)),
+        overwrite,
+    )
+    initial.add(
+        "textOnLightAccentGradient",
         listOf(
             linearGradient(
-                DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.colors,
-                DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.positions,
-                DarkGradientTokens.SurfaceDefaultSkeletonDeepGradientHover.angle,
+                DarkGradientTokens.TextOnLightAccentGradient.colors,
+                DarkGradientTokens.TextOnLightAccentGradient.positions,
+                DarkGradientTokens.TextOnLightAccentGradient.angle,
             ),
         ),
         overwrite,
     )
     initial.add(
-        "surfaceOnLightAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceOnLightAccentGradientHover.colors,
-                DarkGradientTokens.SurfaceOnLightAccentGradientHover.positions,
-                DarkGradientTokens.SurfaceOnLightAccentGradientHover.angle,
-            ),
-        ),
+        "textOnLightAccentGradientActive",
+        listOf(singleColor(DarkGradientTokens.TextOnLightAccentGradientActive.background)),
         overwrite,
     )
     initial.add(
-        "surfaceInverseAccentGradientActive",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceInverseAccentGradientActive.colors,
-                DarkGradientTokens.SurfaceInverseAccentGradientActive.positions,
-                DarkGradientTokens.SurfaceInverseAccentGradientActive.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseAccentGradientHover",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.OutlineInverseAccentGradientHover.colors,
-                DarkGradientTokens.OutlineInverseAccentGradientHover.positions,
-                DarkGradientTokens.OutlineInverseAccentGradientHover.angle,
-            ),
-        ),
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultSkeletonGradient",
-        listOf(
-            linearGradient(
-                DarkGradientTokens.SurfaceDefaultSkeletonGradient.colors,
-                DarkGradientTokens.SurfaceDefaultSkeletonGradient.positions,
-                DarkGradientTokens.SurfaceDefaultSkeletonGradient.angle,
-            ),
-        ),
+        "textOnLightAccentGradientHover",
+        listOf(singleColor(DarkGradientTokens.TextOnLightAccentGradientHover.background)),
         overwrite,
     )
     return PlasmaHomeDsGradients(initial)

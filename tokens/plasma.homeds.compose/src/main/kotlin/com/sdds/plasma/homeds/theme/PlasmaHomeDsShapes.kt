@@ -1,4 +1,6 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.theme
 
 import androidx.compose.foundation.shape.CornerBasedShape
@@ -7,12 +9,14 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ProvidableCompositionLocal
 import androidx.compose.runtime.staticCompositionLocalOf
 import com.sdds.plasma.homeds.tokens.RoundShapeTokens
+import kotlin.Suppress
 
 /**
  * Формы PlasmaHomeDs
  */
 @Immutable
 public data class PlasmaHomeDsShapes(
+    public val roundCircle: CornerBasedShape = RoundedCornerShape(0),
     /**
      * borderRadius l
      */
@@ -52,6 +56,7 @@ internal val LocalPlasmaHomeDsShapes: ProvidableCompositionLocal<PlasmaHomeDsSha
  * Возвращает [PlasmaHomeDsShapes]
  */
 public fun defaultPlasmaHomeDsShapes(): PlasmaHomeDsShapes = PlasmaHomeDsShapes(
+    roundCircle = RoundShapeTokens.RoundCircle,
     roundL = RoundShapeTokens.RoundL,
     roundM = RoundShapeTokens.RoundM,
     roundS = RoundShapeTokens.RoundS,

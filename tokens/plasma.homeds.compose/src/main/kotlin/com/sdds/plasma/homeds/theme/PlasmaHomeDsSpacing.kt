@@ -1,4 +1,6 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.theme
 
 import androidx.compose.runtime.Immutable
@@ -7,6 +9,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.sdds.plasma.homeds.tokens.SpacingTokens
+import kotlin.Suppress
 
 /**
  * Отступы PlasmaHomeDs
