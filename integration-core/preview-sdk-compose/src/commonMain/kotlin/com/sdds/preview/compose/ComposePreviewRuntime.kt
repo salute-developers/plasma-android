@@ -238,7 +238,12 @@ private class TypedPreparedComposePreview<State : UiState, S : Style>(
     override fun Content() {
         val style = styleFactory.create(payload, theme)
         // Story меняют состояние на нажатиях через StateOwner; в preview его даёт локальный владелец.
-        val owner = remember(payload.requestId) { PreviewStateOwner(state) }
+        val onExampleChange = LocalPreviewExampleChange.current
+        val owner = remember(payload.requestId) {
+            PreviewStateOwner(state) { changed ->
+                onExampleChange(story.propertiesProducer.getProperties(changed).exampleValues())
+            }
+        }
         DisposableEffect(owner) {
             story.attachStateOwner(owner)
             onDispose { story.detachStateOwner(owner) }

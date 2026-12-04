@@ -12,15 +12,17 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
-import coil3.compose.AsyncImage
 import com.sdds.compose.sandbox.ComposeBaseStory
 import com.sdds.compose.uikit.Button
 import com.sdds.compose.uikit.File
 import com.sdds.compose.uikit.FileActionPlacement
 import com.sdds.compose.uikit.Icon
 import com.sdds.compose.uikit.IconButton
+import com.sdds.compose.uikit.Image
 import com.sdds.compose.uikit.ai.AiUserMessage
 import com.sdds.compose.uikit.ai.AiUserMessageStyle
+import com.sdds.compose.uikit.fixtures.generated.resources.Res
+import com.sdds.compose.uikit.fixtures.generated.resources.il_avatar_test
 import com.sdds.compose.uikit.fixtures.stories.AiUserMessageUiStatePropertiesProducer
 import com.sdds.compose.uikit.fixtures.stories.AiUserMessageUiStateTransformer
 import com.sdds.compose.uikit.imageVectorSource
@@ -35,6 +37,7 @@ import com.sdds.sandbox.ComponentKey
 import com.sdds.sandbox.Story
 import com.sdds.sandbox.StoryUiState
 import com.sdds.sandbox.UiState
+import org.jetbrains.compose.resources.painterResource
 
 @StoryUiState
 data class AiUserMessageUiState(
@@ -192,10 +195,10 @@ private fun UploadingFile(group: Boolean = false) {
 
 @Composable
 private fun UploadingImage() {
-    AsyncImage(
-        modifier = Modifier,
-        contentScale = ContentScale.Fit,
-        model = "https://cdn.costumewall.com/wp-content/uploads/2018/09/michael-scott.jpg",
+    Image(
+        modifier = Modifier.width(200.dp),
+        contentScale = ContentScale.Crop,
+        painter = painterResource(Res.drawable.il_avatar_test),
         contentDescription = "FileImage",
     )
 }

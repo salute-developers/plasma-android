@@ -84,7 +84,6 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
 
     private fun componentFile(component: ComposeComponentMeta): FileSpec {
         val styleClass = ClassName.bestGuess(component.styleQualifiedName)
-        val unsupported = mutableSetOf<String>()
         val statesProperty = stateMapProperty(component)
         val build = FunSpec.builder("build")
             .addModifiers(KModifier.OVERRIDE)
@@ -96,7 +95,7 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
             .addParameter("theme", THEME)
             .addParameter("context", STYLE_CONTEXT)
             .returns(styleClass)
-            .addCode(buildBody(component, styleClass, unsupported))
+            .addCode(buildBody(component, styleClass))
             .build()
         val create = FunSpec.builder("create")
             .addModifiers(KModifier.OVERRIDE)
@@ -127,7 +126,7 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
                     "unsupportedProperties",
                     Set::class.asClassName().parameterizedBy(String::class.asTypeName()),
                     KModifier.OVERRIDE,
-                ).initializer("setOf(%L)", unsupportedLiteral(component)).build(),
+                ).initializer("emptySet()").build(),
             )
             .addProperty(
                 PropertySpec.builder(
@@ -195,10 +194,6 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
     private fun supportedParams(component: ComposeComponentMeta) =
         component.params.filter { it.deprecated == null && it.isSupportedValueType() }
 
-    private fun unsupportedLiteral(component: ComposeComponentMeta): String =
-        supportedParams(component).filter { it is ComposeShadowPropertyMeta }.map { it.id }.distinct()
-            .joinToString(", ") { "\"$it\"" }
-
     /** Свойства-иконки: имя, которого нет в реестре плагина, даёт предупреждение `unknown_icon`. */
     private fun iconPropertiesLiteral(component: ComposeComponentMeta): String =
         supportedParams(component).filter { it is ComposeIconPropertyMeta }.map { it.id }.distinct().sorted()
@@ -227,7 +222,6 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
     private fun buildBody(
         component: ComposeComponentMeta,
         styleClass: ClassName,
-        unsupported: MutableSet<String>,
     ): CodeBlock {
         val code = CodeBlock.builder()
         if (component.builderFunName.isNotBlank()) {
@@ -244,7 +238,7 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
         supported.groupBy { it.group to it.id }.values.forEach { overloads ->
             val group = overloads.first().group
             prefix = if (group.isBlank() || group == "root") "builder." else ""
-            val statement = statementFor(overloads, unsupported) ?: return@forEach
+            val statement = statementFor(overloads) ?: return@forEach
             tree.add(overloads.first().group, statement)
         }
         tree.render(code)
@@ -253,7 +247,7 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
     }
 
     @Suppress("CyclomaticComplexMethod")
-    private fun statementFor(overloads: List<ComposePropertyMeta>, unsupported: MutableSet<String>): CodeBlock? {
+    private fun statementFor(overloads: List<ComposePropertyMeta>): CodeBlock? {
         val first = overloads.first()
         return when (first) {
             is ComposeDimensionPropertyMeta -> typed(overloads, "dpValue")
@@ -266,10 +260,8 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
             is ComposeComponentPropertyMeta -> nestedStyle(overloads.selectPreviewOverload())
             is ComposeColorPropertyMeta -> color(overloads.filterIsInstance<ComposeColorPropertyMeta>())
             is ComposeIconPropertyMeta -> icon(overloads.selectPreviewOverload())
-            is ComposeShadowPropertyMeta -> {
-                unsupported += first.id
-                null
-            }
+            is ComposeShadowPropertyMeta ->
+                cb("%L?.%M(theme)?.let { %L(it) }", property(first), sdk("shadowValue"), call(first))
             else -> null
         }
     }
@@ -298,15 +290,15 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
         val values = (sel as? ComposeValuePropertyMeta)?.values.orEmpty()
         if (values.isEmpty()) return null
         val enumClass = ClassName.bestGuess(sel.paramQualifiedType)
-        val branches = CodeBlock.builder()
+        val entries = CodeBlock.builder()
         values.forEach { value ->
-            branches.addNb("%S -> %T.%L; ", value.configName.lowercase(), enumClass, value.name)
+            entries.addNb("%S to %T.%L, ", value.configName, enumClass, value.name)
         }
         return cb(
-            "%L?.%M()?.let { name -> when (name.lowercase()) { %Lelse -> null } }?.let { %L(it) }",
+            "%L?.%M(mapOf(%L))?.let { %L(it) }",
             property(sel),
-            sdk("stringValue"),
-            branches.build(),
+            sdk("enumValue"),
+            entries.build(),
             call(sel),
         )
     }

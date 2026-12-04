@@ -133,7 +133,7 @@ async function evaluateAsync(socket, expression) {
 }
 
 /** Истории, которые рисуют кнопку-триггер: содержимое (попап, шторка, уведомление) появляется после клика. */
-const TRIGGER_COMPONENTS = new Set(["Modal", "ModalBottomSheet", "Popover", "Tooltip", "Toast", "Notification"]);
+const TRIGGER_COMPONENTS = new Set(["Modal", "ModalBottomSheet", "Popover", "Tooltip", "Toast", "Notification", "Overlay"]);
 
 /** Группы компонентов с одинаковым кадром по умолчанию: общий стиль (TextArea и TextField, CheckBox и RadioBox). */
 const IDENTICAL_FRAMES = [
@@ -207,9 +207,10 @@ async function runGallery(socket, port) {
     };
     // Истории попап-компонентов рисуют только кнопку-триггер: содержимое появляется после клика в центр.
     const click = async (x, y) => {
-        for (const type of ["mousePressed", "mouseReleased"]) {
-            await cdp(socket, "Input.dispatchMouseEvent", {type, x, y, button: "left", clickCount: 1});
-        }
+        await cdp(socket, "Input.dispatchMouseEvent", {type: "mouseMoved", x, y});
+        await cdp(socket, "Input.dispatchMouseEvent", {type: "mousePressed", x, y, button: "left", clickCount: 1});
+        await delay(80);
+        await cdp(socket, "Input.dispatchMouseEvent", {type: "mouseReleased", x, y, button: "left", clickCount: 1});
     };
 
     // Для отладки одной проблемы: GALLERY_ONLY=Accordion,CheckBox ограничивает галерею перечисленными компонентами.
@@ -264,6 +265,99 @@ async function runGallery(socket, port) {
         }
         if (problems.length) issues.push(`${componentId}: ${problems.join(" | ")}`);
         cards.push({componentId, problems, statistics, opened: opened !== null, propertyCount: rendered.propertyCount, styleCount: rendered.styleCount});
+    }
+
+    // Проверяем регрессии пользовательских действий на production Wasm и сохраняем сравнимые кадры.
+    const renderChanged = async (component, changes, name) => {
+        const result = await evaluateAsync(socket, `window.__galleryRenderWithChanges(${JSON.stringify(component)}, ${JSON.stringify(changes)})`);
+        if (result.type !== "success") throw new Error(`${component}: ${JSON.stringify(result)}`);
+        const shot = await stableShot();
+        writeFileSync(join(galleryDirectory, `${name}.png`), shot);
+        return shot;
+    };
+    const literal = (value) => ({type: "literal", value});
+    for (const [component, before, expected] of [["CheckBox", {state: "Off"}, {state: "On"}], ["RadioBox", {checked: false}, {checked: true}], ["Switch", {active: false}, {active: true}]]) {
+        if (only && !only.includes(component)) continue;
+        await renderChanged(component, {example: {label: "", description: "", ...before}}, `${component}-before-click`);
+        await click(240, 160);
+        await stableShot();
+        const changes = await evaluate(socket, "window.__galleryExampleChanges");
+        if (!changes.some((change) => Object.entries(expected).every(([key, value]) => change.props[key] === value))) {
+            issues.push(`${component}: действие не передало ожидаемые аргументы ${JSON.stringify(expected)}; ${JSON.stringify(changes)}`);
+        }
+    }
+    if (!only || only.includes("FormItem")) {
+        const none = await renderChanged("FormItem", {properties: {titlePlacement: literal("title-none")}}, "FormItem-title-none");
+        const top = await renderChanged("FormItem", {properties: {titlePlacement: literal("title-top")}}, "FormItem-title-top");
+        if (none.equals(top)) issues.push("FormItem: title-none и title-top не меняют кадр");
+    }
+    if (!only || only.includes("NavigationBar")) {
+        const off = await renderChanged("NavigationBar", {}, "NavigationBar-shadow-off");
+        const on = await renderChanged("NavigationBar", {properties: {shadow: {type: "tokenRef", tokenId: "shadow.test"}}}, "NavigationBar-shadow-on");
+        if (off.equals(on)) issues.push("NavigationBar: ненулевая тень не меняет кадр");
+    }
+    if (!only || only.includes("AiUserMessage")) {
+        const example = {hasActions: false, hasEditableActions: false, hasUploadingContent: true, uploadingFile: false};
+        const square = await renderChanged("AiUserMessage", {example, nested: {uploadingImageStyle: {ratio: 1}}}, "AiUserMessage-ratio-1");
+        const wide = await renderChanged("AiUserMessage", {example, nested: {uploadingImageStyle: {ratio: 2}}}, "AiUserMessage-ratio-2");
+        if (square.equals(wide)) issues.push("AiUserMessage: ratio вложенного Image не меняет кадр");
+    }
+    if (!only || only.includes("Select")) {
+        const before = await renderChanged("Select", {example: {triggerAlignment: "Center"}}, "Select-before-open");
+        await click(340, 140);
+        await delay(600);
+        const opened = await stableShot();
+        writeFileSync(join(galleryDirectory, "Select-first-open.png"), opened);
+        if (before.equals(opened)) issues.push("Select: первый клик не меняет кадр");
+        const dropdown = decodePng(opened);
+        if (dropdown.pixels.readUIntBE((280 * dropdown.width + 200) * dropdown.channels, 3) === 0xffffff) {
+            issues.push("Select: после первого клика отсутствует dropdown под полем");
+        }
+        await click(20, 20);
+        const dismissed = await stableShot();
+        writeFileSync(join(galleryDirectory, "Select-dismissed.png"), dismissed);
+        if (opened.equals(dismissed)) issues.push("Select: первый клик не открыл закрываемый dropdown");
+    }
+
+    if (!only || only.includes("Carousel")) {
+        const example = {itemCount: 3, indicatorEnabled: false, withGap: false};
+        const inner = await renderChanged("Carousel", {example, properties: {buttonsPlacement: literal("inner")}}, "Carousel-inner-start");
+        await click(450, 160);
+        await delay(1000);
+        const end = await stableShot();
+        writeFileSync(join(galleryDirectory, "Carousel-inner-end.png"), end);
+        if (inner.equals(end)) issues.push("Carousel: кнопка не перелистывает страницы");
+        const outer = await renderChanged("Carousel", {example, properties: {buttonsPlacement: literal("outer")}, nested: {nextButtonStyle: {backgroundColor: "#00000000"}, prevButtonStyle: {backgroundColor: "#00000000"}}}, "Carousel-outer-start");
+        if (inner.equals(outer)) issues.push("Carousel: outer с прозрачным стилем совпадает с inner");
+    }
+
+    if (!only || only.includes("Overlay")) {
+        for (const [mode, color] of [["light", "#F9F9F98F"], ["dark", "#0808088F"]]) {
+            const before = await renderChanged("Overlay", {properties: {backgroundColor: literal(color)}}, `Overlay-${mode}-closed`);
+            await click(240, 160);
+            const opened = await stableShot();
+            writeFileSync(join(galleryDirectory, `Overlay-${mode}-open.png`), opened);
+            if (before.equals(opened)) issues.push(`Overlay: ${mode} scrim не меняет кадр`);
+            await click(450, 30);
+            await stableShot();
+        }
+    }
+
+    if (!only || only.includes("Carousel")) {
+        await cdp(socket, "Emulation.setDeviceMetricsOverride", {width: 1100, height: 400, deviceScaleFactor: 2, mobile: false});
+        await evaluate(socket, "document.getElementById('plugin').style.width='906.5px'");
+        await renderChanged("Carousel", {example: {itemCount: 10, indicatorEnabled: false}, properties: {buttonsPlacement: literal("inner"), gap: literal(8)}}, "Carousel-wide-start");
+        for (let i = 0; i < 15; i++) { await click(876, 160); await delay(600); }
+        const wideShot = await cdp(socket, "Page.captureScreenshot", {format:"png",clip:{x:0,y:0,width:906,height:320,scale:1}});
+        const wide = Buffer.from(wideShot.data,"base64");
+        writeFileSync(join(galleryDirectory, "Carousel-wide-end.png"), wide);
+        const pixels = decodePng(wide);
+        // Синяя кнопка в fixture исчезает: на её месте остаётся светло-голубая карточка.
+        const scale = pixels.width / 906;
+        const at = (Math.round(160 * scale) * pixels.width + Math.round(876 * scale)) * pixels.channels;
+        if (pixels.pixels[at] < 150) issues.push("Carousel: правая кнопка остаётся на широком viewport");
+        await evaluate(socket, "document.getElementById('plugin').style.width='480px'");
+        await cdp(socket, "Emulation.clearDeviceMetricsOverride");
     }
 
     // Все payload галереи ссылаются на один и тот же шрифт: после первой загрузки его не скачивают повторно.
@@ -440,6 +534,7 @@ try {
         chrome.kill();
         await closed;
     }
+    server.closeAllConnections();
     await new Promise((resolve) => server.close(resolve));
     rmSync(userDataDirectory, {recursive: true, force: true, maxRetries: 5, retryDelay: 100});
 }

@@ -157,7 +157,7 @@ public interface GeneratedStyleFactory<S : Style> : ComposePreviewStyleFactory<S
     /** Полное имя класса стиля, который строит фабрика. */
     public val styleQualifiedName: String
 
-    /** Свойства, которые фабрика пропускает (тени): для предупреждения `unsupported_property`. */
+    /** Свойства, которые фабрика пропускает: для предупреждения `unsupported_property`. */
     public val unsupportedProperties: Set<String>
         get() = emptySet()
 
@@ -253,3 +253,12 @@ public inline fun <reified S : Style> PreviewPropertyValue.nestedStyle(
 /** Создаёт [PreviewStyleContext] для payload из реестра фабрик. */
 public fun PreviewPayload.styleContext(factories: Map<String, GeneratedStyleFactory<*>>): PreviewStyleContext =
     PreviewStyleContext(styles, factories)
+
+/** Разрешает значение enum по тем же правилам, что Theme Builder: имя конфигурации, default, суффикс. */
+public fun <T : Enum<T>> PreviewPropertyValue.enumValue(values: Map<String, T>): T? {
+    val name = stringValue() ?: return null
+    values.entries.firstOrNull { it.key.equals(name, ignoreCase = true) }?.let { return it.value }
+    if (name.equals("default", ignoreCase = true)) return values.values.firstOrNull()
+    val normalized = name.replace("-", "")
+    return values.values.filter { normalized.endsWith(it.name, ignoreCase = true) }.maxByOrNull { it.name.length }
+}

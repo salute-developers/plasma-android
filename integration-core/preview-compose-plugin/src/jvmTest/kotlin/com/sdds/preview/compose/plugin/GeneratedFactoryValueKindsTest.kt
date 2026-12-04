@@ -4,6 +4,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
 import com.sdds.compose.uikit.ButtonStyle
 import com.sdds.compose.uikit.CodeFieldStyle
 import com.sdds.compose.uikit.TabsStyle
@@ -55,6 +56,28 @@ class GeneratedFactoryValueKindsTest {
     private fun token(id: String, alpha: Double? = null) = PreviewPropertyValue(
         PreviewPropertySource.TokenReference(id, alpha),
     )
+
+    @Test
+    fun `navigation shadow retains every layer and its geometry`() {
+        val value = payload("NavigationBar", mapOf("shadow" to token("shadow.main"))).copy(
+            theme = mapOf(
+                "shadow.main" to TokenValue.Shadow(
+                    listOf(
+                        com.sdds.preview.contract.ShadowLayer(1.0, 2.0, 8.0, 3.0, "#00000080"),
+                        com.sdds.preview.contract.ShadowLayer(-1.0, 4.0, 16.0, -2.0, "#11223340"),
+                    ),
+                ),
+            ),
+        )
+        val style = build<com.sdds.compose.uikit.NavigationBarStyle>(value)
+        val layers = style.shadow.layers
+        assertEquals(2, layers.size)
+        assertEquals(androidx.compose.ui.unit.DpOffset(1.dp, 2.dp), layers[0].offset)
+        assertEquals(8.dp, layers[0].blurRadius)
+        assertEquals(3.dp, layers[0].spreadRadius)
+        assertEquals(Color(0x40112233), layers[1].color)
+        assertTrue(GeneratedPreviewStyleFactories.all.getValue("NavigationBar").unsupportedProperties.isEmpty())
+    }
 
     @Test
     fun `gradient token goes to the Brush overload of a colour property`() {
