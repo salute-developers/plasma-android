@@ -66,6 +66,14 @@ public value class WrapperIndicatorS(
     public override val builder: IndicatorStyleBuilder,
 ) : WrapperIndicatorView
 
+/**
+ * Обертка для вариации Xs
+ */
+@JvmInline
+public value class WrapperIndicatorXs(
+    public override val builder: IndicatorStyleBuilder,
+) : WrapperIndicatorView
+
 public val WrapperIndicatorView.Default: WrapperIndicatorTerminate
     @Composable
     get() = builder
@@ -122,6 +130,14 @@ public val WrapperIndicatorView.Black: WrapperIndicatorTerminate
         }
         .wrap(::WrapperIndicatorTerminate)
 
+public val WrapperIndicatorView.Dark: WrapperIndicatorTerminate
+    @Composable
+    get() = builder
+        .color {
+            backgroundColor(SolidColor(SddsFinAiTheme.colors.surfaceOnLightTransparentDeep).asStatefulValue())
+        }
+        .wrap(::WrapperIndicatorTerminate)
+
 public val WrapperIndicatorView.White: WrapperIndicatorTerminate
     @Composable
     get() = builder
@@ -167,3 +183,14 @@ public val Indicator.S: WrapperIndicatorS
             width(6.0.dp)
         }
         .wrap(::WrapperIndicatorS)
+
+public val Indicator.Xs: WrapperIndicatorXs
+    @Composable
+    @JvmName("WrapperIndicatorXs")
+    get() = IndicatorStyle.builder(this)
+        .invariantProps
+        .dimensions {
+            height(4.0.dp)
+            width(4.0.dp)
+        }
+        .wrap(::WrapperIndicatorXs)

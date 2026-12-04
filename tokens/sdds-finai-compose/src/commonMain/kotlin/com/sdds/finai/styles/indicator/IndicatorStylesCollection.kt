@@ -35,6 +35,7 @@ public enum class IndicatorStyles(
     IndicatorLWarning("Indicator.L.Warning"),
     IndicatorLNegative("Indicator.L.Negative"),
     IndicatorLBlack("Indicator.L.Black"),
+    IndicatorLDark("Indicator.L.Dark"),
     IndicatorLWhite("Indicator.L.White"),
     IndicatorMDefault("Indicator.M.Default"),
     IndicatorMAccent("Indicator.M.Accent"),
@@ -43,6 +44,7 @@ public enum class IndicatorStyles(
     IndicatorMWarning("Indicator.M.Warning"),
     IndicatorMNegative("Indicator.M.Negative"),
     IndicatorMBlack("Indicator.M.Black"),
+    IndicatorMDark("Indicator.M.Dark"),
     IndicatorMWhite("Indicator.M.White"),
     IndicatorSDefault("Indicator.S.Default"),
     IndicatorSAccent("Indicator.S.Accent"),
@@ -51,7 +53,17 @@ public enum class IndicatorStyles(
     IndicatorSWarning("Indicator.S.Warning"),
     IndicatorSNegative("Indicator.S.Negative"),
     IndicatorSBlack("Indicator.S.Black"),
+    IndicatorSDark("Indicator.S.Dark"),
     IndicatorSWhite("Indicator.S.White"),
+    IndicatorXsDefault("Indicator.Xs.Default"),
+    IndicatorXsAccent("Indicator.Xs.Accent"),
+    IndicatorXsInactive("Indicator.Xs.Inactive"),
+    IndicatorXsPositive("Indicator.Xs.Positive"),
+    IndicatorXsWarning("Indicator.Xs.Warning"),
+    IndicatorXsNegative("Indicator.Xs.Negative"),
+    IndicatorXsBlack("Indicator.Xs.Black"),
+    IndicatorXsDark("Indicator.Xs.Dark"),
+    IndicatorXsWhite("Indicator.Xs.White"),
     ;
 
     /**
@@ -81,6 +93,7 @@ public enum class IndicatorDefaultSize {
     L,
     M,
     S,
+    Xs,
 }
 
 /**
@@ -114,6 +127,7 @@ public fun IndicatorStyles.style(modify: @Composable IndicatorStyleBuilder.() ->
         IndicatorStyles.IndicatorLWarning -> Indicator.L.Warning
         IndicatorStyles.IndicatorLNegative -> Indicator.L.Negative
         IndicatorStyles.IndicatorLBlack -> Indicator.L.Black
+        IndicatorStyles.IndicatorLDark -> Indicator.L.Dark
         IndicatorStyles.IndicatorLWhite -> Indicator.L.White
         IndicatorStyles.IndicatorMDefault -> Indicator.M.Default
         IndicatorStyles.IndicatorMAccent -> Indicator.M.Accent
@@ -122,6 +136,7 @@ public fun IndicatorStyles.style(modify: @Composable IndicatorStyleBuilder.() ->
         IndicatorStyles.IndicatorMWarning -> Indicator.M.Warning
         IndicatorStyles.IndicatorMNegative -> Indicator.M.Negative
         IndicatorStyles.IndicatorMBlack -> Indicator.M.Black
+        IndicatorStyles.IndicatorMDark -> Indicator.M.Dark
         IndicatorStyles.IndicatorMWhite -> Indicator.M.White
         IndicatorStyles.IndicatorSDefault -> Indicator.S.Default
         IndicatorStyles.IndicatorSAccent -> Indicator.S.Accent
@@ -130,7 +145,17 @@ public fun IndicatorStyles.style(modify: @Composable IndicatorStyleBuilder.() ->
         IndicatorStyles.IndicatorSWarning -> Indicator.S.Warning
         IndicatorStyles.IndicatorSNegative -> Indicator.S.Negative
         IndicatorStyles.IndicatorSBlack -> Indicator.S.Black
+        IndicatorStyles.IndicatorSDark -> Indicator.S.Dark
         IndicatorStyles.IndicatorSWhite -> Indicator.S.White
+        IndicatorStyles.IndicatorXsDefault -> Indicator.Xs.Default
+        IndicatorStyles.IndicatorXsAccent -> Indicator.Xs.Accent
+        IndicatorStyles.IndicatorXsInactive -> Indicator.Xs.Inactive
+        IndicatorStyles.IndicatorXsPositive -> Indicator.Xs.Positive
+        IndicatorStyles.IndicatorXsWarning -> Indicator.Xs.Warning
+        IndicatorStyles.IndicatorXsNegative -> Indicator.Xs.Negative
+        IndicatorStyles.IndicatorXsBlack -> Indicator.Xs.Black
+        IndicatorStyles.IndicatorXsDark -> Indicator.Xs.Dark
+        IndicatorStyles.IndicatorXsWhite -> Indicator.Xs.White
     }
     return builder.modify(modify).style()
 }
@@ -180,6 +205,8 @@ public fun IndicatorStyles.Default.resolve(
     size == IndicatorDefaultSize.L && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorLBlack
     size == IndicatorDefaultSize.L && view == IndicatorDefaultView.White ->
+        IndicatorStyles.IndicatorLDark
+    size == IndicatorDefaultSize.L && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorLWhite
     size == IndicatorDefaultSize.M && view == IndicatorDefaultView.Default ->
         IndicatorStyles.IndicatorMDefault
@@ -195,6 +222,8 @@ public fun IndicatorStyles.Default.resolve(
         IndicatorStyles.IndicatorMNegative
     size == IndicatorDefaultSize.M && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorMBlack
+    size == IndicatorDefaultSize.M && view == IndicatorDefaultView.White ->
+        IndicatorStyles.IndicatorMDark
     size == IndicatorDefaultSize.M && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorMWhite
     size == IndicatorDefaultSize.S && view == IndicatorDefaultView.Default ->
@@ -212,7 +241,27 @@ public fun IndicatorStyles.Default.resolve(
     size == IndicatorDefaultSize.S && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorSBlack
     size == IndicatorDefaultSize.S && view == IndicatorDefaultView.White ->
+        IndicatorStyles.IndicatorSDark
+    size == IndicatorDefaultSize.S && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorSWhite
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Default ->
+        IndicatorStyles.IndicatorXsDefault
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Accent ->
+        IndicatorStyles.IndicatorXsAccent
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Inactive ->
+        IndicatorStyles.IndicatorXsInactive
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Positive ->
+        IndicatorStyles.IndicatorXsPositive
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Warning ->
+        IndicatorStyles.IndicatorXsWarning
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Negative ->
+        IndicatorStyles.IndicatorXsNegative
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Black ->
+        IndicatorStyles.IndicatorXsBlack
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.White ->
+        IndicatorStyles.IndicatorXsDark
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.White ->
+        IndicatorStyles.IndicatorXsWhite
     else -> error("Unsupported indicator style combination")
 }
 
