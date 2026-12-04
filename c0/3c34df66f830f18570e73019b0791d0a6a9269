@@ -1,0 +1,24 @@
+integration-core/preview-contract/src/jvmTest/kotlin/com/sdds/preview/contract/SchemaContractTest.kt
+  h_f430e2ee00957b 56-60
+tokens/sdds-finai-compose/.sdds/config-info-compose.json
+  h_f430e2ee00957b 259-260,314-317,471-484,597-610,723-736,750-875
+tokens/sdds-finai-compose/gradle.properties
+  h_f430e2ee00957b 8
+tokens/sdds-finai-compose/integration/src/commonMain/kotlin/com/sdds/finai/integration/SddsFinaiIndicatorVariationsCompose.kt
+  h_f430e2ee00957b 18,32,39,56,65,74,76-84,93
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/indicator/IndicatorStyles.kt
+  h_f430e2ee00957b 69-76,133-140,186-196
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/indicator/IndicatorStylesCollection.kt
+  h_f430e2ee00957b 38,47,56,58-66,96,130,139,148,150-158,207-208,225-226,243-244,247-264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "c03c34df66f830f18570e73019b0791d0a6a9269",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
