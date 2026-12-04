@@ -1,0 +1,25 @@
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CheckBox.kt
+  s_e276c4ac87c616::t_51453d8ddd2e6c 42,231-234
+  s_e276c4ac87c616::t_0e060f6a148a45 307-327
+  s_e276c4ac87c616::t_5a058529d8aa52 139-142
+  s_e276c4ac87c616::t_668a33cb4e0b3e 89-92
+  s_e276c4ac87c616::t_2afa8e969fd67c 43-45,61
+  s_e276c4ac87c616::t_c8e11cd1376780 181-184
+  s_e276c4ac87c616::t_68838a7b9e7652 305-306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "7a697f3a9f349197b61c227223ee641e775222c3",
+  "prompts": {},
+  "sessions": {
+    "s_e276c4ac87c616": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "af2a6ca7-65a6-4562-bd95-ea27d550011d",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
