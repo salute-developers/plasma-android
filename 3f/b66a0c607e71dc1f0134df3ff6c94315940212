@@ -1,0 +1,76 @@
+integration-core/uikit-compose-fixtures/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/stories/calendar/CalendarStory.kt
+  s_782ee66b239376::t_629467ff3fcff2 76
+  s_782ee66b239376::t_6d23e884e518b1 12
+  s_782ee66b239376::t_f4ee44a5440f4b 154-181
+  s_782ee66b239376::t_6b6ba115aeb7a1 41
+  s_782ee66b239376::t_36fc4b522dc7e1 75,87,89,95
+  s_782ee66b239376::t_e64f4d0b71632d 13
+  s_782ee66b239376::t_abc3db0b526674 96
+  s_782ee66b239376::t_e128685a4b6b66 102,104,107,118,143,145,147,153,186-215
+  s_782ee66b239376::t_637af8c0386761 103
+  s_782ee66b239376::t_7aec0bde8895be 105-106
+  s_782ee66b239376::t_1ac72ea4b8379a 108-110,115-117
+  s_782ee66b239376::t_fa2ccdc7e93377 119
+  s_782ee66b239376::t_40479606e3118b 140-142
+  s_782ee66b239376::t_4d77913a626b37 144
+  s_782ee66b239376::t_cce519955cca0f 146
+  s_782ee66b239376::t_660198a4a3a499 148-152
+  s_782ee66b239376::t_04e5df58eb9876 182-185
+  s_782ee66b239376::t_eaa078a7b2f0b0 216
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CalendarEvent.kt
+  s_782ee66b239376::t_48c473d10b950d 1-24
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CalendarGrid.kt
+  s_782ee66b239376::t_abe92f9072e85c 148
+  s_782ee66b239376::t_e52001747754b0 151-153,167,172-177,179-189
+  s_782ee66b239376::t_45188a75e69722 48-51
+  s_782ee66b239376::t_30779883b48305 3-4,9,19
+  s_782ee66b239376::t_70b3ca3b15b102 66
+  s_782ee66b239376::t_ba3ed7b464a25a 103-105
+  s_782ee66b239376::t_b75b7046fe3e94 52-56,67
+  s_782ee66b239376::t_7a68d2cd57c3a6 147
+  s_782ee66b239376::t_e08e461c112738 76-80
+  s_782ee66b239376::t_f93e4f0e9763aa 178
+  s_782ee66b239376::t_ee7e24379eea9d 93,100
+  s_782ee66b239376::t_0dddc98cc1ac8f 99
+  s_782ee66b239376::t_63088d82e98e6c 47
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/GridCellContentDescriptionTest.kt
+  s_782ee66b239376::t_8cd767e3d5aff4 1-33
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Calendar.kt
+  s_782ee66b239376::t_d4859188d06cc1 73
+  s_782ee66b239376::t_d0c93aca36cc00 53-55
+  s_782ee66b239376::t_7a9c68b73b18fb 153
+  s_782ee66b239376::t_adfaca3fc32dac 105,118
+  s_782ee66b239376::t_be5424121d68b8 63-66,78
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/GridCellShapes.kt
+  s_782ee66b239376::t_35f2653365c13b 20
+  s_782ee66b239376::t_8860fdff0773d6 12-14
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/BaseGridCell.kt
+  s_782ee66b239376::t_3d16b5e3481387 61-63
+  s_782ee66b239376::t_96edfda16f4e2e 67
+  s_782ee66b239376::t_9be903d474aa7c 110-111
+  s_782ee66b239376::t_ca2cb63aee30c1 93
+  s_782ee66b239376::t_a9e26e7846e525 139-147
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/GridEventIndicators.kt
+  s_782ee66b239376::t_af47d1d7f4e805 7,16,18-19,21,32-34,36,42,47,56,58
+  s_782ee66b239376::t_5ff3b6bfa4aa06 1,4-6,10-11,13,20,23-28,31,35,38-41,44-46,48-49,51,57,59,61
+  s_782ee66b239376::t_bdb4198cfd4598 29-30,37,43,50,52-55,60
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/GridEventIndicatorsTest.kt
+  s_782ee66b239376::t_a7b0881ebca6c5 1-5,7-15,21-23,25-28,30-31,33-35,37-44,46-53,70
+  s_782ee66b239376::t_6096ffcf100381 6,16-20,24,29,32,36,45,54-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "3fb66a0c607e71dc1f0134df3ff6c94315940212",
+  "prompts": {},
+  "sessions": {
+    "s_782ee66b239376": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "a9c11e44-3179-4332-a105-0513d9e35980",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
