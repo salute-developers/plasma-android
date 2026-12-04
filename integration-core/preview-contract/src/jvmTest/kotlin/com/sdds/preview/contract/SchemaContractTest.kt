@@ -53,7 +53,11 @@ class SchemaContractTest {
                 val original = mapper.readTree(fixture)
                 original["styles"].fields().forEach { (styleId, style) ->
                     listOf("variation", "name", "default", "invariant").forEach { field ->
-                        assertEquals(style[field], encoded["styles"][styleId][field], "$styleId.$field must be preserved")
+                        assertEquals(
+                            style[field],
+                            encoded["styles"][styleId][field],
+                            "$styleId.$field must be preserved",
+                        )
                     }
                 }
                 assertEquals(

@@ -7,6 +7,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.state.ToggleableState
 import com.sdds.api.info.compose.ApiStateSet
+import com.sdds.compose.uikit.interactions.MutableSemanticStateSource
 import com.sdds.compose.uikit.interactions.ValueState
 import com.sdds.compose.uikit.internal.checkable.checkbox.BaseCheckBox
 import com.sdds.compose.uikit.motion.Motion
@@ -38,7 +39,10 @@ fun CheckBox(
     description: String? = null,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<CheckBoxMotionStyle> = rememberCheckBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberCheckBoxSemanticStateSource(ToggleableState(checked).toCheckBoxValue()),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     CheckBox(
@@ -54,6 +58,7 @@ fun CheckBox(
         label = label,
         description = description,
         interactionSource = interactionSource,
+        motion = motion,
     )
 }
 
@@ -81,7 +86,10 @@ fun CheckBox(
     description: String? = null,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<CheckBoxMotionStyle> = rememberCheckBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberCheckBoxSemanticStateSource(state.toCheckBoxValue()),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     BaseCheckBox(
@@ -128,7 +136,10 @@ fun CheckBox(
     descriptionContent: (@Composable () -> Unit)? = null,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<CheckBoxMotionStyle> = rememberCheckBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberCheckBoxSemanticStateSource(state.toCheckBoxValue()),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     BaseCheckBox(
@@ -167,7 +178,10 @@ fun CheckBox(
     description: String? = null,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<CheckBoxMotionStyle> = rememberCheckBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberCheckBoxSemanticStateSource(value),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     BaseCheckBox(
@@ -214,7 +228,10 @@ fun CheckBox(
     descriptionContent: (@Composable () -> Unit)? = null,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
     motion: Motion<CheckBoxMotionStyle> = rememberCheckBoxMotion(
-        motionContext = rememberMotionContext(interactionSource),
+        motionContext = rememberMotionContext(
+            semanticStateSource = rememberCheckBoxSemanticStateSource(value),
+            interactionSource = interactionSource,
+        ),
     ),
 ) {
     BaseCheckBox(
@@ -284,4 +301,27 @@ enum class CheckBoxStates : ValueState {
      * Значение CheckBox невалидно
      */
     Error,
+}
+
+/**
+ * Запоминает источник семантических состояний [CheckBox], сразу выставляя состояние,
+ * соответствующее начальному значению [value] — так же, как это делает
+ * [com.sdds.compose.uikit.internal.checkable.checkbox.BaseCheckBox].
+ *
+ * Так первый снимок состояния (initial/target в [com.sdds.compose.uikit.motion.MotionStateSnapshot])
+ * совпадает с текущим состоянием флажка, и при появлении на экране, например, с [CheckBoxValue.On]
+ * анимация переключения не проигрывается — она запускается только на реальном изменении значения.
+ */
+@Composable
+private fun rememberCheckBoxSemanticStateSource(value: CheckBoxValue): MutableSemanticStateSource {
+    return remember {
+        MutableSemanticStateSource().apply {
+            when (value) {
+                CheckBoxValue.On -> add(CheckBoxStates.Checked)
+                CheckBoxValue.Indeterminate -> add(CheckBoxStates.Indeterminate)
+                CheckBoxValue.Error -> add(CheckBoxStates.Error)
+                CheckBoxValue.Off -> Unit
+            }
+        }
+    }
 }
