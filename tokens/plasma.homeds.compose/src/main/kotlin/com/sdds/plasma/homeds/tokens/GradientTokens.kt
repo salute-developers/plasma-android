@@ -1,9 +1,12 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.tokens
 
 import androidx.compose.ui.graphics.Color
 import kotlin.Float
 import kotlin.FloatArray
+import kotlin.Suppress
 import kotlin.collections.List
 
 /**
@@ -35,19 +38,9 @@ public object DarkGradientTokens {
      */
     public object OutlineDefaultAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFE6E6E6)
     }
 
     /**
@@ -55,19 +48,9 @@ public object DarkGradientTokens {
      */
     public object OutlineDefaultAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -95,19 +78,19 @@ public object DarkGradientTokens {
      */
     public object OutlineInverseAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val background: Color = Color(0xFFE6E6E6)
+    }
 
+    /**
+     * Инвертированный акцентный цвет обводки с градиентом
+     */
+    public object OutlineInverseAccentGradientHover {
         /**
-         * Точки остановки цветов градиента
+         * Фон градиента
          */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -135,19 +118,9 @@ public object DarkGradientTokens {
      */
     public object OutlineOnDarkAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFE6E6E6)
     }
 
     /**
@@ -155,19 +128,9 @@ public object DarkGradientTokens {
      */
     public object OutlineOnDarkAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -195,19 +158,9 @@ public object DarkGradientTokens {
      */
     public object OutlineOnLightAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFE6E6E6)
     }
 
     /**
@@ -215,19 +168,9 @@ public object DarkGradientTokens {
      */
     public object OutlineOnLightAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -238,19 +181,20 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x00000000), Color(0x03000000),
-            Color(0x0A000000), Color(0x14000000), Color(0x26000000), Color(0x3B000000),
-            Color(0x54000000), Color(0x70000000), Color(0x8F000000), Color(0xAB000000),
-            Color(0xC4000000), Color(0xD9000000), Color(0xEB000000), Color(0xF5000000),
-            Color(0xFC000000), Color(0xFF000000),
+            Color(0x00080808), Color(0x03080808),
+            Color(0x0A080808), Color(0x14080808), Color(0x26080808), Color(0x3B080808),
+            Color(0x54080808), Color(0x70080808), Color(0x8F080808), Color(0xAB080808),
+            Color(0xC4080808), Color(0xD9080808), Color(0xEB080808), Color(0xF5080808),
+            Color(0xFC080808), Color(0xFF080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.01f, 0.02f, 0.03f, 0.04f, 0.05f,
-            0.06f, 0.07f, 0.08f, 0.09f, 0.1f, 0.1f, 0.11f, 0.12f, 0.13f, 0.14f,
+            0.0f, 0.009524f, 0.019048f, 0.028571f,
+            0.038095f, 0.047619f, 0.057143f, 0.066667f, 0.07619f, 0.085714f, 0.095238f,
+            0.104762f, 0.114286f, 0.12381f, 0.133333f, 0.142857f,
         )
 
         /**
@@ -354,19 +298,20 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x00000000), Color(0x03000000),
-            Color(0x0A000000), Color(0x14000000), Color(0x26000000), Color(0x3B000000),
-            Color(0x54000000), Color(0x70000000), Color(0x8F000000), Color(0xAB000000),
-            Color(0xC4000000), Color(0xD9000000), Color(0xEB000000), Color(0xF5000000),
-            Color(0xFC000000), Color(0xFF000000),
+            Color(0x00080808), Color(0x03080808),
+            Color(0x0A080808), Color(0x14080808), Color(0x26080808), Color(0x3B080808),
+            Color(0x54080808), Color(0x70080808), Color(0x8F080808), Color(0xAB080808),
+            Color(0xFF080808), Color(0xFC080808), Color(0xF5080808), Color(0xEB080808),
+            Color(0xD9080808), Color(0xC4080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.01f, 0.02f, 0.03f, 0.04f, 0.05f,
-            0.06f, 0.07f, 0.08f, 0.09f, 0.1f, 0.1f, 0.11f, 0.12f, 0.13f, 0.14f,
+            0.0f, 0.009524f, 0.019048f, 0.028571f,
+            0.038095f, 0.047619f, 0.057143f, 0.066667f, 0.07619f, 0.085714f, 0.095238f,
+            0.104762f, 0.114286f, 0.12381f, 0.133333f, 0.142857f,
         )
 
         /**
@@ -487,19 +432,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceDefaultAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -507,19 +442,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceDefaultAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -530,18 +455,21 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5CFFFFFF), Color(0x52FFFFFF),
-            Color(0x33FFFFFF), Color(0x0AFFFFFF), Color(0x33FFFFFF), Color(0x52FFFFFF),
-            Color(0x5CFFFFFF), Color(0x14FFFFFF), Color(0x33FFFFFF), Color(0x0AFFFFFF),
-            Color(0x33FFFFFF), Color(0x52FFFFFF), Color(0x5CFFFFFF),
+            Color(0x47FFFFFF), Color(0x4DFFFFFF),
+            Color(0x52FFFFFF), Color(0x57FFFFFF), Color(0x5CFFFFFF), Color(0x61FFFFFF),
+            Color(0x66FFFFFF), Color(0x6BFFFFFF), Color(0x70FFFFFF), Color(0x75FFFFFF),
+            Color(0x7AFFFFFF), Color(0x70FFFFFF), Color(0x70FFFFFF), Color(0x6BFFFFFF),
+            Color(0x66FFFFFF), Color(0x61FFFFFF), Color(0x5CFFFFFF), Color(0x57FFFFFF),
+            Color(0x52FFFFFF), Color(0x4DFFFFFF), Color(0x47FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
@@ -555,19 +483,68 @@ public object DarkGradientTokens {
      */
     public object SurfaceDefaultSkeletonDeepGradientActive {
         /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Яркий фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonDeepGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonGradient {
+        /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(
+            Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x1AFFFFFF), Color(0x1CFFFFFF), Color(0x1FFFFFFF), Color(0x21FFFFFF),
+            Color(0x24FFFFFF), Color(0x26FFFFFF), Color(0x29FFFFFF), Color(0x26FFFFFF),
+            Color(0x24FFFFFF), Color(0x21FFFFFF), Color(0x1FFFFFFF), Color(0x1CFFFFFF),
+            Color(0x1AFFFFFF), Color(0x1AFFFFFF), Color(0x17FFFFFF), Color(0x14FFFFFF),
+        )
 
         /**
          * Точки остановки цветов градиента
          */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
+        public val positions: FloatArray = floatArrayOf(
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
+        )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
+    }
+
+    /**
+     * Фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonGradientActive {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -593,21 +570,21 @@ public object DarkGradientTokens {
     /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
      */
+    public object SurfaceInverseAccentGradientActive {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     */
     public object SurfaceInverseAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -618,24 +595,27 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5C080808), Color(0x52080808),
-            Color(0x33080808), Color(0x0A080808), Color(0x33080808), Color(0x52080808),
-            Color(0x5C080808), Color(0x14080808), Color(0x33080808), Color(0x0A080808),
-            Color(0x33080808), Color(0x52080808), Color(0x5C080808),
+            Color(0x3D080808), Color(0x38080808),
+            Color(0x36080808), Color(0x30080808), Color(0x2E080808), Color(0x29080808),
+            Color(0x24080808), Color(0x21080808), Color(0x1C080808), Color(0x1A080808),
+            Color(0x14080808), Color(0x1A080808), Color(0x1C080808), Color(0x21080808),
+            Color(0x24080808), Color(0x29080808), Color(0x2E080808), Color(0x30080808),
+            Color(0x36080808), Color(0x38080808), Color(0x3D080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -643,19 +623,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceInverseSkeletonDeepGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -663,19 +633,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceInverseSkeletonDeepGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -686,24 +646,25 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x17080808), Color(0x14080808),
-            Color(0x0D080808), Color(0x03080808), Color(0x0D080808), Color(0x14080808),
-            Color(0x17080808), Color(0x14080808), Color(0x0D080808), Color(0x03080808),
-            Color(0x0D080808), Color(0x14080808), Color(0x17080808),
+            Color(0x0F080808), Color(0x0D080808),
+            Color(0x0A080808), Color(0x0A080808), Color(0x08080808), Color(0x08080808),
+            Color(0x05080808), Color(0x03080808), Color(0x00080808), Color(0x00080808),
+            Color(0x03080808), Color(0x05080808), Color(0x08080808), Color(0x08080808),
+            Color(0x0A080808), Color(0x0A080808), Color(0x0D080808), Color(0x0F080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -711,19 +672,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceInverseSkeletonGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -731,29 +682,19 @@ public object DarkGradientTokens {
      */
     public object SurfaceInverseSkeletonGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
-     * Фон для скелетона
+     * Акцентный фон поверхности/контрола с градиентом на темном фоне
      */
-    public object SurfaceDefaultSkeletonGradientActive {
+    public object SurfaceOnDarkAccentGradient {
         /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
 
         /**
          * Точки остановки цветов градиента
@@ -763,27 +704,7 @@ public object DarkGradientTokens {
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Фон для скелетона
-     */
-    public object SurfaceDefaultSkeletonGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 45.0f
     }
 
     /**
@@ -791,19 +712,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnDarkAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -811,19 +722,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnDarkAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -834,24 +735,27 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5CFFFFFF), Color(0x52FFFFFF),
-            Color(0x33FFFFFF), Color(0x0AFFFFFF), Color(0x33FFFFFF), Color(0x52FFFFFF),
-            Color(0x5CFFFFFF), Color(0x14FFFFFF), Color(0x33FFFFFF), Color(0x0AFFFFFF),
-            Color(0x33FFFFFF), Color(0x52FFFFFF), Color(0x5CFFFFFF),
+            Color(0x47FFFFFF), Color(0x4DFFFFFF),
+            Color(0x52FFFFFF), Color(0x57FFFFFF), Color(0x5CFFFFFF), Color(0x61FFFFFF),
+            Color(0x66FFFFFF), Color(0x6BFFFFFF), Color(0x70FFFFFF), Color(0x75FFFFFF),
+            Color(0x7AFFFFFF), Color(0x75FFFFFF), Color(0x70FFFFFF), Color(0x6BFFFFFF),
+            Color(0x66FFFFFF), Color(0x61FFFFFF), Color(0x5CFFFFFF), Color(0x57FFFFFF),
+            Color(0x52FFFFFF), Color(0x4DFFFFFF), Color(0x47FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -859,19 +763,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnDarkSkeletonDeepGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -879,19 +773,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnDarkSkeletonDeepGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -902,24 +786,25 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x17FFFFFF), Color(0x14FFFFFF),
-            Color(0x0DFFFFFF), Color(0x03FFFFFF), Color(0x0DFFFFFF), Color(0x14FFFFFF),
-            Color(0x17FFFFFF), Color(0x14FFFFFF), Color(0x0DFFFFFF), Color(0x03FFFFFF),
-            Color(0x0DFFFFFF), Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x1AFFFFFF), Color(0x1CFFFFFF), Color(0x1FFFFFFF), Color(0x21FFFFFF),
+            Color(0x24FFFFFF), Color(0x26FFFFFF), Color(0x29FFFFFF), Color(0x26FFFFFF),
+            Color(0x24FFFFFF), Color(0x21FFFFFF), Color(0x1FFFFFFF), Color(0x1CFFFFFF),
+            Color(0x1AFFFFFF), Color(0x1AFFFFFF), Color(0x17FFFFFF), Color(0x14FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -927,19 +812,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnDarkSkeletonGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -947,19 +822,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnDarkSkeletonGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -987,39 +852,19 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnLightAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на темном фоне
+     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
      */
-    public object SurfaceOnDarkAccentGradient {
+    public object SurfaceOnLightAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1030,18 +875,21 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5C080808), Color(0x52080808),
-            Color(0x33080808), Color(0x0A080808), Color(0x33080808), Color(0x52080808),
-            Color(0x5C080808), Color(0x14080808), Color(0x33080808), Color(0x0A080808),
-            Color(0x33080808), Color(0x52080808), Color(0x5C080808),
+            Color(0x3D080808), Color(0x38080808),
+            Color(0x36080808), Color(0x30080808), Color(0x2E080808), Color(0x29080808),
+            Color(0x24080808), Color(0x21080808), Color(0x1C080808), Color(0x1A080808),
+            Color(0x14080808), Color(0x1A080808), Color(0x1C080808), Color(0x21080808),
+            Color(0x24080808), Color(0x29080808), Color(0x2E080808), Color(0x30080808),
+            Color(0x36080808), Color(0x38080808), Color(0x3D080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
@@ -1055,19 +903,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnLightSkeletonDeepGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1075,19 +913,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnLightSkeletonDeepGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1098,24 +926,25 @@ public object DarkGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x17080808), Color(0x14080808),
-            Color(0x0D080808), Color(0x03080808), Color(0x0D080808), Color(0x14080808),
-            Color(0x17080808), Color(0x14080808), Color(0x0D080808), Color(0x03080808),
-            Color(0x0D080808), Color(0x14080808), Color(0x17080808),
+            Color(0x0F080808), Color(0x0D080808),
+            Color(0x0A080808), Color(0x30080808), Color(0x2E080808), Color(0x08080808),
+            Color(0x05080808), Color(0x03080808), Color(0x00080808), Color(0x00080808),
+            Color(0x03080808), Color(0x05080808), Color(0x08080808), Color(0x21080808),
+            Color(0x24080808), Color(0x29080808), Color(0x2E080808), Color(0x0F080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -1123,19 +952,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnLightSkeletonGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1143,19 +962,9 @@ public object DarkGradientTokens {
      */
     public object SurfaceOnLightSkeletonGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1183,19 +992,9 @@ public object DarkGradientTokens {
      */
     public object TextDefaultAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFE6E6E6)
     }
 
     /**
@@ -1203,159 +1002,9 @@ public object DarkGradientTokens {
      */
     public object TextDefaultAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public object TextInverseAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на темном фоне
-     */
-    public object TextOnDarkAccentGradient {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 45.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на темном фоне
-     */
-    public object TextOnDarkAccentGradientActive {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на темном фоне
-     */
-    public object TextOnDarkAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на светлом фоне
-     */
-    public object TextOnLightAccentGradient {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFF0D8523), Color(0xFF0DA8AB))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 45.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на светлом фоне
-     */
-    public object TextOnLightAccentGradientActive {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на светлом фоне
-     */
-    public object TextOnLightAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -1383,9 +1032,29 @@ public object DarkGradientTokens {
      */
     public object TextInverseAccentGradientActive {
         /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFE6E6E6)
+    }
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
+    public object TextInverseAccentGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFCCCCCC)
+    }
+
+    /**
+     * Акцентный цвет с градиентом на темном фоне
+     */
+    public object TextOnDarkAccentGradient {
+        /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
 
         /**
          * Точки остановки цветов градиента
@@ -1395,17 +1064,37 @@ public object DarkGradientTokens {
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 45.0f
     }
 
     /**
-     * Яркий фон для скелетона
+     * Акцентный цвет с градиентом на темном фоне
      */
-    public object SurfaceDefaultSkeletonDeepGradientHover {
+    public object TextOnDarkAccentGradientActive {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFE6E6E6)
+    }
+
+    /**
+     * Акцентный цвет с градиентом на темном фоне
+     */
+    public object TextOnDarkAccentGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFCCCCCC)
+    }
+
+    /**
+     * Акцентный цвет с градиентом на светлом фоне
+     */
+    public object TextOnLightAccentGradient {
         /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(Color(0xFF0D8523), Color(0xFF0DA8AB))
 
         /**
          * Точки остановки цветов градиента
@@ -1415,95 +1104,27 @@ public object DarkGradientTokens {
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 45.0f
     }
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
+     * Акцентный цвет с градиентом на светлом фоне
      */
-    public object SurfaceOnLightAccentGradientHover {
+    public object TextOnLightAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFE6E6E6)
     }
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     * Акцентный цвет с градиентом на светлом фоне
      */
-    public object SurfaceInverseAccentGradientActive {
+    public object TextOnLightAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Инвертированный акцентный цвет обводки с градиентом
-     */
-    public object OutlineInverseAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Фон для скелетона
-     */
-    public object SurfaceDefaultSkeletonGradient {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(
-            Color(0x17FFFFFF), Color(0x14FFFFFF),
-            Color(0x0DFFFFFF), Color(0x03FFFFFF), Color(0x0DFFFFFF), Color(0x14FFFFFF),
-            Color(0x17FFFFFF), Color(0x14FFFFFF), Color(0x0DFFFFFF), Color(0x03FFFFFF),
-            Color(0x0DFFFFFF), Color(0x14FFFFFF), Color(0x17FFFFFF),
-        )
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
-        )
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 }
 
@@ -1536,19 +1157,9 @@ public object LightGradientTokens {
      */
     public object OutlineDefaultAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -1556,19 +1167,9 @@ public object LightGradientTokens {
      */
     public object OutlineDefaultAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1596,19 +1197,19 @@ public object LightGradientTokens {
      */
     public object OutlineInverseAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val background: Color = Color(0xFFCCCCCC)
+    }
 
+    /**
+     * Инвертированный акцентный цвет обводки с градиентом
+     */
+    public object OutlineInverseAccentGradientHover {
         /**
-         * Точки остановки цветов градиента
+         * Фон градиента
          */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1636,19 +1237,9 @@ public object LightGradientTokens {
      */
     public object OutlineOnDarkAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -1656,19 +1247,9 @@ public object LightGradientTokens {
      */
     public object OutlineOnDarkAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1696,19 +1277,9 @@ public object LightGradientTokens {
      */
     public object OutlineOnLightAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -1716,19 +1287,9 @@ public object LightGradientTokens {
      */
     public object OutlineOnLightAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -1797,19 +1358,20 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x00000000), Color(0x03000000),
-            Color(0x0A000000), Color(0x14000000), Color(0x26000000), Color(0x3B000000),
-            Color(0x54000000), Color(0x70000000), Color(0x8F000000), Color(0xAB000000),
-            Color(0xC4000000), Color(0xD9000000), Color(0xEB000000), Color(0xF5000000),
-            Color(0xFC000000), Color(0xFF000000),
+            Color(0x00080808), Color(0x03080808),
+            Color(0x0A080808), Color(0x14080808), Color(0x26080808), Color(0x3B080808),
+            Color(0x54080808), Color(0x70080808), Color(0x8F080808), Color(0xAB080808),
+            Color(0xC4080808), Color(0xD9080808), Color(0xEB080808), Color(0xF5080808),
+            Color(0xFC080808), Color(0xFF080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.01f, 0.02f, 0.03f, 0.04f, 0.05f,
-            0.06f, 0.07f, 0.08f, 0.09f, 0.1f, 0.1f, 0.11f, 0.12f, 0.13f, 0.14f,
+            0.0f, 0.009524f, 0.019048f, 0.028571f,
+            0.038095f, 0.047619f, 0.057143f, 0.066667f, 0.07619f, 0.085714f, 0.095238f,
+            0.104762f, 0.114286f, 0.12381f, 0.133333f, 0.142857f,
         )
 
         /**
@@ -1855,19 +1417,20 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x00000000), Color(0x03000000),
-            Color(0x0A000000), Color(0x14000000), Color(0x26000000), Color(0x3B000000),
-            Color(0x54000000), Color(0x70000000), Color(0x8F000000), Color(0xAB000000),
-            Color(0xC4000000), Color(0xD9000000), Color(0xEB000000), Color(0xF5000000),
-            Color(0xFC000000), Color(0xFF000000),
+            Color(0x00080808), Color(0x03080808),
+            Color(0x0A080808), Color(0x14080808), Color(0x26080808), Color(0x3B080808),
+            Color(0x54080808), Color(0x70080808), Color(0x8F080808), Color(0xAB080808),
+            Color(0xFF080808), Color(0xFC080808), Color(0xF5080808), Color(0xEB080808),
+            Color(0xD9080808), Color(0xC4080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.01f, 0.02f, 0.03f, 0.04f, 0.05f,
-            0.06f, 0.07f, 0.08f, 0.09f, 0.1f, 0.1f, 0.11f, 0.12f, 0.13f, 0.14f,
+            0.0f, 0.009524f, 0.019048f, 0.028571f,
+            0.038095f, 0.047619f, 0.057143f, 0.066667f, 0.07619f, 0.085714f, 0.095238f,
+            0.104762f, 0.114286f, 0.12381f, 0.133333f, 0.142857f,
         )
 
         /**
@@ -1988,19 +1551,9 @@ public object LightGradientTokens {
      */
     public object SurfaceDefaultAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2008,19 +1561,9 @@ public object LightGradientTokens {
      */
     public object SurfaceDefaultAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2031,18 +1574,21 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5C080808), Color(0x52080808),
-            Color(0x33080808), Color(0x0A080808), Color(0x33080808), Color(0x52080808),
-            Color(0x5C080808), Color(0x14080808), Color(0x33080808), Color(0x0A080808),
-            Color(0x33080808), Color(0x52080808), Color(0x5C080808),
+            Color(0x3D080808), Color(0x38080808),
+            Color(0x36080808), Color(0x30080808), Color(0x2E080808), Color(0x29080808),
+            Color(0x24080808), Color(0x21080808), Color(0x1C080808), Color(0x1A080808),
+            Color(0x14080808), Color(0x1A080808), Color(0x1C080808), Color(0x21080808),
+            Color(0x24080808), Color(0x29080808), Color(0x2E080808), Color(0x30080808),
+            Color(0x36080808), Color(0x38080808), Color(0x3D080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
@@ -2056,19 +1602,68 @@ public object LightGradientTokens {
      */
     public object SurfaceDefaultSkeletonDeepGradientActive {
         /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Яркий фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonDeepGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonGradient {
+        /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(
+            Color(0x0F080808), Color(0x0D080808),
+            Color(0x0A080808), Color(0x0A080808), Color(0x08080808), Color(0x08080808),
+            Color(0x05080808), Color(0x03080808), Color(0x00080808), Color(0x00080808),
+            Color(0x03080808), Color(0x05080808), Color(0x08080808), Color(0x08080808),
+            Color(0x0A080808), Color(0x0A080808), Color(0x0D080808), Color(0x0F080808),
+        )
 
         /**
          * Точки остановки цветов градиента
          */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
+        public val positions: FloatArray = floatArrayOf(
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
+        )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
+    }
+
+    /**
+     * Фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonGradientActive {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Фон для скелетона
+     */
+    public object SurfaceDefaultSkeletonGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2094,21 +1689,21 @@ public object LightGradientTokens {
     /**
      * Инвертированный акцентный фон поверхности/контрола с градиентом
      */
+    public object SurfaceInverseAccentGradientActive {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     */
     public object SurfaceInverseAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2119,24 +1714,27 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5CFFFFFF), Color(0x52FFFFFF),
-            Color(0x33FFFFFF), Color(0x0AFFFFFF), Color(0x33FFFFFF), Color(0x52FFFFFF),
-            Color(0x5CFFFFFF), Color(0x14FFFFFF), Color(0x33FFFFFF), Color(0x0AFFFFFF),
-            Color(0x33FFFFFF), Color(0x52FFFFFF), Color(0x5CFFFFFF),
+            Color(0x47FFFFFF), Color(0x4DFFFFFF),
+            Color(0x52FFFFFF), Color(0x57FFFFFF), Color(0x5CFFFFFF), Color(0x61FFFFFF),
+            Color(0x66FFFFFF), Color(0x6BFFFFFF), Color(0x70FFFFFF), Color(0x75FFFFFF),
+            Color(0x7AFFFFFF), Color(0x75FFFFFF), Color(0x70FFFFFF), Color(0x6BFFFFFF),
+            Color(0x66FFFFFF), Color(0x61FFFFFF), Color(0x5CFFFFFF), Color(0x57FFFFFF),
+            Color(0x52FFFFFF), Color(0x4DFFFFFF), Color(0x47FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -2144,19 +1742,9 @@ public object LightGradientTokens {
      */
     public object SurfaceInverseSkeletonDeepGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2164,19 +1752,9 @@ public object LightGradientTokens {
      */
     public object SurfaceInverseSkeletonDeepGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2187,24 +1765,25 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x17FFFFFF), Color(0x14FFFFFF),
-            Color(0x0DFFFFFF), Color(0x03FFFFFF), Color(0x0DFFFFFF), Color(0x14FFFFFF),
-            Color(0x17FFFFFF), Color(0x14FFFFFF), Color(0x0DFFFFFF), Color(0x03FFFFFF),
-            Color(0x0DFFFFFF), Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x1AFFFFFF), Color(0x1CFFFFFF), Color(0x1FFFFFFF), Color(0x21FFFFFF),
+            Color(0x24FFFFFF), Color(0x26FFFFFF), Color(0x29FFFFFF), Color(0x26FFFFFF),
+            Color(0x24FFFFFF), Color(0x21FFFFFF), Color(0x1FFFFFFF), Color(0x1CFFFFFF),
+            Color(0x1AFFFFFF), Color(0x1AFFFFFF), Color(0x17FFFFFF), Color(0x14FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -2212,19 +1791,9 @@ public object LightGradientTokens {
      */
     public object SurfaceInverseSkeletonGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2232,29 +1801,19 @@ public object LightGradientTokens {
      */
     public object SurfaceInverseSkeletonGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
-     * Фон для скелетона
+     * Акцентный фон поверхности/контрола с градиентом на темном фоне
      */
-    public object SurfaceDefaultSkeletonGradientActive {
+    public object SurfaceOnDarkAccentGradient {
         /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
 
         /**
          * Точки остановки цветов градиента
@@ -2264,27 +1823,7 @@ public object LightGradientTokens {
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Фон для скелетона
-     */
-    public object SurfaceDefaultSkeletonGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 45.0f
     }
 
     /**
@@ -2292,19 +1831,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnDarkAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2312,19 +1841,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnDarkAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2335,24 +1854,27 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5CFFFFFF), Color(0x52FFFFFF),
-            Color(0x33FFFFFF), Color(0x0AFFFFFF), Color(0x33FFFFFF), Color(0x52FFFFFF),
-            Color(0x5CFFFFFF), Color(0x14FFFFFF), Color(0x33FFFFFF), Color(0x0AFFFFFF),
-            Color(0x33FFFFFF), Color(0x52FFFFFF), Color(0x5CFFFFFF),
+            Color(0x47FFFFFF), Color(0x4DFFFFFF),
+            Color(0x52FFFFFF), Color(0x57FFFFFF), Color(0x5CFFFFFF), Color(0x61FFFFFF),
+            Color(0x66FFFFFF), Color(0x6BFFFFFF), Color(0x70FFFFFF), Color(0x75FFFFFF),
+            Color(0x7AFFFFFF), Color(0x75FFFFFF), Color(0x70FFFFFF), Color(0x6BFFFFFF),
+            Color(0x66FFFFFF), Color(0x61FFFFFF), Color(0x5CFFFFFF), Color(0x57FFFFFF),
+            Color(0x52FFFFFF), Color(0x4DFFFFFF), Color(0x47FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -2360,19 +1882,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnDarkSkeletonDeepGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2380,19 +1892,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnDarkSkeletonDeepGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2403,24 +1905,25 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x17FFFFFF), Color(0x14FFFFFF),
-            Color(0x0DFFFFFF), Color(0x03FFFFFF), Color(0x0DFFFFFF), Color(0x14FFFFFF),
-            Color(0x17FFFFFF), Color(0x14FFFFFF), Color(0x0DFFFFFF), Color(0x03FFFFFF),
-            Color(0x0DFFFFFF), Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x14FFFFFF), Color(0x17FFFFFF),
+            Color(0x1AFFFFFF), Color(0x1CFFFFFF), Color(0x1FFFFFFF), Color(0x21FFFFFF),
+            Color(0x24FFFFFF), Color(0x26FFFFFF), Color(0x29FFFFFF), Color(0x26FFFFFF),
+            Color(0x24FFFFFF), Color(0x21FFFFFF), Color(0x1FFFFFFF), Color(0x1CFFFFFF),
+            Color(0x1AFFFFFF), Color(0x1AFFFFFF), Color(0x17FFFFFF), Color(0x14FFFFFF),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -2428,19 +1931,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnDarkSkeletonGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2448,19 +1941,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnDarkSkeletonGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2488,39 +1971,19 @@ public object LightGradientTokens {
      */
     public object SurfaceOnLightAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на темном фоне
+     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
      */
-    public object SurfaceOnDarkAccentGradient {
+    public object SurfaceOnLightAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 45.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2531,18 +1994,21 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x5C080808), Color(0x52080808),
-            Color(0x33080808), Color(0x0A080808), Color(0x33080808), Color(0x52080808),
-            Color(0x5C080808), Color(0x14080808), Color(0x33080808), Color(0x0A080808),
-            Color(0x33080808), Color(0x52080808), Color(0x5C080808),
+            Color(0x3D080808), Color(0x38080808),
+            Color(0x36080808), Color(0x30080808), Color(0x2E080808), Color(0x29080808),
+            Color(0x24080808), Color(0x21080808), Color(0x1C080808), Color(0x1A080808),
+            Color(0x14080808), Color(0x1A080808), Color(0x1C080808), Color(0x21080808),
+            Color(0x24080808), Color(0x29080808), Color(0x2E080808), Color(0x30080808),
+            Color(0x36080808), Color(0x38080808), Color(0x3D080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.15f, 0.2f, 0.25f, 0.3f,
+            0.35f, 0.4f, 0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.75f, 0.8f, 0.85f, 0.9f, 0.95f,
+            1.0f,
         )
 
         /**
@@ -2556,19 +2022,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnLightSkeletonDeepGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2576,19 +2032,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnLightSkeletonDeepGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2599,24 +2045,25 @@ public object LightGradientTokens {
          * Цвета градиента
          */
         public val colors: List<Color> = listOf(
-            Color(0x17080808), Color(0x14080808),
-            Color(0x0D080808), Color(0x03080808), Color(0x0D080808), Color(0x14080808),
-            Color(0x17080808), Color(0x14080808), Color(0x0D080808), Color(0x03080808),
-            Color(0x0D080808), Color(0x14080808), Color(0x17080808),
+            Color(0x0F080808), Color(0x0D080808),
+            Color(0x0A080808), Color(0x30080808), Color(0x2E080808), Color(0x08080808),
+            Color(0x05080808), Color(0x03080808), Color(0x00080808), Color(0x00080808),
+            Color(0x03080808), Color(0x05080808), Color(0x08080808), Color(0x21080808),
+            Color(0x24080808), Color(0x29080808), Color(0x2E080808), Color(0x0F080808),
         )
 
         /**
          * Точки остановки цветов градиента
          */
         public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
+            0.0f, 0.05f, 0.1f, 0.2f, 0.25f, 0.3f, 0.4f,
+            0.45f, 0.5f, 0.55f, 0.6f, 0.65f, 0.7f, 0.8f, 0.85f, 0.9f, 0.95f, 1.0f,
         )
 
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 270.0f
     }
 
     /**
@@ -2624,19 +2071,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnLightSkeletonGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2644,19 +2081,9 @@ public object LightGradientTokens {
      */
     public object SurfaceOnLightSkeletonGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2684,19 +2111,9 @@ public object LightGradientTokens {
      */
     public object TextDefaultAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
@@ -2704,159 +2121,9 @@ public object LightGradientTokens {
      */
     public object TextDefaultAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Инвертированный акцентный цвет с градиентом
-     */
-    public object TextInverseAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на темном фоне
-     */
-    public object TextOnDarkAccentGradient {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 45.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на темном фоне
-     */
-    public object TextOnDarkAccentGradientActive {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на темном фоне
-     */
-    public object TextOnDarkAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на светлом фоне
-     */
-    public object TextOnLightAccentGradient {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFF0D8523), Color(0xFF0DA8AB))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 45.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на светлом фоне
-     */
-    public object TextOnLightAccentGradientActive {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Акцентный цвет с градиентом на светлом фоне
-     */
-    public object TextOnLightAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 
     /**
@@ -2884,9 +2151,29 @@ public object LightGradientTokens {
      */
     public object TextInverseAccentGradientActive {
         /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFCCCCCC)
+    }
+
+    /**
+     * Инвертированный акцентный цвет с градиентом
+     */
+    public object TextInverseAccentGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Акцентный цвет с градиентом на темном фоне
+     */
+    public object TextOnDarkAccentGradient {
+        /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(Color(0xFF1A9E32), Color(0xFF04C6C9))
 
         /**
          * Точки остановки цветов градиента
@@ -2896,17 +2183,37 @@ public object LightGradientTokens {
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 45.0f
     }
 
     /**
-     * Яркий фон для скелетона
+     * Акцентный цвет с градиентом на темном фоне
      */
-    public object SurfaceDefaultSkeletonDeepGradientHover {
+    public object TextOnDarkAccentGradientActive {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFCCCCCC)
+    }
+
+    /**
+     * Акцентный цвет с градиентом на темном фоне
+     */
+    public object TextOnDarkAccentGradientHover {
+        /**
+         * Фон градиента
+         */
+        public val background: Color = Color(0xFFFFFFFF)
+    }
+
+    /**
+     * Акцентный цвет с градиентом на светлом фоне
+     */
+    public object TextOnLightAccentGradient {
         /**
          * Цвета градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
+        public val colors: List<Color> = listOf(Color(0xFF0D8523), Color(0xFF0DA8AB))
 
         /**
          * Точки остановки цветов градиента
@@ -2916,94 +2223,26 @@ public object LightGradientTokens {
         /**
          * Угол градиента
          */
-        public const val angle: Float = 90.0f
+        public const val angle: Float = 45.0f
     }
 
     /**
-     * Акцентный фон поверхности/контрола с градиентом на светлом фоне
+     * Акцентный цвет с градиентом на светлом фоне
      */
-    public object SurfaceOnLightAccentGradientHover {
+    public object TextOnLightAccentGradientActive {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFCCCCCC)
     }
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола с градиентом
+     * Акцентный цвет с градиентом на светлом фоне
      */
-    public object SurfaceInverseAccentGradientActive {
+    public object TextOnLightAccentGradientHover {
         /**
-         * Цвета градиента
+         * Фон градиента
          */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Инвертированный акцентный цвет обводки с градиентом
-     */
-    public object OutlineInverseAccentGradientHover {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(Color(0xFFFFFFFF), Color(0xFF000000))
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(0.0f, 1.0f)
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
-    }
-
-    /**
-     * Фон для скелетона
-     */
-    public object SurfaceDefaultSkeletonGradient {
-        /**
-         * Цвета градиента
-         */
-        public val colors: List<Color> = listOf(
-            Color(0x17080808), Color(0x14080808),
-            Color(0x0D080808), Color(0x03080808), Color(0x0D080808), Color(0x14080808),
-            Color(0x17080808), Color(0x14080808), Color(0x0D080808), Color(0x03080808),
-            Color(0x0D080808), Color(0x14080808), Color(0x17080808),
-        )
-
-        /**
-         * Точки остановки цветов градиента
-         */
-        public val positions: FloatArray = floatArrayOf(
-            0.0f, 0.0625f, 0.125f, 0.25f, 0.375f,
-            0.4375f, 0.5f, 0.5625f, 0.625f, 0.75f, 0.875f, 0.9375f, 1.0f,
-        )
-
-        /**
-         * Угол градиента
-         */
-        public const val angle: Float = 90.0f
+        public val background: Color = Color(0xFFFFFFFF)
     }
 }
