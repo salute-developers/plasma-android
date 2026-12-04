@@ -256,7 +256,8 @@
                "values": [
                   "l",
                   "m",
-                  "s"
+                  "s",
+                  "xs"
                ],
                "defaultValue": "l"
             },
@@ -310,6 +311,10 @@
                      {
                         "value": "s",
                         "codeName": "S"
+                     },
+                     {
+                        "value": "xs",
+                        "codeName": "Xs"
                      }
                   ]
                },
@@ -464,6 +469,20 @@
                ]
             },
             {
+               "name": "l.dark",
+               "composeReference": "Indicator.L.Dark",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "l"
+                  },
+                  {
+                     "name": "view",
+                     "value": "white"
+                  }
+               ]
+            },
+            {
                "name": "l.white",
                "composeReference": "Indicator.L.White",
                "props": [
@@ -572,6 +591,20 @@
                   {
                      "name": "view",
                      "value": "black"
+                  }
+               ]
+            },
+            {
+               "name": "m.dark",
+               "composeReference": "Indicator.M.Dark",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "m"
+                  },
+                  {
+                     "name": "view",
+                     "value": "white"
                   }
                ]
             },
@@ -688,12 +721,152 @@
                ]
             },
             {
+               "name": "s.dark",
+               "composeReference": "Indicator.S.Dark",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "s"
+                  },
+                  {
+                     "name": "view",
+                     "value": "white"
+                  }
+               ]
+            },
+            {
                "name": "s.white",
                "composeReference": "Indicator.S.White",
                "props": [
                   {
                      "name": "size",
                      "value": "s"
+                  },
+                  {
+                     "name": "view",
+                     "value": "white"
+                  }
+               ]
+            },
+            {
+               "name": "xs.default",
+               "composeReference": "Indicator.Xs.Default",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "default"
+                  }
+               ]
+            },
+            {
+               "name": "xs.accent",
+               "composeReference": "Indicator.Xs.Accent",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "accent"
+                  }
+               ]
+            },
+            {
+               "name": "xs.inactive",
+               "composeReference": "Indicator.Xs.Inactive",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "inactive"
+                  }
+               ]
+            },
+            {
+               "name": "xs.positive",
+               "composeReference": "Indicator.Xs.Positive",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "positive"
+                  }
+               ]
+            },
+            {
+               "name": "xs.warning",
+               "composeReference": "Indicator.Xs.Warning",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "warning"
+                  }
+               ]
+            },
+            {
+               "name": "xs.negative",
+               "composeReference": "Indicator.Xs.Negative",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "negative"
+                  }
+               ]
+            },
+            {
+               "name": "xs.black",
+               "composeReference": "Indicator.Xs.Black",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "black"
+                  }
+               ]
+            },
+            {
+               "name": "xs.dark",
+               "composeReference": "Indicator.Xs.Dark",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
+                  },
+                  {
+                     "name": "view",
+                     "value": "white"
+                  }
+               ]
+            },
+            {
+               "name": "xs.white",
+               "composeReference": "Indicator.Xs.White",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xs"
                   },
                   {
                      "name": "view",
