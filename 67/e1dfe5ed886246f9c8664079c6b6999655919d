@@ -1,0 +1,22 @@
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CollapsingNavigationBar.kt
+  s_f8810a5d4bba40::t_9b2a528f37b780 426-427
+  s_f8810a5d4bba40::t_9af3c503052df1 357-359,361-365
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/navigationbar/BaseCollapsingNavigationBar.kt
+  s_f8810a5d4bba40::t_41db8362a4f7da 116-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "67e1dfe5ed886246f9c8664079c6b6999655919d",
+  "prompts": {},
+  "sessions": {
+    "s_f8810a5d4bba40": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "02f85bd4-0f70-4baa-8f8e-31dbb97c8df7",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
