@@ -113,9 +113,12 @@ internal fun BaseCollapsingNavBar(
         ).toPx()
     }
     LaunchedEffect(bottomContentSize) {
-        if (scrollBehavior?.state?.heightOffsetLimit != -bottomContentSize.toFloat() + paddingBottomPx) {
-            scrollBehavior?.state?.heightOffsetLimit =
-                -bottomContentSize.toFloat() + paddingBottomPx
+        // До замера нижнего блока формула даёт положительный лимит, а состояние панели
+        // допускает только неположительный: скролл в этом окне падал с IllegalArgumentException.
+        if (bottomContentSize == 0) return@LaunchedEffect
+        val heightOffsetLimit = (-bottomContentSize.toFloat() + paddingBottomPx).coerceAtMost(0f)
+        if (scrollBehavior?.state?.heightOffsetLimit != heightOffsetLimit) {
+            scrollBehavior?.state?.heightOffsetLimit = heightOffsetLimit
         }
     }
     val collapsedSpacing by style.dimensions.horizontalSpacingValues.getValueAsState(collapsedMotion.context)
