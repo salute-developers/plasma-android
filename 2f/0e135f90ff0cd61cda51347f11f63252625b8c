@@ -1,0 +1,54 @@
+sdds-core/uikit/src/main/kotlin/com/sdds/uikit/internal/base/Utils.kt
+  s_7c8d92a27f4281::t_c81978a0fab98b 179,181,184-189
+  s_7c8d92a27f4281::t_c6cb69af53c094 182-183
+  s_7c8d92a27f4281::t_005333f44d9807 180
+sdds-core/uikit/src/main/kotlin/com/sdds/uikit/Popover.kt
+  s_7c8d92a27f4281::t_96db93c0f6a2d1 292
+  s_7c8d92a27f4281::t_358ea4f02d45a4 437,439
+  s_7c8d92a27f4281::t_b88f890f2a7f95 319,321-323,328
+  s_7c8d92a27f4281::t_2f4b688b255c35 421,423
+  s_e57883618365e4::t_3bad343f1e62c1 425-426,428,430,441,443
+  s_7c8d92a27f4281::t_0bf964747ffba7 74
+  s_7c8d92a27f4281::t_e304687616c466 419-420,422,424,427,429,432,434,438,440,442,445,447,452-454
+  s_9ce6bb96e404f0::t_51e3abe639b069 546-551
+  s_7c8d92a27f4281::t_d4d02ae0dafc96 455-456
+integration-core/preview-sdk-compose/src/commonMain/kotlin/com/sdds/preview/compose/GeneratedStyleSupport.kt
+  s_e57883618365e4::t_a3a8c11ec08dc7 260,262-269
+integration-core/preview-sdk-compose/src/commonTest/kotlin/com/sdds/preview/compose/PreviewEnumTest.kt
+  s_e57883618365e4::t_2a5372721a0da0 24-29,31-42
+  s_e57883618365e4::t_261d53c21a7bd9 30
+sdds-core/uikit/src/main/kotlin/com/sdds/uikit/Autocomplete.kt
+  s_9ce6bb96e404f0::t_f3f2eadcede58a 45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "2f0e135f90ff0cd61cda51347f11f63252625b8c",
+  "prompts": {},
+  "sessions": {
+    "s_7c8d92a27f4281": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "6bfb65d5-0e14-4e0f-ab2a-dda19411312a",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_9ce6bb96e404f0": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "a753ba41-fcd9-4b36-808b-a8276f059124",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_e57883618365e4": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "4353aa37-45b7-4893-b140-db5ed2bd236d",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
