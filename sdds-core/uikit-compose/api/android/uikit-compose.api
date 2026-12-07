@@ -3598,6 +3598,7 @@ public abstract interface class com/sdds/compose/uikit/EditableColors {
 	public abstract fun getCursorColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getPlaceholderBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
@@ -3618,6 +3619,10 @@ public abstract interface class com/sdds/compose/uikit/EditableColorsBuilder {
 	public abstract fun iconColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public abstract fun iconColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public abstract fun iconColor-8_81llA (J)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public abstract fun placeholderColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public abstract fun placeholderColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public abstract fun placeholderColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public abstract fun placeholderColor-8_81llA (J)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public abstract fun textBrush (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public abstract fun textColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
@@ -3634,6 +3639,9 @@ public final class com/sdds/compose/uikit/EditableColorsBuilder$DefaultImpls {
 	public static fun iconColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public static fun iconColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public static fun iconColor-8_81llA (Lcom/sdds/compose/uikit/EditableColorsBuilder;J)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public static fun placeholderColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public static fun placeholderColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
+	public static fun placeholderColor-8_81llA (Lcom/sdds/compose/uikit/EditableColorsBuilder;J)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public static fun textColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public static fun textColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
 	public static fun textColor (Lcom/sdds/compose/uikit/EditableColorsBuilder;Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableColorsBuilder;
@@ -3674,8 +3682,8 @@ public final class com/sdds/compose/uikit/EditableIconPlacement : java/lang/Enum
 }
 
 public final class com/sdds/compose/uikit/EditableKt {
-	public static final fun Editable-i1sj-y4 (Landroidx/compose/ui/text/input/TextFieldValue;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/EditableStyle;Lkotlin/jvm/functions/Function2;ZZZLandroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;IIILcom/sdds/compose/uikit/EditableIconPlacement;Landroidx/compose/ui/text/input/VisualTransformation;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/runtime/Composer;III)V
-	public static final fun Editable-i1sj-y4 (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/EditableStyle;Lkotlin/jvm/functions/Function2;ZZZLandroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;IIILcom/sdds/compose/uikit/EditableIconPlacement;Landroidx/compose/ui/text/input/VisualTransformation;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/runtime/Composer;III)V
+	public static final fun Editable-dLaABWQ (Landroidx/compose/ui/text/input/TextFieldValue;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/EditableStyle;Lkotlin/jvm/functions/Function2;ZZZLandroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;IIILcom/sdds/compose/uikit/EditableIconPlacement;Landroidx/compose/ui/text/input/VisualTransformation;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/sdds/compose/uikit/motion/Motion;Ljava/lang/String;Landroidx/compose/runtime/Composer;III)V
+	public static final fun Editable-dLaABWQ (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/EditableStyle;Lkotlin/jvm/functions/Function2;ZZZLandroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;IIILcom/sdds/compose/uikit/EditableIconPlacement;Landroidx/compose/ui/text/input/VisualTransformation;Lkotlin/jvm/functions/Function1;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/sdds/compose/uikit/motion/Motion;Ljava/lang/String;Landroidx/compose/runtime/Composer;III)V
 }
 
 public final class com/sdds/compose/uikit/EditableStates : java/lang/Enum, com/sdds/compose/uikit/interactions/ValueState {
@@ -3690,6 +3698,7 @@ public abstract interface class com/sdds/compose/uikit/EditableStyle : com/sdds/
 	public abstract fun getColors ()Lcom/sdds/compose/uikit/EditableColors;
 	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/EditableDimensions;
 	public abstract fun getDisableAlpha ()F
+	public abstract fun getPlaceholderStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextStyle ()Landroidx/compose/ui/text/TextStyle;
 	public abstract fun getTextStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
@@ -3703,12 +3712,15 @@ public abstract interface class com/sdds/compose/uikit/EditableStyleBuilder : co
 	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 	public abstract fun disableAlpha (F)Lcom/sdds/compose/uikit/EditableStyleBuilder;
+	public abstract fun placeholderStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/EditableStyleBuilder;
+	public abstract fun placeholderStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 	public abstract fun textStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 	public abstract fun textStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/EditableStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/EditableStyleBuilder;)Ljava/lang/Object;
+	public static fun placeholderStyle (Lcom/sdds/compose/uikit/EditableStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 	public static fun textStyle (Lcom/sdds/compose/uikit/EditableStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/EditableStyleBuilder;
 }
 
@@ -12733,6 +12745,8 @@ public abstract interface class com/sdds/compose/uikit/motion/components/editabl
 	public static final field Companion Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyle$Companion;
 	public abstract fun getCursorColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
 	public abstract fun getIconColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getPlaceholderColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getPlaceholderStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
 	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
 	public abstract fun getTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
 }
@@ -12744,6 +12758,8 @@ public final class com/sdds/compose/uikit/motion/components/editable/EditableMot
 public abstract interface class com/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
 	public abstract fun cursorColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder;
 	public abstract fun iconColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder;
+	public abstract fun placeholderColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder;
+	public abstract fun placeholderStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder;
 	public abstract fun textBrush (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder;
 	public abstract fun textStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/editable/EditableMotionStyleBuilder;
 }

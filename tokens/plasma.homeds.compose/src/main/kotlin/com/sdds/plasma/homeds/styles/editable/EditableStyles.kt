@@ -8,6 +8,7 @@
 package com.sdds.plasma.homeds.styles.editable
 
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.unit.dp
 import com.sdds.compose.uikit.EditableStates
 import com.sdds.compose.uikit.EditableStyle
@@ -132,6 +133,12 @@ private val EditableStyleBuilder.invariantProps: EditableStyleBuilder
                 ),
             )
             cursorColor(PlasmaHomeDsTheme.colors.textDefaultAccent.asStatefulValue())
+            placeholderColor(
+                SolidColor(PlasmaHomeDsTheme.colors.textDefaultTertiary).asStatefulValue(
+                    setOf(EditableStates.ReadOnly)
+                        to SolidColor(PlasmaHomeDsTheme.colors.textDefaultTertiary.multiplyAlpha(0.4f)),
+                ),
+            )
         }
 
 public val Editable.H1: WrapperEditableH1
@@ -140,6 +147,7 @@ public val Editable.H1: WrapperEditableH1
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.headerH1Bold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.headerH1Bold)
         .dimensions {
             iconMargin(8.0.dp)
             iconSize(52.0.dp)
@@ -152,6 +160,7 @@ public val Editable.H2: WrapperEditableH2
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.headerH2Bold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.headerH2Bold)
         .dimensions {
             iconMargin(8.0.dp)
             iconSize(24.0.dp)
@@ -164,6 +173,7 @@ public val Editable.H3: WrapperEditableH3
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.headerH3Bold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.headerH3Bold)
         .dimensions {
             iconMargin(6.0.dp)
             iconSize(24.0.dp)
@@ -176,6 +186,7 @@ public val Editable.H4: WrapperEditableH4
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.headerH4Bold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.headerH4Bold)
         .dimensions {
             iconMargin(6.0.dp)
             iconSize(24.0.dp)
@@ -188,6 +199,7 @@ public val Editable.H5: WrapperEditableH5
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.headerH5Bold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.headerH5Bold)
         .dimensions {
             iconMargin(6.0.dp)
             iconSize(24.0.dp)
@@ -200,6 +212,7 @@ public val Editable.H6: WrapperEditableH6
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.headerH6Bold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.headerH6Bold)
         .dimensions {
             iconMargin(2.0.dp)
             iconSize(16.0.dp)
@@ -212,6 +225,7 @@ public val Editable.BodyL: WrapperEditableBodyL
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.bodyLBold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.bodyLBold)
         .dimensions {
             iconMargin(6.0.dp)
             iconSize(22.0.dp)
@@ -224,6 +238,7 @@ public val Editable.BodyM: WrapperEditableBodyM
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.bodyMBold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.bodyMBold)
         .dimensions {
             iconMargin(6.0.dp)
             iconSize(20.0.dp)
@@ -236,6 +251,7 @@ public val Editable.BodyS: WrapperEditableBodyS
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.bodySBold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.bodySBold)
         .dimensions {
             iconMargin(2.0.dp)
             iconSize(18.0.dp)
@@ -248,6 +264,7 @@ public val Editable.BodyXs: WrapperEditableBodyXs
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.bodyXsBold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.bodyXsBold)
         .dimensions {
             iconMargin(2.0.dp)
             iconSize(14.0.dp)
@@ -260,6 +277,7 @@ public val Editable.BodyXxs: WrapperEditableBodyXxs
     get() = EditableStyle.builder(this)
         .invariantProps
         .textStyle(PlasmaHomeDsTheme.typography.bodyXxsBold)
+        .placeholderStyle(PlasmaHomeDsTheme.typography.bodyXxsBold)
         .dimensions {
             iconMargin(2.0.dp)
             iconSize(12.0.dp)

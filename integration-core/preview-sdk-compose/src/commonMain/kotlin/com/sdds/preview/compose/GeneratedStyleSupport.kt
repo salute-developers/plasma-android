@@ -134,7 +134,8 @@ private fun PreviewPropertyValue.literalPrimitive(): JsonPrimitive? =
 
 /** Вложенные стили payload и фабрики для их построения. */
 public class PreviewStyleContext(
-    /** Вложенные стили по идентификаторам. */ public val styles: Map<String, PreviewStyle>,
+    /** Вложенные стили по идентификаторам. */
+    public val styles: Map<String, PreviewStyle>,
     /** Фабрики по `componentId` компонента, которому принадлежит стиль. */
     public val factories: Map<String, GeneratedStyleFactory<*>>,
 ) {
@@ -257,8 +258,14 @@ public fun PreviewPayload.styleContext(factories: Map<String, GeneratedStyleFact
 /** Разрешает значение enum по тем же правилам, что Theme Builder: имя конфигурации, default, суффикс. */
 public fun <T : Enum<T>> PreviewPropertyValue.enumValue(values: Map<String, T>): T? {
     val name = stringValue() ?: return null
-    values.entries.firstOrNull { it.key.equals(name, ignoreCase = true) }?.let { return it.value }
-    if (name.equals("default", ignoreCase = true)) return values.values.firstOrNull()
+    val exact = values.entries.firstOrNull { it.key.equals(name, ignoreCase = true) }?.value
     val normalized = name.replace("-", "")
-    return values.values.filter { normalized.endsWith(it.name, ignoreCase = true) }.maxByOrNull { it.name.length }
+    val bySuffix = values.values
+        .filter { normalized.endsWith(it.name, ignoreCase = true) }
+        .maxByOrNull { it.name.length }
+    return when {
+        exact != null -> exact
+        name.equals("default", ignoreCase = true) -> values.values.firstOrNull()
+        else -> bySuffix
+    }
 }
