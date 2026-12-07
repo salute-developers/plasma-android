@@ -1,0 +1,42 @@
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Editable.kt
+  s_4dbe0354dd5c7b::t_1417d0d1c33411 75,99
+  s_4dbe0354dd5c7b::t_4efbac9bd79bfa 216,240
+  s_4dbe0354dd5c7b::t_14953b2ef3b915 5
+  s_4dbe0354dd5c7b::t_6d69125b80f7f8 273
+  s_4dbe0354dd5c7b::t_84bf3c4ab1edfc 316-317
+  s_4dbe0354dd5c7b::t_11ef5c506d3245 109-110,113-121,127-128,136-137,157-160,162-171
+  s_4dbe0354dd5c7b::t_959bb5df5afd5d 161
+  s_4dbe0354dd5c7b::t_22645cef2b535e 374-387,393-406
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/EditableStyle.kt
+  s_4dbe0354dd5c7b::t_e1e3b0ee7cf290 53-57
+  s_4dbe0354dd5c7b::t_f3cf49cde50a0d 162
+  s_4dbe0354dd5c7b::t_272ad4378fd894 52,97,313-335
+  s_4dbe0354dd5c7b::t_2a09d719e11945 150,383,391
+  s_4dbe0354dd5c7b::t_5f6c73e68bd808 127,136,148-149
+  s_4dbe0354dd5c7b::t_93609f5af354d6 98-108
+  s_4dbe0354dd5c7b::t_b710ede37d1fd9 208-213
+  s_4dbe0354dd5c7b::t_b1030180291df5 151
+  s_4dbe0354dd5c7b::t_2937f44bd814de 336
+  s_4dbe0354dd5c7b::t_0cda41d3b4dc3a 384-386
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/editable/EditableMotionStyle.kt
+  s_4dbe0354dd5c7b::t_376e95f85153b7 88-97
+  s_4dbe0354dd5c7b::t_c68825f3fc00c2 44-53
+  s_4dbe0354dd5c7b::t_4b63e6ee0ebf39 106-107,115-116
+  s_4dbe0354dd5c7b::t_3282f47dd4bc1e 134-141,148-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "362ef9bdb4283d0a05e3d168e6df1fad4ea6680e",
+  "prompts": {},
+  "sessions": {
+    "s_4dbe0354dd5c7b": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "3670adc2-0626-4f53-a6f9-1d7563a58e78",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
