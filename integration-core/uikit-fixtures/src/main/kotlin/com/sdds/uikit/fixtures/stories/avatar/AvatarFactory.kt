@@ -28,7 +28,7 @@ fun avatar(
 fun avatarGroup(
     context: Context,
     style: Int? = null,
-    state: AvatarUiState? = null,
+    state: AvatarGroupUiState? = null,
 ): AvatarGroup {
     return AvatarGroup(context.styleWrapper(style))
         .apply {
@@ -80,7 +80,7 @@ fun Avatar.applyState(state: AvatarUiState?): Avatar = apply {
 /**
  * Применяет [AvatarUiState] к [AvatarGroup]
  */
-fun AvatarGroup.applyState(state: AvatarUiState?): AvatarGroup = apply {
+fun AvatarGroup.applyState(state: AvatarGroupUiState?): AvatarGroup = apply {
     state ?: return@apply
     (adapter as? AvatarAdapter)?.updateState(state)
     threshold = state.threshold
@@ -88,9 +88,9 @@ fun AvatarGroup.applyState(state: AvatarUiState?): AvatarGroup = apply {
 
 private class AvatarAdapter : AvatarGroup.Adapter() {
 
-    private var _state: AvatarUiState = AvatarUiState()
+    private var _state: AvatarGroupUiState = AvatarGroupUiState()
 
-    fun updateState(state: AvatarUiState) {
+    fun updateState(state: AvatarGroupUiState) {
         _state = state
         notifyAvatarGroupChanged()
     }

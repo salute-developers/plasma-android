@@ -21,4 +21,23 @@ class PreviewEnumTest {
         assertEquals(TextFieldType.RequiredStart, value("required-start").enumValue(fields))
         assertNull(value("missing").enumValue(fields))
     }
+
+    @Test
+    fun `default keyword resolves to the first entry`() {
+        val variants = mapOf("Primary" to Variant.Primary, "Secondary" to Variant.Secondary)
+        assertEquals(Variant.Primary, value("default").enumValue(variants))
+        assertEquals(Variant.Primary, value("DEFAULT").enumValue(variants))
+        assertNull(value("default").enumValue(emptyMap<String, Variant>()))
+    }
+
+    @Test
+    fun `exact key is preferred over the suffix rule`() {
+        assertEquals(Variant.Secondary, value("primary").enumValue(mapOf("Primary" to Variant.Secondary)))
+    }
+
+    private enum class Variant {
+        Default,
+        Primary,
+        Secondary,
+    }
 }

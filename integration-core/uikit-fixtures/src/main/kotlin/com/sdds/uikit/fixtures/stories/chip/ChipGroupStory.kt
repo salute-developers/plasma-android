@@ -20,7 +20,7 @@ import com.sdds.uikit.fixtures.stories.ChipUiStateTransformer
  */
 @Story
 object ChipGroupStory : ViewBaseStory<ChipUiState, ChipGroup>(
-    ComponentKey.Chip,
+    ComponentKey.ChipGroup,
     ChipUiState(),
     ChipUiStatePropertiesProducer,
     ChipUiStateTransformer,

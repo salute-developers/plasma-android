@@ -102,7 +102,7 @@ fun IconButton.applyState(state: ButtonUiState?): IconButton = apply {
 fun buttonGroup(
     context: Context,
     style: Int? = null,
-    state: ButtonUiState? = ButtonUiState(),
+    state: ButtonGroupUiState? = ButtonGroupUiState(),
     iconButton: Boolean = false,
 ): ButtonGroup {
     return ButtonGroup(context.styleWrapper(style))
@@ -115,22 +115,23 @@ fun buttonGroup(
 /**
  * Применяет [ButtonUiState] к [ButtonGroup]
  */
-fun ButtonGroup.applyState(state: ButtonUiState?, iconButton: Boolean = false): ButtonGroup = apply {
+fun ButtonGroup.applyState(state: ButtonGroupUiState?, iconButton: Boolean = false): ButtonGroup = apply {
     state ?: return@apply
     removeAllViews()
     orientation = state.orientation.orientationState
     isEnabled = state.enabled
+    val buttonState = ButtonUiState(enabled = isEnabled)
     repeat(state.amount) {
         addView(
             if (iconButton) {
                 iconButton(
                     context = context,
-                    state = state,
+                    state = buttonState,
                 ).apply { id = it }
             } else {
                 basicButton(
                     context = context,
-                    state = state,
+                    state = buttonState,
                 ).apply { id = it }
             },
         )

@@ -176,15 +176,17 @@ internal fun View.getScreenRect(): Rect {
 
 internal fun View.getVisibleDisplayFrame(): Rect {
     if (!isAttachedToWindow) return Rect()
-    return Rect().apply {
-        val insets = WindowInsetsCompat.toWindowInsetsCompat(rootWindowInsets)
-            .getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
-        rootView.getWindowVisibleDisplayFrame(this)
-        left += insets.left
-        top += insets.top
-        right -= insets.right
-        bottom -= insets.bottom
-    }
+    val root = rootView
+    val insets = WindowInsetsCompat.toWindowInsetsCompat(root.rootWindowInsets, this)
+        .getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
+    // Координаты — экранные, как у getScreenRect: именно с ним сравнивается прямоугольник триггера.
+    // Отступы системных панелей и клавиатуры вычитаются один раз, иначе область занижается вдвое.
+    val frame = root.getScreenRect()
+    frame.left += insets.left
+    frame.top += insets.top
+    frame.right -= insets.right
+    frame.bottom -= insets.bottom
+    return frame
 }
 
 internal val ZeroSize = Size(0, 0)
