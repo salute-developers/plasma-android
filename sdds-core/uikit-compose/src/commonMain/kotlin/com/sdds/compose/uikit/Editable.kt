@@ -155,7 +155,7 @@ fun Editable(
                 interactionSource = motion.context.interactionSource,
                 cursorBrush = cursorColor,
                 decorationBox = { innerTextField ->
-                    Box {
+                    Box(propagateMinConstraints = true) {
                         if (!placeholderText.isNullOrEmpty() && value.text.isEmpty()) {
                             Text(
                                 modifier = Modifier.fillMaxWidth(),

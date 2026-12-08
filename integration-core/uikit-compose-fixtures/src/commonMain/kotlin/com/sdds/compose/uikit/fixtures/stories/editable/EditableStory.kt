@@ -36,7 +36,6 @@ data class EditableUiState(
     val enabled: Boolean = true,
     val singleLine: Boolean = true,
     val readonly: Boolean = false,
-    val placeHolder: String = "Placeholder",
     val iconPlacement: EditableIconPlacement = EditableIconPlacement.Relative,
     val textAlign: EditableTextAlign = EditableTextAlign.Start,
 ) : UiState {
@@ -86,7 +85,6 @@ object EditableStory : ComposeBaseStory<EditableUiState, EditableStyle>(
                     contentDescription = null,
                 )
             },
-            placeholderText = state.placeHolder,
             iconPlacement = state.iconPlacement,
             textAlign = state.textAlign.align,
             singleLine = state.singleLine,
