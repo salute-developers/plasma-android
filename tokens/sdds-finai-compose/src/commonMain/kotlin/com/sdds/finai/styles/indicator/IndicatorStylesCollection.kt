@@ -204,7 +204,7 @@ public fun IndicatorStyles.Default.resolve(
         IndicatorStyles.IndicatorLNegative
     size == IndicatorDefaultSize.L && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorLBlack
-    size == IndicatorDefaultSize.L && view == IndicatorDefaultView.White ->
+    size == IndicatorDefaultSize.L && view == IndicatorDefaultView.Dark ->
         IndicatorStyles.IndicatorLDark
     size == IndicatorDefaultSize.L && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorLWhite
@@ -222,7 +222,7 @@ public fun IndicatorStyles.Default.resolve(
         IndicatorStyles.IndicatorMNegative
     size == IndicatorDefaultSize.M && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorMBlack
-    size == IndicatorDefaultSize.M && view == IndicatorDefaultView.White ->
+    size == IndicatorDefaultSize.M && view == IndicatorDefaultView.Dark ->
         IndicatorStyles.IndicatorMDark
     size == IndicatorDefaultSize.M && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorMWhite
@@ -240,7 +240,7 @@ public fun IndicatorStyles.Default.resolve(
         IndicatorStyles.IndicatorSNegative
     size == IndicatorDefaultSize.S && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorSBlack
-    size == IndicatorDefaultSize.S && view == IndicatorDefaultView.White ->
+    size == IndicatorDefaultSize.S && view == IndicatorDefaultView.Dark ->
         IndicatorStyles.IndicatorSDark
     size == IndicatorDefaultSize.S && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorSWhite
@@ -258,7 +258,7 @@ public fun IndicatorStyles.Default.resolve(
         IndicatorStyles.IndicatorXsNegative
     size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Black ->
         IndicatorStyles.IndicatorXsBlack
-    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.White ->
+    size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.Dark ->
         IndicatorStyles.IndicatorXsDark
     size == IndicatorDefaultSize.Xs && view == IndicatorDefaultView.White ->
         IndicatorStyles.IndicatorXsWhite
