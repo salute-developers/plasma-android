@@ -1,0 +1,19 @@
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Editable.kt
+  s_e21225063f13ee::t_49c981c4bc5b4e 158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "356a297595c49635bfa4199a3e5efdac90ad1d42",
+  "prompts": {},
+  "sessions": {
+    "s_e21225063f13ee": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "a360ef90-2651-44b1-abbc-eb35052b0cbe",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
