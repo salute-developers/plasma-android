@@ -1,0 +1,16 @@
+tokens/sdds-finai-compose/.sdds/config-info-compose.json
+  h_f430e2ee00957b 481,607,733,859
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/indicator/IndicatorStylesCollection.kt
+  h_f430e2ee00957b 207,225,243,261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "4630df7364e8527f1aa1d85c92220a34d19c5f2f",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
