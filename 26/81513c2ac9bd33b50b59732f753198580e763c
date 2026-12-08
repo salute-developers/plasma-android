@@ -1,0 +1,48 @@
+openspec/changes/add-calendar-grid/design.md
+  s_1934fddd99a7ad::t_3bb8b2e1f8fbb1 203-205
+  s_1934fddd99a7ad::t_8e2b0469776836 174-186
+  s_1934fddd99a7ad::t_4f0a8d92d5da61 161
+  s_1934fddd99a7ad::t_688235a6ee481d 94
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarClickLogicTest.kt
+  s_1934fddd99a7ad::t_2c422b616d8a06 188-221
+  s_1934fddd99a7ad::t_46fb3e454eda43 9-10
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CalendarState.kt
+  s_1934fddd99a7ad::t_ec6ecd28e9cf2b 13-14,18-27
+  s_1934fddd99a7ad::t_007570f92ff237 69
+  s_1934fddd99a7ad::t_c999ebeeedf0e3 155
+  s_1934fddd99a7ad::t_402194d04eabb8 70
+  s_1934fddd99a7ad::t_6c569cb9b0bdc2 98-100
+  s_1934fddd99a7ad::t_cd98b274870170 129-131,133-134,136-137,143-144,146-147
+  s_1934fddd99a7ad::t_4ebde2e1163955 166-171,181
+  s_1934fddd99a7ad::t_b78b964eca6e84 193-194,196,208-213
+  s_1934fddd99a7ad::t_b31341150b6be0 28
+openspec/changes/add-calendar-grid/specs/calendar/spec.md
+  s_1934fddd99a7ad::t_eb6470b153bbfd 46-60
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Calendar.kt
+  s_1934fddd99a7ad::t_5ed6dea3e54d3a 6
+  s_1934fddd99a7ad::t_1750a9e8e27586 104-107
+  s_1934fddd99a7ad::t_51455721b9fcc4 153
+  s_1934fddd99a7ad::t_d59408b42a0b01 186-194
+  s_1934fddd99a7ad::t_1cb4f8cd3751b4 97
+  s_1934fddd99a7ad::t_53de48efe6f43d 83
+  s_1934fddd99a7ad::t_b5f348d0223257 43-44
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/DaySelection.kt
+  s_1934fddd99a7ad::t_3f96e2c914b982 17
+  s_1934fddd99a7ad::t_6240f9426a0b03 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "2681513c2ac9bd33b50b59732f753198580e763c",
+  "prompts": {},
+  "sessions": {
+    "s_1934fddd99a7ad": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "abf98e32-e043-43b5-bab4-31d8c633767b",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
