@@ -45,7 +45,7 @@ object IconTabItemStory : ComposeBaseStory<IconTabItemUiState, TabItemStyle>(
             style = style,
             isSelected = state.selected,
             icon = imageVectorSource(SddsIcons.Plasma24),
-            actionIcon = if (state.action) imageVectorSource(SddsIcons.Plasma24) else null,
+            actionIcon = style.actionIconSource.takeIf { state.action },
             count = state.count.takeIf { it.isNotEmpty() },
         )
     }
