@@ -5,8 +5,8 @@ import com.sdds.sandbox.ComponentKey
 import com.sdds.sandbox.Story
 import com.sdds.sandbox.ViewBaseStory
 import com.sdds.uikit.ButtonGroup
-import com.sdds.uikit.fixtures.stories.ButtonUiStatePropertiesProducer
-import com.sdds.uikit.fixtures.stories.ButtonUiStateTransformer
+import com.sdds.uikit.fixtures.stories.ButtonGroupUiStatePropertiesProducer
+import com.sdds.uikit.fixtures.stories.ButtonGroupUiStateTransformer
 
 /**
  * История компонента ButtonGroup для сторибука.
@@ -16,18 +16,18 @@ import com.sdds.uikit.fixtures.stories.ButtonUiStateTransformer
  * @see ComponentKey.ButtonGroup
  */
 @Story
-object ButtonGroupStory : ViewBaseStory<ButtonUiState, ButtonGroup>(
+object ButtonGroupStory : ViewBaseStory<ButtonGroupUiState, ButtonGroup>(
     ComponentKey.ButtonGroup,
-    ButtonUiState(),
-    ButtonUiStatePropertiesProducer,
-    ButtonUiStateTransformer,
+    ButtonGroupUiState(),
+    ButtonGroupUiStatePropertiesProducer,
+    ButtonGroupUiStateTransformer,
 ) {
 
     override fun getComponent(context: Context): ButtonGroup {
         return buttonGroup(context)
     }
 
-    override fun onComponentUpdate(component: ButtonGroup, state: ButtonUiState) {
+    override fun onComponentUpdate(component: ButtonGroup, state: ButtonGroupUiState) {
         component.applyState(state)
     }
 }

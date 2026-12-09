@@ -42,6 +42,9 @@ open class Autocomplete @JvmOverloads constructor(
             }
             inputMethodMode = PopupWindow.INPUT_METHOD_NEEDED
             isFocusable = false
+            // Без фокуса окна закрытие по тапу вне попапа доступно только через подписку на
+            // внешние касания: она включает FLAG_WATCH_OUTSIDE_TOUCH и доставку ACTION_OUTSIDE.
+            isOutsideTouchable = true
             clipHeight = true
             itemListView.itemAnimator = null
             offset = 0

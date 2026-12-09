@@ -18,7 +18,6 @@ const val AVATAR_REMOTE_URL = "https://cdn.costumewall.com/wp-content/uploads/20
  * @property status статус [Avatar.Status]
  * @property exampleMode режим отображения аватара
  * @property fullName имя пользователя
- * @property threshold имя пользователя
  * @property extra обвесы (badge, counter)
  * @property extraPlacement расположение обвесов
  * @property badgeText текст badge
@@ -34,7 +33,6 @@ data class AvatarUiState(
     val status: Avatar.Status = Avatar.Status.ACTIVE,
     val exampleMode: ExampleMode = ExampleMode.Local,
     val fullName: String? = "Michael Scott",
-    val threshold: Int = 3,
     val extra: AvatarExtra = AvatarExtra.None,
     val extraPlacement: AvatarExtraPlacement = AvatarExtraPlacement.TOP_START,
     val badgeText: String = "Label",
