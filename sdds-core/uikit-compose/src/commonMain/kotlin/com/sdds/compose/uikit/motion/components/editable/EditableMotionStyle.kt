@@ -41,6 +41,16 @@ interface EditableMotionStyle : MotionStyle {
      */
     val textStyle: MotionProperty<TextStyle>
 
+    /**
+     * Анимационное свойство стиля текста-заглушки.
+     */
+    val placeholderStyle: MotionProperty<TextStyle>
+
+    /**
+     * Анимация изменения кисти текста-заглушки.
+     */
+    val placeholderColor: MotionProperty<Brush>
+
     companion object {
 
         /**
@@ -75,6 +85,16 @@ interface EditableMotionStyleBuilder : MotionStyleBuilder<EditableMotionStyle> {
      * Устанавливает анимационное свойство стиля текста.
      */
     fun textStyle(style: MotionProperty<TextStyle>): EditableMotionStyleBuilder
+
+    /**
+     * Устанавливает анимационное свойство стиля текста-заглушки.
+     */
+    fun placeholderStyle(style: MotionProperty<TextStyle>): EditableMotionStyleBuilder
+
+    /**
+     * Устанавливает анимацию изменения цвета текста-заглушки.
+     */
+    fun placeholderColor(color: MotionProperty<Brush>): EditableMotionStyleBuilder
 }
 
 @Immutable
@@ -83,6 +103,8 @@ private class EditableMotionStyleImpl(
     override val textColor: MotionProperty<Brush>,
     override val textStyle: MotionProperty<TextStyle>,
     override val cursorColor: MotionProperty<Brush>,
+    override val placeholderStyle: MotionProperty<TextStyle>,
+    override val placeholderColor: MotionProperty<Brush>,
 ) : EditableMotionStyle {
 
     class Builder : EditableMotionStyleBuilder {
@@ -90,6 +112,8 @@ private class EditableMotionStyleImpl(
         private var cursorColor: MotionProperty<Brush>? = null
         private var textColor: MotionProperty<Brush>? = null
         private var textStyle: MotionProperty<TextStyle>? = null
+        private var placeholderStyle: MotionProperty<TextStyle>? = null
+        private var placeholderColor: MotionProperty<Brush>? = null
 
         override fun iconColor(color: MotionProperty<Brush>) = apply {
             this.iconColor = color
@@ -107,12 +131,22 @@ private class EditableMotionStyleImpl(
             this.textStyle = style
         }
 
+        override fun placeholderStyle(style: MotionProperty<TextStyle>) = apply {
+            this.placeholderStyle = style
+        }
+
+        override fun placeholderColor(color: MotionProperty<Brush>) = apply {
+            this.placeholderColor = color
+        }
+
         override fun style(): EditableMotionStyle {
             return EditableMotionStyleImpl(
                 iconColor = iconColor ?: noMotion(),
                 cursorColor = cursorColor ?: noMotion(),
                 textColor = textColor ?: noMotion(),
                 textStyle = textStyle ?: noMotion(),
+                placeholderStyle = placeholderStyle ?: noMotion(),
+                placeholderColor = placeholderColor ?: noMotion(),
             )
         }
     }

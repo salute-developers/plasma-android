@@ -134,7 +134,8 @@ private fun PreviewPropertyValue.literalPrimitive(): JsonPrimitive? =
 
 /** Вложенные стили payload и фабрики для их построения. */
 public class PreviewStyleContext(
-    /** Вложенные стили по идентификаторам. */ public val styles: Map<String, PreviewStyle>,
+    /** Вложенные стили по идентификаторам. */
+    public val styles: Map<String, PreviewStyle>,
     /** Фабрики по `componentId` компонента, которому принадлежит стиль. */
     public val factories: Map<String, GeneratedStyleFactory<*>>,
 ) {

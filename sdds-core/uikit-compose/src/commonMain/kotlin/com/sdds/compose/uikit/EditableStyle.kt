@@ -50,6 +50,12 @@ interface EditableStyle : Style {
     val textStyles: StatefulValue<TextStyle>
 
     /**
+     * Стиль текста-заглушки, отображаемого когда значение в [Editable] пустое.
+     * По умолчанию совпадает со стилем текста
+     */
+    val placeholderStyles: StatefulValue<TextStyle>
+
+    /**
      * Цвета компонента
      */
     val colors: EditableColors
@@ -89,6 +95,18 @@ interface EditableStyleBuilder : StyleBuilder<EditableStyle> {
     fun textStyle(textStyle: StatefulValue<TextStyle>): EditableStyleBuilder
 
     /**
+     * Устанавливает стиль текста-заглушки
+     */
+    fun placeholderStyle(placeholderStyle: TextStyle): EditableStyleBuilder =
+        placeholderStyle(placeholderStyle.asStatefulValue())
+
+    /**
+     * Устанавливает стили текста-заглушки.
+     * По умолчанию совпадает с [textStyle]
+     */
+    fun placeholderStyle(placeholderStyle: StatefulValue<TextStyle>): EditableStyleBuilder
+
+    /**
      * Устанавливает цвета с помощью [builder]
      */
     @Composable
@@ -106,6 +124,7 @@ private data class DefaultEditableStyle(
     override val dimensions: EditableDimensions,
     override val disableAlpha: Float,
     override val textStyles: StatefulValue<TextStyle>,
+    override val placeholderStyles: StatefulValue<TextStyle>,
 ) : EditableStyle {
 
     @Deprecated("use textStyles", replaceWith = ReplaceWith("textStyles"))
@@ -114,6 +133,7 @@ private data class DefaultEditableStyle(
     class Builder : EditableStyleBuilder {
         private var disableAlpha: Float? = null
         private var textStyle: StatefulValue<TextStyle>? = null
+        private var placeholderStyle: StatefulValue<TextStyle>? = null
         private val colorsBuilder: EditableColorsBuilder = EditableColors.builder()
         private val dimensionsBuilder: EditableDimensionsBuilder = EditableDimensions.builder()
 
@@ -123,6 +143,10 @@ private data class DefaultEditableStyle(
 
         override fun textStyle(textStyle: StatefulValue<TextStyle>): EditableStyleBuilder = apply {
             this.textStyle = textStyle
+        }
+
+        override fun placeholderStyle(placeholderStyle: StatefulValue<TextStyle>): EditableStyleBuilder = apply {
+            this.placeholderStyle = placeholderStyle
         }
 
         @Composable
@@ -135,6 +159,7 @@ private data class DefaultEditableStyle(
 
         override fun style(): EditableStyle = DefaultEditableStyle(
             textStyles = textStyle ?: TextStyle.Default.asStatefulValue(),
+            placeholderStyles = placeholderStyle ?: textStyle ?: TextStyle.Default.asStatefulValue(),
             colors = colorsBuilder.build(),
             dimensions = dimensionsBuilder.build(),
             disableAlpha = disableAlpha ?: 0.4f,
@@ -179,6 +204,12 @@ interface EditableColors {
      * Цвет курсора
      */
     val cursorBrush: StatefulValue<Brush>
+
+    /**
+     * Цвет текста-заглушки.
+     * По умолчанию совпадает с цветом текста
+     */
+    val placeholderBrush: StatefulValue<Brush>
 
     companion object {
         /**
@@ -280,6 +311,30 @@ interface EditableColorsBuilder {
     fun cursorBrush(cursorColor: StatefulValue<Brush>): EditableColorsBuilder
 
     /**
+     * Устанавливает цвет текста-заглушки
+     */
+    fun placeholderColor(placeholderColor: Color): EditableColorsBuilder =
+        placeholderColor(placeholderColor.asStatefulBrush())
+
+    /**
+     * Устанавливает цвет текста-заглушки
+     */
+    fun placeholderColor(placeholderColor: InteractiveColor): EditableColorsBuilder =
+        placeholderColor(placeholderColor.asStatefulBrush())
+
+    /**
+     * Устанавливает цвет текста-заглушки
+     */
+    fun placeholderColor(placeholderColor: Brush): EditableColorsBuilder =
+        placeholderColor(placeholderColor.asStatefulValue())
+
+    /**
+     * Устанавливает цвет [placeholderColor].
+     * По умолчанию совпадает с цветом текста
+     */
+    fun placeholderColor(placeholderColor: StatefulValue<Brush>): EditableColorsBuilder
+
+    /**
      * Вернёт [EditableColors]
      */
     fun build(): EditableColors
@@ -289,6 +344,7 @@ private data class DefaultEditableColors(
     override val textBrush: StatefulValue<Brush>,
     override val iconBrush: StatefulValue<Brush>,
     override val cursorBrush: StatefulValue<Brush>,
+    override val placeholderBrush: StatefulValue<Brush>,
 
 ) : EditableColors {
     @Deprecated("use textBrush", replaceWith = ReplaceWith("textBrush"))
@@ -310,6 +366,7 @@ private data class DefaultEditableColors(
         private var textColor: StatefulValue<Brush>? = null
         private var iconColor: StatefulValue<Brush>? = null
         private var cursorColor: StatefulValue<Brush>? = null
+        private var placeholderColor: StatefulValue<Brush>? = null
 
         override fun textBrush(textColor: StatefulValue<Brush>): EditableColorsBuilder = apply {
             this.textColor = textColor
@@ -323,10 +380,15 @@ private data class DefaultEditableColors(
             this.cursorColor = cursorColor
         }
 
+        override fun placeholderColor(placeholderColor: StatefulValue<Brush>) = apply {
+            this.placeholderColor = placeholderColor
+        }
+
         override fun build(): EditableColors = DefaultEditableColors(
             textBrush = textColor ?: Color.Black.asStatefulBrush(),
             iconBrush = iconColor ?: Color.DarkGray.asStatefulBrush(),
             cursorBrush = cursorColor ?: Color.DarkGray.asStatefulBrush(),
+            placeholderBrush = placeholderColor ?: Color.LightGray.asStatefulBrush(),
         )
     }
 }
