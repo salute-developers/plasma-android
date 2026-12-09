@@ -1,4 +1,6 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.theme.subthemes
 
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -7,6 +9,7 @@ import com.sdds.plasma.homeds.theme.LocalPlasmaHomeDsColors
 import com.sdds.plasma.homeds.theme.LocalPlasmaHomeDsGradients
 import com.sdds.plasma.homeds.theme.PlasmaHomeDsTheme
 import kotlin.Boolean
+import kotlin.Suppress
 import kotlin.Unit
 
 /**

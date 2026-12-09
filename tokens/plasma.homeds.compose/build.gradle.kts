@@ -1,12 +1,10 @@
-import com.sdds.plugin.themebuilder.DefaultThemeTypography.SMALL
+import com.sdds.plugin.themebuilder.DefaultThemeTypography.LARGE
 import com.sdds.plugin.themebuilder.OutputLocation.SRC
 import com.sdds.plugin.themebuilder.ThemeBuilderMode.THEME
 import utils.componentsName
 import utils.componentsVersion
 import utils.themeAlias
-import utils.themeName
 import utils.themeResPrefix
-import utils.themeVersion
 
 @Suppress("DSL_SCOPE_VIOLATION")
 plugins {
@@ -33,7 +31,7 @@ dsBuilder {
     outputLocation.set(SRC)
     theme {
         mode.set(THEME)
-        defaultTypography.set(SMALL)
+        defaultTypography.set(LARGE)
     }
     components {
         source(name = componentsName, version = componentsVersion, alias = themeAlias)
