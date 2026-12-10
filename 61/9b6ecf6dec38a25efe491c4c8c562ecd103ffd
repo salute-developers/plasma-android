@@ -1,0 +1,44 @@
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/documentation/ZipEntryPaths.kt
+  s_0be98309b46cd7::t_c5b52d3c12013c 1-17,20-40
+  s_0be98309b46cd7::t_0c2ebb4aa9877f 18-19
+.github/actions/prepare-android-env/action.yml
+  s_e7fef96aea040d::t_8ce4469cb8cc46 5-12,16-30,32,39-46,48,57-69
+  s_e7fef96aea040d::t_ac815a5b638b58 70
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/documentation/UnzipCodeSnippetsTaskTest.kt
+  s_0be98309b46cd7::t_e27c604522b089 3
+  s_0be98309b46cd7::t_e839b37b5e2550 46-87
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/documentation/UnzipCodeSnippetsTask.kt
+  s_0be98309b46cd7::t_ae3f3ecafb6a54 52-57,59-64,70-72
+  s_0be98309b46cd7::t_35f7e28fa18feb 73
+.github/workflows/deploy-token-docs-common.yml
+  s_e7fef96aea040d::t_882e2b2070afa4 75-76,78-79,81,92-94,103-105,110-111,113
+  s_e7fef96aea040d::t_fcf0b4aa4d4f24 58-60,62
+.gigacode/tmp/check_wf.py
+  s_e7fef96aea040d::t_eba9c52b4f8fab 1-38
+.gigacode/tmp/check_wf.rb
+  s_e7fef96aea040d::t_85cb84c576d217 1-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "619b6ecf6dec38a25efe491c4c8c562ecd103ffd",
+  "prompts": {},
+  "sessions": {
+    "s_0be98309b46cd7": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "5133d937-d0af-4862-b27f-0a73d5dfe2d2",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_e7fef96aea040d": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "f203fee9-348b-4835-abcb-dc94e016339c",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
