@@ -354,8 +354,15 @@ class CollapsingNavigationBarState(
      * до которого навигационная панель может сворачиваться.
      *
      * Используйте этот лимит для ограничения значения [heightOffset] при его обновлении.
+     *
+     * Значение всегда меньше либо равно нулю: больше нуля оно делает диапазон `[heightOffsetLimit, 0f]`
+     * пустым, и любое обновление [heightOffset] падает с IllegalArgumentException.
      */
-    var heightOffsetLimit by mutableFloatStateOf(initialHeightOffsetLimit)
+    var heightOffsetLimit: Float
+        get() = _heightOffsetLimit.floatValue
+        set(value) {
+            _heightOffsetLimit.floatValue = value.coerceAtMost(0f)
+        }
 
     /**
      * Текущее смещение высоты навигационной панели в пикселях. Это смещение высоты применяется к фиксированной
@@ -415,6 +422,8 @@ class CollapsingNavigationBarState(
         } else {
             0f
         }
+
+    private var _heightOffsetLimit = mutableFloatStateOf(initialHeightOffsetLimit.coerceAtMost(0f))
 
     private var _heightOffset = mutableFloatStateOf(initialHeightOffset)
 

@@ -22,6 +22,15 @@
     const pendingDescriptions = new Map();
     let describeSequence = 0;
     let runtimeReady = false;
+    let activeDestination = null;
+    let activeRequestId = null;
+    globalThis.__sddsPreviewExampleChange = function (json) {
+        const change = JSON.parse(json);
+        if (!activeDestination || change.requestId !== activeRequestId) return;
+        activeDestination.source.postMessage({
+            type: "sdds.preview.exampleChanged", protocolVersion: 1, ...change,
+        }, activeDestination.origin);
+    };
     // Необработанная ошибка в кадре останавливает Compose: дальше плагин не рисует, пока iframe не перезагружен.
     let crashMessage = null;
     // Исключение в кадре Compose не всегда доходит до `error`: рантайм пишет его в console.error. Последняя такая
@@ -93,6 +102,8 @@
             });
         }
 
+        activeDestination = destination;
+        activeRequestId = normalized.requestId;
         lastConsoleError = null;
         globalThis.__sddsPreviewCrashCause = undefined;
         // Запрос без ответа и с ошибкой в консоли после отправки считается сбоем: ждать таймаута хоста незачем.

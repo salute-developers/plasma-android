@@ -134,7 +134,8 @@ private fun PreviewPropertyValue.literalPrimitive(): JsonPrimitive? =
 
 /** Вложенные стили payload и фабрики для их построения. */
 public class PreviewStyleContext(
-    /** Вложенные стили по идентификаторам. */ public val styles: Map<String, PreviewStyle>,
+    /** Вложенные стили по идентификаторам. */
+    public val styles: Map<String, PreviewStyle>,
     /** Фабрики по `componentId` компонента, которому принадлежит стиль. */
     public val factories: Map<String, GeneratedStyleFactory<*>>,
 ) {
@@ -157,7 +158,7 @@ public interface GeneratedStyleFactory<S : Style> : ComposePreviewStyleFactory<S
     /** Полное имя класса стиля, который строит фабрика. */
     public val styleQualifiedName: String
 
-    /** Свойства, которые фабрика пропускает (тени): для предупреждения `unsupported_property`. */
+    /** Свойства, которые фабрика пропускает: для предупреждения `unsupported_property`. */
     public val unsupportedProperties: Set<String>
         get() = emptySet()
 
@@ -253,3 +254,18 @@ public inline fun <reified S : Style> PreviewPropertyValue.nestedStyle(
 /** Создаёт [PreviewStyleContext] для payload из реестра фабрик. */
 public fun PreviewPayload.styleContext(factories: Map<String, GeneratedStyleFactory<*>>): PreviewStyleContext =
     PreviewStyleContext(styles, factories)
+
+/** Разрешает значение enum по тем же правилам, что Theme Builder: имя конфигурации, default, суффикс. */
+public fun <T : Enum<T>> PreviewPropertyValue.enumValue(values: Map<String, T>): T? {
+    val name = stringValue() ?: return null
+    val exact = values.entries.firstOrNull { it.key.equals(name, ignoreCase = true) }?.value
+    val normalized = name.replace("-", "")
+    val bySuffix = values.values
+        .filter { normalized.endsWith(it.name, ignoreCase = true) }
+        .maxByOrNull { it.name.length }
+    return when {
+        exact != null -> exact
+        name.equals("default", ignoreCase = true) -> values.values.firstOrNull()
+        else -> bySuffix
+    }
+}

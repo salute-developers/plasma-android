@@ -6,6 +6,7 @@ import com.sdds.uikit.IconButton
 import com.sdds.uikit.LinkButton
 import com.sdds.uikit.fixtures.ComponentScope
 import com.sdds.uikit.fixtures.RoborazziConfig
+import com.sdds.uikit.fixtures.stories.button.ButtonGroupUiState
 import com.sdds.uikit.fixtures.stories.button.ButtonIcon
 import com.sdds.uikit.fixtures.stories.button.ButtonUiState
 import com.sdds.uikit.fixtures.stories.button.GroupOrientation
@@ -448,12 +449,8 @@ abstract class ButtonTestCases(mode: String) : RoborazziConfig(mode) {
         com.sdds.uikit.fixtures.stories.button.buttonGroup(
             context,
             style,
-            ButtonUiState(
-                icon = ButtonIcon.No,
-                buttonLabel = "Label",
-                buttonValue = "",
+            ButtonGroupUiState(
                 enabled = true,
-                loading = false,
                 orientation = GroupOrientation.Horizontal,
                 amount = 3,
             ),
@@ -463,12 +460,8 @@ abstract class ButtonTestCases(mode: String) : RoborazziConfig(mode) {
         com.sdds.uikit.fixtures.stories.button.buttonGroup(
             context,
             style,
-            ButtonUiState(
-                icon = ButtonIcon.No,
-                buttonLabel = "Label",
-                buttonValue = "",
+            ButtonGroupUiState(
                 enabled = true,
-                loading = false,
                 orientation = GroupOrientation.Vertical,
                 amount = 3,
             ),
@@ -478,12 +471,8 @@ abstract class ButtonTestCases(mode: String) : RoborazziConfig(mode) {
         com.sdds.uikit.fixtures.stories.button.buttonGroup(
             context,
             style,
-            ButtonUiState(
-                icon = ButtonIcon.No,
-                buttonLabel = "Label",
-                buttonValue = "",
+            ButtonGroupUiState(
                 enabled = true,
-                loading = false,
                 orientation = GroupOrientation.Horizontal,
                 amount = 10,
             ),
@@ -493,9 +482,8 @@ abstract class ButtonTestCases(mode: String) : RoborazziConfig(mode) {
         com.sdds.uikit.fixtures.stories.button.buttonGroup(
             context = context,
             style = style,
-            ButtonUiState(
+            ButtonGroupUiState(
                 enabled = true,
-                loading = false,
                 orientation = GroupOrientation.Horizontal,
                 amount = 3,
             ),
@@ -506,9 +494,8 @@ abstract class ButtonTestCases(mode: String) : RoborazziConfig(mode) {
         com.sdds.uikit.fixtures.stories.button.buttonGroup(
             context = context,
             style = style,
-            ButtonUiState(
+            ButtonGroupUiState(
                 enabled = true,
-                loading = false,
                 orientation = GroupOrientation.Vertical,
                 amount = 3,
             ),
@@ -519,9 +506,8 @@ abstract class ButtonTestCases(mode: String) : RoborazziConfig(mode) {
         com.sdds.uikit.fixtures.stories.button.buttonGroup(
             context = context,
             style = style,
-            ButtonUiState(
+            ButtonGroupUiState(
                 enabled = true,
-                loading = false,
                 orientation = GroupOrientation.Horizontal,
                 amount = 10,
             ),

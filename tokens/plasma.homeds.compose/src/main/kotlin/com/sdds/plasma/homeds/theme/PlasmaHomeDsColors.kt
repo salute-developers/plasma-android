@@ -1,4 +1,6 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
+@file:Suppress("UndocumentedPublicProperty")
+
 package com.sdds.plasma.homeds.theme
 
 import androidx.compose.runtime.Immutable
@@ -25,6 +27,404 @@ import kotlin.collections.MutableMap
 public class PlasmaHomeDsColors(
     private val colors: Map<String, Color>,
 ) {
+    /**
+     * Основной фон на темном фоне
+     */
+    public var backgroundDarkPrimary: Color by colors.obtain("backgroundDarkPrimary")
+
+    /**
+     * Основной фон
+     */
+    public var backgroundDefaultPrimary: Color by colors.obtain("backgroundDefaultPrimary")
+
+    /**
+     * Инвертированный основной фон
+     */
+    public var backgroundInversePrimary: Color by colors.obtain("backgroundInversePrimary")
+
+    /**
+     * Основной фон на светлом фоне
+     */
+    public var backgroundLightPrimary: Color by colors.obtain("backgroundLightPrimary")
+
+    /**
+     * Желтый цвет для данных
+     */
+    public var dataDefaultYellow: Color by colors.obtain("dataDefaultYellow")
+
+    /**
+     * Минорный желтый цвет для данных
+     */
+    public var dataDefaultYellowMinor: Color by colors.obtain("dataDefaultYellowMinor")
+
+    /**
+     * Прозрачный желтый цвет для данных
+     */
+    public var dataDefaultYellowTransparent: Color by colors.obtain("dataDefaultYellowTransparent")
+
+    /**
+     * Инвертированный желтый цвет для данных
+     */
+    public var dataInverseYellow: Color by colors.obtain("dataInverseYellow")
+
+    /**
+     * Инвертированный минорный желтый цвет для данных
+     */
+    public var dataInverseYellowMinor: Color by colors.obtain("dataInverseYellowMinor")
+
+    /**
+     * Инвертированный прозрачный желтый цвет для данных
+     */
+    public var dataInverseYellowTransparent: Color by colors.obtain("dataInverseYellowTransparent")
+
+    /**
+     * Желтый цвет для данных на темном фоне
+     */
+    public var dataOnDarkYellow: Color by colors.obtain("dataOnDarkYellow")
+
+    /**
+     * Минорный желтый цвет для данных на темном фоне
+     */
+    public var dataOnDarkYellowMinor: Color by colors.obtain("dataOnDarkYellowMinor")
+
+    /**
+     * Прозрачный желтый цвет для данных на темном фоне
+     */
+    public var dataOnDarkYellowTransparent: Color by colors.obtain("dataOnDarkYellowTransparent")
+
+    /**
+     * Желтый цвет для данных на светлом фоне
+     */
+    public var dataOnLightYellow: Color by colors.obtain("dataOnLightYellow")
+
+    /**
+     * Минорный желтый цвет для данных на светлом фоне
+     */
+    public var dataOnLightYellowMinor: Color by colors.obtain("dataOnLightYellowMinor")
+
+    /**
+     * Прозрачный желтый цвет для данных на светлом фоне
+     */
+    public var dataOnLightYellowTransparent: Color by colors.obtain("dataOnLightYellowTransparent")
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public var outlineDefaultAccent: Color by colors.obtain("outlineDefaultAccent")
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public var outlineDefaultAccentActive: Color by colors.obtain("outlineDefaultAccentActive")
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public var outlineDefaultAccentHover: Color by colors.obtain("outlineDefaultAccentHover")
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public var outlineDefaultAccentMinor: Color by colors.obtain("outlineDefaultAccentMinor")
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public var outlineDefaultAccentMinorActive: Color by
+        colors.obtain("outlineDefaultAccentMinorActive")
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public var outlineDefaultAccentMinorHover: Color by
+        colors.obtain("outlineDefaultAccentMinorHover")
+
+    /**
+     * Бесцветная обводка
+     */
+    public var outlineDefaultClear: Color by colors.obtain("outlineDefaultClear")
+
+    /**
+     * Бесцветная обводка
+     */
+    public var outlineDefaultClearActive: Color by colors.obtain("outlineDefaultClearActive")
+
+    /**
+     * Бесцветная обводка
+     */
+    public var outlineDefaultClearHover: Color by colors.obtain("outlineDefaultClearHover")
+
+    /**
+     * Цвет обводки информация
+     */
+    public var outlineDefaultInfo: Color by colors.obtain("outlineDefaultInfo")
+
+    /**
+     * Цвет обводки информация
+     */
+    public var outlineDefaultInfoActive: Color by colors.obtain("outlineDefaultInfoActive")
+
+    /**
+     * Цвет обводки информация
+     */
+    public var outlineDefaultInfoHover: Color by colors.obtain("outlineDefaultInfoHover")
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public var outlineDefaultInfoMinor: Color by colors.obtain("outlineDefaultInfoMinor")
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public var outlineDefaultInfoMinorActive: Color by
+        colors.obtain("outlineDefaultInfoMinorActive")
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public var outlineDefaultInfoMinorHover: Color by colors.obtain("outlineDefaultInfoMinorHover")
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public var outlineDefaultNegative: Color by colors.obtain("outlineDefaultNegative")
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public var outlineDefaultNegativeActive: Color by colors.obtain("outlineDefaultNegativeActive")
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public var outlineDefaultNegativeHover: Color by colors.obtain("outlineDefaultNegativeHover")
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public var outlineDefaultNegativeMinor: Color by colors.obtain("outlineDefaultNegativeMinor")
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public var outlineDefaultNegativeMinorActive: Color by
+        colors.obtain("outlineDefaultNegativeMinorActive")
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public var outlineDefaultNegativeMinorHover: Color by
+        colors.obtain("outlineDefaultNegativeMinorHover")
+
+    /**
+     * Цвет обводки успех
+     */
+    public var outlineDefaultPositive: Color by colors.obtain("outlineDefaultPositive")
+
+    /**
+     * Цвет обводки успех
+     */
+    public var outlineDefaultPositiveActive: Color by colors.obtain("outlineDefaultPositiveActive")
+
+    /**
+     * Цвет обводки успех
+     */
+    public var outlineDefaultPositiveHover: Color by colors.obtain("outlineDefaultPositiveHover")
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public var outlineDefaultPositiveMinor: Color by colors.obtain("outlineDefaultPositiveMinor")
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public var outlineDefaultPositiveMinorActive: Color by
+        colors.obtain("outlineDefaultPositiveMinorActive")
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public var outlineDefaultPositiveMinorHover: Color by
+        colors.obtain("outlineDefaultPositiveMinorHover")
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public var outlineDefaultSolidDefault: Color by colors.obtain("outlineDefaultSolidDefault")
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public var outlineDefaultSolidDefaultActive: Color by
+        colors.obtain("outlineDefaultSolidDefaultActive")
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public var outlineDefaultSolidDefaultHover: Color by
+        colors.obtain("outlineDefaultSolidDefaultHover")
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidPrimary: Color by colors.obtain("outlineDefaultSolidPrimary")
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidPrimaryActive: Color by
+        colors.obtain("outlineDefaultSolidPrimaryActive")
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidPrimaryHover: Color by
+        colors.obtain("outlineDefaultSolidPrimaryHover")
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidSecondary: Color by colors.obtain("outlineDefaultSolidSecondary")
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidSecondaryActive: Color by
+        colors.obtain("outlineDefaultSolidSecondaryActive")
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidSecondaryHover: Color by
+        colors.obtain("outlineDefaultSolidSecondaryHover")
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidTertiary: Color by colors.obtain("outlineDefaultSolidTertiary")
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidTertiaryActive: Color by
+        colors.obtain("outlineDefaultSolidTertiaryActive")
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public var outlineDefaultSolidTertiaryHover: Color by
+        colors.obtain("outlineDefaultSolidTertiaryHover")
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public var outlineDefaultTransparentAccent: Color by
+        colors.obtain("outlineDefaultTransparentAccent")
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public var outlineDefaultTransparentAccentActive: Color by
+        colors.obtain("outlineDefaultTransparentAccentActive")
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public var outlineDefaultTransparentAccentHover: Color by
+        colors.obtain("outlineDefaultTransparentAccentHover")
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public var outlineDefaultTransparentInfo: Color by
+        colors.obtain("outlineDefaultTransparentInfo")
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public var outlineDefaultTransparentInfoActive: Color by
+        colors.obtain("outlineDefaultTransparentInfoActive")
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public var outlineDefaultTransparentInfoHover: Color by
+        colors.obtain("outlineDefaultTransparentInfoHover")
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public var outlineDefaultTransparentNegative: Color by
+        colors.obtain("outlineDefaultTransparentNegative")
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public var outlineDefaultTransparentNegativeActive: Color by
+        colors.obtain("outlineDefaultTransparentNegativeActive")
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public var outlineDefaultTransparentNegativeHover: Color by
+        colors.obtain("outlineDefaultTransparentNegativeHover")
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public var outlineDefaultTransparentPositive: Color by
+        colors.obtain("outlineDefaultTransparentPositive")
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public var outlineDefaultTransparentPositiveActive: Color by
+        colors.obtain("outlineDefaultTransparentPositiveActive")
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public var outlineDefaultTransparentPositiveHover: Color by
+        colors.obtain("outlineDefaultTransparentPositiveHover")
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public var outlineDefaultTransparentPrimary: Color by
+        colors.obtain("outlineDefaultTransparentPrimary")
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public var outlineDefaultTransparentPrimaryActive: Color by
+        colors.obtain("outlineDefaultTransparentPrimaryActive")
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public var outlineDefaultTransparentPrimaryHover: Color by
+        colors.obtain("outlineDefaultTransparentPrimaryHover")
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public var outlineDefaultTransparentSecondary: Color by
+        colors.obtain("outlineDefaultTransparentSecondary")
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public var outlineDefaultTransparentSecondaryActive: Color by
+        colors.obtain("outlineDefaultTransparentSecondaryActive")
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public var outlineDefaultTransparentSecondaryHover: Color by
+        colors.obtain("outlineDefaultTransparentSecondaryHover")
+
     /**
      * Третичный прозрачный цвет обводки
      */
@@ -104,16 +504,9 @@ public class PlasmaHomeDsColors(
     public var outlineInverseAccentActive: Color by colors.obtain("outlineInverseAccentActive")
 
     /**
-     * Вторичный прозрачный цвет обводки
+     * Инвертированный акцентный цвет обводки
      */
-    public var outlineDefaultTransparentSecondaryActive: Color by
-        colors.obtain("outlineDefaultTransparentSecondaryActive")
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public var outlineDefaultTransparentSecondaryHover: Color by
-        colors.obtain("outlineDefaultTransparentSecondaryHover")
+    public var outlineInverseAccentHover: Color by colors.obtain("outlineInverseAccentHover")
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -121,9 +514,10 @@ public class PlasmaHomeDsColors(
     public var outlineInverseAccentMinor: Color by colors.obtain("outlineInverseAccentMinor")
 
     /**
-     * Инвертированный акцентный цвет обводки
+     * Инвертированный акцентный минорный непрозрачный цвет обводки
      */
-    public var outlineInverseAccentHover: Color by colors.obtain("outlineInverseAccentHover")
+    public var outlineInverseAccentMinorActive: Color by
+        colors.obtain("outlineInverseAccentMinorActive")
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -193,276 +587,26 @@ public class PlasmaHomeDsColors(
     public var outlineInverseNegativeHover: Color by colors.obtain("outlineInverseNegativeHover")
 
     /**
-     * Инвертированный основной фон
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public var backgroundInversePrimary: Color by colors.obtain("backgroundInversePrimary")
+    public var outlineInverseNegativeMinor: Color by colors.obtain("outlineInverseNegativeMinor")
 
     /**
-     * Основной фон на светлом фоне
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public var backgroundLightPrimary: Color by colors.obtain("backgroundLightPrimary")
+    public var outlineInverseNegativeMinorActive: Color by
+        colors.obtain("outlineInverseNegativeMinorActive")
 
     /**
-     * Желтый цвет для данных
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public var dataDefaultYellow: Color by colors.obtain("dataDefaultYellow")
+    public var outlineInverseNegativeMinorHover: Color by
+        colors.obtain("outlineInverseNegativeMinorHover")
 
     /**
-     * Инвертированный желтый цвет для данных
+     * Инвертированный цвет обводки успех
      */
-    public var dataInverseYellow: Color by colors.obtain("dataInverseYellow")
-
-    /**
-     * Инвертированный минорный желтый цвет для данных
-     */
-    public var dataInverseYellowMinor: Color by colors.obtain("dataInverseYellowMinor")
-
-    /**
-     * Инвертированный прозрачный желтый цвет для данных
-     */
-    public var dataInverseYellowTransparent: Color by colors.obtain("dataInverseYellowTransparent")
-
-    /**
-     * Основной фон
-     */
-    public var backgroundDefaultPrimary: Color by colors.obtain("backgroundDefaultPrimary")
-
-    /**
-     * Минорный желтый цвет для данных на светлом фоне
-     */
-    public var dataOnLightYellowMinor: Color by colors.obtain("dataOnLightYellowMinor")
-
-    /**
-     * Прозрачный желтый цвет для данных на светлом фоне
-     */
-    public var dataOnLightYellowTransparent: Color by colors.obtain("dataOnLightYellowTransparent")
-
-    /**
-     * Прозрачный желтый цвет для данных на темном фоне
-     */
-    public var dataOnDarkYellowTransparent: Color by colors.obtain("dataOnDarkYellowTransparent")
-
-    /**
-     * Желтый цвет для данных на светлом фоне
-     */
-    public var dataOnLightYellow: Color by colors.obtain("dataOnLightYellow")
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public var outlineDefaultAccentMinorHover: Color by
-        colors.obtain("outlineDefaultAccentMinorHover")
-
-    /**
-     * Бесцветная обводка
-     */
-    public var outlineDefaultClear: Color by colors.obtain("outlineDefaultClear")
-
-    /**
-     * Бесцветная обводка
-     */
-    public var outlineDefaultClearActive: Color by colors.obtain("outlineDefaultClearActive")
-
-    /**
-     * Бесцветная обводка
-     */
-    public var outlineDefaultClearHover: Color by colors.obtain("outlineDefaultClearHover")
-
-    /**
-     * Цвет обводки информация
-     */
-    public var outlineDefaultInfo: Color by colors.obtain("outlineDefaultInfo")
-
-    /**
-     * Цвет обводки информация
-     */
-    public var outlineDefaultInfoActive: Color by colors.obtain("outlineDefaultInfoActive")
-
-    /**
-     * Цвет обводки информация
-     */
-    public var outlineDefaultInfoHover: Color by colors.obtain("outlineDefaultInfoHover")
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public var outlineDefaultInfoMinor: Color by colors.obtain("outlineDefaultInfoMinor")
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public var outlineDefaultInfoMinorActive: Color by
-        colors.obtain("outlineDefaultInfoMinorActive")
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public var outlineDefaultInfoMinorHover: Color by colors.obtain("outlineDefaultInfoMinorHover")
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public var outlineDefaultAccentMinor: Color by colors.obtain("outlineDefaultAccentMinor")
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public var outlineDefaultNegativeHover: Color by colors.obtain("outlineDefaultNegativeHover")
-
-    /**
-     * Цвет обводки успех
-     */
-    public var outlineDefaultPositiveHover: Color by colors.obtain("outlineDefaultPositiveHover")
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public var outlineDefaultPositiveMinorActive: Color by
-        colors.obtain("outlineDefaultPositiveMinorActive")
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public var outlineDefaultPositiveMinorHover: Color by
-        colors.obtain("outlineDefaultPositiveMinorHover")
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public var outlineDefaultSolidDefault: Color by colors.obtain("outlineDefaultSolidDefault")
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public var outlineDefaultSolidDefaultActive: Color by
-        colors.obtain("outlineDefaultSolidDefaultActive")
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public var outlineDefaultSolidDefaultHover: Color by
-        colors.obtain("outlineDefaultSolidDefaultHover")
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidPrimary: Color by colors.obtain("outlineDefaultSolidPrimary")
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidPrimaryActive: Color by
-        colors.obtain("outlineDefaultSolidPrimaryActive")
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidPrimaryHover: Color by
-        colors.obtain("outlineDefaultSolidPrimaryHover")
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidSecondary: Color by colors.obtain("outlineDefaultSolidSecondary")
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidSecondaryActive: Color by
-        colors.obtain("outlineDefaultSolidSecondaryActive")
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidSecondaryHover: Color by
-        colors.obtain("outlineDefaultSolidSecondaryHover")
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidTertiary: Color by colors.obtain("outlineDefaultSolidTertiary")
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidTertiaryHover: Color by
-        colors.obtain("outlineDefaultSolidTertiaryHover")
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public var outlineDefaultTransparentAccent: Color by
-        colors.obtain("outlineDefaultTransparentAccent")
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public var outlineDefaultTransparentAccentActive: Color by
-        colors.obtain("outlineDefaultTransparentAccentActive")
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public var outlineDefaultTransparentAccentHover: Color by
-        colors.obtain("outlineDefaultTransparentAccentHover")
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public var outlineDefaultTransparentInfo: Color by
-        colors.obtain("outlineDefaultTransparentInfo")
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public var outlineDefaultTransparentInfoActive: Color by
-        colors.obtain("outlineDefaultTransparentInfoActive")
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public var outlineDefaultTransparentInfoHover: Color by
-        colors.obtain("outlineDefaultTransparentInfoHover")
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public var outlineDefaultTransparentNegative: Color by
-        colors.obtain("outlineDefaultTransparentNegative")
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public var outlineDefaultTransparentNegativeActive: Color by
-        colors.obtain("outlineDefaultTransparentNegativeActive")
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public var outlineDefaultTransparentNegativeHover: Color by
-        colors.obtain("outlineDefaultTransparentNegativeHover")
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public var outlineDefaultTransparentPositive: Color by
-        colors.obtain("outlineDefaultTransparentPositive")
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public var outlineDefaultTransparentPositiveActive: Color by
-        colors.obtain("outlineDefaultTransparentPositiveActive")
-
-    /**
-     * Цвет обводки успех
-     */
-    public var outlineDefaultPositive: Color by colors.obtain("outlineDefaultPositive")
-
-    /**
-     * Цвет обводки успех
-     */
-    public var outlineDefaultPositiveActive: Color by colors.obtain("outlineDefaultPositiveActive")
+    public var outlineInversePositive: Color by colors.obtain("outlineInversePositive")
 
     /**
      * Инвертированный цвет обводки успех
@@ -478,6 +622,12 @@ public class PlasmaHomeDsColors(
      * Инвертированный минорный цвет обводки успех
      */
     public var outlineInversePositiveMinor: Color by colors.obtain("outlineInversePositiveMinor")
+
+    /**
+     * Инвертированный минорный цвет обводки успех
+     */
+    public var outlineInversePositiveMinorActive: Color by
+        colors.obtain("outlineInversePositiveMinorActive")
 
     /**
      * Инвертированный минорный цвет обводки успех
@@ -590,15 +740,28 @@ public class PlasmaHomeDsColors(
         colors.obtain("outlineInverseTransparentInfoHover")
 
     /**
-     * Инвертированный минорный цвет обводки ошибка
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public var outlineInverseNegativeMinorHover: Color by
-        colors.obtain("outlineInverseNegativeMinorHover")
+    public var outlineInverseTransparentNegative: Color by
+        colors.obtain("outlineInverseTransparentNegative")
 
     /**
-     * Инвертированный цвет обводки успех
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public var outlineInversePositive: Color by colors.obtain("outlineInversePositive")
+    public var outlineInverseTransparentNegativeActive: Color by
+        colors.obtain("outlineInverseTransparentNegativeActive")
+
+    /**
+     * Прозрачный инвертированный цвет обводки предупреждение
+     */
+    public var outlineInverseTransparentNegativeHover: Color by
+        colors.obtain("outlineInverseTransparentNegativeHover")
+
+    /**
+     * Прозрачный инвертированный цвет обводки успех
+     */
+    public var outlineInverseTransparentPositive: Color by
+        colors.obtain("outlineInverseTransparentPositive")
 
     /**
      * Прозрачный инвертированный цвет обводки успех
@@ -617,6 +780,12 @@ public class PlasmaHomeDsColors(
      */
     public var outlineInverseTransparentPrimary: Color by
         colors.obtain("outlineInverseTransparentPrimary")
+
+    /**
+     * Инвертированный основной прозрачный цвет обводки
+     */
+    public var outlineInverseTransparentPrimaryActive: Color by
+        colors.obtain("outlineInverseTransparentPrimaryActive")
 
     /**
      * Инвертированный основной прозрачный цвет обводки
@@ -701,6 +870,12 @@ public class PlasmaHomeDsColors(
     /**
      * Инвертированный минорный цвет обводки предупреждение
      */
+    public var outlineInverseWarningMinorActive: Color by
+        colors.obtain("outlineInverseWarningMinorActive")
+
+    /**
+     * Инвертированный минорный цвет обводки предупреждение
+     */
     public var outlineInverseWarningMinorHover: Color by
         colors.obtain("outlineInverseWarningMinorHover")
 
@@ -752,10 +927,29 @@ public class PlasmaHomeDsColors(
     public var outlineOnDarkClearHover: Color by colors.obtain("outlineOnDarkClearHover")
 
     /**
-     * Прозрачный инвертированный цвет обводки успех
+     * Цвет обводки информация на темном фоне
      */
-    public var outlineInverseTransparentPositive: Color by
-        colors.obtain("outlineInverseTransparentPositive")
+    public var outlineOnDarkInfo: Color by colors.obtain("outlineOnDarkInfo")
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public var outlineOnDarkInfoActive: Color by colors.obtain("outlineOnDarkInfoActive")
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public var outlineOnDarkInfoHover: Color by colors.obtain("outlineOnDarkInfoHover")
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public var outlineOnDarkInfoMinor: Color by colors.obtain("outlineOnDarkInfoMinor")
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public var outlineOnDarkInfoMinorActive: Color by colors.obtain("outlineOnDarkInfoMinorActive")
 
     /**
      * Минорный цвет обводки информация на темном фоне
@@ -834,6 +1028,12 @@ public class PlasmaHomeDsColors(
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
      */
+    public var outlineOnDarkSolidDefaultActive: Color by
+        colors.obtain("outlineOnDarkSolidDefaultActive")
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
+     */
     public var outlineOnDarkSolidDefaultHover: Color by
         colors.obtain("outlineOnDarkSolidDefaultHover")
 
@@ -879,18 +1079,43 @@ public class PlasmaHomeDsColors(
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
      */
+    public var outlineOnDarkSolidTertiaryActive: Color by
+        colors.obtain("outlineOnDarkSolidTertiaryActive")
+
+    /**
+     * Третичный непрозрачный цвет обводки на темном фоне
+     */
     public var outlineOnDarkSolidTertiaryHover: Color by
         colors.obtain("outlineOnDarkSolidTertiaryHover")
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public var outlineOnDarkInfoMinor: Color by colors.obtain("outlineOnDarkInfoMinor")
+    public var outlineOnDarkTransparentAccent: Color by
+        colors.obtain("outlineOnDarkTransparentAccent")
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public var outlineOnDarkInfoMinorActive: Color by colors.obtain("outlineOnDarkInfoMinorActive")
+    public var outlineOnDarkTransparentAccentActive: Color by
+        colors.obtain("outlineOnDarkTransparentAccentActive")
+
+    /**
+     * Прозрачный акцентный цвет обводки на темном фоне
+     */
+    public var outlineOnDarkTransparentAccentHover: Color by
+        colors.obtain("outlineOnDarkTransparentAccentHover")
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public var outlineOnDarkTransparentInfo: Color by colors.obtain("outlineOnDarkTransparentInfo")
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public var outlineOnDarkTransparentInfoActive: Color by
+        colors.obtain("outlineOnDarkTransparentInfoActive")
 
     /**
      * Прозрачный цвет обводки информация на темном фоне
@@ -1054,15 +1279,26 @@ public class PlasmaHomeDsColors(
     public var outlineOnLightAccentHover: Color by colors.obtain("outlineOnLightAccentHover")
 
     /**
-     * Прозрачный акцентный цвет обводки на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public var outlineOnDarkTransparentAccentHover: Color by
-        colors.obtain("outlineOnDarkTransparentAccentHover")
+    public var outlineOnLightAccentMinor: Color by colors.obtain("outlineOnLightAccentMinor")
 
     /**
-     * Прозрачный цвет обводки информация на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public var outlineOnDarkTransparentInfo: Color by colors.obtain("outlineOnDarkTransparentInfo")
+    public var outlineOnLightAccentMinorActive: Color by
+        colors.obtain("outlineOnLightAccentMinorActive")
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
+     */
+    public var outlineOnLightAccentMinorHover: Color by
+        colors.obtain("outlineOnLightAccentMinorHover")
+
+    /**
+     * Бесцветная обводка на светлом фоне
+     */
+    public var outlineOnLightClear: Color by colors.obtain("outlineOnLightClear")
 
     /**
      * Бесцветная обводка на светлом фоне
@@ -1160,6 +1396,12 @@ public class PlasmaHomeDsColors(
     /**
      * Минорный цвет обводки успех на светлом фоне
      */
+    public var outlineOnLightPositiveMinorActive: Color by
+        colors.obtain("outlineOnLightPositiveMinorActive")
+
+    /**
+     * Минорный цвет обводки успех на светлом фоне
+     */
     public var outlineOnLightPositiveMinorHover: Color by
         colors.obtain("outlineOnLightPositiveMinorHover")
 
@@ -1175,6 +1417,12 @@ public class PlasmaHomeDsColors(
         colors.obtain("outlineOnLightSolidDefaultActive")
 
     /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public var outlineOnLightSolidDefaultHover: Color by
+        colors.obtain("outlineOnLightSolidDefaultHover")
+
+    /**
      * Основной непрозрачный цвет обводки на светлом фоне
      */
     public var outlineOnLightSolidPrimary: Color by colors.obtain("outlineOnLightSolidPrimary")
@@ -1186,14 +1434,38 @@ public class PlasmaHomeDsColors(
         colors.obtain("outlineOnLightSolidPrimaryActive")
 
     /**
-     * Бесцветная обводка на светлом фоне
+     * Основной непрозрачный цвет обводки на светлом фоне
      */
-    public var outlineOnLightClear: Color by colors.obtain("outlineOnLightClear")
+    public var outlineOnLightSolidPrimaryHover: Color by
+        colors.obtain("outlineOnLightSolidPrimaryHover")
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public var outlineOnLightSolidSecondary: Color by colors.obtain("outlineOnLightSolidSecondary")
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public var outlineOnLightSolidSecondaryActive: Color by
+        colors.obtain("outlineOnLightSolidSecondaryActive")
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public var outlineOnLightSolidSecondaryHover: Color by
+        colors.obtain("outlineOnLightSolidSecondaryHover")
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
      */
     public var outlineOnLightSolidTertiary: Color by colors.obtain("outlineOnLightSolidTertiary")
+
+    /**
+     * Третичный непрозрачный цвет обводки на светлом фоне
+     */
+    public var outlineOnLightSolidTertiaryActive: Color by
+        colors.obtain("outlineOnLightSolidTertiaryActive")
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
@@ -1336,25 +1608,34 @@ public class PlasmaHomeDsColors(
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
      */
+    public var outlineOnLightTransparentWarningActive: Color by
+        colors.obtain("outlineOnLightTransparentWarningActive")
+
+    /**
+     * Прозрачный цвет обводки предупреждение на светлом фоне
+     */
     public var outlineOnLightTransparentWarningHover: Color by
         colors.obtain("outlineOnLightTransparentWarningHover")
 
     /**
-     * Минорный цвет информации
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public var textDefaultInfoMinorHover: Color by colors.obtain("textDefaultInfoMinorHover")
+    public var outlineOnLightWarning: Color by colors.obtain("outlineOnLightWarning")
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public var outlineOnLightSolidSecondaryActive: Color by
-        colors.obtain("outlineOnLightSolidSecondaryActive")
+    public var outlineOnLightWarningActive: Color by colors.obtain("outlineOnLightWarningActive")
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public var outlineOnLightSolidSecondaryHover: Color by
-        colors.obtain("outlineOnLightSolidSecondaryHover")
+    public var outlineOnLightWarningHover: Color by colors.obtain("outlineOnLightWarningHover")
+
+    /**
+     * Минорный цвет обводки предупреждение на светлом фоне
+     */
+    public var outlineOnLightWarningMinor: Color by colors.obtain("outlineOnLightWarningMinor")
 
     /**
      * Минорный цвет обводки предупреждение на светлом фоне
@@ -1432,6 +1713,11 @@ public class PlasmaHomeDsColors(
      * Акцентный фон поверхности/контрола
      */
     public var surfaceDefaultAccent: Color by colors.obtain("surfaceDefaultAccent")
+
+    /**
+     * Акцентный фон поверхности/контрола
+     */
+    public var surfaceDefaultAccentActive: Color by colors.obtain("surfaceDefaultAccentActive")
 
     /**
      * Акцентный фон поверхности/контрола
@@ -1528,9 +1814,25 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceDefaultNegativeMinorActive")
 
     /**
-     * Цвет обводки предупреждение на светлом фоне
+     * Минорный цвет фона поверхности/контрола ошибка
      */
-    public var outlineOnLightWarningHover: Color by colors.obtain("outlineOnLightWarningHover")
+    public var surfaceDefaultNegativeMinorHover: Color by
+        colors.obtain("surfaceDefaultNegativeMinorHover")
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public var surfaceDefaultPositive: Color by colors.obtain("surfaceDefaultPositive")
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public var surfaceDefaultPositiveActive: Color by colors.obtain("surfaceDefaultPositiveActive")
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public var surfaceDefaultPositiveHover: Color by colors.obtain("surfaceDefaultPositiveHover")
 
     /**
      * Минорный цвет фона поверхности/контрола успех
@@ -1570,6 +1872,11 @@ public class PlasmaHomeDsColors(
      * Основной фон для карточек
      */
     public var surfaceDefaultSolidCardHover: Color by colors.obtain("surfaceDefaultSolidCardHover")
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public var surfaceDefaultSolidDefault: Color by colors.obtain("surfaceDefaultSolidDefault")
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию
@@ -1683,14 +1990,28 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceDefaultTransparentCardHover")
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public var surfaceDefaultPositiveActive: Color by colors.obtain("surfaceDefaultPositiveActive")
+    public var surfaceDefaultTransparentDeep: Color by
+        colors.obtain("surfaceDefaultTransparentDeep")
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public var surfaceDefaultPositiveHover: Color by colors.obtain("surfaceDefaultPositiveHover")
+    public var surfaceDefaultTransparentDeepActive: Color by
+        colors.obtain("surfaceDefaultTransparentDeepActive")
+
+    /**
+     * Глубокий прозрачный фон поверхности/контрола
+     */
+    public var surfaceDefaultTransparentDeepHover: Color by
+        colors.obtain("surfaceDefaultTransparentDeepHover")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола информация
+     */
+    public var surfaceDefaultTransparentInfo: Color by
+        colors.obtain("surfaceDefaultTransparentInfo")
 
     /**
      * Прозрачный цвет фона поверхности/контрола информация
@@ -1703,6 +2024,12 @@ public class PlasmaHomeDsColors(
      */
     public var surfaceDefaultTransparentInfoHover: Color by
         colors.obtain("surfaceDefaultTransparentInfoHover")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение
+     */
+    public var surfaceDefaultTransparentNegative: Color by
+        colors.obtain("surfaceDefaultTransparentNegative")
 
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение
@@ -1763,6 +2090,12 @@ public class PlasmaHomeDsColors(
      */
     public var surfaceDefaultTransparentSecondaryActive: Color by
         colors.obtain("surfaceDefaultTransparentSecondaryActive")
+
+    /**
+     * Вторичный прозрачный фон поверхности/контрола
+     */
+    public var surfaceDefaultTransparentSecondaryHover: Color by
+        colors.obtain("surfaceDefaultTransparentSecondaryHover")
 
     /**
      * Третичный прозрачный фон поверхности/контрола
@@ -1833,16 +2166,30 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceDefaultWarningMinorHover")
 
     /**
-     * Глубокий прозрачный фон поверхности/контрола
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public var surfaceDefaultTransparentDeepActive: Color by
-        colors.obtain("surfaceDefaultTransparentDeepActive")
+    public var surfaceInverseAccent: Color by colors.obtain("surfaceInverseAccent")
 
     /**
-     * Прозрачный цвет фона поверхности/контрола информация
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public var surfaceDefaultTransparentInfo: Color by
-        colors.obtain("surfaceDefaultTransparentInfo")
+    public var surfaceInverseAccentActive: Color by colors.obtain("surfaceInverseAccentActive")
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола
+     */
+    public var surfaceInverseAccentHover: Color by colors.obtain("surfaceInverseAccentHover")
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public var surfaceInverseAccentMinor: Color by colors.obtain("surfaceInverseAccentMinor")
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public var surfaceInverseAccentMinorActive: Color by
+        colors.obtain("surfaceInverseAccentMinorActive")
 
     /**
      * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
@@ -1884,6 +2231,12 @@ public class PlasmaHomeDsColors(
      * Инвертированный минорный цвет фона поверхности/контрола информация
      */
     public var surfaceInverseInfoMinor: Color by colors.obtain("surfaceInverseInfoMinor")
+
+    /**
+     * Инвертированный минорный цвет фона поверхности/контрола информация
+     */
+    public var surfaceInverseInfoMinorActive: Color by
+        colors.obtain("surfaceInverseInfoMinorActive")
 
     /**
      * Инвертированный минорный цвет фона поверхности/контрола информация
@@ -1955,14 +2308,21 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceInversePositiveMinorHover")
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public var surfaceInverseAccentActive: Color by colors.obtain("surfaceInverseAccentActive")
+    public var surfaceInverseSolidCard: Color by colors.obtain("surfaceInverseSolidCard")
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public var surfaceInverseAccentHover: Color by colors.obtain("surfaceInverseAccentHover")
+    public var surfaceInverseSolidCardActive: Color by
+        colors.obtain("surfaceInverseSolidCardActive")
+
+    /**
+     * Инвертированный основной фон для карточек
+     */
+    public var surfaceInverseSolidCardBrightness: Color by
+        colors.obtain("surfaceInverseSolidCardBrightness")
 
     /**
      * Инвертированный основной фон для карточек
@@ -2013,6 +2373,12 @@ public class PlasmaHomeDsColors(
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
      */
     public var surfaceInverseSolidSecondary: Color by colors.obtain("surfaceInverseSolidSecondary")
+
+    /**
+     * Инвертированный вторичный непрозрачный фон поверхности/контрола
+     */
+    public var surfaceInverseSolidSecondaryActive: Color by
+        colors.obtain("surfaceInverseSolidSecondaryActive")
 
     /**
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
@@ -2104,26 +2470,34 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceInverseTransparentInfo")
 
     /**
-     * Цвет ошибки
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public var textDefaultNegative: Color by colors.obtain("textDefaultNegative")
+    public var surfaceInverseTransparentInfoActive: Color by
+        colors.obtain("surfaceInverseTransparentInfoActive")
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public var surfaceInverseSolidCard: Color by colors.obtain("surfaceInverseSolidCard")
+    public var surfaceInverseTransparentInfoHover: Color by
+        colors.obtain("surfaceInverseTransparentInfoHover")
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public var surfaceInverseSolidCardActive: Color by
-        colors.obtain("surfaceInverseSolidCardActive")
+    public var surfaceInverseTransparentNegative: Color by
+        colors.obtain("surfaceInverseTransparentNegative")
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public var surfaceInverseSolidCardBrightness: Color by
-        colors.obtain("surfaceInverseSolidCardBrightness")
+    public var surfaceInverseTransparentNegativeActive: Color by
+        colors.obtain("surfaceInverseTransparentNegativeActive")
+
+    /**
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     */
+    public var surfaceInverseTransparentNegativeHover: Color by
+        colors.obtain("surfaceInverseTransparentNegativeHover")
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола успех
@@ -2166,6 +2540,12 @@ public class PlasmaHomeDsColors(
      */
     public var surfaceInverseTransparentSecondary: Color by
         colors.obtain("surfaceInverseTransparentSecondary")
+
+    /**
+     * Инвертированный вторичный прозрачный фон поверхности/контрола
+     */
+    public var surfaceInverseTransparentSecondaryActive: Color by
+        colors.obtain("surfaceInverseTransparentSecondaryActive")
 
     /**
      * Инвертированный вторичный прозрачный фон поверхности/контрола
@@ -2242,15 +2622,30 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceInverseWarningMinorHover")
 
     /**
-     * Цвет ошибки
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public var textDefaultNegativeActive: Color by colors.obtain("textDefaultNegativeActive")
+    public var surfaceOnDarkAccent: Color by colors.obtain("surfaceOnDarkAccent")
 
     /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public var surfaceInverseTransparentNegativeHover: Color by
-        colors.obtain("surfaceInverseTransparentNegativeHover")
+    public var surfaceOnDarkAccentActive: Color by colors.obtain("surfaceOnDarkAccentActive")
+
+    /**
+     * Акцентный фон поверхности/контрола на темном фоне
+     */
+    public var surfaceOnDarkAccentHover: Color by colors.obtain("surfaceOnDarkAccentHover")
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public var surfaceOnDarkAccentMinor: Color by colors.obtain("surfaceOnDarkAccentMinor")
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public var surfaceOnDarkAccentMinorActive: Color by
+        colors.obtain("surfaceOnDarkAccentMinorActive")
 
     /**
      * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
@@ -2326,6 +2721,12 @@ public class PlasmaHomeDsColors(
     /**
      * Минорный цвет фона поверхности/контрола ошибка на темном фоне
      */
+    public var surfaceOnDarkNegativeMinorActive: Color by
+        colors.obtain("surfaceOnDarkNegativeMinorActive")
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
+     */
     public var surfaceOnDarkNegativeMinorHover: Color by
         colors.obtain("surfaceOnDarkNegativeMinorHover")
 
@@ -2362,20 +2763,20 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceOnDarkPositiveMinorHover")
 
     /**
-     * Цвет ошибки
+     * Основной фон для карточек на темном фоне
      */
-    public var textDefaultNegativeHover: Color by colors.obtain("textDefaultNegativeHover")
+    public var surfaceOnDarkSolidCard: Color by colors.obtain("surfaceOnDarkSolidCard")
 
     /**
-     * Акцентный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public var surfaceOnDarkAccentHover: Color by colors.obtain("surfaceOnDarkAccentHover")
+    public var surfaceOnDarkSolidCardActive: Color by colors.obtain("surfaceOnDarkSolidCardActive")
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public var surfaceOnDarkAccentMinorActive: Color by
-        colors.obtain("surfaceOnDarkAccentMinorActive")
+    public var surfaceOnDarkSolidCardBrightness: Color by
+        colors.obtain("surfaceOnDarkSolidCardBrightness")
 
     /**
      * Основной фон для карточек на темном фоне
@@ -2443,6 +2844,12 @@ public class PlasmaHomeDsColors(
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
      */
     public var surfaceOnDarkSolidTertiary: Color by colors.obtain("surfaceOnDarkSolidTertiary")
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public var surfaceOnDarkSolidTertiaryActive: Color by
+        colors.obtain("surfaceOnDarkSolidTertiaryActive")
 
     /**
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
@@ -2526,9 +2933,34 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceOnDarkTransparentInfoHover")
 
     /**
-     * Основной фон для карточек на темном фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
      */
-    public var surfaceOnDarkSolidCardActive: Color by colors.obtain("surfaceOnDarkSolidCardActive")
+    public var surfaceOnDarkTransparentNegative: Color by
+        colors.obtain("surfaceOnDarkTransparentNegative")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public var surfaceOnDarkTransparentNegativeActive: Color by
+        colors.obtain("surfaceOnDarkTransparentNegativeActive")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public var surfaceOnDarkTransparentNegativeHover: Color by
+        colors.obtain("surfaceOnDarkTransparentNegativeHover")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public var surfaceOnDarkTransparentPositive: Color by
+        colors.obtain("surfaceOnDarkTransparentPositive")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public var surfaceOnDarkTransparentPositiveActive: Color by
+        colors.obtain("surfaceOnDarkTransparentPositiveActive")
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на темном фоне
@@ -2651,16 +3083,26 @@ public class PlasmaHomeDsColors(
     public var surfaceOnLightAccentActive: Color by colors.obtain("surfaceOnLightAccentActive")
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный фон поверхности/контрола на светлом фоне
      */
-    public var surfaceOnDarkTransparentPositive: Color by
-        colors.obtain("surfaceOnDarkTransparentPositive")
+    public var surfaceOnLightAccentHover: Color by colors.obtain("surfaceOnLightAccentHover")
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
      */
-    public var surfaceOnDarkTransparentPositiveActive: Color by
-        colors.obtain("surfaceOnDarkTransparentPositiveActive")
+    public var surfaceOnLightAccentMinor: Color by colors.obtain("surfaceOnLightAccentMinor")
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public var surfaceOnLightAccentMinorActive: Color by
+        colors.obtain("surfaceOnLightAccentMinorActive")
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public var surfaceOnLightAccentMinorHover: Color by
+        colors.obtain("surfaceOnLightAccentMinorHover")
 
     /**
      * Фон поверхности/контрола без заливки на светлом фоне
@@ -2731,6 +3173,12 @@ public class PlasmaHomeDsColors(
     /**
      * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
      */
+    public var surfaceOnLightNegativeMinorActive: Color by
+        colors.obtain("surfaceOnLightNegativeMinorActive")
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
+     */
     public var surfaceOnLightNegativeMinorHover: Color by
         colors.obtain("surfaceOnLightNegativeMinorHover")
 
@@ -2772,16 +3220,26 @@ public class PlasmaHomeDsColors(
     public var surfaceOnLightSolidCard: Color by colors.obtain("surfaceOnLightSolidCard")
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public var surfaceOnLightAccentMinorActive: Color by
-        colors.obtain("surfaceOnLightAccentMinorActive")
+    public var surfaceOnLightSolidCardActive: Color by
+        colors.obtain("surfaceOnLightSolidCardActive")
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public var surfaceOnLightAccentMinorHover: Color by
-        colors.obtain("surfaceOnLightAccentMinorHover")
+    public var surfaceOnLightSolidCardBrightness: Color by
+        colors.obtain("surfaceOnLightSolidCardBrightness")
+
+    /**
+     * Основной фон для карточек на светлом фоне
+     */
+    public var surfaceOnLightSolidCardHover: Color by colors.obtain("surfaceOnLightSolidCardHover")
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public var surfaceOnLightSolidDefault: Color by colors.obtain("surfaceOnLightSolidDefault")
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
@@ -2839,6 +3297,18 @@ public class PlasmaHomeDsColors(
      * Третичный непрозрачный фон поверхности/контрола на светлом фоне
      */
     public var surfaceOnLightSolidTertiary: Color by colors.obtain("surfaceOnLightSolidTertiary")
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public var surfaceOnLightSolidTertiaryActive: Color by
+        colors.obtain("surfaceOnLightSolidTertiaryActive")
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public var surfaceOnLightSolidTertiaryHover: Color by
+        colors.obtain("surfaceOnLightSolidTertiaryHover")
 
     /**
      * Прозрачный акцентный фон поверхности/контрола на светлом фоне
@@ -2925,14 +3395,28 @@ public class PlasmaHomeDsColors(
         colors.obtain("surfaceOnLightTransparentNegative")
 
     /**
-     * Основной фон для карточек на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public var surfaceOnLightSolidCardHover: Color by colors.obtain("surfaceOnLightSolidCardHover")
+    public var surfaceOnLightTransparentNegativeActive: Color by
+        colors.obtain("surfaceOnLightTransparentNegativeActive")
 
     /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public var surfaceOnLightSolidDefault: Color by colors.obtain("surfaceOnLightSolidDefault")
+    public var surfaceOnLightTransparentNegativeHover: Color by
+        colors.obtain("surfaceOnLightTransparentNegativeHover")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public var surfaceOnLightTransparentPositive: Color by
+        colors.obtain("surfaceOnLightTransparentPositive")
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public var surfaceOnLightTransparentPositiveActive: Color by
+        colors.obtain("surfaceOnLightTransparentPositiveActive")
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
@@ -3065,10 +3549,81 @@ public class PlasmaHomeDsColors(
     public var textDefaultAccentMinor: Color by colors.obtain("textDefaultAccentMinor")
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     * Акцентный минорный цвет
      */
-    public var surfaceOnLightTransparentPositiveActive: Color by
-        colors.obtain("surfaceOnLightTransparentPositiveActive")
+    public var textDefaultAccentMinorActive: Color by colors.obtain("textDefaultAccentMinorActive")
+
+    /**
+     * Акцентный минорный цвет
+     */
+    public var textDefaultAccentMinorHover: Color by colors.obtain("textDefaultAccentMinorHover")
+
+    /**
+     * Цвет информации
+     */
+    public var textDefaultInfo: Color by colors.obtain("textDefaultInfo")
+
+    /**
+     * Цвет информации
+     */
+    public var textDefaultInfoActive: Color by colors.obtain("textDefaultInfoActive")
+
+    /**
+     * Цвет информации
+     */
+    public var textDefaultInfoHover: Color by colors.obtain("textDefaultInfoHover")
+
+    /**
+     * Минорный цвет информации
+     */
+    public var textDefaultInfoMinor: Color by colors.obtain("textDefaultInfoMinor")
+
+    /**
+     * Минорный цвет информации
+     */
+    public var textDefaultInfoMinorActive: Color by colors.obtain("textDefaultInfoMinorActive")
+
+    /**
+     * Минорный цвет информации
+     */
+    public var textDefaultInfoMinorHover: Color by colors.obtain("textDefaultInfoMinorHover")
+
+    /**
+     * Цвет ошибки
+     */
+    public var textDefaultNegative: Color by colors.obtain("textDefaultNegative")
+
+    /**
+     * Цвет ошибки
+     */
+    public var textDefaultNegativeActive: Color by colors.obtain("textDefaultNegativeActive")
+
+    /**
+     * Цвет ошибки
+     */
+    public var textDefaultNegativeHover: Color by colors.obtain("textDefaultNegativeHover")
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public var textDefaultNegativeMinor: Color by colors.obtain("textDefaultNegativeMinor")
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public var textDefaultNegativeMinorActive: Color by
+        colors.obtain("textDefaultNegativeMinorActive")
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public var textDefaultNegativeMinorHover: Color by
+        colors.obtain("textDefaultNegativeMinorHover")
+
+    /**
+     * Сплошной наборный текст
+     */
+    public var textDefaultParagraph: Color by colors.obtain("textDefaultParagraph")
 
     /**
      * Сплошной наборный текст
@@ -3094,6 +3649,11 @@ public class PlasmaHomeDsColors(
      * Цвет успеха
      */
     public var textDefaultPositiveHover: Color by colors.obtain("textDefaultPositiveHover")
+
+    /**
+     * Минорный цвет успеха
+     */
+    public var textDefaultPositiveMinor: Color by colors.obtain("textDefaultPositiveMinor")
 
     /**
      * Минорный цвет успеха
@@ -3211,6 +3771,11 @@ public class PlasmaHomeDsColors(
     /**
      * Инвертированный минорный акцентный цвет
      */
+    public var textInverseAccentMinorActive: Color by colors.obtain("textInverseAccentMinorActive")
+
+    /**
+     * Инвертированный минорный акцентный цвет
+     */
     public var textInverseAccentMinorHover: Color by colors.obtain("textInverseAccentMinorHover")
 
     /**
@@ -3234,20 +3799,40 @@ public class PlasmaHomeDsColors(
     public var textInverseInfoMinor: Color by colors.obtain("textInverseInfoMinor")
 
     /**
-     * Минорный цвет ошибки
+     * Инвертированный минорный цвет информации
      */
-    public var textDefaultNegativeMinorHover: Color by
-        colors.obtain("textDefaultNegativeMinorHover")
+    public var textInverseInfoMinorActive: Color by colors.obtain("textInverseInfoMinorActive")
 
     /**
-     * Сплошной наборный текст
+     * Инвертированный минорный цвет информации
      */
-    public var textDefaultParagraph: Color by colors.obtain("textDefaultParagraph")
+    public var textInverseInfoMinorHover: Color by colors.obtain("textInverseInfoMinorHover")
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public var textInverseNegative: Color by colors.obtain("textInverseNegative")
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public var textInverseNegativeActive: Color by colors.obtain("textInverseNegativeActive")
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public var textInverseNegativeHover: Color by colors.obtain("textInverseNegativeHover")
 
     /**
      * Инвертированный минорный цвет ошибки
      */
     public var textInverseNegativeMinor: Color by colors.obtain("textInverseNegativeMinor")
+
+    /**
+     * Инвертированный минорный цвет ошибки
+     */
+    public var textInverseNegativeMinorActive: Color by
+        colors.obtain("textInverseNegativeMinorActive")
 
     /**
      * Инвертированный минорный цвет ошибки
@@ -3389,14 +3974,24 @@ public class PlasmaHomeDsColors(
     public var textOnDarkAccent: Color by colors.obtain("textOnDarkAccent")
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public var textInverseNegativeActive: Color by colors.obtain("textInverseNegativeActive")
+    public var textOnDarkAccentActive: Color by colors.obtain("textOnDarkAccentActive")
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public var textInverseNegativeHover: Color by colors.obtain("textInverseNegativeHover")
+    public var textOnDarkAccentHover: Color by colors.obtain("textOnDarkAccentHover")
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public var textOnDarkAccentMinor: Color by colors.obtain("textOnDarkAccentMinor")
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public var textOnDarkAccentMinorActive: Color by colors.obtain("textOnDarkAccentMinorActive")
 
     /**
      * Акцентный минорный цвет на темном фоне
@@ -3417,6 +4012,11 @@ public class PlasmaHomeDsColors(
      * Цвет информации на темном фоне
      */
     public var textOnDarkInfoHover: Color by colors.obtain("textOnDarkInfoHover")
+
+    /**
+     * Минорный цвет информации на темном фоне
+     */
+    public var textOnDarkInfoMinor: Color by colors.obtain("textOnDarkInfoMinor")
 
     /**
      * Минорный цвет информации на темном фоне
@@ -3447,6 +4047,12 @@ public class PlasmaHomeDsColors(
      * Минорный цвет ошибки на темном фоне
      */
     public var textOnDarkNegativeMinor: Color by colors.obtain("textOnDarkNegativeMinor")
+
+    /**
+     * Минорный цвет ошибки на темном фоне
+     */
+    public var textOnDarkNegativeMinorActive: Color by
+        colors.obtain("textOnDarkNegativeMinorActive")
 
     /**
      * Минорный цвет ошибки на темном фоне
@@ -3540,14 +4146,24 @@ public class PlasmaHomeDsColors(
     public var textOnDarkTertiary: Color by colors.obtain("textOnDarkTertiary")
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public var textOnDarkAccentMinor: Color by colors.obtain("textOnDarkAccentMinor")
+    public var textOnDarkTertiaryActive: Color by colors.obtain("textOnDarkTertiaryActive")
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public var textOnDarkAccentMinorActive: Color by colors.obtain("textOnDarkAccentMinorActive")
+    public var textOnDarkTertiaryHover: Color by colors.obtain("textOnDarkTertiaryHover")
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public var textOnDarkWarning: Color by colors.obtain("textOnDarkWarning")
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public var textOnDarkWarningActive: Color by colors.obtain("textOnDarkWarningActive")
 
     /**
      * Цвет предупреждения на темном фоне
@@ -3558,6 +4174,11 @@ public class PlasmaHomeDsColors(
      * Минорный цвет предупреждения на темном фоне
      */
     public var textOnDarkWarningMinor: Color by colors.obtain("textOnDarkWarningMinor")
+
+    /**
+     * Минорный цвет предупреждения на темном фоне
+     */
+    public var textOnDarkWarningMinorActive: Color by colors.obtain("textOnDarkWarningMinorActive")
 
     /**
      * Минорный цвет предупреждения на темном фоне
@@ -3664,6 +4285,11 @@ public class PlasmaHomeDsColors(
     /**
      * Сплошной наборный текст на светлом фоне
      */
+    public var textOnLightParagraphActive: Color by colors.obtain("textOnLightParagraphActive")
+
+    /**
+     * Сплошной наборный текст на светлом фоне
+     */
     public var textOnLightParagraphHover: Color by colors.obtain("textOnLightParagraphHover")
 
     /**
@@ -3719,19 +4345,14 @@ public class PlasmaHomeDsColors(
     public var textOnLightPrimaryHover: Color by colors.obtain("textOnLightPrimaryHover")
 
     /**
-     * Цвет предупреждения на темном фоне
+     * Вторичный цвет текста на светлом фоне
      */
-    public var textOnDarkWarning: Color by colors.obtain("textOnDarkWarning")
-
-    /**
-     * Цвет предупреждения на темном фоне
-     */
-    public var textOnDarkWarningActive: Color by colors.obtain("textOnDarkWarningActive")
+    public var textOnLightSecondary: Color by colors.obtain("textOnLightSecondary")
 
     /**
      * Вторичный цвет текста на светлом фоне
      */
-    public var textOnLightSecondary: Color by colors.obtain("textOnLightSecondary")
+    public var textOnLightSecondaryActive: Color by colors.obtain("textOnLightSecondaryActive")
 
     /**
      * Вторичный цвет текста на светлом фоне
@@ -3742,6 +4363,11 @@ public class PlasmaHomeDsColors(
      * Третичный цвет текста на светлом фоне
      */
     public var textOnLightTertiary: Color by colors.obtain("textOnLightTertiary")
+
+    /**
+     * Третичный цвет текста на светлом фоне
+     */
+    public var textOnLightTertiaryActive: Color by colors.obtain("textOnLightTertiaryActive")
 
     /**
      * Третичный цвет текста на светлом фоне
@@ -3780,630 +4406,6 @@ public class PlasmaHomeDsColors(
     public var textOnLightWarningMinorHover: Color by colors.obtain("textOnLightWarningMinorHover")
 
     /**
-     * Акцентный цвет обводки
-     */
-    public var outlineDefaultAccentActive: Color by colors.obtain("outlineDefaultAccentActive")
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public var outlineDefaultNegative: Color by colors.obtain("outlineDefaultNegative")
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public var outlineDefaultNegativeMinor: Color by colors.obtain("outlineDefaultNegativeMinor")
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public var outlineDefaultNegativeMinorActive: Color by
-        colors.obtain("outlineDefaultNegativeMinorActive")
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public var outlineInverseNegativeMinor: Color by colors.obtain("outlineInverseNegativeMinor")
-
-    /**
-     * Инвертированный минорный цвет обводки успех
-     */
-    public var outlineInversePositiveMinorActive: Color by
-        colors.obtain("outlineInversePositiveMinorActive")
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public var outlineInverseTransparentNegative: Color by
-        colors.obtain("outlineInverseTransparentNegative")
-
-    /**
-     * Инвертированный минорный цвет обводки предупреждение
-     */
-    public var outlineInverseWarningMinorActive: Color by
-        colors.obtain("outlineInverseWarningMinorActive")
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public var outlineOnDarkInfoActive: Color by colors.obtain("outlineOnDarkInfoActive")
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public var outlineOnDarkTransparentAccent: Color by
-        colors.obtain("outlineOnDarkTransparentAccent")
-
-    /**
-     * Прозрачный цвет обводки информация на темном фоне
-     */
-    public var outlineOnDarkTransparentInfoActive: Color by
-        colors.obtain("outlineOnDarkTransparentInfoActive")
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public var outlineOnLightAccentMinor: Color by colors.obtain("outlineOnLightAccentMinor")
-
-    /**
-     * Минорный желтый цвет для данных
-     */
-    public var dataDefaultYellowMinor: Color by colors.obtain("dataDefaultYellowMinor")
-
-    /**
-     * Желтый цвет для данных на темном фоне
-     */
-    public var dataOnDarkYellow: Color by colors.obtain("dataOnDarkYellow")
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public var outlineDefaultAccent: Color by colors.obtain("outlineDefaultAccent")
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public var surfaceInverseTransparentInfoHover: Color by
-        colors.obtain("surfaceInverseTransparentInfoHover")
-
-    /**
-     * Акцентный фон поверхности/контрола на светлом фоне
-     */
-    public var surfaceOnLightAccentHover: Color by colors.obtain("surfaceOnLightAccentHover")
-
-    /**
-     * Инвертированный минорный акцентный цвет
-     */
-    public var textInverseAccentMinorActive: Color by colors.obtain("textInverseAccentMinorActive")
-
-    /**
-     * Инвертированный минорный цвет ошибки
-     */
-    public var textInverseNegativeMinorActive: Color by
-        colors.obtain("textInverseNegativeMinorActive")
-
-    /**
-     * Минорный цвет информации на темном фоне
-     */
-    public var textOnDarkInfoMinor: Color by colors.obtain("textOnDarkInfoMinor")
-
-    /**
-     * Третичный цвет текста на светлом фоне
-     */
-    public var textOnLightTertiaryActive: Color by colors.obtain("textOnLightTertiaryActive")
-
-    /**
-     * Основной непрозрачный цвет обводки на светлом фоне
-     */
-    public var outlineOnLightSolidPrimaryHover: Color by
-        colors.obtain("outlineOnLightSolidPrimaryHover")
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка
-     */
-    public var surfaceDefaultNegativeMinorHover: Color by
-        colors.obtain("surfaceDefaultNegativeMinorHover")
-
-    /**
-     * Вторичный прозрачный фон поверхности/контрола
-     */
-    public var surfaceDefaultTransparentSecondaryHover: Color by
-        colors.obtain("surfaceDefaultTransparentSecondaryHover")
-
-    /**
-     * Третичный непрозрачный цвет обводки на светлом фоне
-     */
-    public var outlineOnLightSolidTertiaryActive: Color by
-        colors.obtain("outlineOnLightSolidTertiaryActive")
-
-    /**
-     * Акцентный фон поверхности/контрола
-     */
-    public var surfaceDefaultAccentActive: Color by colors.obtain("surfaceDefaultAccentActive")
-
-    /**
-     * Основной фон на темном фоне
-     */
-    public var backgroundDarkPrimary: Color by colors.obtain("backgroundDarkPrimary")
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public var surfaceDefaultSolidDefault: Color by colors.obtain("surfaceDefaultSolidDefault")
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
-     */
-    public var surfaceOnLightNegativeMinorActive: Color by
-        colors.obtain("surfaceOnLightNegativeMinorActive")
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public var surfaceOnLightSolidCardActive: Color by
-        colors.obtain("surfaceOnLightSolidCardActive")
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public var surfaceOnLightSolidTertiaryHover: Color by
-        colors.obtain("surfaceOnLightSolidTertiaryHover")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public var surfaceOnLightTransparentNegativeActive: Color by
-        colors.obtain("surfaceOnLightTransparentNegativeActive")
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public var textOnDarkTertiaryActive: Color by colors.obtain("textOnDarkTertiaryActive")
-
-    /**
-     * Сплошной наборный текст на светлом фоне
-     */
-    public var textOnLightParagraphActive: Color by colors.obtain("textOnLightParagraphActive")
-
-    /**
-     * Инвертированный вторичный прозрачный фон поверхности/контрола
-     */
-    public var surfaceInverseTransparentSecondaryActive: Color by
-        colors.obtain("surfaceInverseTransparentSecondaryActive")
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public var surfaceOnDarkAccentMinor: Color by colors.obtain("surfaceOnDarkAccentMinor")
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public var surfaceDefaultTransparentDeep: Color by
-        colors.obtain("surfaceDefaultTransparentDeep")
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола
-     */
-    public var surfaceInverseAccent: Color by colors.obtain("surfaceInverseAccent")
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public var surfaceOnDarkSolidTertiaryActive: Color by
-        colors.obtain("surfaceOnDarkSolidTertiaryActive")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public var surfaceOnDarkTransparentNegative: Color by
-        colors.obtain("surfaceOnDarkTransparentNegative")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public var surfaceOnDarkTransparentNegativeHover: Color by
-        colors.obtain("surfaceOnDarkTransparentNegativeHover")
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public var textDefaultNegativeMinor: Color by colors.obtain("textDefaultNegativeMinor")
-
-    /**
-     * Минорный цвет успеха
-     */
-    public var textDefaultPositiveMinor: Color by colors.obtain("textDefaultPositiveMinor")
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public var textInverseInfoMinorHover: Color by colors.obtain("textInverseInfoMinorHover")
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public var textOnDarkAccentActive: Color by colors.obtain("textOnDarkAccentActive")
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public var surfaceOnDarkAccent: Color by colors.obtain("surfaceOnDarkAccent")
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public var outlineDefaultAccentHover: Color by colors.obtain("outlineDefaultAccentHover")
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public var outlineDefaultNegativeActive: Color by colors.obtain("outlineDefaultNegativeActive")
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public var outlineDefaultNegativeMinorHover: Color by
-        colors.obtain("outlineDefaultNegativeMinorHover")
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public var outlineDefaultPositiveMinor: Color by colors.obtain("outlineDefaultPositiveMinor")
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public var outlineDefaultSolidTertiaryActive: Color by
-        colors.obtain("outlineDefaultSolidTertiaryActive")
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public var outlineDefaultTransparentPositiveHover: Color by
-        colors.obtain("outlineDefaultTransparentPositiveHover")
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public var outlineDefaultTransparentPrimary: Color by
-        colors.obtain("outlineDefaultTransparentPrimary")
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public var outlineDefaultTransparentPrimaryActive: Color by
-        colors.obtain("outlineDefaultTransparentPrimaryActive")
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public var outlineDefaultTransparentPrimaryHover: Color by
-        colors.obtain("outlineDefaultTransparentPrimaryHover")
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public var outlineDefaultTransparentSecondary: Color by
-        colors.obtain("outlineDefaultTransparentSecondary")
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public var outlineInverseNegativeMinorActive: Color by
-        colors.obtain("outlineInverseNegativeMinorActive")
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public var outlineInverseTransparentNegativeActive: Color by
-        colors.obtain("outlineInverseTransparentNegativeActive")
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public var outlineInverseTransparentNegativeHover: Color by
-        colors.obtain("outlineInverseTransparentNegativeHover")
-
-    /**
-     * Инвертированный основной прозрачный цвет обводки
-     */
-    public var outlineInverseTransparentPrimaryActive: Color by
-        colors.obtain("outlineInverseTransparentPrimaryActive")
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public var outlineOnDarkInfo: Color by colors.obtain("outlineOnDarkInfo")
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public var outlineOnDarkInfoHover: Color by colors.obtain("outlineOnDarkInfoHover")
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
-     */
-    public var outlineOnDarkSolidDefaultActive: Color by
-        colors.obtain("outlineOnDarkSolidDefaultActive")
-
-    /**
-     * Третичный непрозрачный цвет обводки на темном фоне
-     */
-    public var outlineOnDarkSolidTertiaryActive: Color by
-        colors.obtain("outlineOnDarkSolidTertiaryActive")
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public var outlineOnDarkTransparentAccentActive: Color by
-        colors.obtain("outlineOnDarkTransparentAccentActive")
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public var outlineOnLightAccentMinorActive: Color by
-        colors.obtain("outlineOnLightAccentMinorActive")
-
-    /**
-     * Минорный цвет обводки успех на светлом фоне
-     */
-    public var outlineOnLightPositiveMinorActive: Color by
-        colors.obtain("outlineOnLightPositiveMinorActive")
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
-     */
-    public var outlineOnLightSolidDefaultHover: Color by
-        colors.obtain("outlineOnLightSolidDefaultHover")
-
-    /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
-     */
-    public var outlineOnLightSolidSecondary: Color by colors.obtain("outlineOnLightSolidSecondary")
-
-    /**
-     * Прозрачный цвет обводки предупреждение на светлом фоне
-     */
-    public var outlineOnLightTransparentWarningActive: Color by
-        colors.obtain("outlineOnLightTransparentWarningActive")
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public var outlineOnLightWarning: Color by colors.obtain("outlineOnLightWarning")
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public var outlineOnLightWarningActive: Color by colors.obtain("outlineOnLightWarningActive")
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public var surfaceInverseAccentMinorActive: Color by
-        colors.obtain("surfaceInverseAccentMinorActive")
-
-    /**
-     * Инвертированный минорный цвет фона поверхности/контрола информация
-     */
-    public var surfaceInverseInfoMinorActive: Color by
-        colors.obtain("surfaceInverseInfoMinorActive")
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public var surfaceOnDarkAccentActive: Color by colors.obtain("surfaceOnDarkAccentActive")
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
-     */
-    public var surfaceOnDarkNegativeMinorActive: Color by
-        colors.obtain("surfaceOnDarkNegativeMinorActive")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public var surfaceOnDarkTransparentNegativeActive: Color by
-        colors.obtain("surfaceOnDarkTransparentNegativeActive")
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public var textDefaultAccentMinorActive: Color by colors.obtain("textDefaultAccentMinorActive")
-
-    /**
-     * Цвет информации
-     */
-    public var textDefaultInfoActive: Color by colors.obtain("textDefaultInfoActive")
-
-    /**
-     * Минорный цвет информации
-     */
-    public var textDefaultInfoMinorActive: Color by colors.obtain("textDefaultInfoMinorActive")
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public var textDefaultNegativeMinorActive: Color by
-        colors.obtain("textDefaultNegativeMinorActive")
-
-    /**
-     * Инвертированный цвет ошибки
-     */
-    public var textInverseNegative: Color by colors.obtain("textInverseNegative")
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public var textOnDarkAccentHover: Color by colors.obtain("textOnDarkAccentHover")
-
-    /**
-     * Минорный цвет предупреждения на темном фоне
-     */
-    public var textOnDarkWarningMinorActive: Color by colors.obtain("textOnDarkWarningMinorActive")
-
-    /**
-     * Минорный желтый цвет для данных на темном фоне
-     */
-    public var dataOnDarkYellowMinor: Color by colors.obtain("dataOnDarkYellowMinor")
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public var outlineDefaultAccentMinorActive: Color by
-        colors.obtain("outlineDefaultAccentMinorActive")
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный цвет обводки
-     */
-    public var outlineInverseAccentMinorActive: Color by
-        colors.obtain("outlineInverseAccentMinorActive")
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public var surfaceInverseTransparentInfoActive: Color by
-        colors.obtain("surfaceInverseTransparentInfoActive")
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public var surfaceInverseTransparentNegativeActive: Color by
-        colors.obtain("surfaceInverseTransparentNegativeActive")
-
-    /**
-     * Цвет фона поверхности/контрола успех
-     */
-    public var surfaceDefaultPositive: Color by colors.obtain("surfaceDefaultPositive")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение
-     */
-    public var surfaceDefaultTransparentNegative: Color by
-        colors.obtain("surfaceDefaultTransparentNegative")
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public var surfaceInverseAccentMinor: Color by colors.obtain("surfaceInverseAccentMinor")
-
-    /**
-     * Инвертированный вторичный непрозрачный фон поверхности/контрола
-     */
-    public var surfaceInverseSolidSecondaryActive: Color by
-        colors.obtain("surfaceInverseSolidSecondaryActive")
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public var surfaceInverseTransparentNegative: Color by
-        colors.obtain("surfaceInverseTransparentNegative")
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public var surfaceOnDarkSolidCard: Color by colors.obtain("surfaceOnDarkSolidCard")
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public var surfaceOnLightAccentMinor: Color by colors.obtain("surfaceOnLightAccentMinor")
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public var surfaceOnLightSolidTertiaryActive: Color by
-        colors.obtain("surfaceOnLightSolidTertiaryActive")
-
-    /**
-     * Цвет информации
-     */
-    public var textDefaultInfo: Color by colors.obtain("textDefaultInfo")
-
-    /**
-     * Минорный цвет информации
-     */
-    public var textDefaultInfoMinor: Color by colors.obtain("textDefaultInfoMinor")
-
-    /**
-     * Минорный цвет ошибки на темном фоне
-     */
-    public var textOnDarkNegativeMinorActive: Color by
-        colors.obtain("textOnDarkNegativeMinorActive")
-
-    /**
-     * Минорный цвет обводки предупреждение на светлом фоне
-     */
-    public var outlineOnLightWarningMinor: Color by colors.obtain("outlineOnLightWarningMinor")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
-     */
-    public var surfaceOnLightTransparentPositive: Color by
-        colors.obtain("surfaceOnLightTransparentPositive")
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public var surfaceDefaultTransparentDeepHover: Color by
-        colors.obtain("surfaceDefaultTransparentDeepHover")
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public var surfaceOnDarkSolidCardBrightness: Color by
-        colors.obtain("surfaceOnDarkSolidCardBrightness")
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public var surfaceOnLightSolidCardBrightness: Color by
-        colors.obtain("surfaceOnLightSolidCardBrightness")
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public var surfaceOnLightTransparentNegativeHover: Color by
-        colors.obtain("surfaceOnLightTransparentNegativeHover")
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public var textDefaultAccentMinorHover: Color by colors.obtain("textDefaultAccentMinorHover")
-
-    /**
-     * Цвет информации
-     */
-    public var textDefaultInfoHover: Color by colors.obtain("textDefaultInfoHover")
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public var textInverseInfoMinorActive: Color by colors.obtain("textInverseInfoMinorActive")
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public var textOnDarkTertiaryHover: Color by colors.obtain("textOnDarkTertiaryHover")
-
-    /**
-     * Вторичный цвет текста на светлом фоне
-     */
-    public var textOnLightSecondaryActive: Color by colors.obtain("textOnLightSecondaryActive")
-
-    /**
-     * Прозрачный желтый цвет для данных
-     */
-    public var dataDefaultYellowTransparent: Color by colors.obtain("dataDefaultYellowTransparent")
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public var outlineOnLightAccentMinorHover: Color by
-        colors.obtain("outlineOnLightAccentMinorHover")
-
-    /**
      * Возвращает копию [PlasmaHomeDsColors]. Предоставляет возможность переопределять цвета.
      */
     public fun copy(overrideColors: ColorOverrideScope.() -> Unit = {}): PlasmaHomeDsColors {
@@ -4434,6 +4436,380 @@ public class ColorOverrideScope {
         get() = _overrideMap.toMap()
 
     /**
+     * Основной фон на темном фоне
+     */
+    public val backgroundDarkPrimary: String = "backgroundDarkPrimary"
+
+    /**
+     * Основной фон
+     */
+    public val backgroundDefaultPrimary: String = "backgroundDefaultPrimary"
+
+    /**
+     * Инвертированный основной фон
+     */
+    public val backgroundInversePrimary: String = "backgroundInversePrimary"
+
+    /**
+     * Основной фон на светлом фоне
+     */
+    public val backgroundLightPrimary: String = "backgroundLightPrimary"
+
+    /**
+     * Желтый цвет для данных
+     */
+    public val dataDefaultYellow: String = "dataDefaultYellow"
+
+    /**
+     * Минорный желтый цвет для данных
+     */
+    public val dataDefaultYellowMinor: String = "dataDefaultYellowMinor"
+
+    /**
+     * Прозрачный желтый цвет для данных
+     */
+    public val dataDefaultYellowTransparent: String = "dataDefaultYellowTransparent"
+
+    /**
+     * Инвертированный желтый цвет для данных
+     */
+    public val dataInverseYellow: String = "dataInverseYellow"
+
+    /**
+     * Инвертированный минорный желтый цвет для данных
+     */
+    public val dataInverseYellowMinor: String = "dataInverseYellowMinor"
+
+    /**
+     * Инвертированный прозрачный желтый цвет для данных
+     */
+    public val dataInverseYellowTransparent: String = "dataInverseYellowTransparent"
+
+    /**
+     * Желтый цвет для данных на темном фоне
+     */
+    public val dataOnDarkYellow: String = "dataOnDarkYellow"
+
+    /**
+     * Минорный желтый цвет для данных на темном фоне
+     */
+    public val dataOnDarkYellowMinor: String = "dataOnDarkYellowMinor"
+
+    /**
+     * Прозрачный желтый цвет для данных на темном фоне
+     */
+    public val dataOnDarkYellowTransparent: String = "dataOnDarkYellowTransparent"
+
+    /**
+     * Желтый цвет для данных на светлом фоне
+     */
+    public val dataOnLightYellow: String = "dataOnLightYellow"
+
+    /**
+     * Минорный желтый цвет для данных на светлом фоне
+     */
+    public val dataOnLightYellowMinor: String = "dataOnLightYellowMinor"
+
+    /**
+     * Прозрачный желтый цвет для данных на светлом фоне
+     */
+    public val dataOnLightYellowTransparent: String = "dataOnLightYellowTransparent"
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val outlineDefaultAccent: String = "outlineDefaultAccent"
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val outlineDefaultAccentActive: String = "outlineDefaultAccentActive"
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val outlineDefaultAccentHover: String = "outlineDefaultAccentHover"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val outlineDefaultAccentMinor: String = "outlineDefaultAccentMinor"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val outlineDefaultAccentMinorActive: String = "outlineDefaultAccentMinorActive"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val outlineDefaultAccentMinorHover: String = "outlineDefaultAccentMinorHover"
+
+    /**
+     * Бесцветная обводка
+     */
+    public val outlineDefaultClear: String = "outlineDefaultClear"
+
+    /**
+     * Бесцветная обводка
+     */
+    public val outlineDefaultClearActive: String = "outlineDefaultClearActive"
+
+    /**
+     * Бесцветная обводка
+     */
+    public val outlineDefaultClearHover: String = "outlineDefaultClearHover"
+
+    /**
+     * Цвет обводки информация
+     */
+    public val outlineDefaultInfo: String = "outlineDefaultInfo"
+
+    /**
+     * Цвет обводки информация
+     */
+    public val outlineDefaultInfoActive: String = "outlineDefaultInfoActive"
+
+    /**
+     * Цвет обводки информация
+     */
+    public val outlineDefaultInfoHover: String = "outlineDefaultInfoHover"
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val outlineDefaultInfoMinor: String = "outlineDefaultInfoMinor"
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val outlineDefaultInfoMinorActive: String = "outlineDefaultInfoMinorActive"
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val outlineDefaultInfoMinorHover: String = "outlineDefaultInfoMinorHover"
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val outlineDefaultNegative: String = "outlineDefaultNegative"
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeActive: String = "outlineDefaultNegativeActive"
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeHover: String = "outlineDefaultNegativeHover"
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeMinor: String = "outlineDefaultNegativeMinor"
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeMinorActive: String = "outlineDefaultNegativeMinorActive"
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeMinorHover: String = "outlineDefaultNegativeMinorHover"
+
+    /**
+     * Цвет обводки успех
+     */
+    public val outlineDefaultPositive: String = "outlineDefaultPositive"
+
+    /**
+     * Цвет обводки успех
+     */
+    public val outlineDefaultPositiveActive: String = "outlineDefaultPositiveActive"
+
+    /**
+     * Цвет обводки успех
+     */
+    public val outlineDefaultPositiveHover: String = "outlineDefaultPositiveHover"
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val outlineDefaultPositiveMinor: String = "outlineDefaultPositiveMinor"
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val outlineDefaultPositiveMinorActive: String = "outlineDefaultPositiveMinorActive"
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val outlineDefaultPositiveMinorHover: String = "outlineDefaultPositiveMinorHover"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val outlineDefaultSolidDefault: String = "outlineDefaultSolidDefault"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val outlineDefaultSolidDefaultActive: String = "outlineDefaultSolidDefaultActive"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val outlineDefaultSolidDefaultHover: String = "outlineDefaultSolidDefaultHover"
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidPrimary: String = "outlineDefaultSolidPrimary"
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidPrimaryActive: String = "outlineDefaultSolidPrimaryActive"
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidPrimaryHover: String = "outlineDefaultSolidPrimaryHover"
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidSecondary: String = "outlineDefaultSolidSecondary"
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidSecondaryActive: String = "outlineDefaultSolidSecondaryActive"
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidSecondaryHover: String = "outlineDefaultSolidSecondaryHover"
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidTertiary: String = "outlineDefaultSolidTertiary"
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidTertiaryActive: String = "outlineDefaultSolidTertiaryActive"
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidTertiaryHover: String = "outlineDefaultSolidTertiaryHover"
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val outlineDefaultTransparentAccent: String = "outlineDefaultTransparentAccent"
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val outlineDefaultTransparentAccentActive: String =
+        "outlineDefaultTransparentAccentActive"
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val outlineDefaultTransparentAccentHover: String = "outlineDefaultTransparentAccentHover"
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val outlineDefaultTransparentInfo: String = "outlineDefaultTransparentInfo"
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val outlineDefaultTransparentInfoActive: String = "outlineDefaultTransparentInfoActive"
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val outlineDefaultTransparentInfoHover: String = "outlineDefaultTransparentInfoHover"
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val outlineDefaultTransparentNegative: String = "outlineDefaultTransparentNegative"
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val outlineDefaultTransparentNegativeActive: String =
+        "outlineDefaultTransparentNegativeActive"
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val outlineDefaultTransparentNegativeHover: String =
+        "outlineDefaultTransparentNegativeHover"
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val outlineDefaultTransparentPositive: String = "outlineDefaultTransparentPositive"
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val outlineDefaultTransparentPositiveActive: String =
+        "outlineDefaultTransparentPositiveActive"
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val outlineDefaultTransparentPositiveHover: String =
+        "outlineDefaultTransparentPositiveHover"
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentPrimary: String = "outlineDefaultTransparentPrimary"
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentPrimaryActive: String =
+        "outlineDefaultTransparentPrimaryActive"
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentPrimaryHover: String =
+        "outlineDefaultTransparentPrimaryHover"
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentSecondary: String = "outlineDefaultTransparentSecondary"
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentSecondaryActive: String =
+        "outlineDefaultTransparentSecondaryActive"
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentSecondaryHover: String =
+        "outlineDefaultTransparentSecondaryHover"
+
+    /**
      * Третичный прозрачный цвет обводки
      */
     public val outlineDefaultTransparentTertiary: String = "outlineDefaultTransparentTertiary"
@@ -4508,16 +4884,9 @@ public class ColorOverrideScope {
     public val outlineInverseAccentActive: String = "outlineInverseAccentActive"
 
     /**
-     * Вторичный прозрачный цвет обводки
+     * Инвертированный акцентный цвет обводки
      */
-    public val outlineDefaultTransparentSecondaryActive: String =
-        "outlineDefaultTransparentSecondaryActive"
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentSecondaryHover: String =
-        "outlineDefaultTransparentSecondaryHover"
+    public val outlineInverseAccentHover: String = "outlineInverseAccentHover"
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -4525,9 +4894,9 @@ public class ColorOverrideScope {
     public val outlineInverseAccentMinor: String = "outlineInverseAccentMinor"
 
     /**
-     * Инвертированный акцентный цвет обводки
+     * Инвертированный акцентный минорный непрозрачный цвет обводки
      */
-    public val outlineInverseAccentHover: String = "outlineInverseAccentHover"
+    public val outlineInverseAccentMinorActive: String = "outlineInverseAccentMinorActive"
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -4595,258 +4964,24 @@ public class ColorOverrideScope {
     public val outlineInverseNegativeHover: String = "outlineInverseNegativeHover"
 
     /**
-     * Инвертированный основной фон
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val backgroundInversePrimary: String = "backgroundInversePrimary"
+    public val outlineInverseNegativeMinor: String = "outlineInverseNegativeMinor"
 
     /**
-     * Основной фон на светлом фоне
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val backgroundLightPrimary: String = "backgroundLightPrimary"
+    public val outlineInverseNegativeMinorActive: String = "outlineInverseNegativeMinorActive"
 
     /**
-     * Желтый цвет для данных
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val dataDefaultYellow: String = "dataDefaultYellow"
+    public val outlineInverseNegativeMinorHover: String = "outlineInverseNegativeMinorHover"
 
     /**
-     * Инвертированный желтый цвет для данных
+     * Инвертированный цвет обводки успех
      */
-    public val dataInverseYellow: String = "dataInverseYellow"
-
-    /**
-     * Инвертированный минорный желтый цвет для данных
-     */
-    public val dataInverseYellowMinor: String = "dataInverseYellowMinor"
-
-    /**
-     * Инвертированный прозрачный желтый цвет для данных
-     */
-    public val dataInverseYellowTransparent: String = "dataInverseYellowTransparent"
-
-    /**
-     * Основной фон
-     */
-    public val backgroundDefaultPrimary: String = "backgroundDefaultPrimary"
-
-    /**
-     * Минорный желтый цвет для данных на светлом фоне
-     */
-    public val dataOnLightYellowMinor: String = "dataOnLightYellowMinor"
-
-    /**
-     * Прозрачный желтый цвет для данных на светлом фоне
-     */
-    public val dataOnLightYellowTransparent: String = "dataOnLightYellowTransparent"
-
-    /**
-     * Прозрачный желтый цвет для данных на темном фоне
-     */
-    public val dataOnDarkYellowTransparent: String = "dataOnDarkYellowTransparent"
-
-    /**
-     * Желтый цвет для данных на светлом фоне
-     */
-    public val dataOnLightYellow: String = "dataOnLightYellow"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineDefaultAccentMinorHover: String = "outlineDefaultAccentMinorHover"
-
-    /**
-     * Бесцветная обводка
-     */
-    public val outlineDefaultClear: String = "outlineDefaultClear"
-
-    /**
-     * Бесцветная обводка
-     */
-    public val outlineDefaultClearActive: String = "outlineDefaultClearActive"
-
-    /**
-     * Бесцветная обводка
-     */
-    public val outlineDefaultClearHover: String = "outlineDefaultClearHover"
-
-    /**
-     * Цвет обводки информация
-     */
-    public val outlineDefaultInfo: String = "outlineDefaultInfo"
-
-    /**
-     * Цвет обводки информация
-     */
-    public val outlineDefaultInfoActive: String = "outlineDefaultInfoActive"
-
-    /**
-     * Цвет обводки информация
-     */
-    public val outlineDefaultInfoHover: String = "outlineDefaultInfoHover"
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val outlineDefaultInfoMinor: String = "outlineDefaultInfoMinor"
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val outlineDefaultInfoMinorActive: String = "outlineDefaultInfoMinorActive"
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val outlineDefaultInfoMinorHover: String = "outlineDefaultInfoMinorHover"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineDefaultAccentMinor: String = "outlineDefaultAccentMinor"
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeHover: String = "outlineDefaultNegativeHover"
-
-    /**
-     * Цвет обводки успех
-     */
-    public val outlineDefaultPositiveHover: String = "outlineDefaultPositiveHover"
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val outlineDefaultPositiveMinorActive: String = "outlineDefaultPositiveMinorActive"
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val outlineDefaultPositiveMinorHover: String = "outlineDefaultPositiveMinorHover"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val outlineDefaultSolidDefault: String = "outlineDefaultSolidDefault"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val outlineDefaultSolidDefaultActive: String = "outlineDefaultSolidDefaultActive"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val outlineDefaultSolidDefaultHover: String = "outlineDefaultSolidDefaultHover"
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidPrimary: String = "outlineDefaultSolidPrimary"
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidPrimaryActive: String = "outlineDefaultSolidPrimaryActive"
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidPrimaryHover: String = "outlineDefaultSolidPrimaryHover"
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidSecondary: String = "outlineDefaultSolidSecondary"
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidSecondaryActive: String = "outlineDefaultSolidSecondaryActive"
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidSecondaryHover: String = "outlineDefaultSolidSecondaryHover"
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidTertiary: String = "outlineDefaultSolidTertiary"
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidTertiaryHover: String = "outlineDefaultSolidTertiaryHover"
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val outlineDefaultTransparentAccent: String = "outlineDefaultTransparentAccent"
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val outlineDefaultTransparentAccentActive: String =
-        "outlineDefaultTransparentAccentActive"
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val outlineDefaultTransparentAccentHover: String = "outlineDefaultTransparentAccentHover"
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val outlineDefaultTransparentInfo: String = "outlineDefaultTransparentInfo"
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val outlineDefaultTransparentInfoActive: String = "outlineDefaultTransparentInfoActive"
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val outlineDefaultTransparentInfoHover: String = "outlineDefaultTransparentInfoHover"
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val outlineDefaultTransparentNegative: String = "outlineDefaultTransparentNegative"
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val outlineDefaultTransparentNegativeActive: String =
-        "outlineDefaultTransparentNegativeActive"
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val outlineDefaultTransparentNegativeHover: String =
-        "outlineDefaultTransparentNegativeHover"
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val outlineDefaultTransparentPositive: String = "outlineDefaultTransparentPositive"
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val outlineDefaultTransparentPositiveActive: String =
-        "outlineDefaultTransparentPositiveActive"
-
-    /**
-     * Цвет обводки успех
-     */
-    public val outlineDefaultPositive: String = "outlineDefaultPositive"
-
-    /**
-     * Цвет обводки успех
-     */
-    public val outlineDefaultPositiveActive: String = "outlineDefaultPositiveActive"
+    public val outlineInversePositive: String = "outlineInversePositive"
 
     /**
      * Инвертированный цвет обводки успех
@@ -4862,6 +4997,11 @@ public class ColorOverrideScope {
      * Инвертированный минорный цвет обводки успех
      */
     public val outlineInversePositiveMinor: String = "outlineInversePositiveMinor"
+
+    /**
+     * Инвертированный минорный цвет обводки успех
+     */
+    public val outlineInversePositiveMinorActive: String = "outlineInversePositiveMinorActive"
 
     /**
      * Инвертированный минорный цвет обводки успех
@@ -4960,14 +5100,26 @@ public class ColorOverrideScope {
     public val outlineInverseTransparentInfoHover: String = "outlineInverseTransparentInfoHover"
 
     /**
-     * Инвертированный минорный цвет обводки ошибка
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val outlineInverseNegativeMinorHover: String = "outlineInverseNegativeMinorHover"
+    public val outlineInverseTransparentNegative: String = "outlineInverseTransparentNegative"
 
     /**
-     * Инвертированный цвет обводки успех
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val outlineInversePositive: String = "outlineInversePositive"
+    public val outlineInverseTransparentNegativeActive: String =
+        "outlineInverseTransparentNegativeActive"
+
+    /**
+     * Прозрачный инвертированный цвет обводки предупреждение
+     */
+    public val outlineInverseTransparentNegativeHover: String =
+        "outlineInverseTransparentNegativeHover"
+
+    /**
+     * Прозрачный инвертированный цвет обводки успех
+     */
+    public val outlineInverseTransparentPositive: String = "outlineInverseTransparentPositive"
 
     /**
      * Прозрачный инвертированный цвет обводки успех
@@ -4985,6 +5137,12 @@ public class ColorOverrideScope {
      * Инвертированный основной прозрачный цвет обводки
      */
     public val outlineInverseTransparentPrimary: String = "outlineInverseTransparentPrimary"
+
+    /**
+     * Инвертированный основной прозрачный цвет обводки
+     */
+    public val outlineInverseTransparentPrimaryActive: String =
+        "outlineInverseTransparentPrimaryActive"
 
     /**
      * Инвертированный основной прозрачный цвет обводки
@@ -5066,6 +5224,11 @@ public class ColorOverrideScope {
     /**
      * Инвертированный минорный цвет обводки предупреждение
      */
+    public val outlineInverseWarningMinorActive: String = "outlineInverseWarningMinorActive"
+
+    /**
+     * Инвертированный минорный цвет обводки предупреждение
+     */
     public val outlineInverseWarningMinorHover: String = "outlineInverseWarningMinorHover"
 
     /**
@@ -5114,9 +5277,29 @@ public class ColorOverrideScope {
     public val outlineOnDarkClearHover: String = "outlineOnDarkClearHover"
 
     /**
-     * Прозрачный инвертированный цвет обводки успех
+     * Цвет обводки информация на темном фоне
      */
-    public val outlineInverseTransparentPositive: String = "outlineInverseTransparentPositive"
+    public val outlineOnDarkInfo: String = "outlineOnDarkInfo"
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoActive: String = "outlineOnDarkInfoActive"
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoHover: String = "outlineOnDarkInfoHover"
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoMinor: String = "outlineOnDarkInfoMinor"
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoMinorActive: String = "outlineOnDarkInfoMinorActive"
 
     /**
      * Минорный цвет обводки информация на темном фоне
@@ -5191,6 +5374,11 @@ public class ColorOverrideScope {
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
      */
+    public val outlineOnDarkSolidDefaultActive: String = "outlineOnDarkSolidDefaultActive"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
+     */
     public val outlineOnDarkSolidDefaultHover: String = "outlineOnDarkSolidDefaultHover"
 
     /**
@@ -5231,17 +5419,37 @@ public class ColorOverrideScope {
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
      */
+    public val outlineOnDarkSolidTertiaryActive: String = "outlineOnDarkSolidTertiaryActive"
+
+    /**
+     * Третичный непрозрачный цвет обводки на темном фоне
+     */
     public val outlineOnDarkSolidTertiaryHover: String = "outlineOnDarkSolidTertiaryHover"
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val outlineOnDarkInfoMinor: String = "outlineOnDarkInfoMinor"
+    public val outlineOnDarkTransparentAccent: String = "outlineOnDarkTransparentAccent"
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val outlineOnDarkInfoMinorActive: String = "outlineOnDarkInfoMinorActive"
+    public val outlineOnDarkTransparentAccentActive: String = "outlineOnDarkTransparentAccentActive"
+
+    /**
+     * Прозрачный акцентный цвет обводки на темном фоне
+     */
+    public val outlineOnDarkTransparentAccentHover: String = "outlineOnDarkTransparentAccentHover"
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkTransparentInfo: String = "outlineOnDarkTransparentInfo"
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkTransparentInfoActive: String = "outlineOnDarkTransparentInfoActive"
 
     /**
      * Прозрачный цвет обводки информация на темном фоне
@@ -5394,14 +5602,24 @@ public class ColorOverrideScope {
     public val outlineOnLightAccentHover: String = "outlineOnLightAccentHover"
 
     /**
-     * Прозрачный акцентный цвет обводки на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val outlineOnDarkTransparentAccentHover: String = "outlineOnDarkTransparentAccentHover"
+    public val outlineOnLightAccentMinor: String = "outlineOnLightAccentMinor"
 
     /**
-     * Прозрачный цвет обводки информация на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val outlineOnDarkTransparentInfo: String = "outlineOnDarkTransparentInfo"
+    public val outlineOnLightAccentMinorActive: String = "outlineOnLightAccentMinorActive"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightAccentMinorHover: String = "outlineOnLightAccentMinorHover"
+
+    /**
+     * Бесцветная обводка на светлом фоне
+     */
+    public val outlineOnLightClear: String = "outlineOnLightClear"
 
     /**
      * Бесцветная обводка на светлом фоне
@@ -5496,6 +5714,11 @@ public class ColorOverrideScope {
     /**
      * Минорный цвет обводки успех на светлом фоне
      */
+    public val outlineOnLightPositiveMinorActive: String = "outlineOnLightPositiveMinorActive"
+
+    /**
+     * Минорный цвет обводки успех на светлом фоне
+     */
     public val outlineOnLightPositiveMinorHover: String = "outlineOnLightPositiveMinorHover"
 
     /**
@@ -5509,6 +5732,11 @@ public class ColorOverrideScope {
     public val outlineOnLightSolidDefaultActive: String = "outlineOnLightSolidDefaultActive"
 
     /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val outlineOnLightSolidDefaultHover: String = "outlineOnLightSolidDefaultHover"
+
+    /**
      * Основной непрозрачный цвет обводки на светлом фоне
      */
     public val outlineOnLightSolidPrimary: String = "outlineOnLightSolidPrimary"
@@ -5519,14 +5747,34 @@ public class ColorOverrideScope {
     public val outlineOnLightSolidPrimaryActive: String = "outlineOnLightSolidPrimaryActive"
 
     /**
-     * Бесцветная обводка на светлом фоне
+     * Основной непрозрачный цвет обводки на светлом фоне
      */
-    public val outlineOnLightClear: String = "outlineOnLightClear"
+    public val outlineOnLightSolidPrimaryHover: String = "outlineOnLightSolidPrimaryHover"
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidSecondary: String = "outlineOnLightSolidSecondary"
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidSecondaryActive: String = "outlineOnLightSolidSecondaryActive"
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidSecondaryHover: String = "outlineOnLightSolidSecondaryHover"
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
      */
     public val outlineOnLightSolidTertiary: String = "outlineOnLightSolidTertiary"
+
+    /**
+     * Третичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidTertiaryActive: String = "outlineOnLightSolidTertiaryActive"
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
@@ -5657,23 +5905,34 @@ public class ColorOverrideScope {
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
      */
+    public val outlineOnLightTransparentWarningActive: String =
+        "outlineOnLightTransparentWarningActive"
+
+    /**
+     * Прозрачный цвет обводки предупреждение на светлом фоне
+     */
     public val outlineOnLightTransparentWarningHover: String =
         "outlineOnLightTransparentWarningHover"
 
     /**
-     * Минорный цвет информации
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val textDefaultInfoMinorHover: String = "textDefaultInfoMinorHover"
+    public val outlineOnLightWarning: String = "outlineOnLightWarning"
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val outlineOnLightSolidSecondaryActive: String = "outlineOnLightSolidSecondaryActive"
+    public val outlineOnLightWarningActive: String = "outlineOnLightWarningActive"
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val outlineOnLightSolidSecondaryHover: String = "outlineOnLightSolidSecondaryHover"
+    public val outlineOnLightWarningHover: String = "outlineOnLightWarningHover"
+
+    /**
+     * Минорный цвет обводки предупреждение на светлом фоне
+     */
+    public val outlineOnLightWarningMinor: String = "outlineOnLightWarningMinor"
 
     /**
      * Минорный цвет обводки предупреждение на светлом фоне
@@ -5749,6 +6008,11 @@ public class ColorOverrideScope {
      * Акцентный фон поверхности/контрола
      */
     public val surfaceDefaultAccent: String = "surfaceDefaultAccent"
+
+    /**
+     * Акцентный фон поверхности/контрола
+     */
+    public val surfaceDefaultAccentActive: String = "surfaceDefaultAccentActive"
 
     /**
      * Акцентный фон поверхности/контрола
@@ -5841,9 +6105,24 @@ public class ColorOverrideScope {
     public val surfaceDefaultNegativeMinorActive: String = "surfaceDefaultNegativeMinorActive"
 
     /**
-     * Цвет обводки предупреждение на светлом фоне
+     * Минорный цвет фона поверхности/контрола ошибка
      */
-    public val outlineOnLightWarningHover: String = "outlineOnLightWarningHover"
+    public val surfaceDefaultNegativeMinorHover: String = "surfaceDefaultNegativeMinorHover"
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val surfaceDefaultPositive: String = "surfaceDefaultPositive"
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val surfaceDefaultPositiveActive: String = "surfaceDefaultPositiveActive"
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val surfaceDefaultPositiveHover: String = "surfaceDefaultPositiveHover"
 
     /**
      * Минорный цвет фона поверхности/контрола успех
@@ -5879,6 +6158,11 @@ public class ColorOverrideScope {
      * Основной фон для карточек
      */
     public val surfaceDefaultSolidCardHover: String = "surfaceDefaultSolidCardHover"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val surfaceDefaultSolidDefault: String = "surfaceDefaultSolidDefault"
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию
@@ -5978,14 +6262,24 @@ public class ColorOverrideScope {
     public val surfaceDefaultTransparentCardHover: String = "surfaceDefaultTransparentCardHover"
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val surfaceDefaultPositiveActive: String = "surfaceDefaultPositiveActive"
+    public val surfaceDefaultTransparentDeep: String = "surfaceDefaultTransparentDeep"
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val surfaceDefaultPositiveHover: String = "surfaceDefaultPositiveHover"
+    public val surfaceDefaultTransparentDeepActive: String = "surfaceDefaultTransparentDeepActive"
+
+    /**
+     * Глубокий прозрачный фон поверхности/контрола
+     */
+    public val surfaceDefaultTransparentDeepHover: String = "surfaceDefaultTransparentDeepHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола информация
+     */
+    public val surfaceDefaultTransparentInfo: String = "surfaceDefaultTransparentInfo"
 
     /**
      * Прозрачный цвет фона поверхности/контрола информация
@@ -5996,6 +6290,11 @@ public class ColorOverrideScope {
      * Прозрачный цвет фона поверхности/контрола информация
      */
     public val surfaceDefaultTransparentInfoHover: String = "surfaceDefaultTransparentInfoHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение
+     */
+    public val surfaceDefaultTransparentNegative: String = "surfaceDefaultTransparentNegative"
 
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение
@@ -6053,6 +6352,12 @@ public class ColorOverrideScope {
      */
     public val surfaceDefaultTransparentSecondaryActive: String =
         "surfaceDefaultTransparentSecondaryActive"
+
+    /**
+     * Вторичный прозрачный фон поверхности/контрола
+     */
+    public val surfaceDefaultTransparentSecondaryHover: String =
+        "surfaceDefaultTransparentSecondaryHover"
 
     /**
      * Третичный прозрачный фон поверхности/контрола
@@ -6119,14 +6424,29 @@ public class ColorOverrideScope {
     public val surfaceDefaultWarningMinorHover: String = "surfaceDefaultWarningMinorHover"
 
     /**
-     * Глубокий прозрачный фон поверхности/контрола
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val surfaceDefaultTransparentDeepActive: String = "surfaceDefaultTransparentDeepActive"
+    public val surfaceInverseAccent: String = "surfaceInverseAccent"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола информация
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val surfaceDefaultTransparentInfo: String = "surfaceDefaultTransparentInfo"
+    public val surfaceInverseAccentActive: String = "surfaceInverseAccentActive"
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола
+     */
+    public val surfaceInverseAccentHover: String = "surfaceInverseAccentHover"
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseAccentMinor: String = "surfaceInverseAccentMinor"
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseAccentMinorActive: String = "surfaceInverseAccentMinorActive"
 
     /**
      * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
@@ -6167,6 +6487,11 @@ public class ColorOverrideScope {
      * Инвертированный минорный цвет фона поверхности/контрола информация
      */
     public val surfaceInverseInfoMinor: String = "surfaceInverseInfoMinor"
+
+    /**
+     * Инвертированный минорный цвет фона поверхности/контрола информация
+     */
+    public val surfaceInverseInfoMinorActive: String = "surfaceInverseInfoMinorActive"
 
     /**
      * Инвертированный минорный цвет фона поверхности/контрола информация
@@ -6234,14 +6559,19 @@ public class ColorOverrideScope {
     public val surfaceInversePositiveMinorHover: String = "surfaceInversePositiveMinorHover"
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val surfaceInverseAccentActive: String = "surfaceInverseAccentActive"
+    public val surfaceInverseSolidCard: String = "surfaceInverseSolidCard"
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val surfaceInverseAccentHover: String = "surfaceInverseAccentHover"
+    public val surfaceInverseSolidCardActive: String = "surfaceInverseSolidCardActive"
+
+    /**
+     * Инвертированный основной фон для карточек
+     */
+    public val surfaceInverseSolidCardBrightness: String = "surfaceInverseSolidCardBrightness"
 
     /**
      * Инвертированный основной фон для карточек
@@ -6287,6 +6617,11 @@ public class ColorOverrideScope {
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
      */
     public val surfaceInverseSolidSecondary: String = "surfaceInverseSolidSecondary"
+
+    /**
+     * Инвертированный вторичный непрозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseSolidSecondaryActive: String = "surfaceInverseSolidSecondaryActive"
 
     /**
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
@@ -6366,24 +6701,31 @@ public class ColorOverrideScope {
     public val surfaceInverseTransparentInfo: String = "surfaceInverseTransparentInfo"
 
     /**
-     * Цвет ошибки
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val textDefaultNegative: String = "textDefaultNegative"
+    public val surfaceInverseTransparentInfoActive: String = "surfaceInverseTransparentInfoActive"
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val surfaceInverseSolidCard: String = "surfaceInverseSolidCard"
+    public val surfaceInverseTransparentInfoHover: String = "surfaceInverseTransparentInfoHover"
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val surfaceInverseSolidCardActive: String = "surfaceInverseSolidCardActive"
+    public val surfaceInverseTransparentNegative: String = "surfaceInverseTransparentNegative"
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val surfaceInverseSolidCardBrightness: String = "surfaceInverseSolidCardBrightness"
+    public val surfaceInverseTransparentNegativeActive: String =
+        "surfaceInverseTransparentNegativeActive"
+
+    /**
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     */
+    public val surfaceInverseTransparentNegativeHover: String =
+        "surfaceInverseTransparentNegativeHover"
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола успех
@@ -6423,6 +6765,12 @@ public class ColorOverrideScope {
      * Инвертированный вторичный прозрачный фон поверхности/контрола
      */
     public val surfaceInverseTransparentSecondary: String = "surfaceInverseTransparentSecondary"
+
+    /**
+     * Инвертированный вторичный прозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseTransparentSecondaryActive: String =
+        "surfaceInverseTransparentSecondaryActive"
 
     /**
      * Инвертированный вторичный прозрачный фон поверхности/контрола
@@ -6495,15 +6843,29 @@ public class ColorOverrideScope {
     public val surfaceInverseWarningMinorHover: String = "surfaceInverseWarningMinorHover"
 
     /**
-     * Цвет ошибки
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val textDefaultNegativeActive: String = "textDefaultNegativeActive"
+    public val surfaceOnDarkAccent: String = "surfaceOnDarkAccent"
 
     /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val surfaceInverseTransparentNegativeHover: String =
-        "surfaceInverseTransparentNegativeHover"
+    public val surfaceOnDarkAccentActive: String = "surfaceOnDarkAccentActive"
+
+    /**
+     * Акцентный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkAccentHover: String = "surfaceOnDarkAccentHover"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkAccentMinor: String = "surfaceOnDarkAccentMinor"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkAccentMinorActive: String = "surfaceOnDarkAccentMinorActive"
 
     /**
      * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
@@ -6578,6 +6940,11 @@ public class ColorOverrideScope {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на темном фоне
      */
+    public val surfaceOnDarkNegativeMinorActive: String = "surfaceOnDarkNegativeMinorActive"
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
+     */
     public val surfaceOnDarkNegativeMinorHover: String = "surfaceOnDarkNegativeMinorHover"
 
     /**
@@ -6611,19 +6978,19 @@ public class ColorOverrideScope {
     public val surfaceOnDarkPositiveMinorHover: String = "surfaceOnDarkPositiveMinorHover"
 
     /**
-     * Цвет ошибки
+     * Основной фон для карточек на темном фоне
      */
-    public val textDefaultNegativeHover: String = "textDefaultNegativeHover"
+    public val surfaceOnDarkSolidCard: String = "surfaceOnDarkSolidCard"
 
     /**
-     * Акцентный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val surfaceOnDarkAccentHover: String = "surfaceOnDarkAccentHover"
+    public val surfaceOnDarkSolidCardActive: String = "surfaceOnDarkSolidCardActive"
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val surfaceOnDarkAccentMinorActive: String = "surfaceOnDarkAccentMinorActive"
+    public val surfaceOnDarkSolidCardBrightness: String = "surfaceOnDarkSolidCardBrightness"
 
     /**
      * Основной фон для карточек на темном фоне
@@ -6684,6 +7051,11 @@ public class ColorOverrideScope {
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
      */
     public val surfaceOnDarkSolidTertiary: String = "surfaceOnDarkSolidTertiary"
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkSolidTertiaryActive: String = "surfaceOnDarkSolidTertiaryActive"
 
     /**
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
@@ -6757,9 +7129,32 @@ public class ColorOverrideScope {
     public val surfaceOnDarkTransparentInfoHover: String = "surfaceOnDarkTransparentInfoHover"
 
     /**
-     * Основной фон для карточек на темном фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
      */
-    public val surfaceOnDarkSolidCardActive: String = "surfaceOnDarkSolidCardActive"
+    public val surfaceOnDarkTransparentNegative: String = "surfaceOnDarkTransparentNegative"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val surfaceOnDarkTransparentNegativeActive: String =
+        "surfaceOnDarkTransparentNegativeActive"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val surfaceOnDarkTransparentNegativeHover: String =
+        "surfaceOnDarkTransparentNegativeHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val surfaceOnDarkTransparentPositive: String = "surfaceOnDarkTransparentPositive"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val surfaceOnDarkTransparentPositiveActive: String =
+        "surfaceOnDarkTransparentPositiveActive"
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на темном фоне
@@ -6874,15 +7269,24 @@ public class ColorOverrideScope {
     public val surfaceOnLightAccentActive: String = "surfaceOnLightAccentActive"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный фон поверхности/контрола на светлом фоне
      */
-    public val surfaceOnDarkTransparentPositive: String = "surfaceOnDarkTransparentPositive"
+    public val surfaceOnLightAccentHover: String = "surfaceOnLightAccentHover"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
      */
-    public val surfaceOnDarkTransparentPositiveActive: String =
-        "surfaceOnDarkTransparentPositiveActive"
+    public val surfaceOnLightAccentMinor: String = "surfaceOnLightAccentMinor"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightAccentMinorActive: String = "surfaceOnLightAccentMinorActive"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightAccentMinorHover: String = "surfaceOnLightAccentMinorHover"
 
     /**
      * Фон поверхности/контрола без заливки на светлом фоне
@@ -6952,6 +7356,11 @@ public class ColorOverrideScope {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
      */
+    public val surfaceOnLightNegativeMinorActive: String = "surfaceOnLightNegativeMinorActive"
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
+     */
     public val surfaceOnLightNegativeMinorHover: String = "surfaceOnLightNegativeMinorHover"
 
     /**
@@ -6990,14 +7399,24 @@ public class ColorOverrideScope {
     public val surfaceOnLightSolidCard: String = "surfaceOnLightSolidCard"
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val surfaceOnLightAccentMinorActive: String = "surfaceOnLightAccentMinorActive"
+    public val surfaceOnLightSolidCardActive: String = "surfaceOnLightSolidCardActive"
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val surfaceOnLightAccentMinorHover: String = "surfaceOnLightAccentMinorHover"
+    public val surfaceOnLightSolidCardBrightness: String = "surfaceOnLightSolidCardBrightness"
+
+    /**
+     * Основной фон для карточек на светлом фоне
+     */
+    public val surfaceOnLightSolidCardHover: String = "surfaceOnLightSolidCardHover"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val surfaceOnLightSolidDefault: String = "surfaceOnLightSolidDefault"
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
@@ -7048,6 +7467,16 @@ public class ColorOverrideScope {
      * Третичный непрозрачный фон поверхности/контрола на светлом фоне
      */
     public val surfaceOnLightSolidTertiary: String = "surfaceOnLightSolidTertiary"
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightSolidTertiaryActive: String = "surfaceOnLightSolidTertiaryActive"
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightSolidTertiaryHover: String = "surfaceOnLightSolidTertiaryHover"
 
     /**
      * Прозрачный акцентный фон поверхности/контрола на светлом фоне
@@ -7122,14 +7551,27 @@ public class ColorOverrideScope {
     public val surfaceOnLightTransparentNegative: String = "surfaceOnLightTransparentNegative"
 
     /**
-     * Основной фон для карточек на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val surfaceOnLightSolidCardHover: String = "surfaceOnLightSolidCardHover"
+    public val surfaceOnLightTransparentNegativeActive: String =
+        "surfaceOnLightTransparentNegativeActive"
 
     /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val surfaceOnLightSolidDefault: String = "surfaceOnLightSolidDefault"
+    public val surfaceOnLightTransparentNegativeHover: String =
+        "surfaceOnLightTransparentNegativeHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val surfaceOnLightTransparentPositive: String = "surfaceOnLightTransparentPositive"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val surfaceOnLightTransparentPositiveActive: String =
+        "surfaceOnLightTransparentPositiveActive"
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
@@ -7256,10 +7698,79 @@ public class ColorOverrideScope {
     public val textDefaultAccentMinor: String = "textDefaultAccentMinor"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     * Акцентный минорный цвет
      */
-    public val surfaceOnLightTransparentPositiveActive: String =
-        "surfaceOnLightTransparentPositiveActive"
+    public val textDefaultAccentMinorActive: String = "textDefaultAccentMinorActive"
+
+    /**
+     * Акцентный минорный цвет
+     */
+    public val textDefaultAccentMinorHover: String = "textDefaultAccentMinorHover"
+
+    /**
+     * Цвет информации
+     */
+    public val textDefaultInfo: String = "textDefaultInfo"
+
+    /**
+     * Цвет информации
+     */
+    public val textDefaultInfoActive: String = "textDefaultInfoActive"
+
+    /**
+     * Цвет информации
+     */
+    public val textDefaultInfoHover: String = "textDefaultInfoHover"
+
+    /**
+     * Минорный цвет информации
+     */
+    public val textDefaultInfoMinor: String = "textDefaultInfoMinor"
+
+    /**
+     * Минорный цвет информации
+     */
+    public val textDefaultInfoMinorActive: String = "textDefaultInfoMinorActive"
+
+    /**
+     * Минорный цвет информации
+     */
+    public val textDefaultInfoMinorHover: String = "textDefaultInfoMinorHover"
+
+    /**
+     * Цвет ошибки
+     */
+    public val textDefaultNegative: String = "textDefaultNegative"
+
+    /**
+     * Цвет ошибки
+     */
+    public val textDefaultNegativeActive: String = "textDefaultNegativeActive"
+
+    /**
+     * Цвет ошибки
+     */
+    public val textDefaultNegativeHover: String = "textDefaultNegativeHover"
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val textDefaultNegativeMinor: String = "textDefaultNegativeMinor"
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val textDefaultNegativeMinorActive: String = "textDefaultNegativeMinorActive"
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val textDefaultNegativeMinorHover: String = "textDefaultNegativeMinorHover"
+
+    /**
+     * Сплошной наборный текст
+     */
+    public val textDefaultParagraph: String = "textDefaultParagraph"
 
     /**
      * Сплошной наборный текст
@@ -7285,6 +7796,11 @@ public class ColorOverrideScope {
      * Цвет успеха
      */
     public val textDefaultPositiveHover: String = "textDefaultPositiveHover"
+
+    /**
+     * Минорный цвет успеха
+     */
+    public val textDefaultPositiveMinor: String = "textDefaultPositiveMinor"
 
     /**
      * Минорный цвет успеха
@@ -7399,6 +7915,11 @@ public class ColorOverrideScope {
     /**
      * Инвертированный минорный акцентный цвет
      */
+    public val textInverseAccentMinorActive: String = "textInverseAccentMinorActive"
+
+    /**
+     * Инвертированный минорный акцентный цвет
+     */
     public val textInverseAccentMinorHover: String = "textInverseAccentMinorHover"
 
     /**
@@ -7422,19 +7943,39 @@ public class ColorOverrideScope {
     public val textInverseInfoMinor: String = "textInverseInfoMinor"
 
     /**
-     * Минорный цвет ошибки
+     * Инвертированный минорный цвет информации
      */
-    public val textDefaultNegativeMinorHover: String = "textDefaultNegativeMinorHover"
+    public val textInverseInfoMinorActive: String = "textInverseInfoMinorActive"
 
     /**
-     * Сплошной наборный текст
+     * Инвертированный минорный цвет информации
      */
-    public val textDefaultParagraph: String = "textDefaultParagraph"
+    public val textInverseInfoMinorHover: String = "textInverseInfoMinorHover"
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val textInverseNegative: String = "textInverseNegative"
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val textInverseNegativeActive: String = "textInverseNegativeActive"
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val textInverseNegativeHover: String = "textInverseNegativeHover"
 
     /**
      * Инвертированный минорный цвет ошибки
      */
     public val textInverseNegativeMinor: String = "textInverseNegativeMinor"
+
+    /**
+     * Инвертированный минорный цвет ошибки
+     */
+    public val textInverseNegativeMinorActive: String = "textInverseNegativeMinorActive"
 
     /**
      * Инвертированный минорный цвет ошибки
@@ -7572,14 +8113,24 @@ public class ColorOverrideScope {
     public val textOnDarkAccent: String = "textOnDarkAccent"
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val textInverseNegativeActive: String = "textInverseNegativeActive"
+    public val textOnDarkAccentActive: String = "textOnDarkAccentActive"
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val textInverseNegativeHover: String = "textInverseNegativeHover"
+    public val textOnDarkAccentHover: String = "textOnDarkAccentHover"
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val textOnDarkAccentMinor: String = "textOnDarkAccentMinor"
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val textOnDarkAccentMinorActive: String = "textOnDarkAccentMinorActive"
 
     /**
      * Акцентный минорный цвет на темном фоне
@@ -7600,6 +8151,11 @@ public class ColorOverrideScope {
      * Цвет информации на темном фоне
      */
     public val textOnDarkInfoHover: String = "textOnDarkInfoHover"
+
+    /**
+     * Минорный цвет информации на темном фоне
+     */
+    public val textOnDarkInfoMinor: String = "textOnDarkInfoMinor"
 
     /**
      * Минорный цвет информации на темном фоне
@@ -7630,6 +8186,11 @@ public class ColorOverrideScope {
      * Минорный цвет ошибки на темном фоне
      */
     public val textOnDarkNegativeMinor: String = "textOnDarkNegativeMinor"
+
+    /**
+     * Минорный цвет ошибки на темном фоне
+     */
+    public val textOnDarkNegativeMinorActive: String = "textOnDarkNegativeMinorActive"
 
     /**
      * Минорный цвет ошибки на темном фоне
@@ -7722,14 +8283,24 @@ public class ColorOverrideScope {
     public val textOnDarkTertiary: String = "textOnDarkTertiary"
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val textOnDarkAccentMinor: String = "textOnDarkAccentMinor"
+    public val textOnDarkTertiaryActive: String = "textOnDarkTertiaryActive"
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val textOnDarkAccentMinorActive: String = "textOnDarkAccentMinorActive"
+    public val textOnDarkTertiaryHover: String = "textOnDarkTertiaryHover"
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val textOnDarkWarning: String = "textOnDarkWarning"
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val textOnDarkWarningActive: String = "textOnDarkWarningActive"
 
     /**
      * Цвет предупреждения на темном фоне
@@ -7740,6 +8311,11 @@ public class ColorOverrideScope {
      * Минорный цвет предупреждения на темном фоне
      */
     public val textOnDarkWarningMinor: String = "textOnDarkWarningMinor"
+
+    /**
+     * Минорный цвет предупреждения на темном фоне
+     */
+    public val textOnDarkWarningMinorActive: String = "textOnDarkWarningMinorActive"
 
     /**
      * Минорный цвет предупреждения на темном фоне
@@ -7844,6 +8420,11 @@ public class ColorOverrideScope {
     /**
      * Сплошной наборный текст на светлом фоне
      */
+    public val textOnLightParagraphActive: String = "textOnLightParagraphActive"
+
+    /**
+     * Сплошной наборный текст на светлом фоне
+     */
     public val textOnLightParagraphHover: String = "textOnLightParagraphHover"
 
     /**
@@ -7897,19 +8478,14 @@ public class ColorOverrideScope {
     public val textOnLightPrimaryHover: String = "textOnLightPrimaryHover"
 
     /**
-     * Цвет предупреждения на темном фоне
+     * Вторичный цвет текста на светлом фоне
      */
-    public val textOnDarkWarning: String = "textOnDarkWarning"
-
-    /**
-     * Цвет предупреждения на темном фоне
-     */
-    public val textOnDarkWarningActive: String = "textOnDarkWarningActive"
+    public val textOnLightSecondary: String = "textOnLightSecondary"
 
     /**
      * Вторичный цвет текста на светлом фоне
      */
-    public val textOnLightSecondary: String = "textOnLightSecondary"
+    public val textOnLightSecondaryActive: String = "textOnLightSecondaryActive"
 
     /**
      * Вторичный цвет текста на светлом фоне
@@ -7920,6 +8496,11 @@ public class ColorOverrideScope {
      * Третичный цвет текста на светлом фоне
      */
     public val textOnLightTertiary: String = "textOnLightTertiary"
+
+    /**
+     * Третичный цвет текста на светлом фоне
+     */
+    public val textOnLightTertiaryActive: String = "textOnLightTertiaryActive"
 
     /**
      * Третичный цвет текста на светлом фоне
@@ -7955,585 +8536,6 @@ public class ColorOverrideScope {
      * Минорный цвет предупреждения на светлом фоне
      */
     public val textOnLightWarningMinorHover: String = "textOnLightWarningMinorHover"
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val outlineDefaultAccentActive: String = "outlineDefaultAccentActive"
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val outlineDefaultNegative: String = "outlineDefaultNegative"
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeMinor: String = "outlineDefaultNegativeMinor"
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeMinorActive: String = "outlineDefaultNegativeMinorActive"
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val outlineInverseNegativeMinor: String = "outlineInverseNegativeMinor"
-
-    /**
-     * Инвертированный минорный цвет обводки успех
-     */
-    public val outlineInversePositiveMinorActive: String = "outlineInversePositiveMinorActive"
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val outlineInverseTransparentNegative: String = "outlineInverseTransparentNegative"
-
-    /**
-     * Инвертированный минорный цвет обводки предупреждение
-     */
-    public val outlineInverseWarningMinorActive: String = "outlineInverseWarningMinorActive"
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkInfoActive: String = "outlineOnDarkInfoActive"
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val outlineOnDarkTransparentAccent: String = "outlineOnDarkTransparentAccent"
-
-    /**
-     * Прозрачный цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkTransparentInfoActive: String = "outlineOnDarkTransparentInfoActive"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightAccentMinor: String = "outlineOnLightAccentMinor"
-
-    /**
-     * Минорный желтый цвет для данных
-     */
-    public val dataDefaultYellowMinor: String = "dataDefaultYellowMinor"
-
-    /**
-     * Желтый цвет для данных на темном фоне
-     */
-    public val dataOnDarkYellow: String = "dataOnDarkYellow"
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val outlineDefaultAccent: String = "outlineDefaultAccent"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val surfaceInverseTransparentInfoHover: String = "surfaceInverseTransparentInfoHover"
-
-    /**
-     * Акцентный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightAccentHover: String = "surfaceOnLightAccentHover"
-
-    /**
-     * Инвертированный минорный акцентный цвет
-     */
-    public val textInverseAccentMinorActive: String = "textInverseAccentMinorActive"
-
-    /**
-     * Инвертированный минорный цвет ошибки
-     */
-    public val textInverseNegativeMinorActive: String = "textInverseNegativeMinorActive"
-
-    /**
-     * Минорный цвет информации на темном фоне
-     */
-    public val textOnDarkInfoMinor: String = "textOnDarkInfoMinor"
-
-    /**
-     * Третичный цвет текста на светлом фоне
-     */
-    public val textOnLightTertiaryActive: String = "textOnLightTertiaryActive"
-
-    /**
-     * Основной непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightSolidPrimaryHover: String = "outlineOnLightSolidPrimaryHover"
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка
-     */
-    public val surfaceDefaultNegativeMinorHover: String = "surfaceDefaultNegativeMinorHover"
-
-    /**
-     * Вторичный прозрачный фон поверхности/контрола
-     */
-    public val surfaceDefaultTransparentSecondaryHover: String =
-        "surfaceDefaultTransparentSecondaryHover"
-
-    /**
-     * Третичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightSolidTertiaryActive: String = "outlineOnLightSolidTertiaryActive"
-
-    /**
-     * Акцентный фон поверхности/контрола
-     */
-    public val surfaceDefaultAccentActive: String = "surfaceDefaultAccentActive"
-
-    /**
-     * Основной фон на темном фоне
-     */
-    public val backgroundDarkPrimary: String = "backgroundDarkPrimary"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val surfaceDefaultSolidDefault: String = "surfaceDefaultSolidDefault"
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
-     */
-    public val surfaceOnLightNegativeMinorActive: String = "surfaceOnLightNegativeMinorActive"
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val surfaceOnLightSolidCardActive: String = "surfaceOnLightSolidCardActive"
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightSolidTertiaryHover: String = "surfaceOnLightSolidTertiaryHover"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val surfaceOnLightTransparentNegativeActive: String =
-        "surfaceOnLightTransparentNegativeActive"
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val textOnDarkTertiaryActive: String = "textOnDarkTertiaryActive"
-
-    /**
-     * Сплошной наборный текст на светлом фоне
-     */
-    public val textOnLightParagraphActive: String = "textOnLightParagraphActive"
-
-    /**
-     * Инвертированный вторичный прозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseTransparentSecondaryActive: String =
-        "surfaceInverseTransparentSecondaryActive"
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkAccentMinor: String = "surfaceOnDarkAccentMinor"
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val surfaceDefaultTransparentDeep: String = "surfaceDefaultTransparentDeep"
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола
-     */
-    public val surfaceInverseAccent: String = "surfaceInverseAccent"
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkSolidTertiaryActive: String = "surfaceOnDarkSolidTertiaryActive"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val surfaceOnDarkTransparentNegative: String = "surfaceOnDarkTransparentNegative"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val surfaceOnDarkTransparentNegativeHover: String =
-        "surfaceOnDarkTransparentNegativeHover"
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val textDefaultNegativeMinor: String = "textDefaultNegativeMinor"
-
-    /**
-     * Минорный цвет успеха
-     */
-    public val textDefaultPositiveMinor: String = "textDefaultPositiveMinor"
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val textInverseInfoMinorHover: String = "textInverseInfoMinorHover"
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val textOnDarkAccentActive: String = "textOnDarkAccentActive"
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkAccent: String = "surfaceOnDarkAccent"
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val outlineDefaultAccentHover: String = "outlineDefaultAccentHover"
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeActive: String = "outlineDefaultNegativeActive"
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeMinorHover: String = "outlineDefaultNegativeMinorHover"
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val outlineDefaultPositiveMinor: String = "outlineDefaultPositiveMinor"
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidTertiaryActive: String = "outlineDefaultSolidTertiaryActive"
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val outlineDefaultTransparentPositiveHover: String =
-        "outlineDefaultTransparentPositiveHover"
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentPrimary: String = "outlineDefaultTransparentPrimary"
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentPrimaryActive: String =
-        "outlineDefaultTransparentPrimaryActive"
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentPrimaryHover: String =
-        "outlineDefaultTransparentPrimaryHover"
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentSecondary: String = "outlineDefaultTransparentSecondary"
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val outlineInverseNegativeMinorActive: String = "outlineInverseNegativeMinorActive"
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val outlineInverseTransparentNegativeActive: String =
-        "outlineInverseTransparentNegativeActive"
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val outlineInverseTransparentNegativeHover: String =
-        "outlineInverseTransparentNegativeHover"
-
-    /**
-     * Инвертированный основной прозрачный цвет обводки
-     */
-    public val outlineInverseTransparentPrimaryActive: String =
-        "outlineInverseTransparentPrimaryActive"
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkInfo: String = "outlineOnDarkInfo"
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkInfoHover: String = "outlineOnDarkInfoHover"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
-     */
-    public val outlineOnDarkSolidDefaultActive: String = "outlineOnDarkSolidDefaultActive"
-
-    /**
-     * Третичный непрозрачный цвет обводки на темном фоне
-     */
-    public val outlineOnDarkSolidTertiaryActive: String = "outlineOnDarkSolidTertiaryActive"
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val outlineOnDarkTransparentAccentActive: String = "outlineOnDarkTransparentAccentActive"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightAccentMinorActive: String = "outlineOnLightAccentMinorActive"
-
-    /**
-     * Минорный цвет обводки успех на светлом фоне
-     */
-    public val outlineOnLightPositiveMinorActive: String = "outlineOnLightPositiveMinorActive"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
-     */
-    public val outlineOnLightSolidDefaultHover: String = "outlineOnLightSolidDefaultHover"
-
-    /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightSolidSecondary: String = "outlineOnLightSolidSecondary"
-
-    /**
-     * Прозрачный цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightTransparentWarningActive: String =
-        "outlineOnLightTransparentWarningActive"
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightWarning: String = "outlineOnLightWarning"
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightWarningActive: String = "outlineOnLightWarningActive"
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseAccentMinorActive: String = "surfaceInverseAccentMinorActive"
-
-    /**
-     * Инвертированный минорный цвет фона поверхности/контрола информация
-     */
-    public val surfaceInverseInfoMinorActive: String = "surfaceInverseInfoMinorActive"
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkAccentActive: String = "surfaceOnDarkAccentActive"
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
-     */
-    public val surfaceOnDarkNegativeMinorActive: String = "surfaceOnDarkNegativeMinorActive"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val surfaceOnDarkTransparentNegativeActive: String =
-        "surfaceOnDarkTransparentNegativeActive"
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val textDefaultAccentMinorActive: String = "textDefaultAccentMinorActive"
-
-    /**
-     * Цвет информации
-     */
-    public val textDefaultInfoActive: String = "textDefaultInfoActive"
-
-    /**
-     * Минорный цвет информации
-     */
-    public val textDefaultInfoMinorActive: String = "textDefaultInfoMinorActive"
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val textDefaultNegativeMinorActive: String = "textDefaultNegativeMinorActive"
-
-    /**
-     * Инвертированный цвет ошибки
-     */
-    public val textInverseNegative: String = "textInverseNegative"
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val textOnDarkAccentHover: String = "textOnDarkAccentHover"
-
-    /**
-     * Минорный цвет предупреждения на темном фоне
-     */
-    public val textOnDarkWarningMinorActive: String = "textOnDarkWarningMinorActive"
-
-    /**
-     * Минорный желтый цвет для данных на темном фоне
-     */
-    public val dataOnDarkYellowMinor: String = "dataOnDarkYellowMinor"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineDefaultAccentMinorActive: String = "outlineDefaultAccentMinorActive"
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineInverseAccentMinorActive: String = "outlineInverseAccentMinorActive"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val surfaceInverseTransparentInfoActive: String = "surfaceInverseTransparentInfoActive"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val surfaceInverseTransparentNegativeActive: String =
-        "surfaceInverseTransparentNegativeActive"
-
-    /**
-     * Цвет фона поверхности/контрола успех
-     */
-    public val surfaceDefaultPositive: String = "surfaceDefaultPositive"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение
-     */
-    public val surfaceDefaultTransparentNegative: String = "surfaceDefaultTransparentNegative"
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseAccentMinor: String = "surfaceInverseAccentMinor"
-
-    /**
-     * Инвертированный вторичный непрозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseSolidSecondaryActive: String = "surfaceInverseSolidSecondaryActive"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val surfaceInverseTransparentNegative: String = "surfaceInverseTransparentNegative"
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val surfaceOnDarkSolidCard: String = "surfaceOnDarkSolidCard"
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightAccentMinor: String = "surfaceOnLightAccentMinor"
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightSolidTertiaryActive: String = "surfaceOnLightSolidTertiaryActive"
-
-    /**
-     * Цвет информации
-     */
-    public val textDefaultInfo: String = "textDefaultInfo"
-
-    /**
-     * Минорный цвет информации
-     */
-    public val textDefaultInfoMinor: String = "textDefaultInfoMinor"
-
-    /**
-     * Минорный цвет ошибки на темном фоне
-     */
-    public val textOnDarkNegativeMinorActive: String = "textOnDarkNegativeMinorActive"
-
-    /**
-     * Минорный цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightWarningMinor: String = "outlineOnLightWarningMinor"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
-     */
-    public val surfaceOnLightTransparentPositive: String = "surfaceOnLightTransparentPositive"
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val surfaceDefaultTransparentDeepHover: String = "surfaceDefaultTransparentDeepHover"
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val surfaceOnDarkSolidCardBrightness: String = "surfaceOnDarkSolidCardBrightness"
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val surfaceOnLightSolidCardBrightness: String = "surfaceOnLightSolidCardBrightness"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val surfaceOnLightTransparentNegativeHover: String =
-        "surfaceOnLightTransparentNegativeHover"
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val textDefaultAccentMinorHover: String = "textDefaultAccentMinorHover"
-
-    /**
-     * Цвет информации
-     */
-    public val textDefaultInfoHover: String = "textDefaultInfoHover"
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val textInverseInfoMinorActive: String = "textInverseInfoMinorActive"
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val textOnDarkTertiaryHover: String = "textOnDarkTertiaryHover"
-
-    /**
-     * Вторичный цвет текста на светлом фоне
-     */
-    public val textOnLightSecondaryActive: String = "textOnLightSecondaryActive"
-
-    /**
-     * Прозрачный желтый цвет для данных
-     */
-    public val dataDefaultYellowTransparent: String = "dataDefaultYellowTransparent"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightAccentMinorHover: String = "outlineOnLightAccentMinorHover"
 
     /**
      * Переопределяет аттрибут цвета.
@@ -8553,6 +8555,380 @@ internal class ColorAttrOverrideScope {
         get() = _overrideMap.toMap()
 
     /**
+     * Основной фон на темном фоне
+     */
+    public val backgroundDarkPrimary: String = "backgroundDarkPrimary"
+
+    /**
+     * Основной фон
+     */
+    public val backgroundDefaultPrimary: String = "backgroundDefaultPrimary"
+
+    /**
+     * Инвертированный основной фон
+     */
+    public val backgroundInversePrimary: String = "backgroundInversePrimary"
+
+    /**
+     * Основной фон на светлом фоне
+     */
+    public val backgroundLightPrimary: String = "backgroundLightPrimary"
+
+    /**
+     * Желтый цвет для данных
+     */
+    public val dataDefaultYellow: String = "dataDefaultYellow"
+
+    /**
+     * Минорный желтый цвет для данных
+     */
+    public val dataDefaultYellowMinor: String = "dataDefaultYellowMinor"
+
+    /**
+     * Прозрачный желтый цвет для данных
+     */
+    public val dataDefaultYellowTransparent: String = "dataDefaultYellowTransparent"
+
+    /**
+     * Инвертированный желтый цвет для данных
+     */
+    public val dataInverseYellow: String = "dataInverseYellow"
+
+    /**
+     * Инвертированный минорный желтый цвет для данных
+     */
+    public val dataInverseYellowMinor: String = "dataInverseYellowMinor"
+
+    /**
+     * Инвертированный прозрачный желтый цвет для данных
+     */
+    public val dataInverseYellowTransparent: String = "dataInverseYellowTransparent"
+
+    /**
+     * Желтый цвет для данных на темном фоне
+     */
+    public val dataOnDarkYellow: String = "dataOnDarkYellow"
+
+    /**
+     * Минорный желтый цвет для данных на темном фоне
+     */
+    public val dataOnDarkYellowMinor: String = "dataOnDarkYellowMinor"
+
+    /**
+     * Прозрачный желтый цвет для данных на темном фоне
+     */
+    public val dataOnDarkYellowTransparent: String = "dataOnDarkYellowTransparent"
+
+    /**
+     * Желтый цвет для данных на светлом фоне
+     */
+    public val dataOnLightYellow: String = "dataOnLightYellow"
+
+    /**
+     * Минорный желтый цвет для данных на светлом фоне
+     */
+    public val dataOnLightYellowMinor: String = "dataOnLightYellowMinor"
+
+    /**
+     * Прозрачный желтый цвет для данных на светлом фоне
+     */
+    public val dataOnLightYellowTransparent: String = "dataOnLightYellowTransparent"
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val outlineDefaultAccent: String = "outlineDefaultAccent"
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val outlineDefaultAccentActive: String = "outlineDefaultAccentActive"
+
+    /**
+     * Акцентный цвет обводки
+     */
+    public val outlineDefaultAccentHover: String = "outlineDefaultAccentHover"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val outlineDefaultAccentMinor: String = "outlineDefaultAccentMinor"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val outlineDefaultAccentMinorActive: String = "outlineDefaultAccentMinorActive"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки
+     */
+    public val outlineDefaultAccentMinorHover: String = "outlineDefaultAccentMinorHover"
+
+    /**
+     * Бесцветная обводка
+     */
+    public val outlineDefaultClear: String = "outlineDefaultClear"
+
+    /**
+     * Бесцветная обводка
+     */
+    public val outlineDefaultClearActive: String = "outlineDefaultClearActive"
+
+    /**
+     * Бесцветная обводка
+     */
+    public val outlineDefaultClearHover: String = "outlineDefaultClearHover"
+
+    /**
+     * Цвет обводки информация
+     */
+    public val outlineDefaultInfo: String = "outlineDefaultInfo"
+
+    /**
+     * Цвет обводки информация
+     */
+    public val outlineDefaultInfoActive: String = "outlineDefaultInfoActive"
+
+    /**
+     * Цвет обводки информация
+     */
+    public val outlineDefaultInfoHover: String = "outlineDefaultInfoHover"
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val outlineDefaultInfoMinor: String = "outlineDefaultInfoMinor"
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val outlineDefaultInfoMinorActive: String = "outlineDefaultInfoMinorActive"
+
+    /**
+     * Минорный цвет обводки информация
+     */
+    public val outlineDefaultInfoMinorHover: String = "outlineDefaultInfoMinorHover"
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val outlineDefaultNegative: String = "outlineDefaultNegative"
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeActive: String = "outlineDefaultNegativeActive"
+
+    /**
+     * Цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeHover: String = "outlineDefaultNegativeHover"
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeMinor: String = "outlineDefaultNegativeMinor"
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeMinorActive: String = "outlineDefaultNegativeMinorActive"
+
+    /**
+     * Минорный цвет обводки ошибка
+     */
+    public val outlineDefaultNegativeMinorHover: String = "outlineDefaultNegativeMinorHover"
+
+    /**
+     * Цвет обводки успех
+     */
+    public val outlineDefaultPositive: String = "outlineDefaultPositive"
+
+    /**
+     * Цвет обводки успех
+     */
+    public val outlineDefaultPositiveActive: String = "outlineDefaultPositiveActive"
+
+    /**
+     * Цвет обводки успех
+     */
+    public val outlineDefaultPositiveHover: String = "outlineDefaultPositiveHover"
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val outlineDefaultPositiveMinor: String = "outlineDefaultPositiveMinor"
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val outlineDefaultPositiveMinorActive: String = "outlineDefaultPositiveMinorActive"
+
+    /**
+     * Минорный цвет обводки успех
+     */
+    public val outlineDefaultPositiveMinorHover: String = "outlineDefaultPositiveMinorHover"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val outlineDefaultSolidDefault: String = "outlineDefaultSolidDefault"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val outlineDefaultSolidDefaultActive: String = "outlineDefaultSolidDefaultActive"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val outlineDefaultSolidDefaultHover: String = "outlineDefaultSolidDefaultHover"
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidPrimary: String = "outlineDefaultSolidPrimary"
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidPrimaryActive: String = "outlineDefaultSolidPrimaryActive"
+
+    /**
+     * Основной непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidPrimaryHover: String = "outlineDefaultSolidPrimaryHover"
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidSecondary: String = "outlineDefaultSolidSecondary"
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidSecondaryActive: String = "outlineDefaultSolidSecondaryActive"
+
+    /**
+     * Вторичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidSecondaryHover: String = "outlineDefaultSolidSecondaryHover"
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidTertiary: String = "outlineDefaultSolidTertiary"
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidTertiaryActive: String = "outlineDefaultSolidTertiaryActive"
+
+    /**
+     * Третичный непрозрачный цвет обводки
+     */
+    public val outlineDefaultSolidTertiaryHover: String = "outlineDefaultSolidTertiaryHover"
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val outlineDefaultTransparentAccent: String = "outlineDefaultTransparentAccent"
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val outlineDefaultTransparentAccentActive: String =
+        "outlineDefaultTransparentAccentActive"
+
+    /**
+     * Прозрачный акцентный цвет обводки
+     */
+    public val outlineDefaultTransparentAccentHover: String = "outlineDefaultTransparentAccentHover"
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val outlineDefaultTransparentInfo: String = "outlineDefaultTransparentInfo"
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val outlineDefaultTransparentInfoActive: String = "outlineDefaultTransparentInfoActive"
+
+    /**
+     * Прозрачный цвет обводки информация
+     */
+    public val outlineDefaultTransparentInfoHover: String = "outlineDefaultTransparentInfoHover"
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val outlineDefaultTransparentNegative: String = "outlineDefaultTransparentNegative"
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val outlineDefaultTransparentNegativeActive: String =
+        "outlineDefaultTransparentNegativeActive"
+
+    /**
+     * Прозрачный цвет обводки предупреждение
+     */
+    public val outlineDefaultTransparentNegativeHover: String =
+        "outlineDefaultTransparentNegativeHover"
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val outlineDefaultTransparentPositive: String = "outlineDefaultTransparentPositive"
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val outlineDefaultTransparentPositiveActive: String =
+        "outlineDefaultTransparentPositiveActive"
+
+    /**
+     * Прозрачный цвет обводки успех
+     */
+    public val outlineDefaultTransparentPositiveHover: String =
+        "outlineDefaultTransparentPositiveHover"
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentPrimary: String = "outlineDefaultTransparentPrimary"
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentPrimaryActive: String =
+        "outlineDefaultTransparentPrimaryActive"
+
+    /**
+     * Основной прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentPrimaryHover: String =
+        "outlineDefaultTransparentPrimaryHover"
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentSecondary: String = "outlineDefaultTransparentSecondary"
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentSecondaryActive: String =
+        "outlineDefaultTransparentSecondaryActive"
+
+    /**
+     * Вторичный прозрачный цвет обводки
+     */
+    public val outlineDefaultTransparentSecondaryHover: String =
+        "outlineDefaultTransparentSecondaryHover"
+
+    /**
      * Третичный прозрачный цвет обводки
      */
     public val outlineDefaultTransparentTertiary: String = "outlineDefaultTransparentTertiary"
@@ -8627,16 +9003,9 @@ internal class ColorAttrOverrideScope {
     public val outlineInverseAccentActive: String = "outlineInverseAccentActive"
 
     /**
-     * Вторичный прозрачный цвет обводки
+     * Инвертированный акцентный цвет обводки
      */
-    public val outlineDefaultTransparentSecondaryActive: String =
-        "outlineDefaultTransparentSecondaryActive"
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentSecondaryHover: String =
-        "outlineDefaultTransparentSecondaryHover"
+    public val outlineInverseAccentHover: String = "outlineInverseAccentHover"
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -8644,9 +9013,9 @@ internal class ColorAttrOverrideScope {
     public val outlineInverseAccentMinor: String = "outlineInverseAccentMinor"
 
     /**
-     * Инвертированный акцентный цвет обводки
+     * Инвертированный акцентный минорный непрозрачный цвет обводки
      */
-    public val outlineInverseAccentHover: String = "outlineInverseAccentHover"
+    public val outlineInverseAccentMinorActive: String = "outlineInverseAccentMinorActive"
 
     /**
      * Инвертированный акцентный минорный непрозрачный цвет обводки
@@ -8714,258 +9083,24 @@ internal class ColorAttrOverrideScope {
     public val outlineInverseNegativeHover: String = "outlineInverseNegativeHover"
 
     /**
-     * Инвертированный основной фон
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val backgroundInversePrimary: String = "backgroundInversePrimary"
+    public val outlineInverseNegativeMinor: String = "outlineInverseNegativeMinor"
 
     /**
-     * Основной фон на светлом фоне
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val backgroundLightPrimary: String = "backgroundLightPrimary"
+    public val outlineInverseNegativeMinorActive: String = "outlineInverseNegativeMinorActive"
 
     /**
-     * Желтый цвет для данных
+     * Инвертированный минорный цвет обводки ошибка
      */
-    public val dataDefaultYellow: String = "dataDefaultYellow"
+    public val outlineInverseNegativeMinorHover: String = "outlineInverseNegativeMinorHover"
 
     /**
-     * Инвертированный желтый цвет для данных
+     * Инвертированный цвет обводки успех
      */
-    public val dataInverseYellow: String = "dataInverseYellow"
-
-    /**
-     * Инвертированный минорный желтый цвет для данных
-     */
-    public val dataInverseYellowMinor: String = "dataInverseYellowMinor"
-
-    /**
-     * Инвертированный прозрачный желтый цвет для данных
-     */
-    public val dataInverseYellowTransparent: String = "dataInverseYellowTransparent"
-
-    /**
-     * Основной фон
-     */
-    public val backgroundDefaultPrimary: String = "backgroundDefaultPrimary"
-
-    /**
-     * Минорный желтый цвет для данных на светлом фоне
-     */
-    public val dataOnLightYellowMinor: String = "dataOnLightYellowMinor"
-
-    /**
-     * Прозрачный желтый цвет для данных на светлом фоне
-     */
-    public val dataOnLightYellowTransparent: String = "dataOnLightYellowTransparent"
-
-    /**
-     * Прозрачный желтый цвет для данных на темном фоне
-     */
-    public val dataOnDarkYellowTransparent: String = "dataOnDarkYellowTransparent"
-
-    /**
-     * Желтый цвет для данных на светлом фоне
-     */
-    public val dataOnLightYellow: String = "dataOnLightYellow"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineDefaultAccentMinorHover: String = "outlineDefaultAccentMinorHover"
-
-    /**
-     * Бесцветная обводка
-     */
-    public val outlineDefaultClear: String = "outlineDefaultClear"
-
-    /**
-     * Бесцветная обводка
-     */
-    public val outlineDefaultClearActive: String = "outlineDefaultClearActive"
-
-    /**
-     * Бесцветная обводка
-     */
-    public val outlineDefaultClearHover: String = "outlineDefaultClearHover"
-
-    /**
-     * Цвет обводки информация
-     */
-    public val outlineDefaultInfo: String = "outlineDefaultInfo"
-
-    /**
-     * Цвет обводки информация
-     */
-    public val outlineDefaultInfoActive: String = "outlineDefaultInfoActive"
-
-    /**
-     * Цвет обводки информация
-     */
-    public val outlineDefaultInfoHover: String = "outlineDefaultInfoHover"
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val outlineDefaultInfoMinor: String = "outlineDefaultInfoMinor"
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val outlineDefaultInfoMinorActive: String = "outlineDefaultInfoMinorActive"
-
-    /**
-     * Минорный цвет обводки информация
-     */
-    public val outlineDefaultInfoMinorHover: String = "outlineDefaultInfoMinorHover"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineDefaultAccentMinor: String = "outlineDefaultAccentMinor"
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeHover: String = "outlineDefaultNegativeHover"
-
-    /**
-     * Цвет обводки успех
-     */
-    public val outlineDefaultPositiveHover: String = "outlineDefaultPositiveHover"
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val outlineDefaultPositiveMinorActive: String = "outlineDefaultPositiveMinorActive"
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val outlineDefaultPositiveMinorHover: String = "outlineDefaultPositiveMinorHover"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val outlineDefaultSolidDefault: String = "outlineDefaultSolidDefault"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val outlineDefaultSolidDefaultActive: String = "outlineDefaultSolidDefaultActive"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val outlineDefaultSolidDefaultHover: String = "outlineDefaultSolidDefaultHover"
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidPrimary: String = "outlineDefaultSolidPrimary"
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidPrimaryActive: String = "outlineDefaultSolidPrimaryActive"
-
-    /**
-     * Основной непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidPrimaryHover: String = "outlineDefaultSolidPrimaryHover"
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidSecondary: String = "outlineDefaultSolidSecondary"
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidSecondaryActive: String = "outlineDefaultSolidSecondaryActive"
-
-    /**
-     * Вторичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidSecondaryHover: String = "outlineDefaultSolidSecondaryHover"
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidTertiary: String = "outlineDefaultSolidTertiary"
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidTertiaryHover: String = "outlineDefaultSolidTertiaryHover"
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val outlineDefaultTransparentAccent: String = "outlineDefaultTransparentAccent"
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val outlineDefaultTransparentAccentActive: String =
-        "outlineDefaultTransparentAccentActive"
-
-    /**
-     * Прозрачный акцентный цвет обводки
-     */
-    public val outlineDefaultTransparentAccentHover: String = "outlineDefaultTransparentAccentHover"
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val outlineDefaultTransparentInfo: String = "outlineDefaultTransparentInfo"
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val outlineDefaultTransparentInfoActive: String = "outlineDefaultTransparentInfoActive"
-
-    /**
-     * Прозрачный цвет обводки информация
-     */
-    public val outlineDefaultTransparentInfoHover: String = "outlineDefaultTransparentInfoHover"
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val outlineDefaultTransparentNegative: String = "outlineDefaultTransparentNegative"
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val outlineDefaultTransparentNegativeActive: String =
-        "outlineDefaultTransparentNegativeActive"
-
-    /**
-     * Прозрачный цвет обводки предупреждение
-     */
-    public val outlineDefaultTransparentNegativeHover: String =
-        "outlineDefaultTransparentNegativeHover"
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val outlineDefaultTransparentPositive: String = "outlineDefaultTransparentPositive"
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val outlineDefaultTransparentPositiveActive: String =
-        "outlineDefaultTransparentPositiveActive"
-
-    /**
-     * Цвет обводки успех
-     */
-    public val outlineDefaultPositive: String = "outlineDefaultPositive"
-
-    /**
-     * Цвет обводки успех
-     */
-    public val outlineDefaultPositiveActive: String = "outlineDefaultPositiveActive"
+    public val outlineInversePositive: String = "outlineInversePositive"
 
     /**
      * Инвертированный цвет обводки успех
@@ -8981,6 +9116,11 @@ internal class ColorAttrOverrideScope {
      * Инвертированный минорный цвет обводки успех
      */
     public val outlineInversePositiveMinor: String = "outlineInversePositiveMinor"
+
+    /**
+     * Инвертированный минорный цвет обводки успех
+     */
+    public val outlineInversePositiveMinorActive: String = "outlineInversePositiveMinorActive"
 
     /**
      * Инвертированный минорный цвет обводки успех
@@ -9079,14 +9219,26 @@ internal class ColorAttrOverrideScope {
     public val outlineInverseTransparentInfoHover: String = "outlineInverseTransparentInfoHover"
 
     /**
-     * Инвертированный минорный цвет обводки ошибка
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val outlineInverseNegativeMinorHover: String = "outlineInverseNegativeMinorHover"
+    public val outlineInverseTransparentNegative: String = "outlineInverseTransparentNegative"
 
     /**
-     * Инвертированный цвет обводки успех
+     * Прозрачный инвертированный цвет обводки предупреждение
      */
-    public val outlineInversePositive: String = "outlineInversePositive"
+    public val outlineInverseTransparentNegativeActive: String =
+        "outlineInverseTransparentNegativeActive"
+
+    /**
+     * Прозрачный инвертированный цвет обводки предупреждение
+     */
+    public val outlineInverseTransparentNegativeHover: String =
+        "outlineInverseTransparentNegativeHover"
+
+    /**
+     * Прозрачный инвертированный цвет обводки успех
+     */
+    public val outlineInverseTransparentPositive: String = "outlineInverseTransparentPositive"
 
     /**
      * Прозрачный инвертированный цвет обводки успех
@@ -9104,6 +9256,12 @@ internal class ColorAttrOverrideScope {
      * Инвертированный основной прозрачный цвет обводки
      */
     public val outlineInverseTransparentPrimary: String = "outlineInverseTransparentPrimary"
+
+    /**
+     * Инвертированный основной прозрачный цвет обводки
+     */
+    public val outlineInverseTransparentPrimaryActive: String =
+        "outlineInverseTransparentPrimaryActive"
 
     /**
      * Инвертированный основной прозрачный цвет обводки
@@ -9185,6 +9343,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Инвертированный минорный цвет обводки предупреждение
      */
+    public val outlineInverseWarningMinorActive: String = "outlineInverseWarningMinorActive"
+
+    /**
+     * Инвертированный минорный цвет обводки предупреждение
+     */
     public val outlineInverseWarningMinorHover: String = "outlineInverseWarningMinorHover"
 
     /**
@@ -9233,9 +9396,29 @@ internal class ColorAttrOverrideScope {
     public val outlineOnDarkClearHover: String = "outlineOnDarkClearHover"
 
     /**
-     * Прозрачный инвертированный цвет обводки успех
+     * Цвет обводки информация на темном фоне
      */
-    public val outlineInverseTransparentPositive: String = "outlineInverseTransparentPositive"
+    public val outlineOnDarkInfo: String = "outlineOnDarkInfo"
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoActive: String = "outlineOnDarkInfoActive"
+
+    /**
+     * Цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoHover: String = "outlineOnDarkInfoHover"
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoMinor: String = "outlineOnDarkInfoMinor"
+
+    /**
+     * Минорный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkInfoMinorActive: String = "outlineOnDarkInfoMinorActive"
 
     /**
      * Минорный цвет обводки информация на темном фоне
@@ -9310,6 +9493,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
      */
+    public val outlineOnDarkSolidDefaultActive: String = "outlineOnDarkSolidDefaultActive"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
+     */
     public val outlineOnDarkSolidDefaultHover: String = "outlineOnDarkSolidDefaultHover"
 
     /**
@@ -9350,17 +9538,37 @@ internal class ColorAttrOverrideScope {
     /**
      * Третичный непрозрачный цвет обводки на темном фоне
      */
+    public val outlineOnDarkSolidTertiaryActive: String = "outlineOnDarkSolidTertiaryActive"
+
+    /**
+     * Третичный непрозрачный цвет обводки на темном фоне
+     */
     public val outlineOnDarkSolidTertiaryHover: String = "outlineOnDarkSolidTertiaryHover"
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val outlineOnDarkInfoMinor: String = "outlineOnDarkInfoMinor"
+    public val outlineOnDarkTransparentAccent: String = "outlineOnDarkTransparentAccent"
 
     /**
-     * Минорный цвет обводки информация на темном фоне
+     * Прозрачный акцентный цвет обводки на темном фоне
      */
-    public val outlineOnDarkInfoMinorActive: String = "outlineOnDarkInfoMinorActive"
+    public val outlineOnDarkTransparentAccentActive: String = "outlineOnDarkTransparentAccentActive"
+
+    /**
+     * Прозрачный акцентный цвет обводки на темном фоне
+     */
+    public val outlineOnDarkTransparentAccentHover: String = "outlineOnDarkTransparentAccentHover"
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkTransparentInfo: String = "outlineOnDarkTransparentInfo"
+
+    /**
+     * Прозрачный цвет обводки информация на темном фоне
+     */
+    public val outlineOnDarkTransparentInfoActive: String = "outlineOnDarkTransparentInfoActive"
 
     /**
      * Прозрачный цвет обводки информация на темном фоне
@@ -9513,14 +9721,24 @@ internal class ColorAttrOverrideScope {
     public val outlineOnLightAccentHover: String = "outlineOnLightAccentHover"
 
     /**
-     * Прозрачный акцентный цвет обводки на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val outlineOnDarkTransparentAccentHover: String = "outlineOnDarkTransparentAccentHover"
+    public val outlineOnLightAccentMinor: String = "outlineOnLightAccentMinor"
 
     /**
-     * Прозрачный цвет обводки информация на темном фоне
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
      */
-    public val outlineOnDarkTransparentInfo: String = "outlineOnDarkTransparentInfo"
+    public val outlineOnLightAccentMinorActive: String = "outlineOnLightAccentMinorActive"
+
+    /**
+     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightAccentMinorHover: String = "outlineOnLightAccentMinorHover"
+
+    /**
+     * Бесцветная обводка на светлом фоне
+     */
+    public val outlineOnLightClear: String = "outlineOnLightClear"
 
     /**
      * Бесцветная обводка на светлом фоне
@@ -9615,6 +9833,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Минорный цвет обводки успех на светлом фоне
      */
+    public val outlineOnLightPositiveMinorActive: String = "outlineOnLightPositiveMinorActive"
+
+    /**
+     * Минорный цвет обводки успех на светлом фоне
+     */
     public val outlineOnLightPositiveMinorHover: String = "outlineOnLightPositiveMinorHover"
 
     /**
@@ -9628,6 +9851,11 @@ internal class ColorAttrOverrideScope {
     public val outlineOnLightSolidDefaultActive: String = "outlineOnLightSolidDefaultActive"
 
     /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val outlineOnLightSolidDefaultHover: String = "outlineOnLightSolidDefaultHover"
+
+    /**
      * Основной непрозрачный цвет обводки на светлом фоне
      */
     public val outlineOnLightSolidPrimary: String = "outlineOnLightSolidPrimary"
@@ -9638,14 +9866,34 @@ internal class ColorAttrOverrideScope {
     public val outlineOnLightSolidPrimaryActive: String = "outlineOnLightSolidPrimaryActive"
 
     /**
-     * Бесцветная обводка на светлом фоне
+     * Основной непрозрачный цвет обводки на светлом фоне
      */
-    public val outlineOnLightClear: String = "outlineOnLightClear"
+    public val outlineOnLightSolidPrimaryHover: String = "outlineOnLightSolidPrimaryHover"
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidSecondary: String = "outlineOnLightSolidSecondary"
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidSecondaryActive: String = "outlineOnLightSolidSecondaryActive"
+
+    /**
+     * Вторичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidSecondaryHover: String = "outlineOnLightSolidSecondaryHover"
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
      */
     public val outlineOnLightSolidTertiary: String = "outlineOnLightSolidTertiary"
+
+    /**
+     * Третичный непрозрачный цвет обводки на светлом фоне
+     */
+    public val outlineOnLightSolidTertiaryActive: String = "outlineOnLightSolidTertiaryActive"
 
     /**
      * Третичный непрозрачный цвет обводки на светлом фоне
@@ -9776,23 +10024,34 @@ internal class ColorAttrOverrideScope {
     /**
      * Прозрачный цвет обводки предупреждение на светлом фоне
      */
+    public val outlineOnLightTransparentWarningActive: String =
+        "outlineOnLightTransparentWarningActive"
+
+    /**
+     * Прозрачный цвет обводки предупреждение на светлом фоне
+     */
     public val outlineOnLightTransparentWarningHover: String =
         "outlineOnLightTransparentWarningHover"
 
     /**
-     * Минорный цвет информации
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val textDefaultInfoMinorHover: String = "textDefaultInfoMinorHover"
+    public val outlineOnLightWarning: String = "outlineOnLightWarning"
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val outlineOnLightSolidSecondaryActive: String = "outlineOnLightSolidSecondaryActive"
+    public val outlineOnLightWarningActive: String = "outlineOnLightWarningActive"
 
     /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
+     * Цвет обводки предупреждение на светлом фоне
      */
-    public val outlineOnLightSolidSecondaryHover: String = "outlineOnLightSolidSecondaryHover"
+    public val outlineOnLightWarningHover: String = "outlineOnLightWarningHover"
+
+    /**
+     * Минорный цвет обводки предупреждение на светлом фоне
+     */
+    public val outlineOnLightWarningMinor: String = "outlineOnLightWarningMinor"
 
     /**
      * Минорный цвет обводки предупреждение на светлом фоне
@@ -9868,6 +10127,11 @@ internal class ColorAttrOverrideScope {
      * Акцентный фон поверхности/контрола
      */
     public val surfaceDefaultAccent: String = "surfaceDefaultAccent"
+
+    /**
+     * Акцентный фон поверхности/контрола
+     */
+    public val surfaceDefaultAccentActive: String = "surfaceDefaultAccentActive"
 
     /**
      * Акцентный фон поверхности/контрола
@@ -9960,9 +10224,24 @@ internal class ColorAttrOverrideScope {
     public val surfaceDefaultNegativeMinorActive: String = "surfaceDefaultNegativeMinorActive"
 
     /**
-     * Цвет обводки предупреждение на светлом фоне
+     * Минорный цвет фона поверхности/контрола ошибка
      */
-    public val outlineOnLightWarningHover: String = "outlineOnLightWarningHover"
+    public val surfaceDefaultNegativeMinorHover: String = "surfaceDefaultNegativeMinorHover"
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val surfaceDefaultPositive: String = "surfaceDefaultPositive"
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val surfaceDefaultPositiveActive: String = "surfaceDefaultPositiveActive"
+
+    /**
+     * Цвет фона поверхности/контрола успех
+     */
+    public val surfaceDefaultPositiveHover: String = "surfaceDefaultPositiveHover"
 
     /**
      * Минорный цвет фона поверхности/контрола успех
@@ -9998,6 +10277,11 @@ internal class ColorAttrOverrideScope {
      * Основной фон для карточек
      */
     public val surfaceDefaultSolidCardHover: String = "surfaceDefaultSolidCardHover"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию
+     */
+    public val surfaceDefaultSolidDefault: String = "surfaceDefaultSolidDefault"
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию
@@ -10097,14 +10381,24 @@ internal class ColorAttrOverrideScope {
     public val surfaceDefaultTransparentCardHover: String = "surfaceDefaultTransparentCardHover"
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val surfaceDefaultPositiveActive: String = "surfaceDefaultPositiveActive"
+    public val surfaceDefaultTransparentDeep: String = "surfaceDefaultTransparentDeep"
 
     /**
-     * Цвет фона поверхности/контрола успех
+     * Глубокий прозрачный фон поверхности/контрола
      */
-    public val surfaceDefaultPositiveHover: String = "surfaceDefaultPositiveHover"
+    public val surfaceDefaultTransparentDeepActive: String = "surfaceDefaultTransparentDeepActive"
+
+    /**
+     * Глубокий прозрачный фон поверхности/контрола
+     */
+    public val surfaceDefaultTransparentDeepHover: String = "surfaceDefaultTransparentDeepHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола информация
+     */
+    public val surfaceDefaultTransparentInfo: String = "surfaceDefaultTransparentInfo"
 
     /**
      * Прозрачный цвет фона поверхности/контрола информация
@@ -10115,6 +10409,11 @@ internal class ColorAttrOverrideScope {
      * Прозрачный цвет фона поверхности/контрола информация
      */
     public val surfaceDefaultTransparentInfoHover: String = "surfaceDefaultTransparentInfoHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение
+     */
+    public val surfaceDefaultTransparentNegative: String = "surfaceDefaultTransparentNegative"
 
     /**
      * Прозрачный цвет фона поверхности/контрола предупреждение
@@ -10172,6 +10471,12 @@ internal class ColorAttrOverrideScope {
      */
     public val surfaceDefaultTransparentSecondaryActive: String =
         "surfaceDefaultTransparentSecondaryActive"
+
+    /**
+     * Вторичный прозрачный фон поверхности/контрола
+     */
+    public val surfaceDefaultTransparentSecondaryHover: String =
+        "surfaceDefaultTransparentSecondaryHover"
 
     /**
      * Третичный прозрачный фон поверхности/контрола
@@ -10238,14 +10543,29 @@ internal class ColorAttrOverrideScope {
     public val surfaceDefaultWarningMinorHover: String = "surfaceDefaultWarningMinorHover"
 
     /**
-     * Глубокий прозрачный фон поверхности/контрола
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val surfaceDefaultTransparentDeepActive: String = "surfaceDefaultTransparentDeepActive"
+    public val surfaceInverseAccent: String = "surfaceInverseAccent"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола информация
+     * Инвертированный акцентный фон поверхности/контрола
      */
-    public val surfaceDefaultTransparentInfo: String = "surfaceDefaultTransparentInfo"
+    public val surfaceInverseAccentActive: String = "surfaceInverseAccentActive"
+
+    /**
+     * Инвертированный акцентный фон поверхности/контрола
+     */
+    public val surfaceInverseAccentHover: String = "surfaceInverseAccentHover"
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseAccentMinor: String = "surfaceInverseAccentMinor"
+
+    /**
+     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseAccentMinorActive: String = "surfaceInverseAccentMinorActive"
 
     /**
      * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
@@ -10286,6 +10606,11 @@ internal class ColorAttrOverrideScope {
      * Инвертированный минорный цвет фона поверхности/контрола информация
      */
     public val surfaceInverseInfoMinor: String = "surfaceInverseInfoMinor"
+
+    /**
+     * Инвертированный минорный цвет фона поверхности/контрола информация
+     */
+    public val surfaceInverseInfoMinorActive: String = "surfaceInverseInfoMinorActive"
 
     /**
      * Инвертированный минорный цвет фона поверхности/контрола информация
@@ -10353,14 +10678,19 @@ internal class ColorAttrOverrideScope {
     public val surfaceInversePositiveMinorHover: String = "surfaceInversePositiveMinorHover"
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val surfaceInverseAccentActive: String = "surfaceInverseAccentActive"
+    public val surfaceInverseSolidCard: String = "surfaceInverseSolidCard"
 
     /**
-     * Инвертированный акцентный фон поверхности/контрола
+     * Инвертированный основной фон для карточек
      */
-    public val surfaceInverseAccentHover: String = "surfaceInverseAccentHover"
+    public val surfaceInverseSolidCardActive: String = "surfaceInverseSolidCardActive"
+
+    /**
+     * Инвертированный основной фон для карточек
+     */
+    public val surfaceInverseSolidCardBrightness: String = "surfaceInverseSolidCardBrightness"
 
     /**
      * Инвертированный основной фон для карточек
@@ -10406,6 +10736,11 @@ internal class ColorAttrOverrideScope {
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
      */
     public val surfaceInverseSolidSecondary: String = "surfaceInverseSolidSecondary"
+
+    /**
+     * Инвертированный вторичный непрозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseSolidSecondaryActive: String = "surfaceInverseSolidSecondaryActive"
 
     /**
      * Инвертированный вторичный непрозрачный фон поверхности/контрола
@@ -10485,24 +10820,31 @@ internal class ColorAttrOverrideScope {
     public val surfaceInverseTransparentInfo: String = "surfaceInverseTransparentInfo"
 
     /**
-     * Цвет ошибки
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val textDefaultNegative: String = "textDefaultNegative"
+    public val surfaceInverseTransparentInfoActive: String = "surfaceInverseTransparentInfoActive"
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола информация
      */
-    public val surfaceInverseSolidCard: String = "surfaceInverseSolidCard"
+    public val surfaceInverseTransparentInfoHover: String = "surfaceInverseTransparentInfoHover"
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val surfaceInverseSolidCardActive: String = "surfaceInverseSolidCardActive"
+    public val surfaceInverseTransparentNegative: String = "surfaceInverseTransparentNegative"
 
     /**
-     * Инвертированный основной фон для карточек
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
      */
-    public val surfaceInverseSolidCardBrightness: String = "surfaceInverseSolidCardBrightness"
+    public val surfaceInverseTransparentNegativeActive: String =
+        "surfaceInverseTransparentNegativeActive"
+
+    /**
+     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     */
+    public val surfaceInverseTransparentNegativeHover: String =
+        "surfaceInverseTransparentNegativeHover"
 
     /**
      * Прозрачный инвертированный цвет фона поверхности/контрола успех
@@ -10542,6 +10884,12 @@ internal class ColorAttrOverrideScope {
      * Инвертированный вторичный прозрачный фон поверхности/контрола
      */
     public val surfaceInverseTransparentSecondary: String = "surfaceInverseTransparentSecondary"
+
+    /**
+     * Инвертированный вторичный прозрачный фон поверхности/контрола
+     */
+    public val surfaceInverseTransparentSecondaryActive: String =
+        "surfaceInverseTransparentSecondaryActive"
 
     /**
      * Инвертированный вторичный прозрачный фон поверхности/контрола
@@ -10614,15 +10962,29 @@ internal class ColorAttrOverrideScope {
     public val surfaceInverseWarningMinorHover: String = "surfaceInverseWarningMinorHover"
 
     /**
-     * Цвет ошибки
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val textDefaultNegativeActive: String = "textDefaultNegativeActive"
+    public val surfaceOnDarkAccent: String = "surfaceOnDarkAccent"
 
     /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
+     * Акцентный фон поверхности/контрола на темном фоне
      */
-    public val surfaceInverseTransparentNegativeHover: String =
-        "surfaceInverseTransparentNegativeHover"
+    public val surfaceOnDarkAccentActive: String = "surfaceOnDarkAccentActive"
+
+    /**
+     * Акцентный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkAccentHover: String = "surfaceOnDarkAccentHover"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkAccentMinor: String = "surfaceOnDarkAccentMinor"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkAccentMinorActive: String = "surfaceOnDarkAccentMinorActive"
 
     /**
      * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
@@ -10697,6 +11059,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на темном фоне
      */
+    public val surfaceOnDarkNegativeMinorActive: String = "surfaceOnDarkNegativeMinorActive"
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
+     */
     public val surfaceOnDarkNegativeMinorHover: String = "surfaceOnDarkNegativeMinorHover"
 
     /**
@@ -10730,19 +11097,19 @@ internal class ColorAttrOverrideScope {
     public val surfaceOnDarkPositiveMinorHover: String = "surfaceOnDarkPositiveMinorHover"
 
     /**
-     * Цвет ошибки
+     * Основной фон для карточек на темном фоне
      */
-    public val textDefaultNegativeHover: String = "textDefaultNegativeHover"
+    public val surfaceOnDarkSolidCard: String = "surfaceOnDarkSolidCard"
 
     /**
-     * Акцентный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val surfaceOnDarkAccentHover: String = "surfaceOnDarkAccentHover"
+    public val surfaceOnDarkSolidCardActive: String = "surfaceOnDarkSolidCardActive"
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
+     * Основной фон для карточек на темном фоне
      */
-    public val surfaceOnDarkAccentMinorActive: String = "surfaceOnDarkAccentMinorActive"
+    public val surfaceOnDarkSolidCardBrightness: String = "surfaceOnDarkSolidCardBrightness"
 
     /**
      * Основной фон для карточек на темном фоне
@@ -10803,6 +11170,11 @@ internal class ColorAttrOverrideScope {
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
      */
     public val surfaceOnDarkSolidTertiary: String = "surfaceOnDarkSolidTertiary"
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на темном фоне
+     */
+    public val surfaceOnDarkSolidTertiaryActive: String = "surfaceOnDarkSolidTertiaryActive"
 
     /**
      * Третичный непрозрачный фон поверхности/контрола на темном фоне
@@ -10876,9 +11248,32 @@ internal class ColorAttrOverrideScope {
     public val surfaceOnDarkTransparentInfoHover: String = "surfaceOnDarkTransparentInfoHover"
 
     /**
-     * Основной фон для карточек на темном фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
      */
-    public val surfaceOnDarkSolidCardActive: String = "surfaceOnDarkSolidCardActive"
+    public val surfaceOnDarkTransparentNegative: String = "surfaceOnDarkTransparentNegative"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val surfaceOnDarkTransparentNegativeActive: String =
+        "surfaceOnDarkTransparentNegativeActive"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
+     */
+    public val surfaceOnDarkTransparentNegativeHover: String =
+        "surfaceOnDarkTransparentNegativeHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val surfaceOnDarkTransparentPositive: String = "surfaceOnDarkTransparentPositive"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     */
+    public val surfaceOnDarkTransparentPositiveActive: String =
+        "surfaceOnDarkTransparentPositiveActive"
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на темном фоне
@@ -10993,15 +11388,24 @@ internal class ColorAttrOverrideScope {
     public val surfaceOnLightAccentActive: String = "surfaceOnLightAccentActive"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный фон поверхности/контрола на светлом фоне
      */
-    public val surfaceOnDarkTransparentPositive: String = "surfaceOnDarkTransparentPositive"
+    public val surfaceOnLightAccentHover: String = "surfaceOnLightAccentHover"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на темном фоне
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
      */
-    public val surfaceOnDarkTransparentPositiveActive: String =
-        "surfaceOnDarkTransparentPositiveActive"
+    public val surfaceOnLightAccentMinor: String = "surfaceOnLightAccentMinor"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightAccentMinorActive: String = "surfaceOnLightAccentMinorActive"
+
+    /**
+     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightAccentMinorHover: String = "surfaceOnLightAccentMinorHover"
 
     /**
      * Фон поверхности/контрола без заливки на светлом фоне
@@ -11071,6 +11475,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
      */
+    public val surfaceOnLightNegativeMinorActive: String = "surfaceOnLightNegativeMinorActive"
+
+    /**
+     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
+     */
     public val surfaceOnLightNegativeMinorHover: String = "surfaceOnLightNegativeMinorHover"
 
     /**
@@ -11109,14 +11518,24 @@ internal class ColorAttrOverrideScope {
     public val surfaceOnLightSolidCard: String = "surfaceOnLightSolidCard"
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val surfaceOnLightAccentMinorActive: String = "surfaceOnLightAccentMinorActive"
+    public val surfaceOnLightSolidCardActive: String = "surfaceOnLightSolidCardActive"
 
     /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
+     * Основной фон для карточек на светлом фоне
      */
-    public val surfaceOnLightAccentMinorHover: String = "surfaceOnLightAccentMinorHover"
+    public val surfaceOnLightSolidCardBrightness: String = "surfaceOnLightSolidCardBrightness"
+
+    /**
+     * Основной фон для карточек на светлом фоне
+     */
+    public val surfaceOnLightSolidCardHover: String = "surfaceOnLightSolidCardHover"
+
+    /**
+     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     */
+    public val surfaceOnLightSolidDefault: String = "surfaceOnLightSolidDefault"
 
     /**
      * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
@@ -11167,6 +11586,16 @@ internal class ColorAttrOverrideScope {
      * Третичный непрозрачный фон поверхности/контрола на светлом фоне
      */
     public val surfaceOnLightSolidTertiary: String = "surfaceOnLightSolidTertiary"
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightSolidTertiaryActive: String = "surfaceOnLightSolidTertiaryActive"
+
+    /**
+     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
+     */
+    public val surfaceOnLightSolidTertiaryHover: String = "surfaceOnLightSolidTertiaryHover"
 
     /**
      * Прозрачный акцентный фон поверхности/контрола на светлом фоне
@@ -11241,14 +11670,27 @@ internal class ColorAttrOverrideScope {
     public val surfaceOnLightTransparentNegative: String = "surfaceOnLightTransparentNegative"
 
     /**
-     * Основной фон для карточек на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val surfaceOnLightSolidCardHover: String = "surfaceOnLightSolidCardHover"
+    public val surfaceOnLightTransparentNegativeActive: String =
+        "surfaceOnLightTransparentNegativeActive"
 
     /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
+     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
      */
-    public val surfaceOnLightSolidDefault: String = "surfaceOnLightSolidDefault"
+    public val surfaceOnLightTransparentNegativeHover: String =
+        "surfaceOnLightTransparentNegativeHover"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val surfaceOnLightTransparentPositive: String = "surfaceOnLightTransparentPositive"
+
+    /**
+     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     */
+    public val surfaceOnLightTransparentPositiveActive: String =
+        "surfaceOnLightTransparentPositiveActive"
 
     /**
      * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
@@ -11375,10 +11817,79 @@ internal class ColorAttrOverrideScope {
     public val textDefaultAccentMinor: String = "textDefaultAccentMinor"
 
     /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
+     * Акцентный минорный цвет
      */
-    public val surfaceOnLightTransparentPositiveActive: String =
-        "surfaceOnLightTransparentPositiveActive"
+    public val textDefaultAccentMinorActive: String = "textDefaultAccentMinorActive"
+
+    /**
+     * Акцентный минорный цвет
+     */
+    public val textDefaultAccentMinorHover: String = "textDefaultAccentMinorHover"
+
+    /**
+     * Цвет информации
+     */
+    public val textDefaultInfo: String = "textDefaultInfo"
+
+    /**
+     * Цвет информации
+     */
+    public val textDefaultInfoActive: String = "textDefaultInfoActive"
+
+    /**
+     * Цвет информации
+     */
+    public val textDefaultInfoHover: String = "textDefaultInfoHover"
+
+    /**
+     * Минорный цвет информации
+     */
+    public val textDefaultInfoMinor: String = "textDefaultInfoMinor"
+
+    /**
+     * Минорный цвет информации
+     */
+    public val textDefaultInfoMinorActive: String = "textDefaultInfoMinorActive"
+
+    /**
+     * Минорный цвет информации
+     */
+    public val textDefaultInfoMinorHover: String = "textDefaultInfoMinorHover"
+
+    /**
+     * Цвет ошибки
+     */
+    public val textDefaultNegative: String = "textDefaultNegative"
+
+    /**
+     * Цвет ошибки
+     */
+    public val textDefaultNegativeActive: String = "textDefaultNegativeActive"
+
+    /**
+     * Цвет ошибки
+     */
+    public val textDefaultNegativeHover: String = "textDefaultNegativeHover"
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val textDefaultNegativeMinor: String = "textDefaultNegativeMinor"
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val textDefaultNegativeMinorActive: String = "textDefaultNegativeMinorActive"
+
+    /**
+     * Минорный цвет ошибки
+     */
+    public val textDefaultNegativeMinorHover: String = "textDefaultNegativeMinorHover"
+
+    /**
+     * Сплошной наборный текст
+     */
+    public val textDefaultParagraph: String = "textDefaultParagraph"
 
     /**
      * Сплошной наборный текст
@@ -11404,6 +11915,11 @@ internal class ColorAttrOverrideScope {
      * Цвет успеха
      */
     public val textDefaultPositiveHover: String = "textDefaultPositiveHover"
+
+    /**
+     * Минорный цвет успеха
+     */
+    public val textDefaultPositiveMinor: String = "textDefaultPositiveMinor"
 
     /**
      * Минорный цвет успеха
@@ -11518,6 +12034,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Инвертированный минорный акцентный цвет
      */
+    public val textInverseAccentMinorActive: String = "textInverseAccentMinorActive"
+
+    /**
+     * Инвертированный минорный акцентный цвет
+     */
     public val textInverseAccentMinorHover: String = "textInverseAccentMinorHover"
 
     /**
@@ -11541,19 +12062,39 @@ internal class ColorAttrOverrideScope {
     public val textInverseInfoMinor: String = "textInverseInfoMinor"
 
     /**
-     * Минорный цвет ошибки
+     * Инвертированный минорный цвет информации
      */
-    public val textDefaultNegativeMinorHover: String = "textDefaultNegativeMinorHover"
+    public val textInverseInfoMinorActive: String = "textInverseInfoMinorActive"
 
     /**
-     * Сплошной наборный текст
+     * Инвертированный минорный цвет информации
      */
-    public val textDefaultParagraph: String = "textDefaultParagraph"
+    public val textInverseInfoMinorHover: String = "textInverseInfoMinorHover"
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val textInverseNegative: String = "textInverseNegative"
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val textInverseNegativeActive: String = "textInverseNegativeActive"
+
+    /**
+     * Инвертированный цвет ошибки
+     */
+    public val textInverseNegativeHover: String = "textInverseNegativeHover"
 
     /**
      * Инвертированный минорный цвет ошибки
      */
     public val textInverseNegativeMinor: String = "textInverseNegativeMinor"
+
+    /**
+     * Инвертированный минорный цвет ошибки
+     */
+    public val textInverseNegativeMinorActive: String = "textInverseNegativeMinorActive"
 
     /**
      * Инвертированный минорный цвет ошибки
@@ -11691,14 +12232,24 @@ internal class ColorAttrOverrideScope {
     public val textOnDarkAccent: String = "textOnDarkAccent"
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val textInverseNegativeActive: String = "textInverseNegativeActive"
+    public val textOnDarkAccentActive: String = "textOnDarkAccentActive"
 
     /**
-     * Инвертированный цвет ошибки
+     * Акцентный цвет на темном фоне
      */
-    public val textInverseNegativeHover: String = "textInverseNegativeHover"
+    public val textOnDarkAccentHover: String = "textOnDarkAccentHover"
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val textOnDarkAccentMinor: String = "textOnDarkAccentMinor"
+
+    /**
+     * Акцентный минорный цвет на темном фоне
+     */
+    public val textOnDarkAccentMinorActive: String = "textOnDarkAccentMinorActive"
 
     /**
      * Акцентный минорный цвет на темном фоне
@@ -11719,6 +12270,11 @@ internal class ColorAttrOverrideScope {
      * Цвет информации на темном фоне
      */
     public val textOnDarkInfoHover: String = "textOnDarkInfoHover"
+
+    /**
+     * Минорный цвет информации на темном фоне
+     */
+    public val textOnDarkInfoMinor: String = "textOnDarkInfoMinor"
 
     /**
      * Минорный цвет информации на темном фоне
@@ -11749,6 +12305,11 @@ internal class ColorAttrOverrideScope {
      * Минорный цвет ошибки на темном фоне
      */
     public val textOnDarkNegativeMinor: String = "textOnDarkNegativeMinor"
+
+    /**
+     * Минорный цвет ошибки на темном фоне
+     */
+    public val textOnDarkNegativeMinorActive: String = "textOnDarkNegativeMinorActive"
 
     /**
      * Минорный цвет ошибки на темном фоне
@@ -11841,14 +12402,24 @@ internal class ColorAttrOverrideScope {
     public val textOnDarkTertiary: String = "textOnDarkTertiary"
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val textOnDarkAccentMinor: String = "textOnDarkAccentMinor"
+    public val textOnDarkTertiaryActive: String = "textOnDarkTertiaryActive"
 
     /**
-     * Акцентный минорный цвет на темном фоне
+     * Третичный цвет текста на темном фоне
      */
-    public val textOnDarkAccentMinorActive: String = "textOnDarkAccentMinorActive"
+    public val textOnDarkTertiaryHover: String = "textOnDarkTertiaryHover"
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val textOnDarkWarning: String = "textOnDarkWarning"
+
+    /**
+     * Цвет предупреждения на темном фоне
+     */
+    public val textOnDarkWarningActive: String = "textOnDarkWarningActive"
 
     /**
      * Цвет предупреждения на темном фоне
@@ -11859,6 +12430,11 @@ internal class ColorAttrOverrideScope {
      * Минорный цвет предупреждения на темном фоне
      */
     public val textOnDarkWarningMinor: String = "textOnDarkWarningMinor"
+
+    /**
+     * Минорный цвет предупреждения на темном фоне
+     */
+    public val textOnDarkWarningMinorActive: String = "textOnDarkWarningMinorActive"
 
     /**
      * Минорный цвет предупреждения на темном фоне
@@ -11963,6 +12539,11 @@ internal class ColorAttrOverrideScope {
     /**
      * Сплошной наборный текст на светлом фоне
      */
+    public val textOnLightParagraphActive: String = "textOnLightParagraphActive"
+
+    /**
+     * Сплошной наборный текст на светлом фоне
+     */
     public val textOnLightParagraphHover: String = "textOnLightParagraphHover"
 
     /**
@@ -12016,19 +12597,14 @@ internal class ColorAttrOverrideScope {
     public val textOnLightPrimaryHover: String = "textOnLightPrimaryHover"
 
     /**
-     * Цвет предупреждения на темном фоне
+     * Вторичный цвет текста на светлом фоне
      */
-    public val textOnDarkWarning: String = "textOnDarkWarning"
-
-    /**
-     * Цвет предупреждения на темном фоне
-     */
-    public val textOnDarkWarningActive: String = "textOnDarkWarningActive"
+    public val textOnLightSecondary: String = "textOnLightSecondary"
 
     /**
      * Вторичный цвет текста на светлом фоне
      */
-    public val textOnLightSecondary: String = "textOnLightSecondary"
+    public val textOnLightSecondaryActive: String = "textOnLightSecondaryActive"
 
     /**
      * Вторичный цвет текста на светлом фоне
@@ -12039,6 +12615,11 @@ internal class ColorAttrOverrideScope {
      * Третичный цвет текста на светлом фоне
      */
     public val textOnLightTertiary: String = "textOnLightTertiary"
+
+    /**
+     * Третичный цвет текста на светлом фоне
+     */
+    public val textOnLightTertiaryActive: String = "textOnLightTertiaryActive"
 
     /**
      * Третичный цвет текста на светлом фоне
@@ -12076,585 +12657,6 @@ internal class ColorAttrOverrideScope {
     public val textOnLightWarningMinorHover: String = "textOnLightWarningMinorHover"
 
     /**
-     * Акцентный цвет обводки
-     */
-    public val outlineDefaultAccentActive: String = "outlineDefaultAccentActive"
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val outlineDefaultNegative: String = "outlineDefaultNegative"
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeMinor: String = "outlineDefaultNegativeMinor"
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeMinorActive: String = "outlineDefaultNegativeMinorActive"
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val outlineInverseNegativeMinor: String = "outlineInverseNegativeMinor"
-
-    /**
-     * Инвертированный минорный цвет обводки успех
-     */
-    public val outlineInversePositiveMinorActive: String = "outlineInversePositiveMinorActive"
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val outlineInverseTransparentNegative: String = "outlineInverseTransparentNegative"
-
-    /**
-     * Инвертированный минорный цвет обводки предупреждение
-     */
-    public val outlineInverseWarningMinorActive: String = "outlineInverseWarningMinorActive"
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkInfoActive: String = "outlineOnDarkInfoActive"
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val outlineOnDarkTransparentAccent: String = "outlineOnDarkTransparentAccent"
-
-    /**
-     * Прозрачный цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkTransparentInfoActive: String = "outlineOnDarkTransparentInfoActive"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightAccentMinor: String = "outlineOnLightAccentMinor"
-
-    /**
-     * Минорный желтый цвет для данных
-     */
-    public val dataDefaultYellowMinor: String = "dataDefaultYellowMinor"
-
-    /**
-     * Желтый цвет для данных на темном фоне
-     */
-    public val dataOnDarkYellow: String = "dataOnDarkYellow"
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val outlineDefaultAccent: String = "outlineDefaultAccent"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val surfaceInverseTransparentInfoHover: String = "surfaceInverseTransparentInfoHover"
-
-    /**
-     * Акцентный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightAccentHover: String = "surfaceOnLightAccentHover"
-
-    /**
-     * Инвертированный минорный акцентный цвет
-     */
-    public val textInverseAccentMinorActive: String = "textInverseAccentMinorActive"
-
-    /**
-     * Инвертированный минорный цвет ошибки
-     */
-    public val textInverseNegativeMinorActive: String = "textInverseNegativeMinorActive"
-
-    /**
-     * Минорный цвет информации на темном фоне
-     */
-    public val textOnDarkInfoMinor: String = "textOnDarkInfoMinor"
-
-    /**
-     * Третичный цвет текста на светлом фоне
-     */
-    public val textOnLightTertiaryActive: String = "textOnLightTertiaryActive"
-
-    /**
-     * Основной непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightSolidPrimaryHover: String = "outlineOnLightSolidPrimaryHover"
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка
-     */
-    public val surfaceDefaultNegativeMinorHover: String = "surfaceDefaultNegativeMinorHover"
-
-    /**
-     * Вторичный прозрачный фон поверхности/контрола
-     */
-    public val surfaceDefaultTransparentSecondaryHover: String =
-        "surfaceDefaultTransparentSecondaryHover"
-
-    /**
-     * Третичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightSolidTertiaryActive: String = "outlineOnLightSolidTertiaryActive"
-
-    /**
-     * Акцентный фон поверхности/контрола
-     */
-    public val surfaceDefaultAccentActive: String = "surfaceDefaultAccentActive"
-
-    /**
-     * Основной фон на темном фоне
-     */
-    public val backgroundDarkPrimary: String = "backgroundDarkPrimary"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию
-     */
-    public val surfaceDefaultSolidDefault: String = "surfaceDefaultSolidDefault"
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на светлом фоне
-     */
-    public val surfaceOnLightNegativeMinorActive: String = "surfaceOnLightNegativeMinorActive"
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val surfaceOnLightSolidCardActive: String = "surfaceOnLightSolidCardActive"
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightSolidTertiaryHover: String = "surfaceOnLightSolidTertiaryHover"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val surfaceOnLightTransparentNegativeActive: String =
-        "surfaceOnLightTransparentNegativeActive"
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val textOnDarkTertiaryActive: String = "textOnDarkTertiaryActive"
-
-    /**
-     * Сплошной наборный текст на светлом фоне
-     */
-    public val textOnLightParagraphActive: String = "textOnLightParagraphActive"
-
-    /**
-     * Инвертированный вторичный прозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseTransparentSecondaryActive: String =
-        "surfaceInverseTransparentSecondaryActive"
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkAccentMinor: String = "surfaceOnDarkAccentMinor"
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val surfaceDefaultTransparentDeep: String = "surfaceDefaultTransparentDeep"
-
-    /**
-     * Инвертированный акцентный фон поверхности/контрола
-     */
-    public val surfaceInverseAccent: String = "surfaceInverseAccent"
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkSolidTertiaryActive: String = "surfaceOnDarkSolidTertiaryActive"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val surfaceOnDarkTransparentNegative: String = "surfaceOnDarkTransparentNegative"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val surfaceOnDarkTransparentNegativeHover: String =
-        "surfaceOnDarkTransparentNegativeHover"
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val textDefaultNegativeMinor: String = "textDefaultNegativeMinor"
-
-    /**
-     * Минорный цвет успеха
-     */
-    public val textDefaultPositiveMinor: String = "textDefaultPositiveMinor"
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val textInverseInfoMinorHover: String = "textInverseInfoMinorHover"
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val textOnDarkAccentActive: String = "textOnDarkAccentActive"
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkAccent: String = "surfaceOnDarkAccent"
-
-    /**
-     * Акцентный цвет обводки
-     */
-    public val outlineDefaultAccentHover: String = "outlineDefaultAccentHover"
-
-    /**
-     * Цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeActive: String = "outlineDefaultNegativeActive"
-
-    /**
-     * Минорный цвет обводки ошибка
-     */
-    public val outlineDefaultNegativeMinorHover: String = "outlineDefaultNegativeMinorHover"
-
-    /**
-     * Минорный цвет обводки успех
-     */
-    public val outlineDefaultPositiveMinor: String = "outlineDefaultPositiveMinor"
-
-    /**
-     * Третичный непрозрачный цвет обводки
-     */
-    public val outlineDefaultSolidTertiaryActive: String = "outlineDefaultSolidTertiaryActive"
-
-    /**
-     * Прозрачный цвет обводки успех
-     */
-    public val outlineDefaultTransparentPositiveHover: String =
-        "outlineDefaultTransparentPositiveHover"
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentPrimary: String = "outlineDefaultTransparentPrimary"
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentPrimaryActive: String =
-        "outlineDefaultTransparentPrimaryActive"
-
-    /**
-     * Основной прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentPrimaryHover: String =
-        "outlineDefaultTransparentPrimaryHover"
-
-    /**
-     * Вторичный прозрачный цвет обводки
-     */
-    public val outlineDefaultTransparentSecondary: String = "outlineDefaultTransparentSecondary"
-
-    /**
-     * Инвертированный минорный цвет обводки ошибка
-     */
-    public val outlineInverseNegativeMinorActive: String = "outlineInverseNegativeMinorActive"
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val outlineInverseTransparentNegativeActive: String =
-        "outlineInverseTransparentNegativeActive"
-
-    /**
-     * Прозрачный инвертированный цвет обводки предупреждение
-     */
-    public val outlineInverseTransparentNegativeHover: String =
-        "outlineInverseTransparentNegativeHover"
-
-    /**
-     * Инвертированный основной прозрачный цвет обводки
-     */
-    public val outlineInverseTransparentPrimaryActive: String =
-        "outlineInverseTransparentPrimaryActive"
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkInfo: String = "outlineOnDarkInfo"
-
-    /**
-     * Цвет обводки информация на темном фоне
-     */
-    public val outlineOnDarkInfoHover: String = "outlineOnDarkInfoHover"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на темном фоне
-     */
-    public val outlineOnDarkSolidDefaultActive: String = "outlineOnDarkSolidDefaultActive"
-
-    /**
-     * Третичный непрозрачный цвет обводки на темном фоне
-     */
-    public val outlineOnDarkSolidTertiaryActive: String = "outlineOnDarkSolidTertiaryActive"
-
-    /**
-     * Прозрачный акцентный цвет обводки на темном фоне
-     */
-    public val outlineOnDarkTransparentAccentActive: String = "outlineOnDarkTransparentAccentActive"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightAccentMinorActive: String = "outlineOnLightAccentMinorActive"
-
-    /**
-     * Минорный цвет обводки успех на светлом фоне
-     */
-    public val outlineOnLightPositiveMinorActive: String = "outlineOnLightPositiveMinorActive"
-
-    /**
-     * Непрозрачный фон поверхности/контрола по умолчанию на светлом фоне
-     */
-    public val outlineOnLightSolidDefaultHover: String = "outlineOnLightSolidDefaultHover"
-
-    /**
-     * Вторичный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightSolidSecondary: String = "outlineOnLightSolidSecondary"
-
-    /**
-     * Прозрачный цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightTransparentWarningActive: String =
-        "outlineOnLightTransparentWarningActive"
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightWarning: String = "outlineOnLightWarning"
-
-    /**
-     * Цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightWarningActive: String = "outlineOnLightWarningActive"
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseAccentMinorActive: String = "surfaceInverseAccentMinorActive"
-
-    /**
-     * Инвертированный минорный цвет фона поверхности/контрола информация
-     */
-    public val surfaceInverseInfoMinorActive: String = "surfaceInverseInfoMinorActive"
-
-    /**
-     * Акцентный фон поверхности/контрола на темном фоне
-     */
-    public val surfaceOnDarkAccentActive: String = "surfaceOnDarkAccentActive"
-
-    /**
-     * Минорный цвет фона поверхности/контрола ошибка на темном фоне
-     */
-    public val surfaceOnDarkNegativeMinorActive: String = "surfaceOnDarkNegativeMinorActive"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на темном фоне
-     */
-    public val surfaceOnDarkTransparentNegativeActive: String =
-        "surfaceOnDarkTransparentNegativeActive"
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val textDefaultAccentMinorActive: String = "textDefaultAccentMinorActive"
-
-    /**
-     * Цвет информации
-     */
-    public val textDefaultInfoActive: String = "textDefaultInfoActive"
-
-    /**
-     * Минорный цвет информации
-     */
-    public val textDefaultInfoMinorActive: String = "textDefaultInfoMinorActive"
-
-    /**
-     * Минорный цвет ошибки
-     */
-    public val textDefaultNegativeMinorActive: String = "textDefaultNegativeMinorActive"
-
-    /**
-     * Инвертированный цвет ошибки
-     */
-    public val textInverseNegative: String = "textInverseNegative"
-
-    /**
-     * Акцентный цвет на темном фоне
-     */
-    public val textOnDarkAccentHover: String = "textOnDarkAccentHover"
-
-    /**
-     * Минорный цвет предупреждения на темном фоне
-     */
-    public val textOnDarkWarningMinorActive: String = "textOnDarkWarningMinorActive"
-
-    /**
-     * Минорный желтый цвет для данных на темном фоне
-     */
-    public val dataOnDarkYellowMinor: String = "dataOnDarkYellowMinor"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineDefaultAccentMinorActive: String = "outlineDefaultAccentMinorActive"
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный цвет обводки
-     */
-    public val outlineInverseAccentMinorActive: String = "outlineInverseAccentMinorActive"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола информация
-     */
-    public val surfaceInverseTransparentInfoActive: String = "surfaceInverseTransparentInfoActive"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val surfaceInverseTransparentNegativeActive: String =
-        "surfaceInverseTransparentNegativeActive"
-
-    /**
-     * Цвет фона поверхности/контрола успех
-     */
-    public val surfaceDefaultPositive: String = "surfaceDefaultPositive"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение
-     */
-    public val surfaceDefaultTransparentNegative: String = "surfaceDefaultTransparentNegative"
-
-    /**
-     * Инвертированный акцентный минорный непрозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseAccentMinor: String = "surfaceInverseAccentMinor"
-
-    /**
-     * Инвертированный вторичный непрозрачный фон поверхности/контрола
-     */
-    public val surfaceInverseSolidSecondaryActive: String = "surfaceInverseSolidSecondaryActive"
-
-    /**
-     * Прозрачный инвертированный цвет фона поверхности/контрола предупреждение
-     */
-    public val surfaceInverseTransparentNegative: String = "surfaceInverseTransparentNegative"
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val surfaceOnDarkSolidCard: String = "surfaceOnDarkSolidCard"
-
-    /**
-     * Акцентный минорный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightAccentMinor: String = "surfaceOnLightAccentMinor"
-
-    /**
-     * Третичный непрозрачный фон поверхности/контрола на светлом фоне
-     */
-    public val surfaceOnLightSolidTertiaryActive: String = "surfaceOnLightSolidTertiaryActive"
-
-    /**
-     * Цвет информации
-     */
-    public val textDefaultInfo: String = "textDefaultInfo"
-
-    /**
-     * Минорный цвет информации
-     */
-    public val textDefaultInfoMinor: String = "textDefaultInfoMinor"
-
-    /**
-     * Минорный цвет ошибки на темном фоне
-     */
-    public val textOnDarkNegativeMinorActive: String = "textOnDarkNegativeMinorActive"
-
-    /**
-     * Минорный цвет обводки предупреждение на светлом фоне
-     */
-    public val outlineOnLightWarningMinor: String = "outlineOnLightWarningMinor"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола успех на светлом фоне
-     */
-    public val surfaceOnLightTransparentPositive: String = "surfaceOnLightTransparentPositive"
-
-    /**
-     * Глубокий прозрачный фон поверхности/контрола
-     */
-    public val surfaceDefaultTransparentDeepHover: String = "surfaceDefaultTransparentDeepHover"
-
-    /**
-     * Основной фон для карточек на темном фоне
-     */
-    public val surfaceOnDarkSolidCardBrightness: String = "surfaceOnDarkSolidCardBrightness"
-
-    /**
-     * Основной фон для карточек на светлом фоне
-     */
-    public val surfaceOnLightSolidCardBrightness: String = "surfaceOnLightSolidCardBrightness"
-
-    /**
-     * Прозрачный цвет фона поверхности/контрола предупреждение на светлом фоне
-     */
-    public val surfaceOnLightTransparentNegativeHover: String =
-        "surfaceOnLightTransparentNegativeHover"
-
-    /**
-     * Акцентный минорный цвет
-     */
-    public val textDefaultAccentMinorHover: String = "textDefaultAccentMinorHover"
-
-    /**
-     * Цвет информации
-     */
-    public val textDefaultInfoHover: String = "textDefaultInfoHover"
-
-    /**
-     * Инвертированный минорный цвет информации
-     */
-    public val textInverseInfoMinorActive: String = "textInverseInfoMinorActive"
-
-    /**
-     * Третичный цвет текста на темном фоне
-     */
-    public val textOnDarkTertiaryHover: String = "textOnDarkTertiaryHover"
-
-    /**
-     * Вторичный цвет текста на светлом фоне
-     */
-    public val textOnLightSecondaryActive: String = "textOnLightSecondaryActive"
-
-    /**
-     * Прозрачный желтый цвет для данных
-     */
-    public val dataDefaultYellowTransparent: String = "dataDefaultYellowTransparent"
-
-    /**
-     * Акцентный минорный непрозрачный цвет обводки на светлом фоне
-     */
-    public val outlineOnLightAccentMinorHover: String = "outlineOnLightAccentMinorHover"
-
-    /**
      * Переопределяет аттрибут цвета.
      */
     public infix fun String.overrideBy(color: String) {
@@ -12669,6 +12671,79 @@ internal val LocalPlasmaHomeDsColors: ProvidableCompositionLocal<PlasmaHomeDsCol
 
 @Suppress("LongMethod")
 internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
+    backgroundDarkPrimary = other.backgroundDarkPrimary
+    backgroundDefaultPrimary = other.backgroundDefaultPrimary
+    backgroundInversePrimary = other.backgroundInversePrimary
+    backgroundLightPrimary = other.backgroundLightPrimary
+    dataDefaultYellow = other.dataDefaultYellow
+    dataDefaultYellowMinor = other.dataDefaultYellowMinor
+    dataDefaultYellowTransparent = other.dataDefaultYellowTransparent
+    dataInverseYellow = other.dataInverseYellow
+    dataInverseYellowMinor = other.dataInverseYellowMinor
+    dataInverseYellowTransparent = other.dataInverseYellowTransparent
+    dataOnDarkYellow = other.dataOnDarkYellow
+    dataOnDarkYellowMinor = other.dataOnDarkYellowMinor
+    dataOnDarkYellowTransparent = other.dataOnDarkYellowTransparent
+    dataOnLightYellow = other.dataOnLightYellow
+    dataOnLightYellowMinor = other.dataOnLightYellowMinor
+    dataOnLightYellowTransparent = other.dataOnLightYellowTransparent
+    outlineDefaultAccent = other.outlineDefaultAccent
+    outlineDefaultAccentActive = other.outlineDefaultAccentActive
+    outlineDefaultAccentHover = other.outlineDefaultAccentHover
+    outlineDefaultAccentMinor = other.outlineDefaultAccentMinor
+    outlineDefaultAccentMinorActive = other.outlineDefaultAccentMinorActive
+    outlineDefaultAccentMinorHover = other.outlineDefaultAccentMinorHover
+    outlineDefaultClear = other.outlineDefaultClear
+    outlineDefaultClearActive = other.outlineDefaultClearActive
+    outlineDefaultClearHover = other.outlineDefaultClearHover
+    outlineDefaultInfo = other.outlineDefaultInfo
+    outlineDefaultInfoActive = other.outlineDefaultInfoActive
+    outlineDefaultInfoHover = other.outlineDefaultInfoHover
+    outlineDefaultInfoMinor = other.outlineDefaultInfoMinor
+    outlineDefaultInfoMinorActive = other.outlineDefaultInfoMinorActive
+    outlineDefaultInfoMinorHover = other.outlineDefaultInfoMinorHover
+    outlineDefaultNegative = other.outlineDefaultNegative
+    outlineDefaultNegativeActive = other.outlineDefaultNegativeActive
+    outlineDefaultNegativeHover = other.outlineDefaultNegativeHover
+    outlineDefaultNegativeMinor = other.outlineDefaultNegativeMinor
+    outlineDefaultNegativeMinorActive = other.outlineDefaultNegativeMinorActive
+    outlineDefaultNegativeMinorHover = other.outlineDefaultNegativeMinorHover
+    outlineDefaultPositive = other.outlineDefaultPositive
+    outlineDefaultPositiveActive = other.outlineDefaultPositiveActive
+    outlineDefaultPositiveHover = other.outlineDefaultPositiveHover
+    outlineDefaultPositiveMinor = other.outlineDefaultPositiveMinor
+    outlineDefaultPositiveMinorActive = other.outlineDefaultPositiveMinorActive
+    outlineDefaultPositiveMinorHover = other.outlineDefaultPositiveMinorHover
+    outlineDefaultSolidDefault = other.outlineDefaultSolidDefault
+    outlineDefaultSolidDefaultActive = other.outlineDefaultSolidDefaultActive
+    outlineDefaultSolidDefaultHover = other.outlineDefaultSolidDefaultHover
+    outlineDefaultSolidPrimary = other.outlineDefaultSolidPrimary
+    outlineDefaultSolidPrimaryActive = other.outlineDefaultSolidPrimaryActive
+    outlineDefaultSolidPrimaryHover = other.outlineDefaultSolidPrimaryHover
+    outlineDefaultSolidSecondary = other.outlineDefaultSolidSecondary
+    outlineDefaultSolidSecondaryActive = other.outlineDefaultSolidSecondaryActive
+    outlineDefaultSolidSecondaryHover = other.outlineDefaultSolidSecondaryHover
+    outlineDefaultSolidTertiary = other.outlineDefaultSolidTertiary
+    outlineDefaultSolidTertiaryActive = other.outlineDefaultSolidTertiaryActive
+    outlineDefaultSolidTertiaryHover = other.outlineDefaultSolidTertiaryHover
+    outlineDefaultTransparentAccent = other.outlineDefaultTransparentAccent
+    outlineDefaultTransparentAccentActive = other.outlineDefaultTransparentAccentActive
+    outlineDefaultTransparentAccentHover = other.outlineDefaultTransparentAccentHover
+    outlineDefaultTransparentInfo = other.outlineDefaultTransparentInfo
+    outlineDefaultTransparentInfoActive = other.outlineDefaultTransparentInfoActive
+    outlineDefaultTransparentInfoHover = other.outlineDefaultTransparentInfoHover
+    outlineDefaultTransparentNegative = other.outlineDefaultTransparentNegative
+    outlineDefaultTransparentNegativeActive = other.outlineDefaultTransparentNegativeActive
+    outlineDefaultTransparentNegativeHover = other.outlineDefaultTransparentNegativeHover
+    outlineDefaultTransparentPositive = other.outlineDefaultTransparentPositive
+    outlineDefaultTransparentPositiveActive = other.outlineDefaultTransparentPositiveActive
+    outlineDefaultTransparentPositiveHover = other.outlineDefaultTransparentPositiveHover
+    outlineDefaultTransparentPrimary = other.outlineDefaultTransparentPrimary
+    outlineDefaultTransparentPrimaryActive = other.outlineDefaultTransparentPrimaryActive
+    outlineDefaultTransparentPrimaryHover = other.outlineDefaultTransparentPrimaryHover
+    outlineDefaultTransparentSecondary = other.outlineDefaultTransparentSecondary
+    outlineDefaultTransparentSecondaryActive = other.outlineDefaultTransparentSecondaryActive
+    outlineDefaultTransparentSecondaryHover = other.outlineDefaultTransparentSecondaryHover
     outlineDefaultTransparentTertiary = other.outlineDefaultTransparentTertiary
     outlineDefaultTransparentTertiaryActive = other.outlineDefaultTransparentTertiaryActive
     outlineDefaultTransparentTertiaryHover = other.outlineDefaultTransparentTertiaryHover
@@ -12683,10 +12758,9 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineDefaultWarningMinorHover = other.outlineDefaultWarningMinorHover
     outlineInverseAccent = other.outlineInverseAccent
     outlineInverseAccentActive = other.outlineInverseAccentActive
-    outlineDefaultTransparentSecondaryActive = other.outlineDefaultTransparentSecondaryActive
-    outlineDefaultTransparentSecondaryHover = other.outlineDefaultTransparentSecondaryHover
-    outlineInverseAccentMinor = other.outlineInverseAccentMinor
     outlineInverseAccentHover = other.outlineInverseAccentHover
+    outlineInverseAccentMinor = other.outlineInverseAccentMinor
+    outlineInverseAccentMinorActive = other.outlineInverseAccentMinorActive
     outlineInverseAccentMinorHover = other.outlineInverseAccentMinorHover
     outlineInverseClear = other.outlineInverseClear
     outlineInverseClearActive = other.outlineInverseClearActive
@@ -12700,59 +12774,14 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineInverseNegative = other.outlineInverseNegative
     outlineInverseNegativeActive = other.outlineInverseNegativeActive
     outlineInverseNegativeHover = other.outlineInverseNegativeHover
-    backgroundInversePrimary = other.backgroundInversePrimary
-    backgroundLightPrimary = other.backgroundLightPrimary
-    dataDefaultYellow = other.dataDefaultYellow
-    dataInverseYellow = other.dataInverseYellow
-    dataInverseYellowMinor = other.dataInverseYellowMinor
-    dataInverseYellowTransparent = other.dataInverseYellowTransparent
-    backgroundDefaultPrimary = other.backgroundDefaultPrimary
-    dataOnLightYellowMinor = other.dataOnLightYellowMinor
-    dataOnLightYellowTransparent = other.dataOnLightYellowTransparent
-    dataOnDarkYellowTransparent = other.dataOnDarkYellowTransparent
-    dataOnLightYellow = other.dataOnLightYellow
-    outlineDefaultAccentMinorHover = other.outlineDefaultAccentMinorHover
-    outlineDefaultClear = other.outlineDefaultClear
-    outlineDefaultClearActive = other.outlineDefaultClearActive
-    outlineDefaultClearHover = other.outlineDefaultClearHover
-    outlineDefaultInfo = other.outlineDefaultInfo
-    outlineDefaultInfoActive = other.outlineDefaultInfoActive
-    outlineDefaultInfoHover = other.outlineDefaultInfoHover
-    outlineDefaultInfoMinor = other.outlineDefaultInfoMinor
-    outlineDefaultInfoMinorActive = other.outlineDefaultInfoMinorActive
-    outlineDefaultInfoMinorHover = other.outlineDefaultInfoMinorHover
-    outlineDefaultAccentMinor = other.outlineDefaultAccentMinor
-    outlineDefaultNegativeHover = other.outlineDefaultNegativeHover
-    outlineDefaultPositiveHover = other.outlineDefaultPositiveHover
-    outlineDefaultPositiveMinorActive = other.outlineDefaultPositiveMinorActive
-    outlineDefaultPositiveMinorHover = other.outlineDefaultPositiveMinorHover
-    outlineDefaultSolidDefault = other.outlineDefaultSolidDefault
-    outlineDefaultSolidDefaultActive = other.outlineDefaultSolidDefaultActive
-    outlineDefaultSolidDefaultHover = other.outlineDefaultSolidDefaultHover
-    outlineDefaultSolidPrimary = other.outlineDefaultSolidPrimary
-    outlineDefaultSolidPrimaryActive = other.outlineDefaultSolidPrimaryActive
-    outlineDefaultSolidPrimaryHover = other.outlineDefaultSolidPrimaryHover
-    outlineDefaultSolidSecondary = other.outlineDefaultSolidSecondary
-    outlineDefaultSolidSecondaryActive = other.outlineDefaultSolidSecondaryActive
-    outlineDefaultSolidSecondaryHover = other.outlineDefaultSolidSecondaryHover
-    outlineDefaultSolidTertiary = other.outlineDefaultSolidTertiary
-    outlineDefaultSolidTertiaryHover = other.outlineDefaultSolidTertiaryHover
-    outlineDefaultTransparentAccent = other.outlineDefaultTransparentAccent
-    outlineDefaultTransparentAccentActive = other.outlineDefaultTransparentAccentActive
-    outlineDefaultTransparentAccentHover = other.outlineDefaultTransparentAccentHover
-    outlineDefaultTransparentInfo = other.outlineDefaultTransparentInfo
-    outlineDefaultTransparentInfoActive = other.outlineDefaultTransparentInfoActive
-    outlineDefaultTransparentInfoHover = other.outlineDefaultTransparentInfoHover
-    outlineDefaultTransparentNegative = other.outlineDefaultTransparentNegative
-    outlineDefaultTransparentNegativeActive = other.outlineDefaultTransparentNegativeActive
-    outlineDefaultTransparentNegativeHover = other.outlineDefaultTransparentNegativeHover
-    outlineDefaultTransparentPositive = other.outlineDefaultTransparentPositive
-    outlineDefaultTransparentPositiveActive = other.outlineDefaultTransparentPositiveActive
-    outlineDefaultPositive = other.outlineDefaultPositive
-    outlineDefaultPositiveActive = other.outlineDefaultPositiveActive
+    outlineInverseNegativeMinor = other.outlineInverseNegativeMinor
+    outlineInverseNegativeMinorActive = other.outlineInverseNegativeMinorActive
+    outlineInverseNegativeMinorHover = other.outlineInverseNegativeMinorHover
+    outlineInversePositive = other.outlineInversePositive
     outlineInversePositiveActive = other.outlineInversePositiveActive
     outlineInversePositiveHover = other.outlineInversePositiveHover
     outlineInversePositiveMinor = other.outlineInversePositiveMinor
+    outlineInversePositiveMinorActive = other.outlineInversePositiveMinorActive
     outlineInversePositiveMinorHover = other.outlineInversePositiveMinorHover
     outlineInverseSolidDefault = other.outlineInverseSolidDefault
     outlineInverseSolidDefaultActive = other.outlineInverseSolidDefaultActive
@@ -12772,11 +12801,14 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineInverseTransparentInfo = other.outlineInverseTransparentInfo
     outlineInverseTransparentInfoActive = other.outlineInverseTransparentInfoActive
     outlineInverseTransparentInfoHover = other.outlineInverseTransparentInfoHover
-    outlineInverseNegativeMinorHover = other.outlineInverseNegativeMinorHover
-    outlineInversePositive = other.outlineInversePositive
+    outlineInverseTransparentNegative = other.outlineInverseTransparentNegative
+    outlineInverseTransparentNegativeActive = other.outlineInverseTransparentNegativeActive
+    outlineInverseTransparentNegativeHover = other.outlineInverseTransparentNegativeHover
+    outlineInverseTransparentPositive = other.outlineInverseTransparentPositive
     outlineInverseTransparentPositiveActive = other.outlineInverseTransparentPositiveActive
     outlineInverseTransparentPositiveHover = other.outlineInverseTransparentPositiveHover
     outlineInverseTransparentPrimary = other.outlineInverseTransparentPrimary
+    outlineInverseTransparentPrimaryActive = other.outlineInverseTransparentPrimaryActive
     outlineInverseTransparentPrimaryHover = other.outlineInverseTransparentPrimaryHover
     outlineInverseTransparentSecondary = other.outlineInverseTransparentSecondary
     outlineInverseTransparentSecondaryActive = other.outlineInverseTransparentSecondaryActive
@@ -12791,6 +12823,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineInverseWarningActive = other.outlineInverseWarningActive
     outlineInverseWarningHover = other.outlineInverseWarningHover
     outlineInverseWarningMinor = other.outlineInverseWarningMinor
+    outlineInverseWarningMinorActive = other.outlineInverseWarningMinorActive
     outlineInverseWarningMinorHover = other.outlineInverseWarningMinorHover
     outlineOnDarkAccent = other.outlineOnDarkAccent
     outlineOnDarkAccentActive = other.outlineOnDarkAccentActive
@@ -12801,7 +12834,11 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineOnDarkClear = other.outlineOnDarkClear
     outlineOnDarkClearActive = other.outlineOnDarkClearActive
     outlineOnDarkClearHover = other.outlineOnDarkClearHover
-    outlineInverseTransparentPositive = other.outlineInverseTransparentPositive
+    outlineOnDarkInfo = other.outlineOnDarkInfo
+    outlineOnDarkInfoActive = other.outlineOnDarkInfoActive
+    outlineOnDarkInfoHover = other.outlineOnDarkInfoHover
+    outlineOnDarkInfoMinor = other.outlineOnDarkInfoMinor
+    outlineOnDarkInfoMinorActive = other.outlineOnDarkInfoMinorActive
     outlineOnDarkInfoMinorHover = other.outlineOnDarkInfoMinorHover
     outlineOnDarkNegative = other.outlineOnDarkNegative
     outlineOnDarkNegativeActive = other.outlineOnDarkNegativeActive
@@ -12816,6 +12853,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineOnDarkPositiveMinorActive = other.outlineOnDarkPositiveMinorActive
     outlineOnDarkPositiveMinorHover = other.outlineOnDarkPositiveMinorHover
     outlineOnDarkSolidDefault = other.outlineOnDarkSolidDefault
+    outlineOnDarkSolidDefaultActive = other.outlineOnDarkSolidDefaultActive
     outlineOnDarkSolidDefaultHover = other.outlineOnDarkSolidDefaultHover
     outlineOnDarkSolidPrimary = other.outlineOnDarkSolidPrimary
     outlineOnDarkSolidPrimaryActive = other.outlineOnDarkSolidPrimaryActive
@@ -12824,9 +12862,13 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineOnDarkSolidSecondaryActive = other.outlineOnDarkSolidSecondaryActive
     outlineOnDarkSolidSecondaryHover = other.outlineOnDarkSolidSecondaryHover
     outlineOnDarkSolidTertiary = other.outlineOnDarkSolidTertiary
+    outlineOnDarkSolidTertiaryActive = other.outlineOnDarkSolidTertiaryActive
     outlineOnDarkSolidTertiaryHover = other.outlineOnDarkSolidTertiaryHover
-    outlineOnDarkInfoMinor = other.outlineOnDarkInfoMinor
-    outlineOnDarkInfoMinorActive = other.outlineOnDarkInfoMinorActive
+    outlineOnDarkTransparentAccent = other.outlineOnDarkTransparentAccent
+    outlineOnDarkTransparentAccentActive = other.outlineOnDarkTransparentAccentActive
+    outlineOnDarkTransparentAccentHover = other.outlineOnDarkTransparentAccentHover
+    outlineOnDarkTransparentInfo = other.outlineOnDarkTransparentInfo
+    outlineOnDarkTransparentInfoActive = other.outlineOnDarkTransparentInfoActive
     outlineOnDarkTransparentInfoHover = other.outlineOnDarkTransparentInfoHover
     outlineOnDarkTransparentNegative = other.outlineOnDarkTransparentNegative
     outlineOnDarkTransparentNegativeActive = other.outlineOnDarkTransparentNegativeActive
@@ -12855,8 +12897,10 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineOnLightAccent = other.outlineOnLightAccent
     outlineOnLightAccentActive = other.outlineOnLightAccentActive
     outlineOnLightAccentHover = other.outlineOnLightAccentHover
-    outlineOnDarkTransparentAccentHover = other.outlineOnDarkTransparentAccentHover
-    outlineOnDarkTransparentInfo = other.outlineOnDarkTransparentInfo
+    outlineOnLightAccentMinor = other.outlineOnLightAccentMinor
+    outlineOnLightAccentMinorActive = other.outlineOnLightAccentMinorActive
+    outlineOnLightAccentMinorHover = other.outlineOnLightAccentMinorHover
+    outlineOnLightClear = other.outlineOnLightClear
     outlineOnLightClearActive = other.outlineOnLightClearActive
     outlineOnLightClearHover = other.outlineOnLightClearHover
     outlineOnLightInfo = other.outlineOnLightInfo
@@ -12875,13 +12919,19 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineOnLightPositiveActive = other.outlineOnLightPositiveActive
     outlineOnLightPositiveHover = other.outlineOnLightPositiveHover
     outlineOnLightPositiveMinor = other.outlineOnLightPositiveMinor
+    outlineOnLightPositiveMinorActive = other.outlineOnLightPositiveMinorActive
     outlineOnLightPositiveMinorHover = other.outlineOnLightPositiveMinorHover
     outlineOnLightSolidDefault = other.outlineOnLightSolidDefault
     outlineOnLightSolidDefaultActive = other.outlineOnLightSolidDefaultActive
+    outlineOnLightSolidDefaultHover = other.outlineOnLightSolidDefaultHover
     outlineOnLightSolidPrimary = other.outlineOnLightSolidPrimary
     outlineOnLightSolidPrimaryActive = other.outlineOnLightSolidPrimaryActive
-    outlineOnLightClear = other.outlineOnLightClear
+    outlineOnLightSolidPrimaryHover = other.outlineOnLightSolidPrimaryHover
+    outlineOnLightSolidSecondary = other.outlineOnLightSolidSecondary
+    outlineOnLightSolidSecondaryActive = other.outlineOnLightSolidSecondaryActive
+    outlineOnLightSolidSecondaryHover = other.outlineOnLightSolidSecondaryHover
     outlineOnLightSolidTertiary = other.outlineOnLightSolidTertiary
+    outlineOnLightSolidTertiaryActive = other.outlineOnLightSolidTertiaryActive
     outlineOnLightSolidTertiaryHover = other.outlineOnLightSolidTertiaryHover
     outlineOnLightTransparentAccent = other.outlineOnLightTransparentAccent
     outlineOnLightTransparentAccentActive = other.outlineOnLightTransparentAccentActive
@@ -12905,10 +12955,12 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     outlineOnLightTransparentTertiaryActive = other.outlineOnLightTransparentTertiaryActive
     outlineOnLightTransparentTertiaryHover = other.outlineOnLightTransparentTertiaryHover
     outlineOnLightTransparentWarning = other.outlineOnLightTransparentWarning
+    outlineOnLightTransparentWarningActive = other.outlineOnLightTransparentWarningActive
     outlineOnLightTransparentWarningHover = other.outlineOnLightTransparentWarningHover
-    textDefaultInfoMinorHover = other.textDefaultInfoMinorHover
-    outlineOnLightSolidSecondaryActive = other.outlineOnLightSolidSecondaryActive
-    outlineOnLightSolidSecondaryHover = other.outlineOnLightSolidSecondaryHover
+    outlineOnLightWarning = other.outlineOnLightWarning
+    outlineOnLightWarningActive = other.outlineOnLightWarningActive
+    outlineOnLightWarningHover = other.outlineOnLightWarningHover
+    outlineOnLightWarningMinor = other.outlineOnLightWarningMinor
     outlineOnLightWarningMinorActive = other.outlineOnLightWarningMinorActive
     outlineOnLightWarningMinorHover = other.outlineOnLightWarningMinorHover
     overlayDefaultBlur = other.overlayDefaultBlur
@@ -12924,6 +12976,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     overlayOnLightHard = other.overlayOnLightHard
     overlayOnLightSoft = other.overlayOnLightSoft
     surfaceDefaultAccent = other.surfaceDefaultAccent
+    surfaceDefaultAccentActive = other.surfaceDefaultAccentActive
     surfaceDefaultAccentHover = other.surfaceDefaultAccentHover
     surfaceDefaultAccentMinor = other.surfaceDefaultAccentMinor
     surfaceDefaultAccentMinorActive = other.surfaceDefaultAccentMinorActive
@@ -12942,7 +12995,10 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceDefaultNegativeHover = other.surfaceDefaultNegativeHover
     surfaceDefaultNegativeMinor = other.surfaceDefaultNegativeMinor
     surfaceDefaultNegativeMinorActive = other.surfaceDefaultNegativeMinorActive
-    outlineOnLightWarningHover = other.outlineOnLightWarningHover
+    surfaceDefaultNegativeMinorHover = other.surfaceDefaultNegativeMinorHover
+    surfaceDefaultPositive = other.surfaceDefaultPositive
+    surfaceDefaultPositiveActive = other.surfaceDefaultPositiveActive
+    surfaceDefaultPositiveHover = other.surfaceDefaultPositiveHover
     surfaceDefaultPositiveMinor = other.surfaceDefaultPositiveMinor
     surfaceDefaultPositiveMinorActive = other.surfaceDefaultPositiveMinorActive
     surfaceDefaultPositiveMinorHover = other.surfaceDefaultPositiveMinorHover
@@ -12950,6 +13006,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceDefaultSolidCardActive = other.surfaceDefaultSolidCardActive
     surfaceDefaultSolidCardBrightness = other.surfaceDefaultSolidCardBrightness
     surfaceDefaultSolidCardHover = other.surfaceDefaultSolidCardHover
+    surfaceDefaultSolidDefault = other.surfaceDefaultSolidDefault
     surfaceDefaultSolidDefaultActive = other.surfaceDefaultSolidDefaultActive
     surfaceDefaultSolidDefaultHover = other.surfaceDefaultSolidDefaultHover
     surfaceDefaultSolidPrimary = other.surfaceDefaultSolidPrimary
@@ -12969,10 +13026,13 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceDefaultTransparentCardActive = other.surfaceDefaultTransparentCardActive
     surfaceDefaultTransparentCardBrightness = other.surfaceDefaultTransparentCardBrightness
     surfaceDefaultTransparentCardHover = other.surfaceDefaultTransparentCardHover
-    surfaceDefaultPositiveActive = other.surfaceDefaultPositiveActive
-    surfaceDefaultPositiveHover = other.surfaceDefaultPositiveHover
+    surfaceDefaultTransparentDeep = other.surfaceDefaultTransparentDeep
+    surfaceDefaultTransparentDeepActive = other.surfaceDefaultTransparentDeepActive
+    surfaceDefaultTransparentDeepHover = other.surfaceDefaultTransparentDeepHover
+    surfaceDefaultTransparentInfo = other.surfaceDefaultTransparentInfo
     surfaceDefaultTransparentInfoActive = other.surfaceDefaultTransparentInfoActive
     surfaceDefaultTransparentInfoHover = other.surfaceDefaultTransparentInfoHover
+    surfaceDefaultTransparentNegative = other.surfaceDefaultTransparentNegative
     surfaceDefaultTransparentNegativeActive = other.surfaceDefaultTransparentNegativeActive
     surfaceDefaultTransparentNegativeHover = other.surfaceDefaultTransparentNegativeHover
     surfaceDefaultTransparentPositive = other.surfaceDefaultTransparentPositive
@@ -12983,6 +13043,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceDefaultTransparentPrimaryHover = other.surfaceDefaultTransparentPrimaryHover
     surfaceDefaultTransparentSecondary = other.surfaceDefaultTransparentSecondary
     surfaceDefaultTransparentSecondaryActive = other.surfaceDefaultTransparentSecondaryActive
+    surfaceDefaultTransparentSecondaryHover = other.surfaceDefaultTransparentSecondaryHover
     surfaceDefaultTransparentTertiary = other.surfaceDefaultTransparentTertiary
     surfaceDefaultTransparentTertiaryActive = other.surfaceDefaultTransparentTertiaryActive
     surfaceDefaultTransparentTertiaryHover = other.surfaceDefaultTransparentTertiaryHover
@@ -12995,8 +13056,11 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceDefaultWarningMinor = other.surfaceDefaultWarningMinor
     surfaceDefaultWarningMinorActive = other.surfaceDefaultWarningMinorActive
     surfaceDefaultWarningMinorHover = other.surfaceDefaultWarningMinorHover
-    surfaceDefaultTransparentDeepActive = other.surfaceDefaultTransparentDeepActive
-    surfaceDefaultTransparentInfo = other.surfaceDefaultTransparentInfo
+    surfaceInverseAccent = other.surfaceInverseAccent
+    surfaceInverseAccentActive = other.surfaceInverseAccentActive
+    surfaceInverseAccentHover = other.surfaceInverseAccentHover
+    surfaceInverseAccentMinor = other.surfaceInverseAccentMinor
+    surfaceInverseAccentMinorActive = other.surfaceInverseAccentMinorActive
     surfaceInverseAccentMinorHover = other.surfaceInverseAccentMinorHover
     surfaceInverseClear = other.surfaceInverseClear
     surfaceInverseClearActive = other.surfaceInverseClearActive
@@ -13005,6 +13069,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceInverseInfoActive = other.surfaceInverseInfoActive
     surfaceInverseInfoHover = other.surfaceInverseInfoHover
     surfaceInverseInfoMinor = other.surfaceInverseInfoMinor
+    surfaceInverseInfoMinorActive = other.surfaceInverseInfoMinorActive
     surfaceInverseInfoMinorHover = other.surfaceInverseInfoMinorHover
     surfaceInverseNegative = other.surfaceInverseNegative
     surfaceInverseNegativeActive = other.surfaceInverseNegativeActive
@@ -13018,8 +13083,9 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceInversePositiveMinor = other.surfaceInversePositiveMinor
     surfaceInversePositiveMinorActive = other.surfaceInversePositiveMinorActive
     surfaceInversePositiveMinorHover = other.surfaceInversePositiveMinorHover
-    surfaceInverseAccentActive = other.surfaceInverseAccentActive
-    surfaceInverseAccentHover = other.surfaceInverseAccentHover
+    surfaceInverseSolidCard = other.surfaceInverseSolidCard
+    surfaceInverseSolidCardActive = other.surfaceInverseSolidCardActive
+    surfaceInverseSolidCardBrightness = other.surfaceInverseSolidCardBrightness
     surfaceInverseSolidCardHover = other.surfaceInverseSolidCardHover
     surfaceInverseSolidDefault = other.surfaceInverseSolidDefault
     surfaceInverseSolidDefaultActive = other.surfaceInverseSolidDefaultActive
@@ -13029,6 +13095,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceInverseSolidPrimaryBrightness = other.surfaceInverseSolidPrimaryBrightness
     surfaceInverseSolidPrimaryHover = other.surfaceInverseSolidPrimaryHover
     surfaceInverseSolidSecondary = other.surfaceInverseSolidSecondary
+    surfaceInverseSolidSecondaryActive = other.surfaceInverseSolidSecondaryActive
     surfaceInverseSolidSecondaryHover = other.surfaceInverseSolidSecondaryHover
     surfaceInverseSolidTertiary = other.surfaceInverseSolidTertiary
     surfaceInverseSolidTertiaryActive = other.surfaceInverseSolidTertiaryActive
@@ -13044,10 +13111,11 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceInverseTransparentDeepActive = other.surfaceInverseTransparentDeepActive
     surfaceInverseTransparentDeepHover = other.surfaceInverseTransparentDeepHover
     surfaceInverseTransparentInfo = other.surfaceInverseTransparentInfo
-    textDefaultNegative = other.textDefaultNegative
-    surfaceInverseSolidCard = other.surfaceInverseSolidCard
-    surfaceInverseSolidCardActive = other.surfaceInverseSolidCardActive
-    surfaceInverseSolidCardBrightness = other.surfaceInverseSolidCardBrightness
+    surfaceInverseTransparentInfoActive = other.surfaceInverseTransparentInfoActive
+    surfaceInverseTransparentInfoHover = other.surfaceInverseTransparentInfoHover
+    surfaceInverseTransparentNegative = other.surfaceInverseTransparentNegative
+    surfaceInverseTransparentNegativeActive = other.surfaceInverseTransparentNegativeActive
+    surfaceInverseTransparentNegativeHover = other.surfaceInverseTransparentNegativeHover
     surfaceInverseTransparentPositive = other.surfaceInverseTransparentPositive
     surfaceInverseTransparentPositiveActive = other.surfaceInverseTransparentPositiveActive
     surfaceInverseTransparentPositiveHover = other.surfaceInverseTransparentPositiveHover
@@ -13055,6 +13123,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceInverseTransparentPrimaryActive = other.surfaceInverseTransparentPrimaryActive
     surfaceInverseTransparentPrimaryHover = other.surfaceInverseTransparentPrimaryHover
     surfaceInverseTransparentSecondary = other.surfaceInverseTransparentSecondary
+    surfaceInverseTransparentSecondaryActive = other.surfaceInverseTransparentSecondaryActive
     surfaceInverseTransparentSecondaryHover = other.surfaceInverseTransparentSecondaryHover
     surfaceInverseTransparentTertiary = other.surfaceInverseTransparentTertiary
     surfaceInverseTransparentTertiaryActive = other.surfaceInverseTransparentTertiaryActive
@@ -13068,8 +13137,11 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceInverseWarningMinor = other.surfaceInverseWarningMinor
     surfaceInverseWarningMinorActive = other.surfaceInverseWarningMinorActive
     surfaceInverseWarningMinorHover = other.surfaceInverseWarningMinorHover
-    textDefaultNegativeActive = other.textDefaultNegativeActive
-    surfaceInverseTransparentNegativeHover = other.surfaceInverseTransparentNegativeHover
+    surfaceOnDarkAccent = other.surfaceOnDarkAccent
+    surfaceOnDarkAccentActive = other.surfaceOnDarkAccentActive
+    surfaceOnDarkAccentHover = other.surfaceOnDarkAccentHover
+    surfaceOnDarkAccentMinor = other.surfaceOnDarkAccentMinor
+    surfaceOnDarkAccentMinorActive = other.surfaceOnDarkAccentMinorActive
     surfaceOnDarkAccentMinorHover = other.surfaceOnDarkAccentMinorHover
     surfaceOnDarkClear = other.surfaceOnDarkClear
     surfaceOnDarkClearActive = other.surfaceOnDarkClearActive
@@ -13084,6 +13156,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnDarkNegativeActive = other.surfaceOnDarkNegativeActive
     surfaceOnDarkNegativeHover = other.surfaceOnDarkNegativeHover
     surfaceOnDarkNegativeMinor = other.surfaceOnDarkNegativeMinor
+    surfaceOnDarkNegativeMinorActive = other.surfaceOnDarkNegativeMinorActive
     surfaceOnDarkNegativeMinorHover = other.surfaceOnDarkNegativeMinorHover
     surfaceOnDarkPositive = other.surfaceOnDarkPositive
     surfaceOnDarkPositiveActive = other.surfaceOnDarkPositiveActive
@@ -13091,9 +13164,9 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnDarkPositiveMinor = other.surfaceOnDarkPositiveMinor
     surfaceOnDarkPositiveMinorActive = other.surfaceOnDarkPositiveMinorActive
     surfaceOnDarkPositiveMinorHover = other.surfaceOnDarkPositiveMinorHover
-    textDefaultNegativeHover = other.textDefaultNegativeHover
-    surfaceOnDarkAccentHover = other.surfaceOnDarkAccentHover
-    surfaceOnDarkAccentMinorActive = other.surfaceOnDarkAccentMinorActive
+    surfaceOnDarkSolidCard = other.surfaceOnDarkSolidCard
+    surfaceOnDarkSolidCardActive = other.surfaceOnDarkSolidCardActive
+    surfaceOnDarkSolidCardBrightness = other.surfaceOnDarkSolidCardBrightness
     surfaceOnDarkSolidCardHover = other.surfaceOnDarkSolidCardHover
     surfaceOnDarkSolidDefault = other.surfaceOnDarkSolidDefault
     surfaceOnDarkSolidDefaultActive = other.surfaceOnDarkSolidDefaultActive
@@ -13106,6 +13179,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnDarkSolidSecondaryActive = other.surfaceOnDarkSolidSecondaryActive
     surfaceOnDarkSolidSecondaryHover = other.surfaceOnDarkSolidSecondaryHover
     surfaceOnDarkSolidTertiary = other.surfaceOnDarkSolidTertiary
+    surfaceOnDarkSolidTertiaryActive = other.surfaceOnDarkSolidTertiaryActive
     surfaceOnDarkSolidTertiaryHover = other.surfaceOnDarkSolidTertiaryHover
     surfaceOnDarkTransparentAccent = other.surfaceOnDarkTransparentAccent
     surfaceOnDarkTransparentAccentActive = other.surfaceOnDarkTransparentAccentActive
@@ -13120,7 +13194,11 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnDarkTransparentInfo = other.surfaceOnDarkTransparentInfo
     surfaceOnDarkTransparentInfoActive = other.surfaceOnDarkTransparentInfoActive
     surfaceOnDarkTransparentInfoHover = other.surfaceOnDarkTransparentInfoHover
-    surfaceOnDarkSolidCardActive = other.surfaceOnDarkSolidCardActive
+    surfaceOnDarkTransparentNegative = other.surfaceOnDarkTransparentNegative
+    surfaceOnDarkTransparentNegativeActive = other.surfaceOnDarkTransparentNegativeActive
+    surfaceOnDarkTransparentNegativeHover = other.surfaceOnDarkTransparentNegativeHover
+    surfaceOnDarkTransparentPositive = other.surfaceOnDarkTransparentPositive
+    surfaceOnDarkTransparentPositiveActive = other.surfaceOnDarkTransparentPositiveActive
     surfaceOnDarkTransparentPositiveHover = other.surfaceOnDarkTransparentPositiveHover
     surfaceOnDarkTransparentPrimary = other.surfaceOnDarkTransparentPrimary
     surfaceOnDarkTransparentPrimaryActive = other.surfaceOnDarkTransparentPrimaryActive
@@ -13142,8 +13220,10 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnDarkWarningMinorHover = other.surfaceOnDarkWarningMinorHover
     surfaceOnLightAccent = other.surfaceOnLightAccent
     surfaceOnLightAccentActive = other.surfaceOnLightAccentActive
-    surfaceOnDarkTransparentPositive = other.surfaceOnDarkTransparentPositive
-    surfaceOnDarkTransparentPositiveActive = other.surfaceOnDarkTransparentPositiveActive
+    surfaceOnLightAccentHover = other.surfaceOnLightAccentHover
+    surfaceOnLightAccentMinor = other.surfaceOnLightAccentMinor
+    surfaceOnLightAccentMinorActive = other.surfaceOnLightAccentMinorActive
+    surfaceOnLightAccentMinorHover = other.surfaceOnLightAccentMinorHover
     surfaceOnLightClear = other.surfaceOnLightClear
     surfaceOnLightClearActive = other.surfaceOnLightClearActive
     surfaceOnLightClearHover = other.surfaceOnLightClearHover
@@ -13157,6 +13237,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnLightNegativeActive = other.surfaceOnLightNegativeActive
     surfaceOnLightNegativeHover = other.surfaceOnLightNegativeHover
     surfaceOnLightNegativeMinor = other.surfaceOnLightNegativeMinor
+    surfaceOnLightNegativeMinorActive = other.surfaceOnLightNegativeMinorActive
     surfaceOnLightNegativeMinorHover = other.surfaceOnLightNegativeMinorHover
     surfaceOnLightPositive = other.surfaceOnLightPositive
     surfaceOnLightPositiveActive = other.surfaceOnLightPositiveActive
@@ -13165,8 +13246,10 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnLightPositiveMinorActive = other.surfaceOnLightPositiveMinorActive
     surfaceOnLightPositiveMinorHover = other.surfaceOnLightPositiveMinorHover
     surfaceOnLightSolidCard = other.surfaceOnLightSolidCard
-    surfaceOnLightAccentMinorActive = other.surfaceOnLightAccentMinorActive
-    surfaceOnLightAccentMinorHover = other.surfaceOnLightAccentMinorHover
+    surfaceOnLightSolidCardActive = other.surfaceOnLightSolidCardActive
+    surfaceOnLightSolidCardBrightness = other.surfaceOnLightSolidCardBrightness
+    surfaceOnLightSolidCardHover = other.surfaceOnLightSolidCardHover
+    surfaceOnLightSolidDefault = other.surfaceOnLightSolidDefault
     surfaceOnLightSolidDefaultActive = other.surfaceOnLightSolidDefaultActive
     surfaceOnLightSolidDefaultHover = other.surfaceOnLightSolidDefaultHover
     surfaceOnLightSolidPrimary = other.surfaceOnLightSolidPrimary
@@ -13177,6 +13260,8 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnLightSolidSecondaryActive = other.surfaceOnLightSolidSecondaryActive
     surfaceOnLightSolidSecondaryHover = other.surfaceOnLightSolidSecondaryHover
     surfaceOnLightSolidTertiary = other.surfaceOnLightSolidTertiary
+    surfaceOnLightSolidTertiaryActive = other.surfaceOnLightSolidTertiaryActive
+    surfaceOnLightSolidTertiaryHover = other.surfaceOnLightSolidTertiaryHover
     surfaceOnLightTransparentAccent = other.surfaceOnLightTransparentAccent
     surfaceOnLightTransparentAccentActive = other.surfaceOnLightTransparentAccentActive
     surfaceOnLightTransparentAccentHover = other.surfaceOnLightTransparentAccentHover
@@ -13191,8 +13276,10 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     surfaceOnLightTransparentInfoActive = other.surfaceOnLightTransparentInfoActive
     surfaceOnLightTransparentInfoHover = other.surfaceOnLightTransparentInfoHover
     surfaceOnLightTransparentNegative = other.surfaceOnLightTransparentNegative
-    surfaceOnLightSolidCardHover = other.surfaceOnLightSolidCardHover
-    surfaceOnLightSolidDefault = other.surfaceOnLightSolidDefault
+    surfaceOnLightTransparentNegativeActive = other.surfaceOnLightTransparentNegativeActive
+    surfaceOnLightTransparentNegativeHover = other.surfaceOnLightTransparentNegativeHover
+    surfaceOnLightTransparentPositive = other.surfaceOnLightTransparentPositive
+    surfaceOnLightTransparentPositiveActive = other.surfaceOnLightTransparentPositiveActive
     surfaceOnLightTransparentPositiveHover = other.surfaceOnLightTransparentPositiveHover
     surfaceOnLightTransparentPrimary = other.surfaceOnLightTransparentPrimary
     surfaceOnLightTransparentPrimaryActive = other.surfaceOnLightTransparentPrimaryActive
@@ -13216,12 +13303,27 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textDefaultAccentActive = other.textDefaultAccentActive
     textDefaultAccentHover = other.textDefaultAccentHover
     textDefaultAccentMinor = other.textDefaultAccentMinor
-    surfaceOnLightTransparentPositiveActive = other.surfaceOnLightTransparentPositiveActive
+    textDefaultAccentMinorActive = other.textDefaultAccentMinorActive
+    textDefaultAccentMinorHover = other.textDefaultAccentMinorHover
+    textDefaultInfo = other.textDefaultInfo
+    textDefaultInfoActive = other.textDefaultInfoActive
+    textDefaultInfoHover = other.textDefaultInfoHover
+    textDefaultInfoMinor = other.textDefaultInfoMinor
+    textDefaultInfoMinorActive = other.textDefaultInfoMinorActive
+    textDefaultInfoMinorHover = other.textDefaultInfoMinorHover
+    textDefaultNegative = other.textDefaultNegative
+    textDefaultNegativeActive = other.textDefaultNegativeActive
+    textDefaultNegativeHover = other.textDefaultNegativeHover
+    textDefaultNegativeMinor = other.textDefaultNegativeMinor
+    textDefaultNegativeMinorActive = other.textDefaultNegativeMinorActive
+    textDefaultNegativeMinorHover = other.textDefaultNegativeMinorHover
+    textDefaultParagraph = other.textDefaultParagraph
     textDefaultParagraphActive = other.textDefaultParagraphActive
     textDefaultParagraphHover = other.textDefaultParagraphHover
     textDefaultPositive = other.textDefaultPositive
     textDefaultPositiveActive = other.textDefaultPositiveActive
     textDefaultPositiveHover = other.textDefaultPositiveHover
+    textDefaultPositiveMinor = other.textDefaultPositiveMinor
     textDefaultPositiveMinorActive = other.textDefaultPositiveMinorActive
     textDefaultPositiveMinorHover = other.textDefaultPositiveMinorHover
     textDefaultPrimary = other.textDefaultPrimary
@@ -13244,14 +13346,19 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textInverseAccentActive = other.textInverseAccentActive
     textInverseAccentHover = other.textInverseAccentHover
     textInverseAccentMinor = other.textInverseAccentMinor
+    textInverseAccentMinorActive = other.textInverseAccentMinorActive
     textInverseAccentMinorHover = other.textInverseAccentMinorHover
     textInverseInfo = other.textInverseInfo
     textInverseInfoActive = other.textInverseInfoActive
     textInverseInfoHover = other.textInverseInfoHover
     textInverseInfoMinor = other.textInverseInfoMinor
-    textDefaultNegativeMinorHover = other.textDefaultNegativeMinorHover
-    textDefaultParagraph = other.textDefaultParagraph
+    textInverseInfoMinorActive = other.textInverseInfoMinorActive
+    textInverseInfoMinorHover = other.textInverseInfoMinorHover
+    textInverseNegative = other.textInverseNegative
+    textInverseNegativeActive = other.textInverseNegativeActive
+    textInverseNegativeHover = other.textInverseNegativeHover
     textInverseNegativeMinor = other.textInverseNegativeMinor
+    textInverseNegativeMinorActive = other.textInverseNegativeMinorActive
     textInverseNegativeMinorHover = other.textInverseNegativeMinorHover
     textInverseParagraph = other.textInverseParagraph
     textInverseParagraphActive = other.textInverseParagraphActive
@@ -13279,18 +13386,22 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textInverseWarningMinorActive = other.textInverseWarningMinorActive
     textInverseWarningMinorHover = other.textInverseWarningMinorHover
     textOnDarkAccent = other.textOnDarkAccent
-    textInverseNegativeActive = other.textInverseNegativeActive
-    textInverseNegativeHover = other.textInverseNegativeHover
+    textOnDarkAccentActive = other.textOnDarkAccentActive
+    textOnDarkAccentHover = other.textOnDarkAccentHover
+    textOnDarkAccentMinor = other.textOnDarkAccentMinor
+    textOnDarkAccentMinorActive = other.textOnDarkAccentMinorActive
     textOnDarkAccentMinorHover = other.textOnDarkAccentMinorHover
     textOnDarkInfo = other.textOnDarkInfo
     textOnDarkInfoActive = other.textOnDarkInfoActive
     textOnDarkInfoHover = other.textOnDarkInfoHover
+    textOnDarkInfoMinor = other.textOnDarkInfoMinor
     textOnDarkInfoMinorActive = other.textOnDarkInfoMinorActive
     textOnDarkInfoMinorHover = other.textOnDarkInfoMinorHover
     textOnDarkNegative = other.textOnDarkNegative
     textOnDarkNegativeActive = other.textOnDarkNegativeActive
     textOnDarkNegativeHover = other.textOnDarkNegativeHover
     textOnDarkNegativeMinor = other.textOnDarkNegativeMinor
+    textOnDarkNegativeMinorActive = other.textOnDarkNegativeMinorActive
     textOnDarkNegativeMinorHover = other.textOnDarkNegativeMinorHover
     textOnDarkParagraph = other.textOnDarkParagraph
     textOnDarkParagraphActive = other.textOnDarkParagraphActive
@@ -13309,10 +13420,13 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textOnDarkSecondaryActive = other.textOnDarkSecondaryActive
     textOnDarkSecondaryHover = other.textOnDarkSecondaryHover
     textOnDarkTertiary = other.textOnDarkTertiary
-    textOnDarkAccentMinor = other.textOnDarkAccentMinor
-    textOnDarkAccentMinorActive = other.textOnDarkAccentMinorActive
+    textOnDarkTertiaryActive = other.textOnDarkTertiaryActive
+    textOnDarkTertiaryHover = other.textOnDarkTertiaryHover
+    textOnDarkWarning = other.textOnDarkWarning
+    textOnDarkWarningActive = other.textOnDarkWarningActive
     textOnDarkWarningHover = other.textOnDarkWarningHover
     textOnDarkWarningMinor = other.textOnDarkWarningMinor
+    textOnDarkWarningMinorActive = other.textOnDarkWarningMinorActive
     textOnDarkWarningMinorHover = other.textOnDarkWarningMinorHover
     textOnLightAccent = other.textOnLightAccent
     textOnLightAccentActive = other.textOnLightAccentActive
@@ -13333,6 +13447,7 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textOnLightNegativeMinorActive = other.textOnLightNegativeMinorActive
     textOnLightNegativeMinorHover = other.textOnLightNegativeMinorHover
     textOnLightParagraph = other.textOnLightParagraph
+    textOnLightParagraphActive = other.textOnLightParagraphActive
     textOnLightParagraphHover = other.textOnLightParagraphHover
     textOnLightPositive = other.textOnLightPositive
     textOnLightPositiveActive = other.textOnLightPositiveActive
@@ -13344,11 +13459,11 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textOnLightPrimaryActive = other.textOnLightPrimaryActive
     textOnLightPrimaryBrightness = other.textOnLightPrimaryBrightness
     textOnLightPrimaryHover = other.textOnLightPrimaryHover
-    textOnDarkWarning = other.textOnDarkWarning
-    textOnDarkWarningActive = other.textOnDarkWarningActive
     textOnLightSecondary = other.textOnLightSecondary
+    textOnLightSecondaryActive = other.textOnLightSecondaryActive
     textOnLightSecondaryHover = other.textOnLightSecondaryHover
     textOnLightTertiary = other.textOnLightTertiary
+    textOnLightTertiaryActive = other.textOnLightTertiaryActive
     textOnLightTertiaryHover = other.textOnLightTertiaryHover
     textOnLightWarning = other.textOnLightWarning
     textOnLightWarningActive = other.textOnLightWarningActive
@@ -13356,119 +13471,6 @@ internal fun PlasmaHomeDsColors.updateColorsFrom(other: PlasmaHomeDsColors) {
     textOnLightWarningMinor = other.textOnLightWarningMinor
     textOnLightWarningMinorActive = other.textOnLightWarningMinorActive
     textOnLightWarningMinorHover = other.textOnLightWarningMinorHover
-    outlineDefaultAccentActive = other.outlineDefaultAccentActive
-    outlineDefaultNegative = other.outlineDefaultNegative
-    outlineDefaultNegativeMinor = other.outlineDefaultNegativeMinor
-    outlineDefaultNegativeMinorActive = other.outlineDefaultNegativeMinorActive
-    outlineInverseNegativeMinor = other.outlineInverseNegativeMinor
-    outlineInversePositiveMinorActive = other.outlineInversePositiveMinorActive
-    outlineInverseTransparentNegative = other.outlineInverseTransparentNegative
-    outlineInverseWarningMinorActive = other.outlineInverseWarningMinorActive
-    outlineOnDarkInfoActive = other.outlineOnDarkInfoActive
-    outlineOnDarkTransparentAccent = other.outlineOnDarkTransparentAccent
-    outlineOnDarkTransparentInfoActive = other.outlineOnDarkTransparentInfoActive
-    outlineOnLightAccentMinor = other.outlineOnLightAccentMinor
-    dataDefaultYellowMinor = other.dataDefaultYellowMinor
-    dataOnDarkYellow = other.dataOnDarkYellow
-    outlineDefaultAccent = other.outlineDefaultAccent
-    surfaceInverseTransparentInfoHover = other.surfaceInverseTransparentInfoHover
-    surfaceOnLightAccentHover = other.surfaceOnLightAccentHover
-    textInverseAccentMinorActive = other.textInverseAccentMinorActive
-    textInverseNegativeMinorActive = other.textInverseNegativeMinorActive
-    textOnDarkInfoMinor = other.textOnDarkInfoMinor
-    textOnLightTertiaryActive = other.textOnLightTertiaryActive
-    outlineOnLightSolidPrimaryHover = other.outlineOnLightSolidPrimaryHover
-    surfaceDefaultNegativeMinorHover = other.surfaceDefaultNegativeMinorHover
-    surfaceDefaultTransparentSecondaryHover = other.surfaceDefaultTransparentSecondaryHover
-    outlineOnLightSolidTertiaryActive = other.outlineOnLightSolidTertiaryActive
-    surfaceDefaultAccentActive = other.surfaceDefaultAccentActive
-    backgroundDarkPrimary = other.backgroundDarkPrimary
-    surfaceDefaultSolidDefault = other.surfaceDefaultSolidDefault
-    surfaceOnLightNegativeMinorActive = other.surfaceOnLightNegativeMinorActive
-    surfaceOnLightSolidCardActive = other.surfaceOnLightSolidCardActive
-    surfaceOnLightSolidTertiaryHover = other.surfaceOnLightSolidTertiaryHover
-    surfaceOnLightTransparentNegativeActive = other.surfaceOnLightTransparentNegativeActive
-    textOnDarkTertiaryActive = other.textOnDarkTertiaryActive
-    textOnLightParagraphActive = other.textOnLightParagraphActive
-    surfaceInverseTransparentSecondaryActive = other.surfaceInverseTransparentSecondaryActive
-    surfaceOnDarkAccentMinor = other.surfaceOnDarkAccentMinor
-    surfaceDefaultTransparentDeep = other.surfaceDefaultTransparentDeep
-    surfaceInverseAccent = other.surfaceInverseAccent
-    surfaceOnDarkSolidTertiaryActive = other.surfaceOnDarkSolidTertiaryActive
-    surfaceOnDarkTransparentNegative = other.surfaceOnDarkTransparentNegative
-    surfaceOnDarkTransparentNegativeHover = other.surfaceOnDarkTransparentNegativeHover
-    textDefaultNegativeMinor = other.textDefaultNegativeMinor
-    textDefaultPositiveMinor = other.textDefaultPositiveMinor
-    textInverseInfoMinorHover = other.textInverseInfoMinorHover
-    textOnDarkAccentActive = other.textOnDarkAccentActive
-    surfaceOnDarkAccent = other.surfaceOnDarkAccent
-    outlineDefaultAccentHover = other.outlineDefaultAccentHover
-    outlineDefaultNegativeActive = other.outlineDefaultNegativeActive
-    outlineDefaultNegativeMinorHover = other.outlineDefaultNegativeMinorHover
-    outlineDefaultPositiveMinor = other.outlineDefaultPositiveMinor
-    outlineDefaultSolidTertiaryActive = other.outlineDefaultSolidTertiaryActive
-    outlineDefaultTransparentPositiveHover = other.outlineDefaultTransparentPositiveHover
-    outlineDefaultTransparentPrimary = other.outlineDefaultTransparentPrimary
-    outlineDefaultTransparentPrimaryActive = other.outlineDefaultTransparentPrimaryActive
-    outlineDefaultTransparentPrimaryHover = other.outlineDefaultTransparentPrimaryHover
-    outlineDefaultTransparentSecondary = other.outlineDefaultTransparentSecondary
-    outlineInverseNegativeMinorActive = other.outlineInverseNegativeMinorActive
-    outlineInverseTransparentNegativeActive = other.outlineInverseTransparentNegativeActive
-    outlineInverseTransparentNegativeHover = other.outlineInverseTransparentNegativeHover
-    outlineInverseTransparentPrimaryActive = other.outlineInverseTransparentPrimaryActive
-    outlineOnDarkInfo = other.outlineOnDarkInfo
-    outlineOnDarkInfoHover = other.outlineOnDarkInfoHover
-    outlineOnDarkSolidDefaultActive = other.outlineOnDarkSolidDefaultActive
-    outlineOnDarkSolidTertiaryActive = other.outlineOnDarkSolidTertiaryActive
-    outlineOnDarkTransparentAccentActive = other.outlineOnDarkTransparentAccentActive
-    outlineOnLightAccentMinorActive = other.outlineOnLightAccentMinorActive
-    outlineOnLightPositiveMinorActive = other.outlineOnLightPositiveMinorActive
-    outlineOnLightSolidDefaultHover = other.outlineOnLightSolidDefaultHover
-    outlineOnLightSolidSecondary = other.outlineOnLightSolidSecondary
-    outlineOnLightTransparentWarningActive = other.outlineOnLightTransparentWarningActive
-    outlineOnLightWarning = other.outlineOnLightWarning
-    outlineOnLightWarningActive = other.outlineOnLightWarningActive
-    surfaceInverseAccentMinorActive = other.surfaceInverseAccentMinorActive
-    surfaceInverseInfoMinorActive = other.surfaceInverseInfoMinorActive
-    surfaceOnDarkAccentActive = other.surfaceOnDarkAccentActive
-    surfaceOnDarkNegativeMinorActive = other.surfaceOnDarkNegativeMinorActive
-    surfaceOnDarkTransparentNegativeActive = other.surfaceOnDarkTransparentNegativeActive
-    textDefaultAccentMinorActive = other.textDefaultAccentMinorActive
-    textDefaultInfoActive = other.textDefaultInfoActive
-    textDefaultInfoMinorActive = other.textDefaultInfoMinorActive
-    textDefaultNegativeMinorActive = other.textDefaultNegativeMinorActive
-    textInverseNegative = other.textInverseNegative
-    textOnDarkAccentHover = other.textOnDarkAccentHover
-    textOnDarkWarningMinorActive = other.textOnDarkWarningMinorActive
-    dataOnDarkYellowMinor = other.dataOnDarkYellowMinor
-    outlineDefaultAccentMinorActive = other.outlineDefaultAccentMinorActive
-    outlineInverseAccentMinorActive = other.outlineInverseAccentMinorActive
-    surfaceInverseTransparentInfoActive = other.surfaceInverseTransparentInfoActive
-    surfaceInverseTransparentNegativeActive = other.surfaceInverseTransparentNegativeActive
-    surfaceDefaultPositive = other.surfaceDefaultPositive
-    surfaceDefaultTransparentNegative = other.surfaceDefaultTransparentNegative
-    surfaceInverseAccentMinor = other.surfaceInverseAccentMinor
-    surfaceInverseSolidSecondaryActive = other.surfaceInverseSolidSecondaryActive
-    surfaceInverseTransparentNegative = other.surfaceInverseTransparentNegative
-    surfaceOnDarkSolidCard = other.surfaceOnDarkSolidCard
-    surfaceOnLightAccentMinor = other.surfaceOnLightAccentMinor
-    surfaceOnLightSolidTertiaryActive = other.surfaceOnLightSolidTertiaryActive
-    textDefaultInfo = other.textDefaultInfo
-    textDefaultInfoMinor = other.textDefaultInfoMinor
-    textOnDarkNegativeMinorActive = other.textOnDarkNegativeMinorActive
-    outlineOnLightWarningMinor = other.outlineOnLightWarningMinor
-    surfaceOnLightTransparentPositive = other.surfaceOnLightTransparentPositive
-    surfaceDefaultTransparentDeepHover = other.surfaceDefaultTransparentDeepHover
-    surfaceOnDarkSolidCardBrightness = other.surfaceOnDarkSolidCardBrightness
-    surfaceOnLightSolidCardBrightness = other.surfaceOnLightSolidCardBrightness
-    surfaceOnLightTransparentNegativeHover = other.surfaceOnLightTransparentNegativeHover
-    textDefaultAccentMinorHover = other.textDefaultAccentMinorHover
-    textDefaultInfoHover = other.textDefaultInfoHover
-    textInverseInfoMinorActive = other.textInverseInfoMinorActive
-    textOnDarkTertiaryHover = other.textOnDarkTertiaryHover
-    textOnLightSecondaryActive = other.textOnLightSecondaryActive
-    dataDefaultYellowTransparent = other.dataDefaultYellowTransparent
-    outlineOnLightAccentMinorHover = other.outlineOnLightAccentMinorHover
 }
 
 private fun MutableMap<String, Color>.add(
@@ -13488,116 +13490,17 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     overrideColors.invoke(colorOverrideScope)
     val overwrite = colorOverrideScope.overrideMap
     val initial = mutableMapOf<String, Color>()
-    initial.add(
-        "outlineDefaultTransparentTertiary",
-        LightColorTokens.OutlineDefaultTransparentTertiary,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentTertiaryActive",
-        LightColorTokens.OutlineDefaultTransparentTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentTertiaryHover",
-        LightColorTokens.OutlineDefaultTransparentTertiaryHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentWarning",
-        LightColorTokens.OutlineDefaultTransparentWarning,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentWarningActive",
-        LightColorTokens.OutlineDefaultTransparentWarningActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentWarningHover",
-        LightColorTokens.OutlineDefaultTransparentWarningHover,
-        overwrite,
-    )
-    initial.add("outlineDefaultWarning", LightColorTokens.OutlineDefaultWarning, overwrite)
-    initial.add(
-        "outlineDefaultWarningActive",
-        LightColorTokens.OutlineDefaultWarningActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultWarningHover",
-        LightColorTokens.OutlineDefaultWarningHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultWarningMinor",
-        LightColorTokens.OutlineDefaultWarningMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultWarningMinorActive",
-        LightColorTokens.OutlineDefaultWarningMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultWarningMinorHover",
-        LightColorTokens.OutlineDefaultWarningMinorHover,
-        overwrite,
-    )
-    initial.add("outlineInverseAccent", LightColorTokens.OutlineInverseAccent, overwrite)
-    initial.add(
-        "outlineInverseAccentActive",
-        LightColorTokens.OutlineInverseAccentActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentSecondaryActive",
-        LightColorTokens.OutlineDefaultTransparentSecondaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentSecondaryHover",
-        LightColorTokens.OutlineDefaultTransparentSecondaryHover,
-        overwrite,
-    )
-    initial.add("outlineInverseAccentMinor", LightColorTokens.OutlineInverseAccentMinor, overwrite)
-    initial.add("outlineInverseAccentHover", LightColorTokens.OutlineInverseAccentHover, overwrite)
-    initial.add(
-        "outlineInverseAccentMinorHover",
-        LightColorTokens.OutlineInverseAccentMinorHover,
-        overwrite,
-    )
-    initial.add("outlineInverseClear", LightColorTokens.OutlineInverseClear, overwrite)
-    initial.add("outlineInverseClearActive", LightColorTokens.OutlineInverseClearActive, overwrite)
-    initial.add("outlineInverseClearHover", LightColorTokens.OutlineInverseClearHover, overwrite)
-    initial.add("outlineInverseInfo", LightColorTokens.OutlineInverseInfo, overwrite)
-    initial.add("outlineInverseInfoActive", LightColorTokens.OutlineInverseInfoActive, overwrite)
-    initial.add("outlineInverseInfoHover", LightColorTokens.OutlineInverseInfoHover, overwrite)
-    initial.add("outlineInverseInfoMinor", LightColorTokens.OutlineInverseInfoMinor, overwrite)
-    initial.add(
-        "outlineInverseInfoMinorActive",
-        LightColorTokens.OutlineInverseInfoMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseInfoMinorHover",
-        LightColorTokens.OutlineInverseInfoMinorHover,
-        overwrite,
-    )
-    initial.add("outlineInverseNegative", LightColorTokens.OutlineInverseNegative, overwrite)
-    initial.add(
-        "outlineInverseNegativeActive",
-        LightColorTokens.OutlineInverseNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseNegativeHover",
-        LightColorTokens.OutlineInverseNegativeHover,
-        overwrite,
-    )
+    initial.add("backgroundDarkPrimary", LightColorTokens.BackgroundDarkPrimary, overwrite)
+    initial.add("backgroundDefaultPrimary", LightColorTokens.BackgroundDefaultPrimary, overwrite)
     initial.add("backgroundInversePrimary", LightColorTokens.BackgroundInversePrimary, overwrite)
     initial.add("backgroundLightPrimary", LightColorTokens.BackgroundLightPrimary, overwrite)
     initial.add("dataDefaultYellow", LightColorTokens.DataDefaultYellow, overwrite)
+    initial.add("dataDefaultYellowMinor", LightColorTokens.DataDefaultYellowMinor, overwrite)
+    initial.add(
+        "dataDefaultYellowTransparent",
+        LightColorTokens.DataDefaultYellowTransparent,
+        overwrite,
+    )
     initial.add("dataInverseYellow", LightColorTokens.DataInverseYellow, overwrite)
     initial.add("dataInverseYellowMinor", LightColorTokens.DataInverseYellowMinor, overwrite)
     initial.add(
@@ -13605,19 +13508,33 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.DataInverseYellowTransparent,
         overwrite,
     )
-    initial.add("backgroundDefaultPrimary", LightColorTokens.BackgroundDefaultPrimary, overwrite)
-    initial.add("dataOnLightYellowMinor", LightColorTokens.DataOnLightYellowMinor, overwrite)
-    initial.add(
-        "dataOnLightYellowTransparent",
-        LightColorTokens.DataOnLightYellowTransparent,
-        overwrite,
-    )
+    initial.add("dataOnDarkYellow", LightColorTokens.DataOnDarkYellow, overwrite)
+    initial.add("dataOnDarkYellowMinor", LightColorTokens.DataOnDarkYellowMinor, overwrite)
     initial.add(
         "dataOnDarkYellowTransparent",
         LightColorTokens.DataOnDarkYellowTransparent,
         overwrite,
     )
     initial.add("dataOnLightYellow", LightColorTokens.DataOnLightYellow, overwrite)
+    initial.add("dataOnLightYellowMinor", LightColorTokens.DataOnLightYellowMinor, overwrite)
+    initial.add(
+        "dataOnLightYellowTransparent",
+        LightColorTokens.DataOnLightYellowTransparent,
+        overwrite,
+    )
+    initial.add("outlineDefaultAccent", LightColorTokens.OutlineDefaultAccent, overwrite)
+    initial.add(
+        "outlineDefaultAccentActive",
+        LightColorTokens.OutlineDefaultAccentActive,
+        overwrite,
+    )
+    initial.add("outlineDefaultAccentHover", LightColorTokens.OutlineDefaultAccentHover, overwrite)
+    initial.add("outlineDefaultAccentMinor", LightColorTokens.OutlineDefaultAccentMinor, overwrite)
+    initial.add(
+        "outlineDefaultAccentMinorActive",
+        LightColorTokens.OutlineDefaultAccentMinorActive,
+        overwrite,
+    )
     initial.add(
         "outlineDefaultAccentMinorHover",
         LightColorTokens.OutlineDefaultAccentMinorHover,
@@ -13640,15 +13557,46 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.OutlineDefaultInfoMinorHover,
         overwrite,
     )
-    initial.add("outlineDefaultAccentMinor", LightColorTokens.OutlineDefaultAccentMinor, overwrite)
+    initial.add("outlineDefaultNegative", LightColorTokens.OutlineDefaultNegative, overwrite)
+    initial.add(
+        "outlineDefaultNegativeActive",
+        LightColorTokens.OutlineDefaultNegativeActive,
+        overwrite,
+    )
     initial.add(
         "outlineDefaultNegativeHover",
         LightColorTokens.OutlineDefaultNegativeHover,
         overwrite,
     )
     initial.add(
+        "outlineDefaultNegativeMinor",
+        LightColorTokens.OutlineDefaultNegativeMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultNegativeMinorActive",
+        LightColorTokens.OutlineDefaultNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultNegativeMinorHover",
+        LightColorTokens.OutlineDefaultNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("outlineDefaultPositive", LightColorTokens.OutlineDefaultPositive, overwrite)
+    initial.add(
+        "outlineDefaultPositiveActive",
+        LightColorTokens.OutlineDefaultPositiveActive,
+        overwrite,
+    )
+    initial.add(
         "outlineDefaultPositiveHover",
         LightColorTokens.OutlineDefaultPositiveHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultPositiveMinor",
+        LightColorTokens.OutlineDefaultPositiveMinor,
         overwrite,
     )
     initial.add(
@@ -13712,6 +13660,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "outlineDefaultSolidTertiaryActive",
+        LightColorTokens.OutlineDefaultSolidTertiaryActive,
+        overwrite,
+    )
+    initial.add(
         "outlineDefaultSolidTertiaryHover",
         LightColorTokens.OutlineDefaultSolidTertiaryHover,
         overwrite,
@@ -13771,12 +13724,159 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.OutlineDefaultTransparentPositiveActive,
         overwrite,
     )
-    initial.add("outlineDefaultPositive", LightColorTokens.OutlineDefaultPositive, overwrite)
     initial.add(
-        "outlineDefaultPositiveActive",
-        LightColorTokens.OutlineDefaultPositiveActive,
+        "outlineDefaultTransparentPositiveHover",
+        LightColorTokens.OutlineDefaultTransparentPositiveHover,
         overwrite,
     )
+    initial.add(
+        "outlineDefaultTransparentPrimary",
+        LightColorTokens.OutlineDefaultTransparentPrimary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentPrimaryActive",
+        LightColorTokens.OutlineDefaultTransparentPrimaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentPrimaryHover",
+        LightColorTokens.OutlineDefaultTransparentPrimaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentSecondary",
+        LightColorTokens.OutlineDefaultTransparentSecondary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentSecondaryActive",
+        LightColorTokens.OutlineDefaultTransparentSecondaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentSecondaryHover",
+        LightColorTokens.OutlineDefaultTransparentSecondaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentTertiary",
+        LightColorTokens.OutlineDefaultTransparentTertiary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentTertiaryActive",
+        LightColorTokens.OutlineDefaultTransparentTertiaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentTertiaryHover",
+        LightColorTokens.OutlineDefaultTransparentTertiaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentWarning",
+        LightColorTokens.OutlineDefaultTransparentWarning,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentWarningActive",
+        LightColorTokens.OutlineDefaultTransparentWarningActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentWarningHover",
+        LightColorTokens.OutlineDefaultTransparentWarningHover,
+        overwrite,
+    )
+    initial.add("outlineDefaultWarning", LightColorTokens.OutlineDefaultWarning, overwrite)
+    initial.add(
+        "outlineDefaultWarningActive",
+        LightColorTokens.OutlineDefaultWarningActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultWarningHover",
+        LightColorTokens.OutlineDefaultWarningHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultWarningMinor",
+        LightColorTokens.OutlineDefaultWarningMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultWarningMinorActive",
+        LightColorTokens.OutlineDefaultWarningMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultWarningMinorHover",
+        LightColorTokens.OutlineDefaultWarningMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInverseAccent", LightColorTokens.OutlineInverseAccent, overwrite)
+    initial.add(
+        "outlineInverseAccentActive",
+        LightColorTokens.OutlineInverseAccentActive,
+        overwrite,
+    )
+    initial.add("outlineInverseAccentHover", LightColorTokens.OutlineInverseAccentHover, overwrite)
+    initial.add("outlineInverseAccentMinor", LightColorTokens.OutlineInverseAccentMinor, overwrite)
+    initial.add(
+        "outlineInverseAccentMinorActive",
+        LightColorTokens.OutlineInverseAccentMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseAccentMinorHover",
+        LightColorTokens.OutlineInverseAccentMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInverseClear", LightColorTokens.OutlineInverseClear, overwrite)
+    initial.add("outlineInverseClearActive", LightColorTokens.OutlineInverseClearActive, overwrite)
+    initial.add("outlineInverseClearHover", LightColorTokens.OutlineInverseClearHover, overwrite)
+    initial.add("outlineInverseInfo", LightColorTokens.OutlineInverseInfo, overwrite)
+    initial.add("outlineInverseInfoActive", LightColorTokens.OutlineInverseInfoActive, overwrite)
+    initial.add("outlineInverseInfoHover", LightColorTokens.OutlineInverseInfoHover, overwrite)
+    initial.add("outlineInverseInfoMinor", LightColorTokens.OutlineInverseInfoMinor, overwrite)
+    initial.add(
+        "outlineInverseInfoMinorActive",
+        LightColorTokens.OutlineInverseInfoMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseInfoMinorHover",
+        LightColorTokens.OutlineInverseInfoMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInverseNegative", LightColorTokens.OutlineInverseNegative, overwrite)
+    initial.add(
+        "outlineInverseNegativeActive",
+        LightColorTokens.OutlineInverseNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeHover",
+        LightColorTokens.OutlineInverseNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeMinor",
+        LightColorTokens.OutlineInverseNegativeMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeMinorActive",
+        LightColorTokens.OutlineInverseNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeMinorHover",
+        LightColorTokens.OutlineInverseNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInversePositive", LightColorTokens.OutlineInversePositive, overwrite)
     initial.add(
         "outlineInversePositiveActive",
         LightColorTokens.OutlineInversePositiveActive,
@@ -13790,6 +13890,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "outlineInversePositiveMinor",
         LightColorTokens.OutlineInversePositiveMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineInversePositiveMinorActive",
+        LightColorTokens.OutlineInversePositiveMinorActive,
         overwrite,
     )
     initial.add(
@@ -13888,11 +13993,25 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
-        "outlineInverseNegativeMinorHover",
-        LightColorTokens.OutlineInverseNegativeMinorHover,
+        "outlineInverseTransparentNegative",
+        LightColorTokens.OutlineInverseTransparentNegative,
         overwrite,
     )
-    initial.add("outlineInversePositive", LightColorTokens.OutlineInversePositive, overwrite)
+    initial.add(
+        "outlineInverseTransparentNegativeActive",
+        LightColorTokens.OutlineInverseTransparentNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseTransparentNegativeHover",
+        LightColorTokens.OutlineInverseTransparentNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseTransparentPositive",
+        LightColorTokens.OutlineInverseTransparentPositive,
+        overwrite,
+    )
     initial.add(
         "outlineInverseTransparentPositiveActive",
         LightColorTokens.OutlineInverseTransparentPositiveActive,
@@ -13906,6 +14025,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "outlineInverseTransparentPrimary",
         LightColorTokens.OutlineInverseTransparentPrimary,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseTransparentPrimaryActive",
+        LightColorTokens.OutlineInverseTransparentPrimaryActive,
         overwrite,
     )
     initial.add(
@@ -13975,6 +14099,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "outlineInverseWarningMinorActive",
+        LightColorTokens.OutlineInverseWarningMinorActive,
+        overwrite,
+    )
+    initial.add(
         "outlineInverseWarningMinorHover",
         LightColorTokens.OutlineInverseWarningMinorHover,
         overwrite,
@@ -13996,9 +14125,13 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("outlineOnDarkClear", LightColorTokens.OutlineOnDarkClear, overwrite)
     initial.add("outlineOnDarkClearActive", LightColorTokens.OutlineOnDarkClearActive, overwrite)
     initial.add("outlineOnDarkClearHover", LightColorTokens.OutlineOnDarkClearHover, overwrite)
+    initial.add("outlineOnDarkInfo", LightColorTokens.OutlineOnDarkInfo, overwrite)
+    initial.add("outlineOnDarkInfoActive", LightColorTokens.OutlineOnDarkInfoActive, overwrite)
+    initial.add("outlineOnDarkInfoHover", LightColorTokens.OutlineOnDarkInfoHover, overwrite)
+    initial.add("outlineOnDarkInfoMinor", LightColorTokens.OutlineOnDarkInfoMinor, overwrite)
     initial.add(
-        "outlineInverseTransparentPositive",
-        LightColorTokens.OutlineInverseTransparentPositive,
+        "outlineOnDarkInfoMinorActive",
+        LightColorTokens.OutlineOnDarkInfoMinorActive,
         overwrite,
     )
     initial.add(
@@ -14060,6 +14193,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     )
     initial.add("outlineOnDarkSolidDefault", LightColorTokens.OutlineOnDarkSolidDefault, overwrite)
     initial.add(
+        "outlineOnDarkSolidDefaultActive",
+        LightColorTokens.OutlineOnDarkSolidDefaultActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnDarkSolidDefaultHover",
         LightColorTokens.OutlineOnDarkSolidDefaultHover,
         overwrite,
@@ -14096,14 +14234,38 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "outlineOnDarkSolidTertiaryActive",
+        LightColorTokens.OutlineOnDarkSolidTertiaryActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnDarkSolidTertiaryHover",
         LightColorTokens.OutlineOnDarkSolidTertiaryHover,
         overwrite,
     )
-    initial.add("outlineOnDarkInfoMinor", LightColorTokens.OutlineOnDarkInfoMinor, overwrite)
     initial.add(
-        "outlineOnDarkInfoMinorActive",
-        LightColorTokens.OutlineOnDarkInfoMinorActive,
+        "outlineOnDarkTransparentAccent",
+        LightColorTokens.OutlineOnDarkTransparentAccent,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentAccentActive",
+        LightColorTokens.OutlineOnDarkTransparentAccentActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentAccentHover",
+        LightColorTokens.OutlineOnDarkTransparentAccentHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentInfo",
+        LightColorTokens.OutlineOnDarkTransparentInfo,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentInfoActive",
+        LightColorTokens.OutlineOnDarkTransparentInfoActive,
         overwrite,
     )
     initial.add(
@@ -14226,16 +14388,18 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add("outlineOnLightAccentHover", LightColorTokens.OutlineOnLightAccentHover, overwrite)
+    initial.add("outlineOnLightAccentMinor", LightColorTokens.OutlineOnLightAccentMinor, overwrite)
     initial.add(
-        "outlineOnDarkTransparentAccentHover",
-        LightColorTokens.OutlineOnDarkTransparentAccentHover,
+        "outlineOnLightAccentMinorActive",
+        LightColorTokens.OutlineOnLightAccentMinorActive,
         overwrite,
     )
     initial.add(
-        "outlineOnDarkTransparentInfo",
-        LightColorTokens.OutlineOnDarkTransparentInfo,
+        "outlineOnLightAccentMinorHover",
+        LightColorTokens.OutlineOnLightAccentMinorHover,
         overwrite,
     )
+    initial.add("outlineOnLightClear", LightColorTokens.OutlineOnLightClear, overwrite)
     initial.add("outlineOnLightClearActive", LightColorTokens.OutlineOnLightClearActive, overwrite)
     initial.add("outlineOnLightClearHover", LightColorTokens.OutlineOnLightClearHover, overwrite)
     initial.add("outlineOnLightInfo", LightColorTokens.OutlineOnLightInfo, overwrite)
@@ -14295,6 +14459,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "outlineOnLightPositiveMinorActive",
+        LightColorTokens.OutlineOnLightPositiveMinorActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnLightPositiveMinorHover",
         LightColorTokens.OutlineOnLightPositiveMinorHover,
         overwrite,
@@ -14310,6 +14479,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "outlineOnLightSolidDefaultHover",
+        LightColorTokens.OutlineOnLightSolidDefaultHover,
+        overwrite,
+    )
+    initial.add(
         "outlineOnLightSolidPrimary",
         LightColorTokens.OutlineOnLightSolidPrimary,
         overwrite,
@@ -14319,10 +14493,34 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.OutlineOnLightSolidPrimaryActive,
         overwrite,
     )
-    initial.add("outlineOnLightClear", LightColorTokens.OutlineOnLightClear, overwrite)
+    initial.add(
+        "outlineOnLightSolidPrimaryHover",
+        LightColorTokens.OutlineOnLightSolidPrimaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidSecondary",
+        LightColorTokens.OutlineOnLightSolidSecondary,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidSecondaryActive",
+        LightColorTokens.OutlineOnLightSolidSecondaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidSecondaryHover",
+        LightColorTokens.OutlineOnLightSolidSecondaryHover,
+        overwrite,
+    )
     initial.add(
         "outlineOnLightSolidTertiary",
         LightColorTokens.OutlineOnLightSolidTertiary,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidTertiaryActive",
+        LightColorTokens.OutlineOnLightSolidTertiaryActive,
         overwrite,
     )
     initial.add(
@@ -14441,19 +14639,29 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "outlineOnLightTransparentWarningActive",
+        LightColorTokens.OutlineOnLightTransparentWarningActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnLightTransparentWarningHover",
         LightColorTokens.OutlineOnLightTransparentWarningHover,
         overwrite,
     )
-    initial.add("textDefaultInfoMinorHover", LightColorTokens.TextDefaultInfoMinorHover, overwrite)
+    initial.add("outlineOnLightWarning", LightColorTokens.OutlineOnLightWarning, overwrite)
     initial.add(
-        "outlineOnLightSolidSecondaryActive",
-        LightColorTokens.OutlineOnLightSolidSecondaryActive,
+        "outlineOnLightWarningActive",
+        LightColorTokens.OutlineOnLightWarningActive,
         overwrite,
     )
     initial.add(
-        "outlineOnLightSolidSecondaryHover",
-        LightColorTokens.OutlineOnLightSolidSecondaryHover,
+        "outlineOnLightWarningHover",
+        LightColorTokens.OutlineOnLightWarningHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightWarningMinor",
+        LightColorTokens.OutlineOnLightWarningMinor,
         overwrite,
     )
     initial.add(
@@ -14479,6 +14687,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("overlayOnLightHard", LightColorTokens.OverlayOnLightHard, overwrite)
     initial.add("overlayOnLightSoft", LightColorTokens.OverlayOnLightSoft, overwrite)
     initial.add("surfaceDefaultAccent", LightColorTokens.SurfaceDefaultAccent, overwrite)
+    initial.add(
+        "surfaceDefaultAccentActive",
+        LightColorTokens.SurfaceDefaultAccentActive,
+        overwrite,
+    )
     initial.add("surfaceDefaultAccentHover", LightColorTokens.SurfaceDefaultAccentHover, overwrite)
     initial.add("surfaceDefaultAccentMinor", LightColorTokens.SurfaceDefaultAccentMinor, overwrite)
     initial.add(
@@ -14530,8 +14743,19 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
-        "outlineOnLightWarningHover",
-        LightColorTokens.OutlineOnLightWarningHover,
+        "surfaceDefaultNegativeMinorHover",
+        LightColorTokens.SurfaceDefaultNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("surfaceDefaultPositive", LightColorTokens.SurfaceDefaultPositive, overwrite)
+    initial.add(
+        "surfaceDefaultPositiveActive",
+        LightColorTokens.SurfaceDefaultPositiveActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultPositiveHover",
+        LightColorTokens.SurfaceDefaultPositiveHover,
         overwrite,
     )
     initial.add(
@@ -14563,6 +14787,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceDefaultSolidCardHover",
         LightColorTokens.SurfaceDefaultSolidCardHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultSolidDefault",
+        LightColorTokens.SurfaceDefaultSolidDefault,
         overwrite,
     )
     initial.add(
@@ -14661,13 +14890,23 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
-        "surfaceDefaultPositiveActive",
-        LightColorTokens.SurfaceDefaultPositiveActive,
+        "surfaceDefaultTransparentDeep",
+        LightColorTokens.SurfaceDefaultTransparentDeep,
         overwrite,
     )
     initial.add(
-        "surfaceDefaultPositiveHover",
-        LightColorTokens.SurfaceDefaultPositiveHover,
+        "surfaceDefaultTransparentDeepActive",
+        LightColorTokens.SurfaceDefaultTransparentDeepActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentDeepHover",
+        LightColorTokens.SurfaceDefaultTransparentDeepHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentInfo",
+        LightColorTokens.SurfaceDefaultTransparentInfo,
         overwrite,
     )
     initial.add(
@@ -14678,6 +14917,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceDefaultTransparentInfoHover",
         LightColorTokens.SurfaceDefaultTransparentInfoHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentNegative",
+        LightColorTokens.SurfaceDefaultTransparentNegative,
         overwrite,
     )
     initial.add(
@@ -14728,6 +14972,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceDefaultTransparentSecondaryActive",
         LightColorTokens.SurfaceDefaultTransparentSecondaryActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentSecondaryHover",
+        LightColorTokens.SurfaceDefaultTransparentSecondaryHover,
         overwrite,
     )
     initial.add(
@@ -14786,14 +15035,17 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.SurfaceDefaultWarningMinorHover,
         overwrite,
     )
+    initial.add("surfaceInverseAccent", LightColorTokens.SurfaceInverseAccent, overwrite)
     initial.add(
-        "surfaceDefaultTransparentDeepActive",
-        LightColorTokens.SurfaceDefaultTransparentDeepActive,
+        "surfaceInverseAccentActive",
+        LightColorTokens.SurfaceInverseAccentActive,
         overwrite,
     )
+    initial.add("surfaceInverseAccentHover", LightColorTokens.SurfaceInverseAccentHover, overwrite)
+    initial.add("surfaceInverseAccentMinor", LightColorTokens.SurfaceInverseAccentMinor, overwrite)
     initial.add(
-        "surfaceDefaultTransparentInfo",
-        LightColorTokens.SurfaceDefaultTransparentInfo,
+        "surfaceInverseAccentMinorActive",
+        LightColorTokens.SurfaceInverseAccentMinorActive,
         overwrite,
     )
     initial.add(
@@ -14808,6 +15060,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("surfaceInverseInfoActive", LightColorTokens.SurfaceInverseInfoActive, overwrite)
     initial.add("surfaceInverseInfoHover", LightColorTokens.SurfaceInverseInfoHover, overwrite)
     initial.add("surfaceInverseInfoMinor", LightColorTokens.SurfaceInverseInfoMinor, overwrite)
+    initial.add(
+        "surfaceInverseInfoMinorActive",
+        LightColorTokens.SurfaceInverseInfoMinorActive,
+        overwrite,
+    )
     initial.add(
         "surfaceInverseInfoMinorHover",
         LightColorTokens.SurfaceInverseInfoMinorHover,
@@ -14865,12 +15122,17 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.SurfaceInversePositiveMinorHover,
         overwrite,
     )
+    initial.add("surfaceInverseSolidCard", LightColorTokens.SurfaceInverseSolidCard, overwrite)
     initial.add(
-        "surfaceInverseAccentActive",
-        LightColorTokens.SurfaceInverseAccentActive,
+        "surfaceInverseSolidCardActive",
+        LightColorTokens.SurfaceInverseSolidCardActive,
         overwrite,
     )
-    initial.add("surfaceInverseAccentHover", LightColorTokens.SurfaceInverseAccentHover, overwrite)
+    initial.add(
+        "surfaceInverseSolidCardBrightness",
+        LightColorTokens.SurfaceInverseSolidCardBrightness,
+        overwrite,
+    )
     initial.add(
         "surfaceInverseSolidCardHover",
         LightColorTokens.SurfaceInverseSolidCardHover,
@@ -14914,6 +15176,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceInverseSolidSecondary",
         LightColorTokens.SurfaceInverseSolidSecondary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseSolidSecondaryActive",
+        LightColorTokens.SurfaceInverseSolidSecondaryActive,
         overwrite,
     )
     initial.add(
@@ -14991,16 +15258,29 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.SurfaceInverseTransparentInfo,
         overwrite,
     )
-    initial.add("textDefaultNegative", LightColorTokens.TextDefaultNegative, overwrite)
-    initial.add("surfaceInverseSolidCard", LightColorTokens.SurfaceInverseSolidCard, overwrite)
     initial.add(
-        "surfaceInverseSolidCardActive",
-        LightColorTokens.SurfaceInverseSolidCardActive,
+        "surfaceInverseTransparentInfoActive",
+        LightColorTokens.SurfaceInverseTransparentInfoActive,
         overwrite,
     )
     initial.add(
-        "surfaceInverseSolidCardBrightness",
-        LightColorTokens.SurfaceInverseSolidCardBrightness,
+        "surfaceInverseTransparentInfoHover",
+        LightColorTokens.SurfaceInverseTransparentInfoHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentNegative",
+        LightColorTokens.SurfaceInverseTransparentNegative,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentNegativeActive",
+        LightColorTokens.SurfaceInverseTransparentNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentNegativeHover",
+        LightColorTokens.SurfaceInverseTransparentNegativeHover,
         overwrite,
     )
     initial.add(
@@ -15036,6 +15316,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceInverseTransparentSecondary",
         LightColorTokens.SurfaceInverseTransparentSecondary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentSecondaryActive",
+        LightColorTokens.SurfaceInverseTransparentSecondaryActive,
         overwrite,
     )
     initial.add(
@@ -15099,10 +15384,13 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.SurfaceInverseWarningMinorHover,
         overwrite,
     )
-    initial.add("textDefaultNegativeActive", LightColorTokens.TextDefaultNegativeActive, overwrite)
+    initial.add("surfaceOnDarkAccent", LightColorTokens.SurfaceOnDarkAccent, overwrite)
+    initial.add("surfaceOnDarkAccentActive", LightColorTokens.SurfaceOnDarkAccentActive, overwrite)
+    initial.add("surfaceOnDarkAccentHover", LightColorTokens.SurfaceOnDarkAccentHover, overwrite)
+    initial.add("surfaceOnDarkAccentMinor", LightColorTokens.SurfaceOnDarkAccentMinor, overwrite)
     initial.add(
-        "surfaceInverseTransparentNegativeHover",
-        LightColorTokens.SurfaceInverseTransparentNegativeHover,
+        "surfaceOnDarkAccentMinorActive",
+        LightColorTokens.SurfaceOnDarkAccentMinorActive,
         overwrite,
     )
     initial.add(
@@ -15144,6 +15432,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "surfaceOnDarkNegativeMinorActive",
+        LightColorTokens.SurfaceOnDarkNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
         "surfaceOnDarkNegativeMinorHover",
         LightColorTokens.SurfaceOnDarkNegativeMinorHover,
         overwrite,
@@ -15174,11 +15467,15 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.SurfaceOnDarkPositiveMinorHover,
         overwrite,
     )
-    initial.add("textDefaultNegativeHover", LightColorTokens.TextDefaultNegativeHover, overwrite)
-    initial.add("surfaceOnDarkAccentHover", LightColorTokens.SurfaceOnDarkAccentHover, overwrite)
+    initial.add("surfaceOnDarkSolidCard", LightColorTokens.SurfaceOnDarkSolidCard, overwrite)
     initial.add(
-        "surfaceOnDarkAccentMinorActive",
-        LightColorTokens.SurfaceOnDarkAccentMinorActive,
+        "surfaceOnDarkSolidCardActive",
+        LightColorTokens.SurfaceOnDarkSolidCardActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkSolidCardBrightness",
+        LightColorTokens.SurfaceOnDarkSolidCardBrightness,
         overwrite,
     )
     initial.add(
@@ -15231,6 +15528,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceOnDarkSolidTertiary",
         LightColorTokens.SurfaceOnDarkSolidTertiary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkSolidTertiaryActive",
+        LightColorTokens.SurfaceOnDarkSolidTertiaryActive,
         overwrite,
     )
     initial.add(
@@ -15304,8 +15606,28 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
-        "surfaceOnDarkSolidCardActive",
-        LightColorTokens.SurfaceOnDarkSolidCardActive,
+        "surfaceOnDarkTransparentNegative",
+        LightColorTokens.SurfaceOnDarkTransparentNegative,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentNegativeActive",
+        LightColorTokens.SurfaceOnDarkTransparentNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentNegativeHover",
+        LightColorTokens.SurfaceOnDarkTransparentNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentPositive",
+        LightColorTokens.SurfaceOnDarkTransparentPositive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentPositiveActive",
+        LightColorTokens.SurfaceOnDarkTransparentPositiveActive,
         overwrite,
     )
     initial.add(
@@ -15397,14 +15719,16 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.SurfaceOnLightAccentActive,
         overwrite,
     )
+    initial.add("surfaceOnLightAccentHover", LightColorTokens.SurfaceOnLightAccentHover, overwrite)
+    initial.add("surfaceOnLightAccentMinor", LightColorTokens.SurfaceOnLightAccentMinor, overwrite)
     initial.add(
-        "surfaceOnDarkTransparentPositive",
-        LightColorTokens.SurfaceOnDarkTransparentPositive,
+        "surfaceOnLightAccentMinorActive",
+        LightColorTokens.SurfaceOnLightAccentMinorActive,
         overwrite,
     )
     initial.add(
-        "surfaceOnDarkTransparentPositiveActive",
-        LightColorTokens.SurfaceOnDarkTransparentPositiveActive,
+        "surfaceOnLightAccentMinorHover",
+        LightColorTokens.SurfaceOnLightAccentMinorHover,
         overwrite,
     )
     initial.add("surfaceOnLightClear", LightColorTokens.SurfaceOnLightClear, overwrite)
@@ -15441,6 +15765,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
+        "surfaceOnLightNegativeMinorActive",
+        LightColorTokens.SurfaceOnLightNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
         "surfaceOnLightNegativeMinorHover",
         LightColorTokens.SurfaceOnLightNegativeMinorHover,
         overwrite,
@@ -15473,13 +15802,23 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     )
     initial.add("surfaceOnLightSolidCard", LightColorTokens.SurfaceOnLightSolidCard, overwrite)
     initial.add(
-        "surfaceOnLightAccentMinorActive",
-        LightColorTokens.SurfaceOnLightAccentMinorActive,
+        "surfaceOnLightSolidCardActive",
+        LightColorTokens.SurfaceOnLightSolidCardActive,
         overwrite,
     )
     initial.add(
-        "surfaceOnLightAccentMinorHover",
-        LightColorTokens.SurfaceOnLightAccentMinorHover,
+        "surfaceOnLightSolidCardBrightness",
+        LightColorTokens.SurfaceOnLightSolidCardBrightness,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightSolidCardHover",
+        LightColorTokens.SurfaceOnLightSolidCardHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightSolidDefault",
+        LightColorTokens.SurfaceOnLightSolidDefault,
         overwrite,
     )
     initial.add(
@@ -15530,6 +15869,16 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add(
         "surfaceOnLightSolidTertiary",
         LightColorTokens.SurfaceOnLightSolidTertiary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightSolidTertiaryActive",
+        LightColorTokens.SurfaceOnLightSolidTertiaryActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightSolidTertiaryHover",
+        LightColorTokens.SurfaceOnLightSolidTertiaryHover,
         overwrite,
     )
     initial.add(
@@ -15603,13 +15952,23 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add(
-        "surfaceOnLightSolidCardHover",
-        LightColorTokens.SurfaceOnLightSolidCardHover,
+        "surfaceOnLightTransparentNegativeActive",
+        LightColorTokens.SurfaceOnLightTransparentNegativeActive,
         overwrite,
     )
     initial.add(
-        "surfaceOnLightSolidDefault",
-        LightColorTokens.SurfaceOnLightSolidDefault,
+        "surfaceOnLightTransparentNegativeHover",
+        LightColorTokens.SurfaceOnLightTransparentNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightTransparentPositive",
+        LightColorTokens.SurfaceOnLightTransparentPositive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightTransparentPositiveActive",
+        LightColorTokens.SurfaceOnLightTransparentPositiveActive,
         overwrite,
     )
     initial.add(
@@ -15708,10 +16067,40 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("textDefaultAccentHover", LightColorTokens.TextDefaultAccentHover, overwrite)
     initial.add("textDefaultAccentMinor", LightColorTokens.TextDefaultAccentMinor, overwrite)
     initial.add(
-        "surfaceOnLightTransparentPositiveActive",
-        LightColorTokens.SurfaceOnLightTransparentPositiveActive,
+        "textDefaultAccentMinorActive",
+        LightColorTokens.TextDefaultAccentMinorActive,
         overwrite,
     )
+    initial.add(
+        "textDefaultAccentMinorHover",
+        LightColorTokens.TextDefaultAccentMinorHover,
+        overwrite,
+    )
+    initial.add("textDefaultInfo", LightColorTokens.TextDefaultInfo, overwrite)
+    initial.add("textDefaultInfoActive", LightColorTokens.TextDefaultInfoActive, overwrite)
+    initial.add("textDefaultInfoHover", LightColorTokens.TextDefaultInfoHover, overwrite)
+    initial.add("textDefaultInfoMinor", LightColorTokens.TextDefaultInfoMinor, overwrite)
+    initial.add(
+        "textDefaultInfoMinorActive",
+        LightColorTokens.TextDefaultInfoMinorActive,
+        overwrite,
+    )
+    initial.add("textDefaultInfoMinorHover", LightColorTokens.TextDefaultInfoMinorHover, overwrite)
+    initial.add("textDefaultNegative", LightColorTokens.TextDefaultNegative, overwrite)
+    initial.add("textDefaultNegativeActive", LightColorTokens.TextDefaultNegativeActive, overwrite)
+    initial.add("textDefaultNegativeHover", LightColorTokens.TextDefaultNegativeHover, overwrite)
+    initial.add("textDefaultNegativeMinor", LightColorTokens.TextDefaultNegativeMinor, overwrite)
+    initial.add(
+        "textDefaultNegativeMinorActive",
+        LightColorTokens.TextDefaultNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "textDefaultNegativeMinorHover",
+        LightColorTokens.TextDefaultNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("textDefaultParagraph", LightColorTokens.TextDefaultParagraph, overwrite)
     initial.add(
         "textDefaultParagraphActive",
         LightColorTokens.TextDefaultParagraphActive,
@@ -15721,6 +16110,7 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("textDefaultPositive", LightColorTokens.TextDefaultPositive, overwrite)
     initial.add("textDefaultPositiveActive", LightColorTokens.TextDefaultPositiveActive, overwrite)
     initial.add("textDefaultPositiveHover", LightColorTokens.TextDefaultPositiveHover, overwrite)
+    initial.add("textDefaultPositiveMinor", LightColorTokens.TextDefaultPositiveMinor, overwrite)
     initial.add(
         "textDefaultPositiveMinorActive",
         LightColorTokens.TextDefaultPositiveMinorActive,
@@ -15768,6 +16158,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("textInverseAccentHover", LightColorTokens.TextInverseAccentHover, overwrite)
     initial.add("textInverseAccentMinor", LightColorTokens.TextInverseAccentMinor, overwrite)
     initial.add(
+        "textInverseAccentMinorActive",
+        LightColorTokens.TextInverseAccentMinorActive,
+        overwrite,
+    )
+    initial.add(
         "textInverseAccentMinorHover",
         LightColorTokens.TextInverseAccentMinorHover,
         overwrite,
@@ -15777,12 +16172,20 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("textInverseInfoHover", LightColorTokens.TextInverseInfoHover, overwrite)
     initial.add("textInverseInfoMinor", LightColorTokens.TextInverseInfoMinor, overwrite)
     initial.add(
-        "textDefaultNegativeMinorHover",
-        LightColorTokens.TextDefaultNegativeMinorHover,
+        "textInverseInfoMinorActive",
+        LightColorTokens.TextInverseInfoMinorActive,
         overwrite,
     )
-    initial.add("textDefaultParagraph", LightColorTokens.TextDefaultParagraph, overwrite)
+    initial.add("textInverseInfoMinorHover", LightColorTokens.TextInverseInfoMinorHover, overwrite)
+    initial.add("textInverseNegative", LightColorTokens.TextInverseNegative, overwrite)
+    initial.add("textInverseNegativeActive", LightColorTokens.TextInverseNegativeActive, overwrite)
+    initial.add("textInverseNegativeHover", LightColorTokens.TextInverseNegativeHover, overwrite)
     initial.add("textInverseNegativeMinor", LightColorTokens.TextInverseNegativeMinor, overwrite)
+    initial.add(
+        "textInverseNegativeMinorActive",
+        LightColorTokens.TextInverseNegativeMinorActive,
+        overwrite,
+    )
     initial.add(
         "textInverseNegativeMinorHover",
         LightColorTokens.TextInverseNegativeMinorHover,
@@ -15842,8 +16245,14 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add("textOnDarkAccent", LightColorTokens.TextOnDarkAccent, overwrite)
-    initial.add("textInverseNegativeActive", LightColorTokens.TextInverseNegativeActive, overwrite)
-    initial.add("textInverseNegativeHover", LightColorTokens.TextInverseNegativeHover, overwrite)
+    initial.add("textOnDarkAccentActive", LightColorTokens.TextOnDarkAccentActive, overwrite)
+    initial.add("textOnDarkAccentHover", LightColorTokens.TextOnDarkAccentHover, overwrite)
+    initial.add("textOnDarkAccentMinor", LightColorTokens.TextOnDarkAccentMinor, overwrite)
+    initial.add(
+        "textOnDarkAccentMinorActive",
+        LightColorTokens.TextOnDarkAccentMinorActive,
+        overwrite,
+    )
     initial.add(
         "textOnDarkAccentMinorHover",
         LightColorTokens.TextOnDarkAccentMinorHover,
@@ -15852,12 +16261,18 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("textOnDarkInfo", LightColorTokens.TextOnDarkInfo, overwrite)
     initial.add("textOnDarkInfoActive", LightColorTokens.TextOnDarkInfoActive, overwrite)
     initial.add("textOnDarkInfoHover", LightColorTokens.TextOnDarkInfoHover, overwrite)
+    initial.add("textOnDarkInfoMinor", LightColorTokens.TextOnDarkInfoMinor, overwrite)
     initial.add("textOnDarkInfoMinorActive", LightColorTokens.TextOnDarkInfoMinorActive, overwrite)
     initial.add("textOnDarkInfoMinorHover", LightColorTokens.TextOnDarkInfoMinorHover, overwrite)
     initial.add("textOnDarkNegative", LightColorTokens.TextOnDarkNegative, overwrite)
     initial.add("textOnDarkNegativeActive", LightColorTokens.TextOnDarkNegativeActive, overwrite)
     initial.add("textOnDarkNegativeHover", LightColorTokens.TextOnDarkNegativeHover, overwrite)
     initial.add("textOnDarkNegativeMinor", LightColorTokens.TextOnDarkNegativeMinor, overwrite)
+    initial.add(
+        "textOnDarkNegativeMinorActive",
+        LightColorTokens.TextOnDarkNegativeMinorActive,
+        overwrite,
+    )
     initial.add(
         "textOnDarkNegativeMinorHover",
         LightColorTokens.TextOnDarkNegativeMinorHover,
@@ -15892,14 +16307,17 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
     initial.add("textOnDarkSecondaryActive", LightColorTokens.TextOnDarkSecondaryActive, overwrite)
     initial.add("textOnDarkSecondaryHover", LightColorTokens.TextOnDarkSecondaryHover, overwrite)
     initial.add("textOnDarkTertiary", LightColorTokens.TextOnDarkTertiary, overwrite)
-    initial.add("textOnDarkAccentMinor", LightColorTokens.TextOnDarkAccentMinor, overwrite)
-    initial.add(
-        "textOnDarkAccentMinorActive",
-        LightColorTokens.TextOnDarkAccentMinorActive,
-        overwrite,
-    )
+    initial.add("textOnDarkTertiaryActive", LightColorTokens.TextOnDarkTertiaryActive, overwrite)
+    initial.add("textOnDarkTertiaryHover", LightColorTokens.TextOnDarkTertiaryHover, overwrite)
+    initial.add("textOnDarkWarning", LightColorTokens.TextOnDarkWarning, overwrite)
+    initial.add("textOnDarkWarningActive", LightColorTokens.TextOnDarkWarningActive, overwrite)
     initial.add("textOnDarkWarningHover", LightColorTokens.TextOnDarkWarningHover, overwrite)
     initial.add("textOnDarkWarningMinor", LightColorTokens.TextOnDarkWarningMinor, overwrite)
+    initial.add(
+        "textOnDarkWarningMinorActive",
+        LightColorTokens.TextOnDarkWarningMinorActive,
+        overwrite,
+    )
     initial.add(
         "textOnDarkWarningMinorHover",
         LightColorTokens.TextOnDarkWarningMinorHover,
@@ -15944,6 +16362,11 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add("textOnLightParagraph", LightColorTokens.TextOnLightParagraph, overwrite)
+    initial.add(
+        "textOnLightParagraphActive",
+        LightColorTokens.TextOnLightParagraphActive,
+        overwrite,
+    )
     initial.add("textOnLightParagraphHover", LightColorTokens.TextOnLightParagraphHover, overwrite)
     initial.add("textOnLightPositive", LightColorTokens.TextOnLightPositive, overwrite)
     initial.add("textOnLightPositiveActive", LightColorTokens.TextOnLightPositiveActive, overwrite)
@@ -15967,11 +16390,15 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         overwrite,
     )
     initial.add("textOnLightPrimaryHover", LightColorTokens.TextOnLightPrimaryHover, overwrite)
-    initial.add("textOnDarkWarning", LightColorTokens.TextOnDarkWarning, overwrite)
-    initial.add("textOnDarkWarningActive", LightColorTokens.TextOnDarkWarningActive, overwrite)
     initial.add("textOnLightSecondary", LightColorTokens.TextOnLightSecondary, overwrite)
+    initial.add(
+        "textOnLightSecondaryActive",
+        LightColorTokens.TextOnLightSecondaryActive,
+        overwrite,
+    )
     initial.add("textOnLightSecondaryHover", LightColorTokens.TextOnLightSecondaryHover, overwrite)
     initial.add("textOnLightTertiary", LightColorTokens.TextOnLightTertiary, overwrite)
+    initial.add("textOnLightTertiaryActive", LightColorTokens.TextOnLightTertiaryActive, overwrite)
     initial.add("textOnLightTertiaryHover", LightColorTokens.TextOnLightTertiaryHover, overwrite)
     initial.add("textOnLightWarning", LightColorTokens.TextOnLightWarning, overwrite)
     initial.add("textOnLightWarningActive", LightColorTokens.TextOnLightWarningActive, overwrite)
@@ -15987,431 +16414,6 @@ public fun lightPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit
         LightColorTokens.TextOnLightWarningMinorHover,
         overwrite,
     )
-    initial.add(
-        "outlineDefaultAccentActive",
-        LightColorTokens.OutlineDefaultAccentActive,
-        overwrite,
-    )
-    initial.add("outlineDefaultNegative", LightColorTokens.OutlineDefaultNegative, overwrite)
-    initial.add(
-        "outlineDefaultNegativeMinor",
-        LightColorTokens.OutlineDefaultNegativeMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultNegativeMinorActive",
-        LightColorTokens.OutlineDefaultNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseNegativeMinor",
-        LightColorTokens.OutlineInverseNegativeMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineInversePositiveMinorActive",
-        LightColorTokens.OutlineInversePositiveMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentNegative",
-        LightColorTokens.OutlineInverseTransparentNegative,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseWarningMinorActive",
-        LightColorTokens.OutlineInverseWarningMinorActive,
-        overwrite,
-    )
-    initial.add("outlineOnDarkInfoActive", LightColorTokens.OutlineOnDarkInfoActive, overwrite)
-    initial.add(
-        "outlineOnDarkTransparentAccent",
-        LightColorTokens.OutlineOnDarkTransparentAccent,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnDarkTransparentInfoActive",
-        LightColorTokens.OutlineOnDarkTransparentInfoActive,
-        overwrite,
-    )
-    initial.add("outlineOnLightAccentMinor", LightColorTokens.OutlineOnLightAccentMinor, overwrite)
-    initial.add("dataDefaultYellowMinor", LightColorTokens.DataDefaultYellowMinor, overwrite)
-    initial.add("dataOnDarkYellow", LightColorTokens.DataOnDarkYellow, overwrite)
-    initial.add("outlineDefaultAccent", LightColorTokens.OutlineDefaultAccent, overwrite)
-    initial.add(
-        "surfaceInverseTransparentInfoHover",
-        LightColorTokens.SurfaceInverseTransparentInfoHover,
-        overwrite,
-    )
-    initial.add("surfaceOnLightAccentHover", LightColorTokens.SurfaceOnLightAccentHover, overwrite)
-    initial.add(
-        "textInverseAccentMinorActive",
-        LightColorTokens.TextInverseAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "textInverseNegativeMinorActive",
-        LightColorTokens.TextInverseNegativeMinorActive,
-        overwrite,
-    )
-    initial.add("textOnDarkInfoMinor", LightColorTokens.TextOnDarkInfoMinor, overwrite)
-    initial.add("textOnLightTertiaryActive", LightColorTokens.TextOnLightTertiaryActive, overwrite)
-    initial.add(
-        "outlineOnLightSolidPrimaryHover",
-        LightColorTokens.OutlineOnLightSolidPrimaryHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultNegativeMinorHover",
-        LightColorTokens.SurfaceDefaultNegativeMinorHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultTransparentSecondaryHover",
-        LightColorTokens.SurfaceDefaultTransparentSecondaryHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightSolidTertiaryActive",
-        LightColorTokens.OutlineOnLightSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultAccentActive",
-        LightColorTokens.SurfaceDefaultAccentActive,
-        overwrite,
-    )
-    initial.add("backgroundDarkPrimary", LightColorTokens.BackgroundDarkPrimary, overwrite)
-    initial.add(
-        "surfaceDefaultSolidDefault",
-        LightColorTokens.SurfaceDefaultSolidDefault,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightNegativeMinorActive",
-        LightColorTokens.SurfaceOnLightNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightSolidCardActive",
-        LightColorTokens.SurfaceOnLightSolidCardActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightSolidTertiaryHover",
-        LightColorTokens.SurfaceOnLightSolidTertiaryHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightTransparentNegativeActive",
-        LightColorTokens.SurfaceOnLightTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add("textOnDarkTertiaryActive", LightColorTokens.TextOnDarkTertiaryActive, overwrite)
-    initial.add(
-        "textOnLightParagraphActive",
-        LightColorTokens.TextOnLightParagraphActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentSecondaryActive",
-        LightColorTokens.SurfaceInverseTransparentSecondaryActive,
-        overwrite,
-    )
-    initial.add("surfaceOnDarkAccentMinor", LightColorTokens.SurfaceOnDarkAccentMinor, overwrite)
-    initial.add(
-        "surfaceDefaultTransparentDeep",
-        LightColorTokens.SurfaceDefaultTransparentDeep,
-        overwrite,
-    )
-    initial.add("surfaceInverseAccent", LightColorTokens.SurfaceInverseAccent, overwrite)
-    initial.add(
-        "surfaceOnDarkSolidTertiaryActive",
-        LightColorTokens.SurfaceOnDarkSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkTransparentNegative",
-        LightColorTokens.SurfaceOnDarkTransparentNegative,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkTransparentNegativeHover",
-        LightColorTokens.SurfaceOnDarkTransparentNegativeHover,
-        overwrite,
-    )
-    initial.add("textDefaultNegativeMinor", LightColorTokens.TextDefaultNegativeMinor, overwrite)
-    initial.add("textDefaultPositiveMinor", LightColorTokens.TextDefaultPositiveMinor, overwrite)
-    initial.add("textInverseInfoMinorHover", LightColorTokens.TextInverseInfoMinorHover, overwrite)
-    initial.add("textOnDarkAccentActive", LightColorTokens.TextOnDarkAccentActive, overwrite)
-    initial.add("surfaceOnDarkAccent", LightColorTokens.SurfaceOnDarkAccent, overwrite)
-    initial.add("outlineDefaultAccentHover", LightColorTokens.OutlineDefaultAccentHover, overwrite)
-    initial.add(
-        "outlineDefaultNegativeActive",
-        LightColorTokens.OutlineDefaultNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultNegativeMinorHover",
-        LightColorTokens.OutlineDefaultNegativeMinorHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultPositiveMinor",
-        LightColorTokens.OutlineDefaultPositiveMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultSolidTertiaryActive",
-        LightColorTokens.OutlineDefaultSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPositiveHover",
-        LightColorTokens.OutlineDefaultTransparentPositiveHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPrimary",
-        LightColorTokens.OutlineDefaultTransparentPrimary,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPrimaryActive",
-        LightColorTokens.OutlineDefaultTransparentPrimaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPrimaryHover",
-        LightColorTokens.OutlineDefaultTransparentPrimaryHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentSecondary",
-        LightColorTokens.OutlineDefaultTransparentSecondary,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseNegativeMinorActive",
-        LightColorTokens.OutlineInverseNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentNegativeActive",
-        LightColorTokens.OutlineInverseTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentNegativeHover",
-        LightColorTokens.OutlineInverseTransparentNegativeHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentPrimaryActive",
-        LightColorTokens.OutlineInverseTransparentPrimaryActive,
-        overwrite,
-    )
-    initial.add("outlineOnDarkInfo", LightColorTokens.OutlineOnDarkInfo, overwrite)
-    initial.add("outlineOnDarkInfoHover", LightColorTokens.OutlineOnDarkInfoHover, overwrite)
-    initial.add(
-        "outlineOnDarkSolidDefaultActive",
-        LightColorTokens.OutlineOnDarkSolidDefaultActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnDarkSolidTertiaryActive",
-        LightColorTokens.OutlineOnDarkSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnDarkTransparentAccentActive",
-        LightColorTokens.OutlineOnDarkTransparentAccentActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightAccentMinorActive",
-        LightColorTokens.OutlineOnLightAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightPositiveMinorActive",
-        LightColorTokens.OutlineOnLightPositiveMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightSolidDefaultHover",
-        LightColorTokens.OutlineOnLightSolidDefaultHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightSolidSecondary",
-        LightColorTokens.OutlineOnLightSolidSecondary,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightTransparentWarningActive",
-        LightColorTokens.OutlineOnLightTransparentWarningActive,
-        overwrite,
-    )
-    initial.add("outlineOnLightWarning", LightColorTokens.OutlineOnLightWarning, overwrite)
-    initial.add(
-        "outlineOnLightWarningActive",
-        LightColorTokens.OutlineOnLightWarningActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseAccentMinorActive",
-        LightColorTokens.SurfaceInverseAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseInfoMinorActive",
-        LightColorTokens.SurfaceInverseInfoMinorActive,
-        overwrite,
-    )
-    initial.add("surfaceOnDarkAccentActive", LightColorTokens.SurfaceOnDarkAccentActive, overwrite)
-    initial.add(
-        "surfaceOnDarkNegativeMinorActive",
-        LightColorTokens.SurfaceOnDarkNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkTransparentNegativeActive",
-        LightColorTokens.SurfaceOnDarkTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "textDefaultAccentMinorActive",
-        LightColorTokens.TextDefaultAccentMinorActive,
-        overwrite,
-    )
-    initial.add("textDefaultInfoActive", LightColorTokens.TextDefaultInfoActive, overwrite)
-    initial.add(
-        "textDefaultInfoMinorActive",
-        LightColorTokens.TextDefaultInfoMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "textDefaultNegativeMinorActive",
-        LightColorTokens.TextDefaultNegativeMinorActive,
-        overwrite,
-    )
-    initial.add("textInverseNegative", LightColorTokens.TextInverseNegative, overwrite)
-    initial.add("textOnDarkAccentHover", LightColorTokens.TextOnDarkAccentHover, overwrite)
-    initial.add(
-        "textOnDarkWarningMinorActive",
-        LightColorTokens.TextOnDarkWarningMinorActive,
-        overwrite,
-    )
-    initial.add("dataOnDarkYellowMinor", LightColorTokens.DataOnDarkYellowMinor, overwrite)
-    initial.add(
-        "outlineDefaultAccentMinorActive",
-        LightColorTokens.OutlineDefaultAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseAccentMinorActive",
-        LightColorTokens.OutlineInverseAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentInfoActive",
-        LightColorTokens.SurfaceInverseTransparentInfoActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentNegativeActive",
-        LightColorTokens.SurfaceInverseTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add("surfaceDefaultPositive", LightColorTokens.SurfaceDefaultPositive, overwrite)
-    initial.add(
-        "surfaceDefaultTransparentNegative",
-        LightColorTokens.SurfaceDefaultTransparentNegative,
-        overwrite,
-    )
-    initial.add("surfaceInverseAccentMinor", LightColorTokens.SurfaceInverseAccentMinor, overwrite)
-    initial.add(
-        "surfaceInverseSolidSecondaryActive",
-        LightColorTokens.SurfaceInverseSolidSecondaryActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentNegative",
-        LightColorTokens.SurfaceInverseTransparentNegative,
-        overwrite,
-    )
-    initial.add("surfaceOnDarkSolidCard", LightColorTokens.SurfaceOnDarkSolidCard, overwrite)
-    initial.add("surfaceOnLightAccentMinor", LightColorTokens.SurfaceOnLightAccentMinor, overwrite)
-    initial.add(
-        "surfaceOnLightSolidTertiaryActive",
-        LightColorTokens.SurfaceOnLightSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add("textDefaultInfo", LightColorTokens.TextDefaultInfo, overwrite)
-    initial.add("textDefaultInfoMinor", LightColorTokens.TextDefaultInfoMinor, overwrite)
-    initial.add(
-        "textOnDarkNegativeMinorActive",
-        LightColorTokens.TextOnDarkNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightWarningMinor",
-        LightColorTokens.OutlineOnLightWarningMinor,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightTransparentPositive",
-        LightColorTokens.SurfaceOnLightTransparentPositive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultTransparentDeepHover",
-        LightColorTokens.SurfaceDefaultTransparentDeepHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkSolidCardBrightness",
-        LightColorTokens.SurfaceOnDarkSolidCardBrightness,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightSolidCardBrightness",
-        LightColorTokens.SurfaceOnLightSolidCardBrightness,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightTransparentNegativeHover",
-        LightColorTokens.SurfaceOnLightTransparentNegativeHover,
-        overwrite,
-    )
-    initial.add(
-        "textDefaultAccentMinorHover",
-        LightColorTokens.TextDefaultAccentMinorHover,
-        overwrite,
-    )
-    initial.add("textDefaultInfoHover", LightColorTokens.TextDefaultInfoHover, overwrite)
-    initial.add(
-        "textInverseInfoMinorActive",
-        LightColorTokens.TextInverseInfoMinorActive,
-        overwrite,
-    )
-    initial.add("textOnDarkTertiaryHover", LightColorTokens.TextOnDarkTertiaryHover, overwrite)
-    initial.add(
-        "textOnLightSecondaryActive",
-        LightColorTokens.TextOnLightSecondaryActive,
-        overwrite,
-    )
-    initial.add(
-        "dataDefaultYellowTransparent",
-        LightColorTokens.DataDefaultYellowTransparent,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightAccentMinorHover",
-        LightColorTokens.OutlineOnLightAccentMinorHover,
-        overwrite,
-    )
     return PlasmaHomeDsColors(initial)
 }
 
@@ -16424,104 +16426,17 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     overrideColors.invoke(colorOverrideScope)
     val overwrite = colorOverrideScope.overrideMap
     val initial = mutableMapOf<String, Color>()
-    initial.add(
-        "outlineDefaultTransparentTertiary",
-        DarkColorTokens.OutlineDefaultTransparentTertiary,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentTertiaryActive",
-        DarkColorTokens.OutlineDefaultTransparentTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentTertiaryHover",
-        DarkColorTokens.OutlineDefaultTransparentTertiaryHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentWarning",
-        DarkColorTokens.OutlineDefaultTransparentWarning,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentWarningActive",
-        DarkColorTokens.OutlineDefaultTransparentWarningActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentWarningHover",
-        DarkColorTokens.OutlineDefaultTransparentWarningHover,
-        overwrite,
-    )
-    initial.add("outlineDefaultWarning", DarkColorTokens.OutlineDefaultWarning, overwrite)
-    initial.add(
-        "outlineDefaultWarningActive",
-        DarkColorTokens.OutlineDefaultWarningActive,
-        overwrite,
-    )
-    initial.add("outlineDefaultWarningHover", DarkColorTokens.OutlineDefaultWarningHover, overwrite)
-    initial.add("outlineDefaultWarningMinor", DarkColorTokens.OutlineDefaultWarningMinor, overwrite)
-    initial.add(
-        "outlineDefaultWarningMinorActive",
-        DarkColorTokens.OutlineDefaultWarningMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultWarningMinorHover",
-        DarkColorTokens.OutlineDefaultWarningMinorHover,
-        overwrite,
-    )
-    initial.add("outlineInverseAccent", DarkColorTokens.OutlineInverseAccent, overwrite)
-    initial.add("outlineInverseAccentActive", DarkColorTokens.OutlineInverseAccentActive, overwrite)
-    initial.add(
-        "outlineDefaultTransparentSecondaryActive",
-        DarkColorTokens.OutlineDefaultTransparentSecondaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentSecondaryHover",
-        DarkColorTokens.OutlineDefaultTransparentSecondaryHover,
-        overwrite,
-    )
-    initial.add("outlineInverseAccentMinor", DarkColorTokens.OutlineInverseAccentMinor, overwrite)
-    initial.add("outlineInverseAccentHover", DarkColorTokens.OutlineInverseAccentHover, overwrite)
-    initial.add(
-        "outlineInverseAccentMinorHover",
-        DarkColorTokens.OutlineInverseAccentMinorHover,
-        overwrite,
-    )
-    initial.add("outlineInverseClear", DarkColorTokens.OutlineInverseClear, overwrite)
-    initial.add("outlineInverseClearActive", DarkColorTokens.OutlineInverseClearActive, overwrite)
-    initial.add("outlineInverseClearHover", DarkColorTokens.OutlineInverseClearHover, overwrite)
-    initial.add("outlineInverseInfo", DarkColorTokens.OutlineInverseInfo, overwrite)
-    initial.add("outlineInverseInfoActive", DarkColorTokens.OutlineInverseInfoActive, overwrite)
-    initial.add("outlineInverseInfoHover", DarkColorTokens.OutlineInverseInfoHover, overwrite)
-    initial.add("outlineInverseInfoMinor", DarkColorTokens.OutlineInverseInfoMinor, overwrite)
-    initial.add(
-        "outlineInverseInfoMinorActive",
-        DarkColorTokens.OutlineInverseInfoMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseInfoMinorHover",
-        DarkColorTokens.OutlineInverseInfoMinorHover,
-        overwrite,
-    )
-    initial.add("outlineInverseNegative", DarkColorTokens.OutlineInverseNegative, overwrite)
-    initial.add(
-        "outlineInverseNegativeActive",
-        DarkColorTokens.OutlineInverseNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseNegativeHover",
-        DarkColorTokens.OutlineInverseNegativeHover,
-        overwrite,
-    )
+    initial.add("backgroundDarkPrimary", DarkColorTokens.BackgroundDarkPrimary, overwrite)
+    initial.add("backgroundDefaultPrimary", DarkColorTokens.BackgroundDefaultPrimary, overwrite)
     initial.add("backgroundInversePrimary", DarkColorTokens.BackgroundInversePrimary, overwrite)
     initial.add("backgroundLightPrimary", DarkColorTokens.BackgroundLightPrimary, overwrite)
     initial.add("dataDefaultYellow", DarkColorTokens.DataDefaultYellow, overwrite)
+    initial.add("dataDefaultYellowMinor", DarkColorTokens.DataDefaultYellowMinor, overwrite)
+    initial.add(
+        "dataDefaultYellowTransparent",
+        DarkColorTokens.DataDefaultYellowTransparent,
+        overwrite,
+    )
     initial.add("dataInverseYellow", DarkColorTokens.DataInverseYellow, overwrite)
     initial.add("dataInverseYellowMinor", DarkColorTokens.DataInverseYellowMinor, overwrite)
     initial.add(
@@ -16529,19 +16444,29 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.DataInverseYellowTransparent,
         overwrite,
     )
-    initial.add("backgroundDefaultPrimary", DarkColorTokens.BackgroundDefaultPrimary, overwrite)
-    initial.add("dataOnLightYellowMinor", DarkColorTokens.DataOnLightYellowMinor, overwrite)
-    initial.add(
-        "dataOnLightYellowTransparent",
-        DarkColorTokens.DataOnLightYellowTransparent,
-        overwrite,
-    )
+    initial.add("dataOnDarkYellow", DarkColorTokens.DataOnDarkYellow, overwrite)
+    initial.add("dataOnDarkYellowMinor", DarkColorTokens.DataOnDarkYellowMinor, overwrite)
     initial.add(
         "dataOnDarkYellowTransparent",
         DarkColorTokens.DataOnDarkYellowTransparent,
         overwrite,
     )
     initial.add("dataOnLightYellow", DarkColorTokens.DataOnLightYellow, overwrite)
+    initial.add("dataOnLightYellowMinor", DarkColorTokens.DataOnLightYellowMinor, overwrite)
+    initial.add(
+        "dataOnLightYellowTransparent",
+        DarkColorTokens.DataOnLightYellowTransparent,
+        overwrite,
+    )
+    initial.add("outlineDefaultAccent", DarkColorTokens.OutlineDefaultAccent, overwrite)
+    initial.add("outlineDefaultAccentActive", DarkColorTokens.OutlineDefaultAccentActive, overwrite)
+    initial.add("outlineDefaultAccentHover", DarkColorTokens.OutlineDefaultAccentHover, overwrite)
+    initial.add("outlineDefaultAccentMinor", DarkColorTokens.OutlineDefaultAccentMinor, overwrite)
+    initial.add(
+        "outlineDefaultAccentMinorActive",
+        DarkColorTokens.OutlineDefaultAccentMinorActive,
+        overwrite,
+    )
     initial.add(
         "outlineDefaultAccentMinorHover",
         DarkColorTokens.OutlineDefaultAccentMinorHover,
@@ -16564,15 +16489,46 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.OutlineDefaultInfoMinorHover,
         overwrite,
     )
-    initial.add("outlineDefaultAccentMinor", DarkColorTokens.OutlineDefaultAccentMinor, overwrite)
+    initial.add("outlineDefaultNegative", DarkColorTokens.OutlineDefaultNegative, overwrite)
+    initial.add(
+        "outlineDefaultNegativeActive",
+        DarkColorTokens.OutlineDefaultNegativeActive,
+        overwrite,
+    )
     initial.add(
         "outlineDefaultNegativeHover",
         DarkColorTokens.OutlineDefaultNegativeHover,
         overwrite,
     )
     initial.add(
+        "outlineDefaultNegativeMinor",
+        DarkColorTokens.OutlineDefaultNegativeMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultNegativeMinorActive",
+        DarkColorTokens.OutlineDefaultNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultNegativeMinorHover",
+        DarkColorTokens.OutlineDefaultNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("outlineDefaultPositive", DarkColorTokens.OutlineDefaultPositive, overwrite)
+    initial.add(
+        "outlineDefaultPositiveActive",
+        DarkColorTokens.OutlineDefaultPositiveActive,
+        overwrite,
+    )
+    initial.add(
         "outlineDefaultPositiveHover",
         DarkColorTokens.OutlineDefaultPositiveHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultPositiveMinor",
+        DarkColorTokens.OutlineDefaultPositiveMinor,
         overwrite,
     )
     initial.add(
@@ -16625,6 +16581,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "outlineDefaultSolidTertiary",
         DarkColorTokens.OutlineDefaultSolidTertiary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultSolidTertiaryActive",
+        DarkColorTokens.OutlineDefaultSolidTertiaryActive,
         overwrite,
     )
     initial.add(
@@ -16687,12 +16648,147 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.OutlineDefaultTransparentPositiveActive,
         overwrite,
     )
-    initial.add("outlineDefaultPositive", DarkColorTokens.OutlineDefaultPositive, overwrite)
     initial.add(
-        "outlineDefaultPositiveActive",
-        DarkColorTokens.OutlineDefaultPositiveActive,
+        "outlineDefaultTransparentPositiveHover",
+        DarkColorTokens.OutlineDefaultTransparentPositiveHover,
         overwrite,
     )
+    initial.add(
+        "outlineDefaultTransparentPrimary",
+        DarkColorTokens.OutlineDefaultTransparentPrimary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentPrimaryActive",
+        DarkColorTokens.OutlineDefaultTransparentPrimaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentPrimaryHover",
+        DarkColorTokens.OutlineDefaultTransparentPrimaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentSecondary",
+        DarkColorTokens.OutlineDefaultTransparentSecondary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentSecondaryActive",
+        DarkColorTokens.OutlineDefaultTransparentSecondaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentSecondaryHover",
+        DarkColorTokens.OutlineDefaultTransparentSecondaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentTertiary",
+        DarkColorTokens.OutlineDefaultTransparentTertiary,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentTertiaryActive",
+        DarkColorTokens.OutlineDefaultTransparentTertiaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentTertiaryHover",
+        DarkColorTokens.OutlineDefaultTransparentTertiaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentWarning",
+        DarkColorTokens.OutlineDefaultTransparentWarning,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentWarningActive",
+        DarkColorTokens.OutlineDefaultTransparentWarningActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultTransparentWarningHover",
+        DarkColorTokens.OutlineDefaultTransparentWarningHover,
+        overwrite,
+    )
+    initial.add("outlineDefaultWarning", DarkColorTokens.OutlineDefaultWarning, overwrite)
+    initial.add(
+        "outlineDefaultWarningActive",
+        DarkColorTokens.OutlineDefaultWarningActive,
+        overwrite,
+    )
+    initial.add("outlineDefaultWarningHover", DarkColorTokens.OutlineDefaultWarningHover, overwrite)
+    initial.add("outlineDefaultWarningMinor", DarkColorTokens.OutlineDefaultWarningMinor, overwrite)
+    initial.add(
+        "outlineDefaultWarningMinorActive",
+        DarkColorTokens.OutlineDefaultWarningMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineDefaultWarningMinorHover",
+        DarkColorTokens.OutlineDefaultWarningMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInverseAccent", DarkColorTokens.OutlineInverseAccent, overwrite)
+    initial.add("outlineInverseAccentActive", DarkColorTokens.OutlineInverseAccentActive, overwrite)
+    initial.add("outlineInverseAccentHover", DarkColorTokens.OutlineInverseAccentHover, overwrite)
+    initial.add("outlineInverseAccentMinor", DarkColorTokens.OutlineInverseAccentMinor, overwrite)
+    initial.add(
+        "outlineInverseAccentMinorActive",
+        DarkColorTokens.OutlineInverseAccentMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseAccentMinorHover",
+        DarkColorTokens.OutlineInverseAccentMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInverseClear", DarkColorTokens.OutlineInverseClear, overwrite)
+    initial.add("outlineInverseClearActive", DarkColorTokens.OutlineInverseClearActive, overwrite)
+    initial.add("outlineInverseClearHover", DarkColorTokens.OutlineInverseClearHover, overwrite)
+    initial.add("outlineInverseInfo", DarkColorTokens.OutlineInverseInfo, overwrite)
+    initial.add("outlineInverseInfoActive", DarkColorTokens.OutlineInverseInfoActive, overwrite)
+    initial.add("outlineInverseInfoHover", DarkColorTokens.OutlineInverseInfoHover, overwrite)
+    initial.add("outlineInverseInfoMinor", DarkColorTokens.OutlineInverseInfoMinor, overwrite)
+    initial.add(
+        "outlineInverseInfoMinorActive",
+        DarkColorTokens.OutlineInverseInfoMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseInfoMinorHover",
+        DarkColorTokens.OutlineInverseInfoMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInverseNegative", DarkColorTokens.OutlineInverseNegative, overwrite)
+    initial.add(
+        "outlineInverseNegativeActive",
+        DarkColorTokens.OutlineInverseNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeHover",
+        DarkColorTokens.OutlineInverseNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeMinor",
+        DarkColorTokens.OutlineInverseNegativeMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeMinorActive",
+        DarkColorTokens.OutlineInverseNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseNegativeMinorHover",
+        DarkColorTokens.OutlineInverseNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("outlineInversePositive", DarkColorTokens.OutlineInversePositive, overwrite)
     initial.add(
         "outlineInversePositiveActive",
         DarkColorTokens.OutlineInversePositiveActive,
@@ -16706,6 +16802,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "outlineInversePositiveMinor",
         DarkColorTokens.OutlineInversePositiveMinor,
+        overwrite,
+    )
+    initial.add(
+        "outlineInversePositiveMinorActive",
+        DarkColorTokens.OutlineInversePositiveMinorActive,
         overwrite,
     )
     initial.add(
@@ -16796,11 +16897,25 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
-        "outlineInverseNegativeMinorHover",
-        DarkColorTokens.OutlineInverseNegativeMinorHover,
+        "outlineInverseTransparentNegative",
+        DarkColorTokens.OutlineInverseTransparentNegative,
         overwrite,
     )
-    initial.add("outlineInversePositive", DarkColorTokens.OutlineInversePositive, overwrite)
+    initial.add(
+        "outlineInverseTransparentNegativeActive",
+        DarkColorTokens.OutlineInverseTransparentNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseTransparentNegativeHover",
+        DarkColorTokens.OutlineInverseTransparentNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseTransparentPositive",
+        DarkColorTokens.OutlineInverseTransparentPositive,
+        overwrite,
+    )
     initial.add(
         "outlineInverseTransparentPositiveActive",
         DarkColorTokens.OutlineInverseTransparentPositiveActive,
@@ -16814,6 +16929,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "outlineInverseTransparentPrimary",
         DarkColorTokens.OutlineInverseTransparentPrimary,
+        overwrite,
+    )
+    initial.add(
+        "outlineInverseTransparentPrimaryActive",
+        DarkColorTokens.OutlineInverseTransparentPrimaryActive,
         overwrite,
     )
     initial.add(
@@ -16875,6 +16995,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("outlineInverseWarningHover", DarkColorTokens.OutlineInverseWarningHover, overwrite)
     initial.add("outlineInverseWarningMinor", DarkColorTokens.OutlineInverseWarningMinor, overwrite)
     initial.add(
+        "outlineInverseWarningMinorActive",
+        DarkColorTokens.OutlineInverseWarningMinorActive,
+        overwrite,
+    )
+    initial.add(
         "outlineInverseWarningMinorHover",
         DarkColorTokens.OutlineInverseWarningMinorHover,
         overwrite,
@@ -16896,9 +17021,13 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("outlineOnDarkClear", DarkColorTokens.OutlineOnDarkClear, overwrite)
     initial.add("outlineOnDarkClearActive", DarkColorTokens.OutlineOnDarkClearActive, overwrite)
     initial.add("outlineOnDarkClearHover", DarkColorTokens.OutlineOnDarkClearHover, overwrite)
+    initial.add("outlineOnDarkInfo", DarkColorTokens.OutlineOnDarkInfo, overwrite)
+    initial.add("outlineOnDarkInfoActive", DarkColorTokens.OutlineOnDarkInfoActive, overwrite)
+    initial.add("outlineOnDarkInfoHover", DarkColorTokens.OutlineOnDarkInfoHover, overwrite)
+    initial.add("outlineOnDarkInfoMinor", DarkColorTokens.OutlineOnDarkInfoMinor, overwrite)
     initial.add(
-        "outlineInverseTransparentPositive",
-        DarkColorTokens.OutlineInverseTransparentPositive,
+        "outlineOnDarkInfoMinorActive",
+        DarkColorTokens.OutlineOnDarkInfoMinorActive,
         overwrite,
     )
     initial.add(
@@ -16944,6 +17073,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     )
     initial.add("outlineOnDarkSolidDefault", DarkColorTokens.OutlineOnDarkSolidDefault, overwrite)
     initial.add(
+        "outlineOnDarkSolidDefaultActive",
+        DarkColorTokens.OutlineOnDarkSolidDefaultActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnDarkSolidDefaultHover",
         DarkColorTokens.OutlineOnDarkSolidDefaultHover,
         overwrite,
@@ -16976,14 +17110,38 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     )
     initial.add("outlineOnDarkSolidTertiary", DarkColorTokens.OutlineOnDarkSolidTertiary, overwrite)
     initial.add(
+        "outlineOnDarkSolidTertiaryActive",
+        DarkColorTokens.OutlineOnDarkSolidTertiaryActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnDarkSolidTertiaryHover",
         DarkColorTokens.OutlineOnDarkSolidTertiaryHover,
         overwrite,
     )
-    initial.add("outlineOnDarkInfoMinor", DarkColorTokens.OutlineOnDarkInfoMinor, overwrite)
     initial.add(
-        "outlineOnDarkInfoMinorActive",
-        DarkColorTokens.OutlineOnDarkInfoMinorActive,
+        "outlineOnDarkTransparentAccent",
+        DarkColorTokens.OutlineOnDarkTransparentAccent,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentAccentActive",
+        DarkColorTokens.OutlineOnDarkTransparentAccentActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentAccentHover",
+        DarkColorTokens.OutlineOnDarkTransparentAccentHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentInfo",
+        DarkColorTokens.OutlineOnDarkTransparentInfo,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnDarkTransparentInfoActive",
+        DarkColorTokens.OutlineOnDarkTransparentInfoActive,
         overwrite,
     )
     initial.add(
@@ -17098,16 +17256,18 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("outlineOnLightAccent", DarkColorTokens.OutlineOnLightAccent, overwrite)
     initial.add("outlineOnLightAccentActive", DarkColorTokens.OutlineOnLightAccentActive, overwrite)
     initial.add("outlineOnLightAccentHover", DarkColorTokens.OutlineOnLightAccentHover, overwrite)
+    initial.add("outlineOnLightAccentMinor", DarkColorTokens.OutlineOnLightAccentMinor, overwrite)
     initial.add(
-        "outlineOnDarkTransparentAccentHover",
-        DarkColorTokens.OutlineOnDarkTransparentAccentHover,
+        "outlineOnLightAccentMinorActive",
+        DarkColorTokens.OutlineOnLightAccentMinorActive,
         overwrite,
     )
     initial.add(
-        "outlineOnDarkTransparentInfo",
-        DarkColorTokens.OutlineOnDarkTransparentInfo,
+        "outlineOnLightAccentMinorHover",
+        DarkColorTokens.OutlineOnLightAccentMinorHover,
         overwrite,
     )
+    initial.add("outlineOnLightClear", DarkColorTokens.OutlineOnLightClear, overwrite)
     initial.add("outlineOnLightClearActive", DarkColorTokens.OutlineOnLightClearActive, overwrite)
     initial.add("outlineOnLightClearHover", DarkColorTokens.OutlineOnLightClearHover, overwrite)
     initial.add("outlineOnLightInfo", DarkColorTokens.OutlineOnLightInfo, overwrite)
@@ -17167,6 +17327,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
+        "outlineOnLightPositiveMinorActive",
+        DarkColorTokens.OutlineOnLightPositiveMinorActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnLightPositiveMinorHover",
         DarkColorTokens.OutlineOnLightPositiveMinorHover,
         overwrite,
@@ -17177,16 +17342,45 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.OutlineOnLightSolidDefaultActive,
         overwrite,
     )
+    initial.add(
+        "outlineOnLightSolidDefaultHover",
+        DarkColorTokens.OutlineOnLightSolidDefaultHover,
+        overwrite,
+    )
     initial.add("outlineOnLightSolidPrimary", DarkColorTokens.OutlineOnLightSolidPrimary, overwrite)
     initial.add(
         "outlineOnLightSolidPrimaryActive",
         DarkColorTokens.OutlineOnLightSolidPrimaryActive,
         overwrite,
     )
-    initial.add("outlineOnLightClear", DarkColorTokens.OutlineOnLightClear, overwrite)
+    initial.add(
+        "outlineOnLightSolidPrimaryHover",
+        DarkColorTokens.OutlineOnLightSolidPrimaryHover,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidSecondary",
+        DarkColorTokens.OutlineOnLightSolidSecondary,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidSecondaryActive",
+        DarkColorTokens.OutlineOnLightSolidSecondaryActive,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidSecondaryHover",
+        DarkColorTokens.OutlineOnLightSolidSecondaryHover,
+        overwrite,
+    )
     initial.add(
         "outlineOnLightSolidTertiary",
         DarkColorTokens.OutlineOnLightSolidTertiary,
+        overwrite,
+    )
+    initial.add(
+        "outlineOnLightSolidTertiaryActive",
+        DarkColorTokens.OutlineOnLightSolidTertiaryActive,
         overwrite,
     )
     initial.add(
@@ -17305,21 +17499,23 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
+        "outlineOnLightTransparentWarningActive",
+        DarkColorTokens.OutlineOnLightTransparentWarningActive,
+        overwrite,
+    )
+    initial.add(
         "outlineOnLightTransparentWarningHover",
         DarkColorTokens.OutlineOnLightTransparentWarningHover,
         overwrite,
     )
-    initial.add("textDefaultInfoMinorHover", DarkColorTokens.TextDefaultInfoMinorHover, overwrite)
+    initial.add("outlineOnLightWarning", DarkColorTokens.OutlineOnLightWarning, overwrite)
     initial.add(
-        "outlineOnLightSolidSecondaryActive",
-        DarkColorTokens.OutlineOnLightSolidSecondaryActive,
+        "outlineOnLightWarningActive",
+        DarkColorTokens.OutlineOnLightWarningActive,
         overwrite,
     )
-    initial.add(
-        "outlineOnLightSolidSecondaryHover",
-        DarkColorTokens.OutlineOnLightSolidSecondaryHover,
-        overwrite,
-    )
+    initial.add("outlineOnLightWarningHover", DarkColorTokens.OutlineOnLightWarningHover, overwrite)
+    initial.add("outlineOnLightWarningMinor", DarkColorTokens.OutlineOnLightWarningMinor, overwrite)
     initial.add(
         "outlineOnLightWarningMinorActive",
         DarkColorTokens.OutlineOnLightWarningMinorActive,
@@ -17343,6 +17539,7 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("overlayOnLightHard", DarkColorTokens.OverlayOnLightHard, overwrite)
     initial.add("overlayOnLightSoft", DarkColorTokens.OverlayOnLightSoft, overwrite)
     initial.add("surfaceDefaultAccent", DarkColorTokens.SurfaceDefaultAccent, overwrite)
+    initial.add("surfaceDefaultAccentActive", DarkColorTokens.SurfaceDefaultAccentActive, overwrite)
     initial.add("surfaceDefaultAccentHover", DarkColorTokens.SurfaceDefaultAccentHover, overwrite)
     initial.add("surfaceDefaultAccentMinor", DarkColorTokens.SurfaceDefaultAccentMinor, overwrite)
     initial.add(
@@ -17393,7 +17590,22 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceDefaultNegativeMinorActive,
         overwrite,
     )
-    initial.add("outlineOnLightWarningHover", DarkColorTokens.OutlineOnLightWarningHover, overwrite)
+    initial.add(
+        "surfaceDefaultNegativeMinorHover",
+        DarkColorTokens.SurfaceDefaultNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("surfaceDefaultPositive", DarkColorTokens.SurfaceDefaultPositive, overwrite)
+    initial.add(
+        "surfaceDefaultPositiveActive",
+        DarkColorTokens.SurfaceDefaultPositiveActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultPositiveHover",
+        DarkColorTokens.SurfaceDefaultPositiveHover,
+        overwrite,
+    )
     initial.add(
         "surfaceDefaultPositiveMinor",
         DarkColorTokens.SurfaceDefaultPositiveMinor,
@@ -17425,6 +17637,7 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceDefaultSolidCardHover,
         overwrite,
     )
+    initial.add("surfaceDefaultSolidDefault", DarkColorTokens.SurfaceDefaultSolidDefault, overwrite)
     initial.add(
         "surfaceDefaultSolidDefaultActive",
         DarkColorTokens.SurfaceDefaultSolidDefaultActive,
@@ -17517,13 +17730,23 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
-        "surfaceDefaultPositiveActive",
-        DarkColorTokens.SurfaceDefaultPositiveActive,
+        "surfaceDefaultTransparentDeep",
+        DarkColorTokens.SurfaceDefaultTransparentDeep,
         overwrite,
     )
     initial.add(
-        "surfaceDefaultPositiveHover",
-        DarkColorTokens.SurfaceDefaultPositiveHover,
+        "surfaceDefaultTransparentDeepActive",
+        DarkColorTokens.SurfaceDefaultTransparentDeepActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentDeepHover",
+        DarkColorTokens.SurfaceDefaultTransparentDeepHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentInfo",
+        DarkColorTokens.SurfaceDefaultTransparentInfo,
         overwrite,
     )
     initial.add(
@@ -17534,6 +17757,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "surfaceDefaultTransparentInfoHover",
         DarkColorTokens.SurfaceDefaultTransparentInfoHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceDefaultTransparentNegative",
+        DarkColorTokens.SurfaceDefaultTransparentNegative,
         overwrite,
     )
     initial.add(
@@ -17587,6 +17815,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
+        "surfaceDefaultTransparentSecondaryHover",
+        DarkColorTokens.SurfaceDefaultTransparentSecondaryHover,
+        overwrite,
+    )
+    initial.add(
         "surfaceDefaultTransparentTertiary",
         DarkColorTokens.SurfaceDefaultTransparentTertiary,
         overwrite,
@@ -17634,14 +17867,13 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceDefaultWarningMinorHover,
         overwrite,
     )
+    initial.add("surfaceInverseAccent", DarkColorTokens.SurfaceInverseAccent, overwrite)
+    initial.add("surfaceInverseAccentActive", DarkColorTokens.SurfaceInverseAccentActive, overwrite)
+    initial.add("surfaceInverseAccentHover", DarkColorTokens.SurfaceInverseAccentHover, overwrite)
+    initial.add("surfaceInverseAccentMinor", DarkColorTokens.SurfaceInverseAccentMinor, overwrite)
     initial.add(
-        "surfaceDefaultTransparentDeepActive",
-        DarkColorTokens.SurfaceDefaultTransparentDeepActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultTransparentInfo",
-        DarkColorTokens.SurfaceDefaultTransparentInfo,
+        "surfaceInverseAccentMinorActive",
+        DarkColorTokens.SurfaceInverseAccentMinorActive,
         overwrite,
     )
     initial.add(
@@ -17656,6 +17888,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("surfaceInverseInfoActive", DarkColorTokens.SurfaceInverseInfoActive, overwrite)
     initial.add("surfaceInverseInfoHover", DarkColorTokens.SurfaceInverseInfoHover, overwrite)
     initial.add("surfaceInverseInfoMinor", DarkColorTokens.SurfaceInverseInfoMinor, overwrite)
+    initial.add(
+        "surfaceInverseInfoMinorActive",
+        DarkColorTokens.SurfaceInverseInfoMinorActive,
+        overwrite,
+    )
     initial.add(
         "surfaceInverseInfoMinorHover",
         DarkColorTokens.SurfaceInverseInfoMinorHover,
@@ -17713,8 +17950,17 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceInversePositiveMinorHover,
         overwrite,
     )
-    initial.add("surfaceInverseAccentActive", DarkColorTokens.SurfaceInverseAccentActive, overwrite)
-    initial.add("surfaceInverseAccentHover", DarkColorTokens.SurfaceInverseAccentHover, overwrite)
+    initial.add("surfaceInverseSolidCard", DarkColorTokens.SurfaceInverseSolidCard, overwrite)
+    initial.add(
+        "surfaceInverseSolidCardActive",
+        DarkColorTokens.SurfaceInverseSolidCardActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseSolidCardBrightness",
+        DarkColorTokens.SurfaceInverseSolidCardBrightness,
+        overwrite,
+    )
     initial.add(
         "surfaceInverseSolidCardHover",
         DarkColorTokens.SurfaceInverseSolidCardHover,
@@ -17750,6 +17996,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "surfaceInverseSolidSecondary",
         DarkColorTokens.SurfaceInverseSolidSecondary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseSolidSecondaryActive",
+        DarkColorTokens.SurfaceInverseSolidSecondaryActive,
         overwrite,
     )
     initial.add(
@@ -17827,16 +18078,29 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceInverseTransparentInfo,
         overwrite,
     )
-    initial.add("textDefaultNegative", DarkColorTokens.TextDefaultNegative, overwrite)
-    initial.add("surfaceInverseSolidCard", DarkColorTokens.SurfaceInverseSolidCard, overwrite)
     initial.add(
-        "surfaceInverseSolidCardActive",
-        DarkColorTokens.SurfaceInverseSolidCardActive,
+        "surfaceInverseTransparentInfoActive",
+        DarkColorTokens.SurfaceInverseTransparentInfoActive,
         overwrite,
     )
     initial.add(
-        "surfaceInverseSolidCardBrightness",
-        DarkColorTokens.SurfaceInverseSolidCardBrightness,
+        "surfaceInverseTransparentInfoHover",
+        DarkColorTokens.SurfaceInverseTransparentInfoHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentNegative",
+        DarkColorTokens.SurfaceInverseTransparentNegative,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentNegativeActive",
+        DarkColorTokens.SurfaceInverseTransparentNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentNegativeHover",
+        DarkColorTokens.SurfaceInverseTransparentNegativeHover,
         overwrite,
     )
     initial.add(
@@ -17872,6 +18136,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "surfaceInverseTransparentSecondary",
         DarkColorTokens.SurfaceInverseTransparentSecondary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceInverseTransparentSecondaryActive",
+        DarkColorTokens.SurfaceInverseTransparentSecondaryActive,
         overwrite,
     )
     initial.add(
@@ -17927,10 +18196,13 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceInverseWarningMinorHover,
         overwrite,
     )
-    initial.add("textDefaultNegativeActive", DarkColorTokens.TextDefaultNegativeActive, overwrite)
+    initial.add("surfaceOnDarkAccent", DarkColorTokens.SurfaceOnDarkAccent, overwrite)
+    initial.add("surfaceOnDarkAccentActive", DarkColorTokens.SurfaceOnDarkAccentActive, overwrite)
+    initial.add("surfaceOnDarkAccentHover", DarkColorTokens.SurfaceOnDarkAccentHover, overwrite)
+    initial.add("surfaceOnDarkAccentMinor", DarkColorTokens.SurfaceOnDarkAccentMinor, overwrite)
     initial.add(
-        "surfaceInverseTransparentNegativeHover",
-        DarkColorTokens.SurfaceInverseTransparentNegativeHover,
+        "surfaceOnDarkAccentMinorActive",
+        DarkColorTokens.SurfaceOnDarkAccentMinorActive,
         overwrite,
     )
     initial.add(
@@ -17964,6 +18236,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("surfaceOnDarkNegativeHover", DarkColorTokens.SurfaceOnDarkNegativeHover, overwrite)
     initial.add("surfaceOnDarkNegativeMinor", DarkColorTokens.SurfaceOnDarkNegativeMinor, overwrite)
     initial.add(
+        "surfaceOnDarkNegativeMinorActive",
+        DarkColorTokens.SurfaceOnDarkNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
         "surfaceOnDarkNegativeMinorHover",
         DarkColorTokens.SurfaceOnDarkNegativeMinorHover,
         overwrite,
@@ -17986,11 +18263,15 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         DarkColorTokens.SurfaceOnDarkPositiveMinorHover,
         overwrite,
     )
-    initial.add("textDefaultNegativeHover", DarkColorTokens.TextDefaultNegativeHover, overwrite)
-    initial.add("surfaceOnDarkAccentHover", DarkColorTokens.SurfaceOnDarkAccentHover, overwrite)
+    initial.add("surfaceOnDarkSolidCard", DarkColorTokens.SurfaceOnDarkSolidCard, overwrite)
     initial.add(
-        "surfaceOnDarkAccentMinorActive",
-        DarkColorTokens.SurfaceOnDarkAccentMinorActive,
+        "surfaceOnDarkSolidCardActive",
+        DarkColorTokens.SurfaceOnDarkSolidCardActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkSolidCardBrightness",
+        DarkColorTokens.SurfaceOnDarkSolidCardBrightness,
         overwrite,
     )
     initial.add(
@@ -18041,6 +18322,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add("surfaceOnDarkSolidTertiary", DarkColorTokens.SurfaceOnDarkSolidTertiary, overwrite)
+    initial.add(
+        "surfaceOnDarkSolidTertiaryActive",
+        DarkColorTokens.SurfaceOnDarkSolidTertiaryActive,
+        overwrite,
+    )
     initial.add(
         "surfaceOnDarkSolidTertiaryHover",
         DarkColorTokens.SurfaceOnDarkSolidTertiaryHover,
@@ -18112,8 +18398,28 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
-        "surfaceOnDarkSolidCardActive",
-        DarkColorTokens.SurfaceOnDarkSolidCardActive,
+        "surfaceOnDarkTransparentNegative",
+        DarkColorTokens.SurfaceOnDarkTransparentNegative,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentNegativeActive",
+        DarkColorTokens.SurfaceOnDarkTransparentNegativeActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentNegativeHover",
+        DarkColorTokens.SurfaceOnDarkTransparentNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentPositive",
+        DarkColorTokens.SurfaceOnDarkTransparentPositive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnDarkTransparentPositiveActive",
+        DarkColorTokens.SurfaceOnDarkTransparentPositiveActive,
         overwrite,
     )
     initial.add(
@@ -18197,14 +18503,16 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     )
     initial.add("surfaceOnLightAccent", DarkColorTokens.SurfaceOnLightAccent, overwrite)
     initial.add("surfaceOnLightAccentActive", DarkColorTokens.SurfaceOnLightAccentActive, overwrite)
+    initial.add("surfaceOnLightAccentHover", DarkColorTokens.SurfaceOnLightAccentHover, overwrite)
+    initial.add("surfaceOnLightAccentMinor", DarkColorTokens.SurfaceOnLightAccentMinor, overwrite)
     initial.add(
-        "surfaceOnDarkTransparentPositive",
-        DarkColorTokens.SurfaceOnDarkTransparentPositive,
+        "surfaceOnLightAccentMinorActive",
+        DarkColorTokens.SurfaceOnLightAccentMinorActive,
         overwrite,
     )
     initial.add(
-        "surfaceOnDarkTransparentPositiveActive",
-        DarkColorTokens.SurfaceOnDarkTransparentPositiveActive,
+        "surfaceOnLightAccentMinorHover",
+        DarkColorTokens.SurfaceOnLightAccentMinorHover,
         overwrite,
     )
     initial.add("surfaceOnLightClear", DarkColorTokens.SurfaceOnLightClear, overwrite)
@@ -18241,6 +18549,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
+        "surfaceOnLightNegativeMinorActive",
+        DarkColorTokens.SurfaceOnLightNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
         "surfaceOnLightNegativeMinorHover",
         DarkColorTokens.SurfaceOnLightNegativeMinorHover,
         overwrite,
@@ -18273,15 +18586,21 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     )
     initial.add("surfaceOnLightSolidCard", DarkColorTokens.SurfaceOnLightSolidCard, overwrite)
     initial.add(
-        "surfaceOnLightAccentMinorActive",
-        DarkColorTokens.SurfaceOnLightAccentMinorActive,
+        "surfaceOnLightSolidCardActive",
+        DarkColorTokens.SurfaceOnLightSolidCardActive,
         overwrite,
     )
     initial.add(
-        "surfaceOnLightAccentMinorHover",
-        DarkColorTokens.SurfaceOnLightAccentMinorHover,
+        "surfaceOnLightSolidCardBrightness",
+        DarkColorTokens.SurfaceOnLightSolidCardBrightness,
         overwrite,
     )
+    initial.add(
+        "surfaceOnLightSolidCardHover",
+        DarkColorTokens.SurfaceOnLightSolidCardHover,
+        overwrite,
+    )
+    initial.add("surfaceOnLightSolidDefault", DarkColorTokens.SurfaceOnLightSolidDefault, overwrite)
     initial.add(
         "surfaceOnLightSolidDefaultActive",
         DarkColorTokens.SurfaceOnLightSolidDefaultActive,
@@ -18326,6 +18645,16 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "surfaceOnLightSolidTertiary",
         DarkColorTokens.SurfaceOnLightSolidTertiary,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightSolidTertiaryActive",
+        DarkColorTokens.SurfaceOnLightSolidTertiaryActive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightSolidTertiaryHover",
+        DarkColorTokens.SurfaceOnLightSolidTertiaryHover,
         overwrite,
     )
     initial.add(
@@ -18399,11 +18728,25 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add(
-        "surfaceOnLightSolidCardHover",
-        DarkColorTokens.SurfaceOnLightSolidCardHover,
+        "surfaceOnLightTransparentNegativeActive",
+        DarkColorTokens.SurfaceOnLightTransparentNegativeActive,
         overwrite,
     )
-    initial.add("surfaceOnLightSolidDefault", DarkColorTokens.SurfaceOnLightSolidDefault, overwrite)
+    initial.add(
+        "surfaceOnLightTransparentNegativeHover",
+        DarkColorTokens.SurfaceOnLightTransparentNegativeHover,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightTransparentPositive",
+        DarkColorTokens.SurfaceOnLightTransparentPositive,
+        overwrite,
+    )
+    initial.add(
+        "surfaceOnLightTransparentPositiveActive",
+        DarkColorTokens.SurfaceOnLightTransparentPositiveActive,
+        overwrite,
+    )
     initial.add(
         "surfaceOnLightTransparentPositiveHover",
         DarkColorTokens.SurfaceOnLightTransparentPositiveHover,
@@ -18492,15 +18835,42 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("textDefaultAccentHover", DarkColorTokens.TextDefaultAccentHover, overwrite)
     initial.add("textDefaultAccentMinor", DarkColorTokens.TextDefaultAccentMinor, overwrite)
     initial.add(
-        "surfaceOnLightTransparentPositiveActive",
-        DarkColorTokens.SurfaceOnLightTransparentPositiveActive,
+        "textDefaultAccentMinorActive",
+        DarkColorTokens.TextDefaultAccentMinorActive,
         overwrite,
     )
+    initial.add(
+        "textDefaultAccentMinorHover",
+        DarkColorTokens.TextDefaultAccentMinorHover,
+        overwrite,
+    )
+    initial.add("textDefaultInfo", DarkColorTokens.TextDefaultInfo, overwrite)
+    initial.add("textDefaultInfoActive", DarkColorTokens.TextDefaultInfoActive, overwrite)
+    initial.add("textDefaultInfoHover", DarkColorTokens.TextDefaultInfoHover, overwrite)
+    initial.add("textDefaultInfoMinor", DarkColorTokens.TextDefaultInfoMinor, overwrite)
+    initial.add("textDefaultInfoMinorActive", DarkColorTokens.TextDefaultInfoMinorActive, overwrite)
+    initial.add("textDefaultInfoMinorHover", DarkColorTokens.TextDefaultInfoMinorHover, overwrite)
+    initial.add("textDefaultNegative", DarkColorTokens.TextDefaultNegative, overwrite)
+    initial.add("textDefaultNegativeActive", DarkColorTokens.TextDefaultNegativeActive, overwrite)
+    initial.add("textDefaultNegativeHover", DarkColorTokens.TextDefaultNegativeHover, overwrite)
+    initial.add("textDefaultNegativeMinor", DarkColorTokens.TextDefaultNegativeMinor, overwrite)
+    initial.add(
+        "textDefaultNegativeMinorActive",
+        DarkColorTokens.TextDefaultNegativeMinorActive,
+        overwrite,
+    )
+    initial.add(
+        "textDefaultNegativeMinorHover",
+        DarkColorTokens.TextDefaultNegativeMinorHover,
+        overwrite,
+    )
+    initial.add("textDefaultParagraph", DarkColorTokens.TextDefaultParagraph, overwrite)
     initial.add("textDefaultParagraphActive", DarkColorTokens.TextDefaultParagraphActive, overwrite)
     initial.add("textDefaultParagraphHover", DarkColorTokens.TextDefaultParagraphHover, overwrite)
     initial.add("textDefaultPositive", DarkColorTokens.TextDefaultPositive, overwrite)
     initial.add("textDefaultPositiveActive", DarkColorTokens.TextDefaultPositiveActive, overwrite)
     initial.add("textDefaultPositiveHover", DarkColorTokens.TextDefaultPositiveHover, overwrite)
+    initial.add("textDefaultPositiveMinor", DarkColorTokens.TextDefaultPositiveMinor, overwrite)
     initial.add(
         "textDefaultPositiveMinorActive",
         DarkColorTokens.TextDefaultPositiveMinorActive,
@@ -18544,6 +18914,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("textInverseAccentHover", DarkColorTokens.TextInverseAccentHover, overwrite)
     initial.add("textInverseAccentMinor", DarkColorTokens.TextInverseAccentMinor, overwrite)
     initial.add(
+        "textInverseAccentMinorActive",
+        DarkColorTokens.TextInverseAccentMinorActive,
+        overwrite,
+    )
+    initial.add(
         "textInverseAccentMinorHover",
         DarkColorTokens.TextInverseAccentMinorHover,
         overwrite,
@@ -18552,13 +18927,17 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("textInverseInfoActive", DarkColorTokens.TextInverseInfoActive, overwrite)
     initial.add("textInverseInfoHover", DarkColorTokens.TextInverseInfoHover, overwrite)
     initial.add("textInverseInfoMinor", DarkColorTokens.TextInverseInfoMinor, overwrite)
+    initial.add("textInverseInfoMinorActive", DarkColorTokens.TextInverseInfoMinorActive, overwrite)
+    initial.add("textInverseInfoMinorHover", DarkColorTokens.TextInverseInfoMinorHover, overwrite)
+    initial.add("textInverseNegative", DarkColorTokens.TextInverseNegative, overwrite)
+    initial.add("textInverseNegativeActive", DarkColorTokens.TextInverseNegativeActive, overwrite)
+    initial.add("textInverseNegativeHover", DarkColorTokens.TextInverseNegativeHover, overwrite)
+    initial.add("textInverseNegativeMinor", DarkColorTokens.TextInverseNegativeMinor, overwrite)
     initial.add(
-        "textDefaultNegativeMinorHover",
-        DarkColorTokens.TextDefaultNegativeMinorHover,
+        "textInverseNegativeMinorActive",
+        DarkColorTokens.TextInverseNegativeMinorActive,
         overwrite,
     )
-    initial.add("textDefaultParagraph", DarkColorTokens.TextDefaultParagraph, overwrite)
-    initial.add("textInverseNegativeMinor", DarkColorTokens.TextInverseNegativeMinor, overwrite)
     initial.add(
         "textInverseNegativeMinorHover",
         DarkColorTokens.TextInverseNegativeMinorHover,
@@ -18610,18 +18989,30 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add("textOnDarkAccent", DarkColorTokens.TextOnDarkAccent, overwrite)
-    initial.add("textInverseNegativeActive", DarkColorTokens.TextInverseNegativeActive, overwrite)
-    initial.add("textInverseNegativeHover", DarkColorTokens.TextInverseNegativeHover, overwrite)
+    initial.add("textOnDarkAccentActive", DarkColorTokens.TextOnDarkAccentActive, overwrite)
+    initial.add("textOnDarkAccentHover", DarkColorTokens.TextOnDarkAccentHover, overwrite)
+    initial.add("textOnDarkAccentMinor", DarkColorTokens.TextOnDarkAccentMinor, overwrite)
+    initial.add(
+        "textOnDarkAccentMinorActive",
+        DarkColorTokens.TextOnDarkAccentMinorActive,
+        overwrite,
+    )
     initial.add("textOnDarkAccentMinorHover", DarkColorTokens.TextOnDarkAccentMinorHover, overwrite)
     initial.add("textOnDarkInfo", DarkColorTokens.TextOnDarkInfo, overwrite)
     initial.add("textOnDarkInfoActive", DarkColorTokens.TextOnDarkInfoActive, overwrite)
     initial.add("textOnDarkInfoHover", DarkColorTokens.TextOnDarkInfoHover, overwrite)
+    initial.add("textOnDarkInfoMinor", DarkColorTokens.TextOnDarkInfoMinor, overwrite)
     initial.add("textOnDarkInfoMinorActive", DarkColorTokens.TextOnDarkInfoMinorActive, overwrite)
     initial.add("textOnDarkInfoMinorHover", DarkColorTokens.TextOnDarkInfoMinorHover, overwrite)
     initial.add("textOnDarkNegative", DarkColorTokens.TextOnDarkNegative, overwrite)
     initial.add("textOnDarkNegativeActive", DarkColorTokens.TextOnDarkNegativeActive, overwrite)
     initial.add("textOnDarkNegativeHover", DarkColorTokens.TextOnDarkNegativeHover, overwrite)
     initial.add("textOnDarkNegativeMinor", DarkColorTokens.TextOnDarkNegativeMinor, overwrite)
+    initial.add(
+        "textOnDarkNegativeMinorActive",
+        DarkColorTokens.TextOnDarkNegativeMinorActive,
+        overwrite,
+    )
     initial.add(
         "textOnDarkNegativeMinorHover",
         DarkColorTokens.TextOnDarkNegativeMinorHover,
@@ -18656,14 +19047,17 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add("textOnDarkSecondaryActive", DarkColorTokens.TextOnDarkSecondaryActive, overwrite)
     initial.add("textOnDarkSecondaryHover", DarkColorTokens.TextOnDarkSecondaryHover, overwrite)
     initial.add("textOnDarkTertiary", DarkColorTokens.TextOnDarkTertiary, overwrite)
-    initial.add("textOnDarkAccentMinor", DarkColorTokens.TextOnDarkAccentMinor, overwrite)
-    initial.add(
-        "textOnDarkAccentMinorActive",
-        DarkColorTokens.TextOnDarkAccentMinorActive,
-        overwrite,
-    )
+    initial.add("textOnDarkTertiaryActive", DarkColorTokens.TextOnDarkTertiaryActive, overwrite)
+    initial.add("textOnDarkTertiaryHover", DarkColorTokens.TextOnDarkTertiaryHover, overwrite)
+    initial.add("textOnDarkWarning", DarkColorTokens.TextOnDarkWarning, overwrite)
+    initial.add("textOnDarkWarningActive", DarkColorTokens.TextOnDarkWarningActive, overwrite)
     initial.add("textOnDarkWarningHover", DarkColorTokens.TextOnDarkWarningHover, overwrite)
     initial.add("textOnDarkWarningMinor", DarkColorTokens.TextOnDarkWarningMinor, overwrite)
+    initial.add(
+        "textOnDarkWarningMinorActive",
+        DarkColorTokens.TextOnDarkWarningMinorActive,
+        overwrite,
+    )
     initial.add(
         "textOnDarkWarningMinorHover",
         DarkColorTokens.TextOnDarkWarningMinorHover,
@@ -18704,6 +19098,7 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add("textOnLightParagraph", DarkColorTokens.TextOnLightParagraph, overwrite)
+    initial.add("textOnLightParagraphActive", DarkColorTokens.TextOnLightParagraphActive, overwrite)
     initial.add("textOnLightParagraphHover", DarkColorTokens.TextOnLightParagraphHover, overwrite)
     initial.add("textOnLightPositive", DarkColorTokens.TextOnLightPositive, overwrite)
     initial.add("textOnLightPositiveActive", DarkColorTokens.TextOnLightPositiveActive, overwrite)
@@ -18727,11 +19122,11 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
         overwrite,
     )
     initial.add("textOnLightPrimaryHover", DarkColorTokens.TextOnLightPrimaryHover, overwrite)
-    initial.add("textOnDarkWarning", DarkColorTokens.TextOnDarkWarning, overwrite)
-    initial.add("textOnDarkWarningActive", DarkColorTokens.TextOnDarkWarningActive, overwrite)
     initial.add("textOnLightSecondary", DarkColorTokens.TextOnLightSecondary, overwrite)
+    initial.add("textOnLightSecondaryActive", DarkColorTokens.TextOnLightSecondaryActive, overwrite)
     initial.add("textOnLightSecondaryHover", DarkColorTokens.TextOnLightSecondaryHover, overwrite)
     initial.add("textOnLightTertiary", DarkColorTokens.TextOnLightTertiary, overwrite)
+    initial.add("textOnLightTertiaryActive", DarkColorTokens.TextOnLightTertiaryActive, overwrite)
     initial.add("textOnLightTertiaryHover", DarkColorTokens.TextOnLightTertiaryHover, overwrite)
     initial.add("textOnLightWarning", DarkColorTokens.TextOnLightWarning, overwrite)
     initial.add("textOnLightWarningActive", DarkColorTokens.TextOnLightWarningActive, overwrite)
@@ -18745,399 +19140,6 @@ public fun darkPlasmaHomeDsColors(overrideColors: ColorOverrideScope.() -> Unit 
     initial.add(
         "textOnLightWarningMinorHover",
         DarkColorTokens.TextOnLightWarningMinorHover,
-        overwrite,
-    )
-    initial.add("outlineDefaultAccentActive", DarkColorTokens.OutlineDefaultAccentActive, overwrite)
-    initial.add("outlineDefaultNegative", DarkColorTokens.OutlineDefaultNegative, overwrite)
-    initial.add(
-        "outlineDefaultNegativeMinor",
-        DarkColorTokens.OutlineDefaultNegativeMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultNegativeMinorActive",
-        DarkColorTokens.OutlineDefaultNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseNegativeMinor",
-        DarkColorTokens.OutlineInverseNegativeMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineInversePositiveMinorActive",
-        DarkColorTokens.OutlineInversePositiveMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentNegative",
-        DarkColorTokens.OutlineInverseTransparentNegative,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseWarningMinorActive",
-        DarkColorTokens.OutlineInverseWarningMinorActive,
-        overwrite,
-    )
-    initial.add("outlineOnDarkInfoActive", DarkColorTokens.OutlineOnDarkInfoActive, overwrite)
-    initial.add(
-        "outlineOnDarkTransparentAccent",
-        DarkColorTokens.OutlineOnDarkTransparentAccent,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnDarkTransparentInfoActive",
-        DarkColorTokens.OutlineOnDarkTransparentInfoActive,
-        overwrite,
-    )
-    initial.add("outlineOnLightAccentMinor", DarkColorTokens.OutlineOnLightAccentMinor, overwrite)
-    initial.add("dataDefaultYellowMinor", DarkColorTokens.DataDefaultYellowMinor, overwrite)
-    initial.add("dataOnDarkYellow", DarkColorTokens.DataOnDarkYellow, overwrite)
-    initial.add("outlineDefaultAccent", DarkColorTokens.OutlineDefaultAccent, overwrite)
-    initial.add(
-        "surfaceInverseTransparentInfoHover",
-        DarkColorTokens.SurfaceInverseTransparentInfoHover,
-        overwrite,
-    )
-    initial.add("surfaceOnLightAccentHover", DarkColorTokens.SurfaceOnLightAccentHover, overwrite)
-    initial.add(
-        "textInverseAccentMinorActive",
-        DarkColorTokens.TextInverseAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "textInverseNegativeMinorActive",
-        DarkColorTokens.TextInverseNegativeMinorActive,
-        overwrite,
-    )
-    initial.add("textOnDarkInfoMinor", DarkColorTokens.TextOnDarkInfoMinor, overwrite)
-    initial.add("textOnLightTertiaryActive", DarkColorTokens.TextOnLightTertiaryActive, overwrite)
-    initial.add(
-        "outlineOnLightSolidPrimaryHover",
-        DarkColorTokens.OutlineOnLightSolidPrimaryHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultNegativeMinorHover",
-        DarkColorTokens.SurfaceDefaultNegativeMinorHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultTransparentSecondaryHover",
-        DarkColorTokens.SurfaceDefaultTransparentSecondaryHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightSolidTertiaryActive",
-        DarkColorTokens.OutlineOnLightSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add("surfaceDefaultAccentActive", DarkColorTokens.SurfaceDefaultAccentActive, overwrite)
-    initial.add("backgroundDarkPrimary", DarkColorTokens.BackgroundDarkPrimary, overwrite)
-    initial.add("surfaceDefaultSolidDefault", DarkColorTokens.SurfaceDefaultSolidDefault, overwrite)
-    initial.add(
-        "surfaceOnLightNegativeMinorActive",
-        DarkColorTokens.SurfaceOnLightNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightSolidCardActive",
-        DarkColorTokens.SurfaceOnLightSolidCardActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightSolidTertiaryHover",
-        DarkColorTokens.SurfaceOnLightSolidTertiaryHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightTransparentNegativeActive",
-        DarkColorTokens.SurfaceOnLightTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add("textOnDarkTertiaryActive", DarkColorTokens.TextOnDarkTertiaryActive, overwrite)
-    initial.add("textOnLightParagraphActive", DarkColorTokens.TextOnLightParagraphActive, overwrite)
-    initial.add(
-        "surfaceInverseTransparentSecondaryActive",
-        DarkColorTokens.SurfaceInverseTransparentSecondaryActive,
-        overwrite,
-    )
-    initial.add("surfaceOnDarkAccentMinor", DarkColorTokens.SurfaceOnDarkAccentMinor, overwrite)
-    initial.add(
-        "surfaceDefaultTransparentDeep",
-        DarkColorTokens.SurfaceDefaultTransparentDeep,
-        overwrite,
-    )
-    initial.add("surfaceInverseAccent", DarkColorTokens.SurfaceInverseAccent, overwrite)
-    initial.add(
-        "surfaceOnDarkSolidTertiaryActive",
-        DarkColorTokens.SurfaceOnDarkSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkTransparentNegative",
-        DarkColorTokens.SurfaceOnDarkTransparentNegative,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkTransparentNegativeHover",
-        DarkColorTokens.SurfaceOnDarkTransparentNegativeHover,
-        overwrite,
-    )
-    initial.add("textDefaultNegativeMinor", DarkColorTokens.TextDefaultNegativeMinor, overwrite)
-    initial.add("textDefaultPositiveMinor", DarkColorTokens.TextDefaultPositiveMinor, overwrite)
-    initial.add("textInverseInfoMinorHover", DarkColorTokens.TextInverseInfoMinorHover, overwrite)
-    initial.add("textOnDarkAccentActive", DarkColorTokens.TextOnDarkAccentActive, overwrite)
-    initial.add("surfaceOnDarkAccent", DarkColorTokens.SurfaceOnDarkAccent, overwrite)
-    initial.add("outlineDefaultAccentHover", DarkColorTokens.OutlineDefaultAccentHover, overwrite)
-    initial.add(
-        "outlineDefaultNegativeActive",
-        DarkColorTokens.OutlineDefaultNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultNegativeMinorHover",
-        DarkColorTokens.OutlineDefaultNegativeMinorHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultPositiveMinor",
-        DarkColorTokens.OutlineDefaultPositiveMinor,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultSolidTertiaryActive",
-        DarkColorTokens.OutlineDefaultSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPositiveHover",
-        DarkColorTokens.OutlineDefaultTransparentPositiveHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPrimary",
-        DarkColorTokens.OutlineDefaultTransparentPrimary,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPrimaryActive",
-        DarkColorTokens.OutlineDefaultTransparentPrimaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentPrimaryHover",
-        DarkColorTokens.OutlineDefaultTransparentPrimaryHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineDefaultTransparentSecondary",
-        DarkColorTokens.OutlineDefaultTransparentSecondary,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseNegativeMinorActive",
-        DarkColorTokens.OutlineInverseNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentNegativeActive",
-        DarkColorTokens.OutlineInverseTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentNegativeHover",
-        DarkColorTokens.OutlineInverseTransparentNegativeHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseTransparentPrimaryActive",
-        DarkColorTokens.OutlineInverseTransparentPrimaryActive,
-        overwrite,
-    )
-    initial.add("outlineOnDarkInfo", DarkColorTokens.OutlineOnDarkInfo, overwrite)
-    initial.add("outlineOnDarkInfoHover", DarkColorTokens.OutlineOnDarkInfoHover, overwrite)
-    initial.add(
-        "outlineOnDarkSolidDefaultActive",
-        DarkColorTokens.OutlineOnDarkSolidDefaultActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnDarkSolidTertiaryActive",
-        DarkColorTokens.OutlineOnDarkSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnDarkTransparentAccentActive",
-        DarkColorTokens.OutlineOnDarkTransparentAccentActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightAccentMinorActive",
-        DarkColorTokens.OutlineOnLightAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightPositiveMinorActive",
-        DarkColorTokens.OutlineOnLightPositiveMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightSolidDefaultHover",
-        DarkColorTokens.OutlineOnLightSolidDefaultHover,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightSolidSecondary",
-        DarkColorTokens.OutlineOnLightSolidSecondary,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightTransparentWarningActive",
-        DarkColorTokens.OutlineOnLightTransparentWarningActive,
-        overwrite,
-    )
-    initial.add("outlineOnLightWarning", DarkColorTokens.OutlineOnLightWarning, overwrite)
-    initial.add(
-        "outlineOnLightWarningActive",
-        DarkColorTokens.OutlineOnLightWarningActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseAccentMinorActive",
-        DarkColorTokens.SurfaceInverseAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseInfoMinorActive",
-        DarkColorTokens.SurfaceInverseInfoMinorActive,
-        overwrite,
-    )
-    initial.add("surfaceOnDarkAccentActive", DarkColorTokens.SurfaceOnDarkAccentActive, overwrite)
-    initial.add(
-        "surfaceOnDarkNegativeMinorActive",
-        DarkColorTokens.SurfaceOnDarkNegativeMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkTransparentNegativeActive",
-        DarkColorTokens.SurfaceOnDarkTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add(
-        "textDefaultAccentMinorActive",
-        DarkColorTokens.TextDefaultAccentMinorActive,
-        overwrite,
-    )
-    initial.add("textDefaultInfoActive", DarkColorTokens.TextDefaultInfoActive, overwrite)
-    initial.add("textDefaultInfoMinorActive", DarkColorTokens.TextDefaultInfoMinorActive, overwrite)
-    initial.add(
-        "textDefaultNegativeMinorActive",
-        DarkColorTokens.TextDefaultNegativeMinorActive,
-        overwrite,
-    )
-    initial.add("textInverseNegative", DarkColorTokens.TextInverseNegative, overwrite)
-    initial.add("textOnDarkAccentHover", DarkColorTokens.TextOnDarkAccentHover, overwrite)
-    initial.add(
-        "textOnDarkWarningMinorActive",
-        DarkColorTokens.TextOnDarkWarningMinorActive,
-        overwrite,
-    )
-    initial.add("dataOnDarkYellowMinor", DarkColorTokens.DataOnDarkYellowMinor, overwrite)
-    initial.add(
-        "outlineDefaultAccentMinorActive",
-        DarkColorTokens.OutlineDefaultAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "outlineInverseAccentMinorActive",
-        DarkColorTokens.OutlineInverseAccentMinorActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentInfoActive",
-        DarkColorTokens.SurfaceInverseTransparentInfoActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentNegativeActive",
-        DarkColorTokens.SurfaceInverseTransparentNegativeActive,
-        overwrite,
-    )
-    initial.add("surfaceDefaultPositive", DarkColorTokens.SurfaceDefaultPositive, overwrite)
-    initial.add(
-        "surfaceDefaultTransparentNegative",
-        DarkColorTokens.SurfaceDefaultTransparentNegative,
-        overwrite,
-    )
-    initial.add("surfaceInverseAccentMinor", DarkColorTokens.SurfaceInverseAccentMinor, overwrite)
-    initial.add(
-        "surfaceInverseSolidSecondaryActive",
-        DarkColorTokens.SurfaceInverseSolidSecondaryActive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceInverseTransparentNegative",
-        DarkColorTokens.SurfaceInverseTransparentNegative,
-        overwrite,
-    )
-    initial.add("surfaceOnDarkSolidCard", DarkColorTokens.SurfaceOnDarkSolidCard, overwrite)
-    initial.add("surfaceOnLightAccentMinor", DarkColorTokens.SurfaceOnLightAccentMinor, overwrite)
-    initial.add(
-        "surfaceOnLightSolidTertiaryActive",
-        DarkColorTokens.SurfaceOnLightSolidTertiaryActive,
-        overwrite,
-    )
-    initial.add("textDefaultInfo", DarkColorTokens.TextDefaultInfo, overwrite)
-    initial.add("textDefaultInfoMinor", DarkColorTokens.TextDefaultInfoMinor, overwrite)
-    initial.add(
-        "textOnDarkNegativeMinorActive",
-        DarkColorTokens.TextOnDarkNegativeMinorActive,
-        overwrite,
-    )
-    initial.add("outlineOnLightWarningMinor", DarkColorTokens.OutlineOnLightWarningMinor, overwrite)
-    initial.add(
-        "surfaceOnLightTransparentPositive",
-        DarkColorTokens.SurfaceOnLightTransparentPositive,
-        overwrite,
-    )
-    initial.add(
-        "surfaceDefaultTransparentDeepHover",
-        DarkColorTokens.SurfaceDefaultTransparentDeepHover,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnDarkSolidCardBrightness",
-        DarkColorTokens.SurfaceOnDarkSolidCardBrightness,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightSolidCardBrightness",
-        DarkColorTokens.SurfaceOnLightSolidCardBrightness,
-        overwrite,
-    )
-    initial.add(
-        "surfaceOnLightTransparentNegativeHover",
-        DarkColorTokens.SurfaceOnLightTransparentNegativeHover,
-        overwrite,
-    )
-    initial.add(
-        "textDefaultAccentMinorHover",
-        DarkColorTokens.TextDefaultAccentMinorHover,
-        overwrite,
-    )
-    initial.add("textDefaultInfoHover", DarkColorTokens.TextDefaultInfoHover, overwrite)
-    initial.add("textInverseInfoMinorActive", DarkColorTokens.TextInverseInfoMinorActive, overwrite)
-    initial.add("textOnDarkTertiaryHover", DarkColorTokens.TextOnDarkTertiaryHover, overwrite)
-    initial.add("textOnLightSecondaryActive", DarkColorTokens.TextOnLightSecondaryActive, overwrite)
-    initial.add(
-        "dataDefaultYellowTransparent",
-        DarkColorTokens.DataDefaultYellowTransparent,
-        overwrite,
-    )
-    initial.add(
-        "outlineOnLightAccentMinorHover",
-        DarkColorTokens.OutlineOnLightAccentMinorHover,
         overwrite,
     )
     return PlasmaHomeDsColors(initial)

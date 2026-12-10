@@ -1,5 +1,8 @@
 // AUTO-GENERATED. DO NOT MODIFY this file.
-@file:Suppress("DEPRECATION")
+@file:Suppress(
+    "DEPRECATION",
+    "UndocumentedPublicProperty",
+)
 
 package com.sdds.plasma.homeds.tokens
 
@@ -14,149 +17,6 @@ import kotlin.Suppress
  * Токены типографии для ScreenClass.LARGE
  */
 public object TypographyLargeTokens {
-    /**
-     * typography l header-h6
-     */
-    public val HeaderH6Normal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-l-medium
-     */
-    public val TextLMedium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-m-bold
-     */
-    public val TextMBold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-m-medium
-     */
-    public val TextMMedium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l display-s-bold
-     */
-    public val DisplaySBold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.display,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l display-s-medium
-     */
-    public val DisplaySMedium: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.display,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l display-s
-     */
-    public val DisplaySNormal: TextStyle = TextStyle(
-        fontWeight = FontWeight(300),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.display,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h1-bold
-     */
-    public val HeaderH1Bold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h1-medium
-     */
-    public val HeaderH1Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h1
-     */
-    public val HeaderH1Normal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h2-bold
-     */
-    public val HeaderH2Bold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
     /**
      * typography l body-l-bold
      */
@@ -229,6 +89,19 @@ public object TypographyLargeTokens {
         fontWeight = FontWeight(400),
         fontSize = 16.0.sp,
         lineHeight = 20.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.body,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l body-s-bold
+     */
+    public val BodySBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 14.0.sp,
+        lineHeight = 18.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.body,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -418,12 +291,324 @@ public object TypographyLargeTokens {
     )
 
     /**
-     * typography l text-xs-medium
+     * typography l display-s-bold
      */
-    public val TextXsMedium: TextStyle = TextStyle(
+    public val DisplaySBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 64.0.sp,
+        lineHeight = 68.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l display-s-medium
+     */
+    public val DisplaySMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 64.0.sp,
+        lineHeight = 68.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l display-s
+     */
+    public val DisplaySNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(300),
+        fontSize = 64.0.sp,
+        lineHeight = 68.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-l, bold; Figma
+     */
+    public val DisplayXsBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 40.0.sp,
+        lineHeight = 42.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-l, medium; Figma
+     */
+    public val DisplayXsMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 40.0.sp,
+        lineHeight = 42.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-l, normal; Figma
+     */
+    public val DisplayXsNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(300),
+        fontSize = 40.0.sp,
+        lineHeight = 42.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h1-bold
+     */
+    public val HeaderH1Bold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 48.0.sp,
+        lineHeight = 52.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h1-medium
+     */
+    public val HeaderH1Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 48.0.sp,
+        lineHeight = 52.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h1
+     */
+    public val HeaderH1Normal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 48.0.sp,
+        lineHeight = 52.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h2-bold
+     */
+    public val HeaderH2Bold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 32.0.sp,
+        lineHeight = 36.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h2-medium
+     */
+    public val HeaderH2Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 32.0.sp,
+        lineHeight = 36.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h2
+     */
+    public val HeaderH2Normal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 32.0.sp,
+        lineHeight = 36.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h3-bold
+     */
+    public val HeaderH3Bold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 24.0.sp,
+        lineHeight = 30.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h3-medium
+     */
+    public val HeaderH3Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 24.0.sp,
+        lineHeight = 30.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h3
+     */
+    public val HeaderH3Normal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 24.0.sp,
+        lineHeight = 30.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h4-bold
+     */
+    public val HeaderH4Bold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h4-medium
+     */
+    public val HeaderH4Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h4
+     */
+    public val HeaderH4Normal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h5-bold
+     */
+    public val HeaderH5Bold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h5-medium
+     */
+    public val HeaderH5Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h5
+     */
+    public val HeaderH5Normal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h6-bold
+     */
+    public val HeaderH6Bold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 12.0.sp,
+        lineHeight = 16.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h6-medium
+     */
+    public val HeaderH6Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
         fontSize = 12.0.sp,
         lineHeight = 16.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l header-h6
+     */
+    public val HeaderH6Normal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 12.0.sp,
+        lineHeight = 16.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-l-bold
+     */
+    public val TextLBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 24.0.sp,
+        lineHeight = 32.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -431,12 +616,77 @@ public object TypographyLargeTokens {
     )
 
     /**
-     * typography l text-xs
+     * typography l text-l-medium
      */
-    public val TextXsNormal: TextStyle = TextStyle(
+    public val TextLMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 24.0.sp,
+        lineHeight = 32.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-l
+     */
+    public val TextLNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 24.0.sp,
+        lineHeight = 32.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-m-bold
+     */
+    public val TextMBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-m-medium
+     */
+    public val TextMMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-m
+     */
+    public val TextMNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-s-bold
+     */
+    public val TextSBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 14.0.sp,
+        lineHeight = 20.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -483,235 +733,27 @@ public object TypographyLargeTokens {
     )
 
     /**
-     * typography l header-h5-medium
+     * typography l text-xs-medium
      */
-    public val HeaderH5Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l body-s-bold
-     */
-    public val BodySBold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 14.0.sp,
-        lineHeight = 18.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.body,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h5-bold
-     */
-    public val HeaderH5Bold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-l-bold
-     */
-    public val TextLBold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-s-bold
-     */
-    public val TextSBold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 14.0.sp,
-        lineHeight = 20.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h4
-     */
-    public val HeaderH4Normal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h5
-     */
-    public val HeaderH5Normal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-m
-     */
-    public val TextMNormal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h3-bold
-     */
-    public val HeaderH3Bold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h4-bold
-     */
-    public val HeaderH4Bold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h6-bold
-     */
-    public val HeaderH6Bold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h2
-     */
-    public val HeaderH2Normal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h3
-     */
-    public val HeaderH3Normal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l text-l
-     */
-    public val TextLNormal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h2-medium
-     */
-    public val HeaderH2Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h3-medium
-     */
-    public val HeaderH3Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h4-medium
-     */
-    public val HeaderH4Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography l header-h6-medium
-     */
-    public val HeaderH6Medium: TextStyle = TextStyle(
+    public val TextXsMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
         fontSize = 12.0.sp,
         lineHeight = 16.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography l text-xs
+     */
+    public val TextXsNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 12.0.sp,
+        lineHeight = 16.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
         platformStyle = TextStyleDefault.platformStyle,
     )
@@ -921,8 +963,8 @@ public object TypographyMediumTokens {
      */
     public val DisplayLBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 128.0.sp,
-        lineHeight = 128.0.sp,
+        fontSize = 112.0.sp,
+        lineHeight = 112.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -934,8 +976,8 @@ public object TypographyMediumTokens {
      */
     public val DisplayLMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 128.0.sp,
-        lineHeight = 128.0.sp,
+        fontSize = 112.0.sp,
+        lineHeight = 112.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -947,8 +989,8 @@ public object TypographyMediumTokens {
      */
     public val DisplayLNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(300),
-        fontSize = 128.0.sp,
-        lineHeight = 128.0.sp,
+        fontSize = 112.0.sp,
+        lineHeight = 112.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -960,8 +1002,8 @@ public object TypographyMediumTokens {
      */
     public val DisplayMBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 88.0.sp,
-        lineHeight = 92.0.sp,
+        fontSize = 72.0.sp,
+        lineHeight = 76.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -973,8 +1015,8 @@ public object TypographyMediumTokens {
      */
     public val DisplayMMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 88.0.sp,
-        lineHeight = 92.0.sp,
+        fontSize = 72.0.sp,
+        lineHeight = 76.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -986,8 +1028,8 @@ public object TypographyMediumTokens {
      */
     public val DisplayMNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(300),
-        fontSize = 88.0.sp,
-        lineHeight = 92.0.sp,
+        fontSize = 72.0.sp,
+        lineHeight = 76.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -999,8 +1041,8 @@ public object TypographyMediumTokens {
      */
     public val DisplaySBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
+        fontSize = 48.0.sp,
+        lineHeight = 52.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1012,8 +1054,8 @@ public object TypographyMediumTokens {
      */
     public val DisplaySMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
+        fontSize = 48.0.sp,
+        lineHeight = 52.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1025,8 +1067,47 @@ public object TypographyMediumTokens {
      */
     public val DisplaySNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(300),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
+        fontSize = 48.0.sp,
+        lineHeight = 52.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-m, bold; Figma
+     */
+    public val DisplayXsBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 36.0.sp,
+        lineHeight = 38.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-m, medium; Figma
+     */
+    public val DisplayXsMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 36.0.sp,
+        lineHeight = 38.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-m, normal; Figma
+     */
+    public val DisplayXsNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(300),
+        fontSize = 36.0.sp,
+        lineHeight = 38.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1038,8 +1119,21 @@ public object TypographyMediumTokens {
      */
     public val HeaderH1Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
+        fontSize = 40.0.sp,
+        lineHeight = 44.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography m header-h1-medium
+     */
+    public val HeaderH1Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 40.0.sp,
+        lineHeight = 44.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1051,8 +1145,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH1Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
+        fontSize = 40.0.sp,
+        lineHeight = 44.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1064,8 +1158,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH2Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
+        fontSize = 28.0.sp,
+        lineHeight = 34.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1077,8 +1171,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH2Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
+        fontSize = 28.0.sp,
+        lineHeight = 34.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1090,8 +1184,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH2Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
+        fontSize = 28.0.sp,
+        lineHeight = 34.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1103,8 +1197,21 @@ public object TypographyMediumTokens {
      */
     public val HeaderH3Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography m header-h3-medium
+     */
+    public val HeaderH3Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1116,8 +1223,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH3Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1129,8 +1236,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH4Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1142,8 +1249,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH4Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1155,8 +1262,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH4Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1168,8 +1275,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH5Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1181,8 +1288,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH5Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1194,8 +1301,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH5Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1207,8 +1314,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH6Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 10.0.sp,
+        lineHeight = 14.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1220,8 +1327,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH6Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 10.0.sp,
+        lineHeight = 14.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1233,8 +1340,8 @@ public object TypographyMediumTokens {
      */
     public val HeaderH6Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 10.0.sp,
+        lineHeight = 14.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1246,8 +1353,8 @@ public object TypographyMediumTokens {
      */
     public val TextLBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 28.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1259,8 +1366,8 @@ public object TypographyMediumTokens {
      */
     public val TextLMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 28.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1272,8 +1379,8 @@ public object TypographyMediumTokens {
      */
     public val TextLNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 28.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1285,8 +1392,8 @@ public object TypographyMediumTokens {
      */
     public val TextMBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1298,8 +1405,8 @@ public object TypographyMediumTokens {
      */
     public val TextMMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1311,8 +1418,8 @@ public object TypographyMediumTokens {
      */
     public val TextMNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1328,45 +1435,6 @@ public object TypographyMediumTokens {
         lineHeight = 20.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography m text-xs-medium
-     */
-    public val TextXsMedium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography m text-xs
-     */
-    public val TextXsNormal: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography m header-h1-medium
-     */
-    public val HeaderH1Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
         platformStyle = TextStyleDefault.platformStyle,
     )
@@ -1411,14 +1479,27 @@ public object TypographyMediumTokens {
     )
 
     /**
-     * typography m header-h3-medium
+     * typography m text-xs-medium
      */
-    public val HeaderH3Medium: TextStyle = TextStyle(
+    public val TextXsMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
+        fontSize = 12.0.sp,
+        lineHeight = 16.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography m text-xs
+     */
+    public val TextXsNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 12.0.sp,
+        lineHeight = 16.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
         platformStyle = TextStyleDefault.platformStyle,
     )
@@ -1628,8 +1709,8 @@ public object TypographySmallTokens {
      */
     public val DisplayLBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 128.0.sp,
-        lineHeight = 128.0.sp,
+        fontSize = 88.0.sp,
+        lineHeight = 92.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1641,8 +1722,8 @@ public object TypographySmallTokens {
      */
     public val DisplayLMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 128.0.sp,
-        lineHeight = 128.0.sp,
+        fontSize = 88.0.sp,
+        lineHeight = 92.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1654,8 +1735,8 @@ public object TypographySmallTokens {
      */
     public val DisplayLNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(300),
-        fontSize = 128.0.sp,
-        lineHeight = 128.0.sp,
+        fontSize = 88.0.sp,
+        lineHeight = 92.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1667,8 +1748,21 @@ public object TypographySmallTokens {
      */
     public val DisplayMBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 88.0.sp,
-        lineHeight = 92.0.sp,
+        fontSize = 56.0.sp,
+        lineHeight = 60.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography s display-m-medium
+     */
+    public val DisplayMMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 56.0.sp,
+        lineHeight = 60.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1680,8 +1774,8 @@ public object TypographySmallTokens {
      */
     public val DisplayMNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(300),
-        fontSize = 88.0.sp,
-        lineHeight = 92.0.sp,
+        fontSize = 56.0.sp,
+        lineHeight = 60.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1693,8 +1787,8 @@ public object TypographySmallTokens {
      */
     public val DisplaySBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
+        fontSize = 40.0.sp,
+        lineHeight = 44.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1706,8 +1800,8 @@ public object TypographySmallTokens {
      */
     public val DisplaySMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
+        fontSize = 40.0.sp,
+        lineHeight = 44.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1719,8 +1813,47 @@ public object TypographySmallTokens {
      */
     public val DisplaySNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(300),
-        fontSize = 64.0.sp,
-        lineHeight = 68.0.sp,
+        fontSize = 40.0.sp,
+        lineHeight = 44.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-s, bold; Figma
+     */
+    public val DisplayXsBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 32.0.sp,
+        lineHeight = 34.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-s, medium; Figma
+     */
+    public val DisplayXsMedium: TextStyle = TextStyle(
+        fontWeight = FontWeight(400),
+        fontSize = 32.0.sp,
+        lineHeight = 34.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.display,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * Display XS, screen-s, normal; Figma
+     */
+    public val DisplayXsNormal: TextStyle = TextStyle(
+        fontWeight = FontWeight(300),
+        fontSize = 32.0.sp,
+        lineHeight = 34.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1732,8 +1865,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH1Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
+        fontSize = 32.0.sp,
+        lineHeight = 36.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1745,8 +1878,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH1Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
+        fontSize = 32.0.sp,
+        lineHeight = 36.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1758,8 +1891,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH1Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 48.0.sp,
-        lineHeight = 52.0.sp,
+        fontSize = 32.0.sp,
+        lineHeight = 36.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1771,8 +1904,21 @@ public object TypographySmallTokens {
      */
     public val HeaderH2Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
+        fontSize = 24.0.sp,
+        lineHeight = 30.0.sp,
+        letterSpacing = 0.0.sp,
+        fontFamily = FontTokens.header,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
+     * typography s header-h2-medium
+     */
+    public val HeaderH2Medium: TextStyle = TextStyle(
+        fontWeight = FontWeight(500),
+        fontSize = 24.0.sp,
+        lineHeight = 30.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1784,8 +1930,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH2Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
+        fontSize = 24.0.sp,
+        lineHeight = 30.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1797,8 +1943,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH3Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1810,8 +1956,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH3Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1823,8 +1969,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH3Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 24.0.sp,
-        lineHeight = 30.0.sp,
+        fontSize = 20.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1836,8 +1982,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH4Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1849,8 +1995,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH4Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1862,8 +2008,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH4Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 20.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 24.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1875,8 +2021,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH5Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1888,8 +2034,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH5Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1901,8 +2047,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH5Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 18.0.sp,
-        lineHeight = 24.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1914,8 +2060,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH6Bold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 10.0.sp,
+        lineHeight = 14.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1927,8 +2073,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH6Medium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 10.0.sp,
+        lineHeight = 14.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1940,8 +2086,8 @@ public object TypographySmallTokens {
      */
     public val HeaderH6Normal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
+        fontSize = 10.0.sp,
+        lineHeight = 14.0.sp,
         letterSpacing = 0.0.sp,
         fontFamily = FontTokens.header,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1953,8 +2099,8 @@ public object TypographySmallTokens {
      */
     public val TextLBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1966,8 +2112,8 @@ public object TypographySmallTokens {
      */
     public val TextLMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1979,8 +2125,8 @@ public object TypographySmallTokens {
      */
     public val TextLNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 24.0.sp,
-        lineHeight = 32.0.sp,
+        fontSize = 18.0.sp,
+        lineHeight = 26.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -1992,8 +2138,8 @@ public object TypographySmallTokens {
      */
     public val TextMBold: TextStyle = TextStyle(
         fontWeight = FontWeight(600),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -2005,8 +2151,8 @@ public object TypographySmallTokens {
      */
     public val TextMMedium: TextStyle = TextStyle(
         fontWeight = FontWeight(500),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -2018,8 +2164,8 @@ public object TypographySmallTokens {
      */
     public val TextMNormal: TextStyle = TextStyle(
         fontWeight = FontWeight(400),
-        fontSize = 18.0.sp,
-        lineHeight = 26.0.sp,
+        fontSize = 16.0.sp,
+        lineHeight = 22.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
@@ -2066,6 +2212,19 @@ public object TypographySmallTokens {
     )
 
     /**
+     * typography s text-xs-bold
+     */
+    public val TextXsBold: TextStyle = TextStyle(
+        fontWeight = FontWeight(600),
+        fontSize = 12.0.sp,
+        lineHeight = 16.0.sp,
+        letterSpacing = (-0.02).sp,
+        fontFamily = FontTokens.text,
+        lineHeightStyle = TextStyleDefault.lineHeightStyle,
+        platformStyle = TextStyleDefault.platformStyle,
+    )
+
+    /**
      * typography s text-xs-medium
      */
     public val TextXsMedium: TextStyle = TextStyle(
@@ -2087,45 +2246,6 @@ public object TypographySmallTokens {
         lineHeight = 16.0.sp,
         letterSpacing = (-0.02).sp,
         fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography s header-h2-medium
-     */
-    public val HeaderH2Medium: TextStyle = TextStyle(
-        fontWeight = FontWeight(500),
-        fontSize = 32.0.sp,
-        lineHeight = 36.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.header,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography s text-xs-bold
-     */
-    public val TextXsBold: TextStyle = TextStyle(
-        fontWeight = FontWeight(600),
-        fontSize = 12.0.sp,
-        lineHeight = 16.0.sp,
-        letterSpacing = (-0.02).sp,
-        fontFamily = FontTokens.text,
-        lineHeightStyle = TextStyleDefault.lineHeightStyle,
-        platformStyle = TextStyleDefault.platformStyle,
-    )
-
-    /**
-     * typography s display-m-medium
-     */
-    public val DisplayMMedium: TextStyle = TextStyle(
-        fontWeight = FontWeight(400),
-        fontSize = 88.0.sp,
-        lineHeight = 92.0.sp,
-        letterSpacing = 0.0.sp,
-        fontFamily = FontTokens.display,
         lineHeightStyle = TextStyleDefault.lineHeightStyle,
         platformStyle = TextStyleDefault.platformStyle,
     )

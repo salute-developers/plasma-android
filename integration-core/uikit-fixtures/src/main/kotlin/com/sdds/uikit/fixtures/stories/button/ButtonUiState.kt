@@ -1,8 +1,6 @@
 package com.sdds.uikit.fixtures.stories.button
 
 import android.os.Parcelable
-import android.widget.LinearLayout.HORIZONTAL
-import android.widget.LinearLayout.VERTICAL
 import com.sdds.sandbox.StoryUiState
 import com.sdds.uikit.Button
 import com.sdds.uikit.fixtures.UiState
@@ -34,8 +32,6 @@ data class ButtonUiState(
     val enabled: Boolean = true,
     val loading: Boolean = false,
     val fixedSize: Boolean = false,
-    val orientation: GroupOrientation = GroupOrientation.Horizontal,
-    val amount: Int = 3,
 ) : Parcelable, UiState {
     override fun updateVariant(appearance: String, variant: String): UiState {
         return this.copy(appearance = appearance, variant = variant)
@@ -63,14 +59,4 @@ enum class ButtonIcon(val iconId: Int = Icons.ic_plasma_24) : Parcelable {
      * Отсутствие иконки
      */
     No(0),
-}
-
-/**
- * Ориентация компонента ButtonGroup
- * @property orientationState значение ориентации
- */
-@Parcelize
-enum class GroupOrientation(val orientationState: Int) : Parcelable {
-    Horizontal(HORIZONTAL),
-    Vertical(VERTICAL),
 }

@@ -71,6 +71,7 @@ open class Popover @JvmOverloads constructor(
     private var _contentWidth: Int = -1
     private var _contentHeight: Int = -1
     private var _isContentInRemeasuring: Boolean = false
+    private var _lastAvailableSize: Size? = null
     private var _triggerLocationProvider: TriggerLocationProvider? = null
 
     override val shape: ShapeModel?
@@ -288,6 +289,7 @@ open class Popover @JvmOverloads constructor(
         _triggerRef?.get()?.viewTreeObserver?.removeOnScrollChangedListener(_scrollChangedListener)
         _scrollChangedListener = null
         _triggerRef = null
+        _lastAvailableSize = null
     }
 
     /**
@@ -314,11 +316,16 @@ open class Popover @JvmOverloads constructor(
             contentView.setPadding(safePaddings.left, safePaddings.top, safePaddings.right, safePaddings.bottom)
         }
         val location = getLocationPoint()
+        val availableSize = getMaxSize()
         if (isShowing) {
+            // Размер окна остаётся WRAP_CONTENT, поэтому при изменении доступного места (переворот
+            // на другую сторону, выезд клавиатуры) контент надо принудительно перемерить.
+            if (_lastAvailableSize != availableSize) contentView.requestLayout()
             update(location.x, location.y, -1, -1)
         } else {
             showAtLocation(trigger, Gravity.NO_GRAVITY, location.x, location.y)
         }
+        _lastAvailableSize = availableSize
         _content.updateTailPlacement()
     }
 
@@ -409,28 +416,42 @@ open class Popover @JvmOverloads constructor(
             ?: (visibleDisplayFrame.height() - (safePaddings.top + safePaddings.bottom))
 
         val shouldClip = !_isContentInRemeasuring
-        val maxHeight = if (clipHeight && shouldClip) {
-            val maxVerticalSpace = when (placement) {
-                PLACEMENT_TOP -> getTopSpace()
-                PLACEMENT_BOTTOM -> getBottomSpace()
-                else -> fullHeight
+        val styledMaxHeight = maxHeight.takeIf { it > 0 }
+        val styledMaxWidth = maxWidth.takeIf { it > 0 }
+        val limitByVerticalSide = shouldClip && clipHeight &&
+            (placement == PLACEMENT_TOP || placement == PLACEMENT_BOTTOM)
+        val maxHeight = if (limitByVerticalSide) {
+            // За контентом закреплена только сторона показа: клавиатура перекрывает пространство
+            // под триггером и не должна ограничивать показ над ним. Паддинги под тень живут на
+            // ShadowContainer и здесь учитываются второй раз, поэтому берётся место целиком.
+            val sideSpace = if (placement == PLACEMENT_TOP) {
+                getTopSpace()
+            } else {
+                getBottomSpace()
             }
-            maxVerticalSpace.coerceAtMost(fullHeight)
+            limitSideSpace(sideSpace, styledMaxHeight)
         } else {
-            fullHeight
+            fullHeight.coerceAtLeast(0)
         }
 
-        val maxWidth = if (clipWidth && shouldClip) {
-            val maxHorizontalSpace = when (placement) {
-                PLACEMENT_START -> getStartSpace()
-                PLACEMENT_END -> getEndSpace()
-                else -> fullWidth
+        val limitByHorizontalSide = shouldClip && clipWidth &&
+            (placement == PLACEMENT_START || placement == PLACEMENT_END)
+        val maxWidth = if (limitByHorizontalSide) {
+            val sideSpace = if (placement == PLACEMENT_START) {
+                getStartSpace()
+            } else {
+                getEndSpace()
             }
-            maxHorizontalSpace.coerceAtMost(fullWidth)
+            limitSideSpace(sideSpace, styledMaxWidth)
         } else {
-            fullWidth
+            fullWidth.coerceAtLeast(0)
         }
         return Size(maxWidth, maxHeight)
+    }
+
+    private fun limitSideSpace(sideSpace: Int, styledLimit: Int?): Int {
+        val limited = sideSpace.coerceAtLeast(0)
+        return styledLimit?.let { limited.coerceAtMost(it) } ?: limited
     }
 
     private fun PopoverLocation.isAnchorVisible(): Boolean {
@@ -522,10 +543,12 @@ open class Popover @JvmOverloads constructor(
             clipChildren = false
             clipToPadding = false
             setOnTouchListener { _, event ->
-                val isEventOutsize = (event.x < 0) ||
-                    (event.x >= container.width) ||
-                    (event.y < 0) ||
-                    (event.y >= container.height)
+                // event.x/y приходят в координатах ShadowContainer, поэтому сравниваются с
+                // границами container, которые уже учитывают паддинги под тень.
+                val isEventOutsize = (event.x < container.left) ||
+                    (event.x >= container.right) ||
+                    (event.y < container.top) ||
+                    (event.y >= container.bottom)
                 if ((event.action == MotionEvent.ACTION_DOWN) && isEventOutsize) {
                     dismiss()
                     true

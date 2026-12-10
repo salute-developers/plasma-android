@@ -4,7 +4,7 @@ import android.content.Context
 import android.widget.LinearLayout
 import androidx.annotation.StyleRes
 import com.sdds.uikit.NotificationContent
-import com.sdds.uikit.fixtures.stories.button.ButtonUiState
+import com.sdds.uikit.fixtures.stories.button.ButtonGroupUiState
 import com.sdds.uikit.fixtures.stories.button.buttonGroup
 import com.sdds.uikit.fixtures.styleWrapper
 
@@ -35,7 +35,7 @@ fun NotificationContent.applyState(state: NotificationContentUiState) = apply {
     buttonGroup?.let { removeView(it) }
     if (state.hasActions) {
         addView(
-            buttonGroup(context, state = ButtonUiState(amount = 2)),
+            buttonGroup(context, state = ButtonGroupUiState(amount = 2)),
             LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT,
                 LinearLayout.LayoutParams.WRAP_CONTENT,

@@ -6,11 +6,16 @@
 <script>
     const iframe = document.getElementById("plugin");
     const waiters = new Map();
+    window.__galleryExampleChanges = [];
     let readyResolve;
     const ready = new Promise((resolve) => readyResolve = resolve);
 
     addEventListener("message", (event) => {
         if (event.source !== iframe.contentWindow) return;
+        if (event.data?.type === "sdds.preview.exampleChanged") {
+            window.__galleryExampleChanges.push(event.data);
+            return;
+        }
         if (event.data?.type === "sdds.preview.ready") {
             readyResolve(event.data);
         } else if (event.data?.type === "sdds.preview.result") {
@@ -39,7 +44,7 @@
 
     const tok = (tokenId, extra) => ({type: "tokenRef", tokenId, ...(extra || {})});
 
-    /** Пробное значение для каждого свойства меты; тени пропускаются (их плагин не поддерживает), иконка одна и та же. */
+    /** Пробное значение для каждого свойства меты; тени проверяются отдельной сценой, иконка одна и та же. */
     function sampleProperties(component, metaByName, styles, trail) {
         const properties = {};
         const groups = new Map();
@@ -162,6 +167,20 @@
                     20000,
                 )),
             ]);
+        };
+        // Узкие регрессионные сцены: несколько свойств и аргументов без изменения production-контрактов.
+        window.__galleryRenderWithChanges = async (componentId, changes = {}) => {
+            const payload = galleryPayload(fixture, metaByName[componentId], metaByName, "regression-" + (++renderCount));
+            for (const [name, base] of Object.entries(changes.properties || {})) payload.component.properties[name] = {base};
+            payload.example.props = {...payload.example.props, ...changes.example};
+            payload.theme["shadow.test"] = {type: "shadow", layers: [{x: 0, y: 8, blur: 12, spread: 4, color: "#000000CC"}]};
+            for (const [name, properties] of Object.entries(changes.nested || {})) {
+                const id = payload.component.properties[name]?.base?.styleId;
+                if (!id || !payload.styles[id]) throw new Error("Missing nested fixture style: " + name);
+                for (const [key, value] of Object.entries(properties)) payload.styles[id].properties[key] = {base: {type: "literal", value}};
+            }
+            window.__galleryExampleChanges = [];
+            return send(payload);
         };
         // Тот же render с иконкой из SVG-ресурса payload (`icon:<имя>`): иконки нет в реестре плагина.
         window.__galleryRenderWithSvgIcon = async (componentId, propertyName, name, file) => {

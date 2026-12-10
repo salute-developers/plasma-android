@@ -13,12 +13,17 @@ import kotlinx.coroutines.flow.asStateFlow
  * владельцем служит ViewModel, а в preview её нет: без владельца story бросает `IllegalStateException`
  * прямо в обработчике нажатия, и Compose останавливается. Состояние живёт, пока показан этот payload.
  */
-internal class PreviewStateOwner<State : UiState>(initial: State) : StateOwner<State> {
+internal class PreviewStateOwner<State : UiState>(
+    initial: State,
+    private val onChange: (State) -> Unit = {},
+) : StateOwner<State> {
     private val state = MutableStateFlow(initial)
 
     override val uiState: StateFlow<State> = state.asStateFlow()
 
     override fun updateState(state: State) {
+        if (this.state.value == state) return
         this.state.value = state
+        onChange(state)
     }
 }

@@ -6,6 +6,7 @@ import com.sdds.uikit.fixtures.ComponentScope
 import com.sdds.uikit.fixtures.RoborazziConfig
 import com.sdds.uikit.fixtures.stories.avatar.AvatarExtra
 import com.sdds.uikit.fixtures.stories.avatar.AvatarExtraPlacement
+import com.sdds.uikit.fixtures.stories.avatar.AvatarGroupUiState
 import com.sdds.uikit.fixtures.stories.avatar.AvatarUiState
 import com.sdds.uikit.fixtures.stories.avatar.ExampleMode
 import com.sdds.uikit.fixtures.stories.avatar.avatar
@@ -80,7 +81,7 @@ abstract class AvatarTestCases(mode: String) : RoborazziConfig(mode) {
         avatarGroup(
             context,
             style,
-            AvatarUiState(
+            AvatarGroupUiState(
                 fullName = "Michael Scott",
                 threshold = 1,
             ),
