@@ -13,14 +13,14 @@ import com.sdds.plugin.themebuilder.internal.utils.ResourceReferenceProvider
 import com.sdds.plugin.themebuilder.internal.utils.decapitalized
 
 internal class ShapePropertyMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>,
     private val importCollector: ImportCollector,
     private val themeClassName: String,
     private val dimensAggregator: DimensAggregator,
     private val dimensionsConfig: DimensionsConfig,
     private val resourceReferenceProvider: ResourceReferenceProvider,
     private val componentXmlPrefix: String,
-) : PropertyMapper<String, ComposeShapePropertyMeta, StringState, Shape>(stateEnum) {
+) : PropertyMapper<String, ComposeShapePropertyMeta, StringState, Shape>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

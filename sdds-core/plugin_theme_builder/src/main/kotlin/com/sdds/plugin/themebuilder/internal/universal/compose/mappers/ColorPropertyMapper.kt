@@ -10,9 +10,9 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 import com.sdds.plugin.themebuilder.internal.utils.decapitalized
 
 internal class ColorPropertyMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>?,
     private val themeClassName: String,
-) : PropertyMapper<String, ComposeColorPropertyMeta, ColorState, Color>(stateEnum) {
+) : PropertyMapper<String, ComposeColorPropertyMeta, ColorState, Color>(stateEnums) {
 
     override fun map(meta: ComposeColorPropertyMeta, tokenValue: Color, variationId: String): String =
         when {

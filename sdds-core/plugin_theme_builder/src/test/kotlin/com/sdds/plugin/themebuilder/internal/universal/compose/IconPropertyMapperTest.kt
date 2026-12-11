@@ -51,10 +51,12 @@ class IconPropertyMapperTest {
     @Test
     fun `возвращает ссылку на drawable с кастомным stateEnum`() {
         val underTest = IconPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.ChipState",
-                simpleName = "ChipState",
-                values = listOf(ComposeEnumValueInfo(name = "Selected", configName = "selected_chip")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.ChipState",
+                    simpleName = "ChipState",
+                    values = listOf(ComposeEnumValueInfo(name = "Selected", configName = "selected_chip")),
+                ),
             ),
             importCollector = ImportCollector(),
         )
@@ -81,7 +83,7 @@ class IconPropertyMapperTest {
     fun `CMP-режим оборачивает иконку в imageVectorSource`() {
         val importCollector = ImportCollector()
         val underTest = IconPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             importCollector = importCollector,
             multiplatform = true,
         )
@@ -103,7 +105,7 @@ class IconPropertyMapperTest {
     @Test
     fun `CMP-режим оборачивает иконку с состояниями в imageVectorSource`() {
         val underTest = IconPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             importCollector = ImportCollector(),
             multiplatform = true,
         )
@@ -130,7 +132,7 @@ class IconPropertyMapperTest {
     fun `Android-режим оборачивает иконку в resourceImageSource и собирает импорт`() {
         val importCollector = ImportCollector()
         val underTest = IconPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             importCollector = importCollector,
             multiplatform = false,
         )
