@@ -1,0 +1,140 @@
+build-system/docs-template/compose-template/structure.json
+  h_f430e2ee00957b 39-40
+integration-core/preview-compose-plugin/src/commonTest/kotlin/com/sdds/preview/compose/plugin/StoryRegistryEntriesTest.kt
+  h_f430e2ee00957b 74
+integration-core/sandbox-core/src/commonMain/kotlin/com/sdds/sandbox/Component.kt
+  h_f430e2ee00957b 76-78,191-193,345-346
+integration-core/uikit-compose-fixtures/src/androidMain/kotlin/com/sdds/compose/uikit/fixtures/samples/calendar/CalendarGridSamples.kt
+  h_f430e2ee00957b 1-157
+integration-core/uikit-compose-fixtures/src/androidMain/kotlin/com/sdds/compose/uikit/fixtures/samples/calendar/CalendarSamples.kt
+  h_f430e2ee00957b 1-235
+integration-core/uikit-compose-fixtures/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/stories/calendar/CalendarStory.kt
+  h_f430e2ee00957b 1-664
+integration-core/uikit-compose-fixtures/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/stories/calendargrid/CalendarGridStory.kt
+  h_f430e2ee00957b 1-138
+integration-core/uikit-compose-testcases/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/testcases/CalendarGridTestCases.kt
+  h_f430e2ee00957b 1-175
+integration-core/uikit-compose-testcases/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/testcases/CalendarTestCases.kt
+  h_f430e2ee00957b 1-133
+sdds-core/api-info-ksp/src/main/kotlin/com/sdds/api/info/ksp/internal/ApiInfoData.kt
+  h_f430e2ee00957b 7-17,25
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/preview/PreviewFactoryGenerator.kt
+  h_f430e2ee00957b 221-222
+sdds-core/uikit-compose/api/android/uikit-compose.api
+  h_f430e2ee00957b 991-1258,3012-3023,4432-4450,6873-6880,10698,11570-11741,12094-12105,12905-12960
+sdds-core/uikit-compose/api/jvm/uikit-compose.api
+  h_f430e2ee00957b 982-1249,2994-3005,4410-4428,6827-6834,10631,11503-11674,12027-12038,12838-12893
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarCellScopeTest.kt
+  h_f430e2ee00957b 1-111
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarClickLogicTest.kt
+  h_f430e2ee00957b 1-488
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarEventIndicatorsTest.kt
+  h_f430e2ee00957b 1-79
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarGridColorsTest.kt
+  h_f430e2ee00957b 1-83
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarGridRolesTest.kt
+  h_f430e2ee00957b 1-82
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarMonthTest.kt
+  h_f430e2ee00957b 1-189
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarPeriodTest.kt
+  h_f430e2ee00957b 1-448
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarStateBoundsTest.kt
+  h_f430e2ee00957b 1-59
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/DayDateTest.kt
+  h_f430e2ee00957b 1-103
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/GridCellShapesTest.kt
+  h_f430e2ee00957b 1-65
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/internal/grid/GridCellsLayoutTest.kt
+  h_f430e2ee00957b 1-100
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/internal/grid/GridItemRoleStatefulValueTest.kt
+  h_f430e2ee00957b 1-79
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/internal/grid/GridItemVisualStateTest.kt
+  h_f430e2ee00957b 1-38
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/api/info/compose/ApiInfo.kt
+  h_f430e2ee00957b 27-31
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Calendar.kt
+  h_f430e2ee00957b 1-434
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CalendarGrid.kt
+  h_f430e2ee00957b 1-255
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CalendarGridStyle.kt
+  h_f430e2ee00957b 1-512
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/CalendarStyle.kt
+  h_f430e2ee00957b 1-488
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/CalendarCellScope.kt
+  h_f430e2ee00957b 1-98
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/CalendarDay.kt
+  h_f430e2ee00957b 1-30
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/CalendarEventIndicators.kt
+  h_f430e2ee00957b 1-77
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/CalendarMonth.kt
+  h_f430e2ee00957b 1-161
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/CalendarState.kt
+  h_f430e2ee00957b 1-274
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/DayDate.kt
+  h_f430e2ee00957b 1-140
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/DaySelection.kt
+  h_f430e2ee00957b 1-60
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/CalendarPeriod.kt
+  h_f430e2ee00957b 1-294
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/CalendarSelectionRules.kt
+  h_f430e2ee00957b 1-149
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/CalendarUtils.kt
+  h_f430e2ee00957b 1-137
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/PeriodGrid.kt
+  h_f430e2ee00957b 1-164
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/PeriodHeader.kt
+  h_f430e2ee00957b 1-218
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/PeriodPager.kt
+  h_f430e2ee00957b 1-52
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/BaseGridCell.kt
+  h_f430e2ee00957b 1-175
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/GridCellShapes.kt
+  h_f430e2ee00957b 1-72
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/GridCellsLayout.kt
+  h_f430e2ee00957b 1-257
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/grid/GridItemVisualState.kt
+  h_f430e2ee00957b 1-28
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotion.kt
+  h_f430e2ee00957b 1-20
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle.kt
+  h_f430e2ee00957b 1-121
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/calendar/CalendarMotion.kt
+  h_f430e2ee00957b 1-20
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle.kt
+  h_f430e2ee00957b 1-145
+tokens/plasma.homeds.compose/.sdds/config-info-compose.json
+  h_f430e2ee00957b 10244-10445
+tokens/plasma.homeds.compose/integration/src/main/kotlin/com/sdds/plasma/homeds/integration/PlasmaHomedsCalendarGridVariationsCompose.kt
+  h_f430e2ee00957b 1-51
+tokens/plasma.homeds.compose/integration/src/main/kotlin/com/sdds/plasma/homeds/integration/PlasmaHomedsCalendarVariationsCompose.kt
+  h_f430e2ee00957b 1-51
+tokens/plasma.homeds.compose/integration/src/main/kotlin/com/sdds/plasma/homeds/integration/PlasmaHomedsComposeComponents.kt
+  h_f430e2ee00957b 137-148
+tokens/plasma.homeds.compose/src/main/kotlin/com/sdds/plasma/homeds/styles/calendar/Calendar.kt
+  h_f430e2ee00957b 1-7
+tokens/plasma.homeds.compose/src/main/kotlin/com/sdds/plasma/homeds/styles/calendar/CalendarStyles.kt
+  h_f430e2ee00957b 1-153
+tokens/plasma.homeds.compose/src/main/kotlin/com/sdds/plasma/homeds/styles/calendar/CalendarStylesCollection.kt
+  h_f430e2ee00957b 1-84
+tokens/plasma.homeds.compose/src/main/kotlin/com/sdds/plasma/homeds/styles/calendargrid/CalendarGrid.kt
+  h_f430e2ee00957b 1-7
+tokens/plasma.homeds.compose/src/main/kotlin/com/sdds/plasma/homeds/styles/calendargrid/CalendarGridStyles.kt
+  h_f430e2ee00957b 1-146
+tokens/plasma.homeds.compose/src/main/kotlin/com/sdds/plasma/homeds/styles/calendargrid/CalendarGridStylesCollection.kt
+  h_f430e2ee00957b 1-84
+tokens/plasma.homeds.compose/src/test/kotlin/com/sdds/plasma/homeds/ComposeCalendarGridScreenshotTest.kt
+  h_f430e2ee00957b 1-93
+tokens/plasma.homeds.compose/src/test/kotlin/com/sdds/plasma/homeds/ComposeCalendarScreenshotTest.kt
+  h_f430e2ee00957b 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "0dc5f276b952f6a132b8d8d98e6a5cdaf14850d7",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
