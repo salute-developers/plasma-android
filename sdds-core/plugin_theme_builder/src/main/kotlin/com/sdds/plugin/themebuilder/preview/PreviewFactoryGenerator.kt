@@ -217,9 +217,9 @@ internal class PreviewFactoryGenerator(private val components: List<ComposeCompo
         return PropertySpec.builder("states", STATE_MAP, KModifier.OVERRIDE)
             .initializer(
                 if (states.isEmpty()) {
-                    CodeBlock.of("%T(mapOf<String, %T>(%L))", STATE_MAP, VALUE_STATE, entries.build())
-                } else {
                     CodeBlock.of("%T()", STATE_MAP)
+                } else {
+                    CodeBlock.of("%T(mapOf<String, %T>(%L))", STATE_MAP, VALUE_STATE, entries.build())
                 },
             )
             .build()
