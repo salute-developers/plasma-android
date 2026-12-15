@@ -107,6 +107,8 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.targets != '[]'
     runs-on: ubuntu-latest
+    # This job can execute PR code in a run dispatched from the default branch.
+    cache-mode: none
     outputs:
       artifact_id: ${{ steps.upload.outputs.artifact-id }}
       sha256: ${{ steps.identity.outputs.sha256 }}
@@ -202,9 +204,9 @@ jobs:
           echo "$cli_dir/cli-jvm/bin" >> "$GITHUB_PATH"
       - name: Dry run and publish
         env:
-          DSB_API_URL: ${{ secrets[format('DSB_API_URL_{0}', matrix.target == 'prom' && 'PROM' || 'DEV')] }}
-          DSBUILDER_CLIENT_ID: ${{ secrets[format('DSB_CLIENT_ID_{0}', matrix.target == 'prom' && 'PROM' || 'DEV')] }}
-          DSBUILDER_CLIENT_SECRET: ${{ secrets[format('DSB_CLIENT_SECRET_{0}', matrix.target == 'prom' && 'PROM' || 'DEV')] }}
+          DSB_API_URL: ${{ secrets.DSB_API_URL }}
+          DSBUILDER_CLIENT_ID: ${{ secrets.DSB_CLIENT_ID }}
+          DSBUILDER_CLIENT_SECRET: ${{ secrets.DSB_CLIENT_SECRET }}
           APPLY: ${{ needs.prepare.outputs.apply }}
           SOURCE: ${{ needs.prepare.outputs.source }}
           SOURCE_SHA: ${{ needs.prepare.outputs.sha }}

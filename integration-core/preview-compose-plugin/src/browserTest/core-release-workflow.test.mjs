@@ -51,6 +51,8 @@ test('manual publication pins an open same-repository PR and can only target dev
     assert.notEqual(prepare({...input, GITHUB_REF: 'refs/heads/topic'}).status, 0);
     assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: true, headRefOid: prSha}).status, 0);
     assert.notEqual(prepare(input, {state: 'CLOSED', isCrossRepository: false, headRefOid: prSha}).status, 0);
+    const build = workflow.split('\n  build:\n')[1].split('\n  publish:\n')[0];
+    assert.match(build, /^    cache-mode: none$/m);
 });
 
 test('the confirmed release can target both environments with one SHA', () => {
@@ -65,6 +67,16 @@ test('the confirmed release can target both environments with one SHA', () => {
     assert.match(workflow, /fail-fast: false/);
     assert.match(workflow, /artifact-ids: \$\{\{ needs\.build\.outputs\.artifact_id \}\}/);
     assert.doesNotMatch(workflow.split('\n  publish:')[0], /secrets\./);
+});
+
+test('publication reads only the named secrets from the target environment', () => {
+    const publish = workflow.split('\n  publish:\n')[1];
+    assert.match(publish, /^    environment: preview-\$\{\{ matrix\.target \}\}$/m);
+    assert.deepEqual([...publish.matchAll(/\bsecrets\.([A-Z_]+)/g)].map(([, name]) => name), [
+        'DSB_API_URL', 'DSB_CLIENT_ID', 'DSB_CLIENT_SECRET',
+    ]);
+    assert.doesNotMatch(workflow, /secrets\s*\[/);
+    assert.doesNotMatch(release.split('\n  publish-preview:')[1], /secrets:/);
 });
 
 const central = (args, response, code = 0) => temporary(directory => {

@@ -116,7 +116,6 @@ jobs:
       contents: read
       pull-requests: read
     uses: ./.github/workflows/publish-preview-plugin.yml
-    secrets: inherit
     with:
       release_tag: ${{ needs.publish-uikit.outputs.tag }}
       release_sha: ${{ needs.publish-uikit.outputs.sha }}
