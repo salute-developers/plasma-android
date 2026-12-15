@@ -1,0 +1,202 @@
+openspec/changes/add-calendar-grid/specs/calendar-grid/spec.md
+  s_8bb2d3c0146b90::t_40c7f7a716afbb 37-40
+  s_f29a5b7a43583f::t_f97b845bb54562 78
+  s_f29a5b7a43583f::t_39bfc407274fe2 25,27,29-32,42,51-54
+  h_f430e2ee00957b 1-18,20-24,26,28,33-36,41,43-50,55-75,85-96
+  s_8bb2d3c0146b90::t_b314d04c7b48c8 19
+  s_f29a5b7a43583f::t_0d5298e5604a71 76-77,79-84
+openspec/changes/add-calendar-grid/design.md
+  s_6ac2de8da1331c::t_395e601bfc6f46 472
+  s_f29a5b7a43583f::t_c00883713e5cfb 172
+  s_f29a5b7a43583f::t_2786d1ecd561a0 316
+  s_f29a5b7a43583f::t_d6f558d603060c 87-88
+  s_6ac2de8da1331c::t_169a5f346184aa 447
+  s_f29a5b7a43583f::t_fd30c711fe5af4 525
+  s_6ac2de8da1331c::t_57e05dcd998712 414
+  s_6ac2de8da1331c::t_262c0193a22ecb 505
+  s_f29a5b7a43583f::t_693883490eb7bc 15
+  s_f29a5b7a43583f::t_bc133db6869cc0 208-210
+  s_1625a54990ea7d::t_561119b359b282 519
+  s_f29a5b7a43583f::t_97932a2f46475c 185,191-192,198
+  s_f29a5b7a43583f::t_6edbbea4178706 154
+  s_f29a5b7a43583f::t_83cfacea793cd5 117-118
+  s_7e5d6cad96babe::t_08798027b92e2c 82-83
+  s_f29a5b7a43583f::t_34008b7b6d7c20 16
+  s_6ac2de8da1331c::t_565142853de873 31-32
+  s_f29a5b7a43583f::t_e8e82d7c733229 216
+  s_f29a5b7a43583f::t_3f4feddfbafec1 529
+  s_7e5d6cad96babe::t_4b84c119335a73 35-42,44-48
+  s_f29a5b7a43583f::t_5b260d17398b32 190
+  s_f29a5b7a43583f::t_d776aa000e6a36 297,299-301
+  s_f29a5b7a43583f::t_d47c4e041b8d8a 336-338,341-343
+  s_6ac2de8da1331c::t_a4f8dd861995bd 416-418,438-440
+  s_7e5d6cad96babe::t_48138f59614d02 43
+  s_f29a5b7a43583f::t_90fe6a3c009023 102-103
+  s_f29a5b7a43583f::t_e843395f069b28 514
+  s_f29a5b7a43583f::t_d370cbea7fd779 218
+  s_6ac2de8da1331c::t_40ecbfdf4fe0c7 481
+  s_f29a5b7a43583f::t_53090cd79569e5 319-321,332-334
+  s_1934fddd99a7ad::t_8e2b0469776836 239-250
+  h_f430e2ee00957b 1-14,17-23,25-30,33-34,49-53,55-57,72-81,84-86,89-101,104-112,114-116,119-140,169-171,173-180,182-184,186-189,193-197,199-205,211-215,220-237,251-270,272-296,298,302-309,322-331,339-340,345-384,419-437,511-513,515-518,521-524,526-528,530-536
+  s_f29a5b7a43583f::t_5f1a7e8c483b2f 54,58-71
+  s_1934fddd99a7ad::t_4f0a8d92d5da61 219
+  s_8bb2d3c0146b90::t_2a9ef8248f7668 385-403
+  s_6ac2de8da1331c::t_36cca99adea4cf 441-446,448-471,473-480,482-504,506-510
+  s_6ac2de8da1331c::t_8f452cd4f8b73b 404-413,415
+  s_f29a5b7a43583f::t_7a34af4e9fa5bc 24
+  s_6ac2de8da1331c::t_da6e6287d54233 113
+  s_f29a5b7a43583f::t_70720f567a1fbb 181
+  s_f29a5b7a43583f::t_63b00736331903 311-312
+  s_f29a5b7a43583f::t_7525751d6044ed 206-207
+  s_6ac2de8da1331c::t_a487d6b2a2fa2c 238
+  s_8bb2d3c0146b90::t_3d2abf4735e266 271
+  s_f29a5b7a43583f::t_d991952749f0ef 163
+  s_f29a5b7a43583f::t_b8afa09da2ebfd 217
+  s_f29a5b7a43583f::t_4395bd522baa05 141-153,155-162,164-168,310,313-315,317-318,335,344
+  s_f29a5b7a43583f::t_e0923ccc8130bd 520
+openspec/changes/add-calendar-grid/code-map.md
+  s_6ac2de8da1331c::t_737a69138f3174 106-110
+  s_6ac2de8da1331c::t_ae4882be2c5778 1-105,111-118,120-121,126-269
+  s_6ac2de8da1331c::t_58815da9ee6896 119,122-125
+build-system/docs-template/compose-template/docs/components/CalendarGridUsage.md
+  s_8bb2d3c0146b90::t_aaec7bdfd70fa1 60-61
+  s_8bb2d3c0146b90::t_97f20eaf19a836 29-38
+  s_8bb2d3c0146b90::t_114b7755e1cfe7 1-4,6-28,39-59
+  s_8bb2d3c0146b90::t_1f88cd7bb9b66c 5
+build-system/docs-template/compose-template/docs/components/CalendarUsage.md
+  s_6ac2de8da1331c::t_e910ec01180c67 35-36
+  h_f430e2ee00957b 113-128
+  s_8bb2d3c0146b90::t_109708174214ae 110-112
+  s_8bb2d3c0146b90::t_0fe25e5e2f6898 1-24,27-30,51-68,70-109
+  s_8bb2d3c0146b90::t_6ebbd5e891fd01 31-34,37-50
+  s_6ac2de8da1331c::t_4a4bde5ea216ac 25-26
+  s_8bb2d3c0146b90::t_63af36072a3295 69
+openspec/changes/add-calendar-grid/proposal.md
+  h_f430e2ee00957b 1-2,4,6-8,21-24,27-32
+  s_6ac2de8da1331c::t_162104de1304c3 12
+  s_6ac2de8da1331c::t_59d831848529b9 11
+  s_8bb2d3c0146b90::t_ac53dd2966cc79 20
+  s_f29a5b7a43583f::t_67251c6ca373a2 39
+  s_f29a5b7a43583f::t_92edb6a9c25251 45
+  s_8bb2d3c0146b90::t_ad7e114b2ceedb 13
+  s_f29a5b7a43583f::t_0caa7f07327962 17
+  s_1625a54990ea7d::t_f17d62efea5f63 38
+  s_8bb2d3c0146b90::t_a654d44a58bb32 40
+  s_8bb2d3c0146b90::t_38a4859ffc7a9f 42
+  s_8bb2d3c0146b90::t_1a111c8839f8b4 26
+  s_f29a5b7a43583f::t_b77947977a467b 3,5,9-10,14-16,18-19,25,33-37,41,43-44
+openspec/changes/add-calendar-grid/specs/calendar/spec.md
+  s_f29a5b7a43583f::t_f9b37376daaa1e 163
+  s_8bb2d3c0146b90::t_b29e67fd4b55a3 48,50-70,74-82
+  s_f29a5b7a43583f::t_aae9460761f966 15
+  s_6ac2de8da1331c::t_b3b21ef3dac6dc 39
+  s_6ac2de8da1331c::t_359f6e46d626d4 109-110,116,118
+  s_8bb2d3c0146b90::t_154f5d8d43abe9 71-73
+  s_f29a5b7a43583f::t_f66de6c80cb8d8 84,90-92,94-107
+  s_6ac2de8da1331c::t_edb83985ea029e 125
+  s_8bb2d3c0146b90::t_1e903f2751f6ae 185,190-193
+  s_f29a5b7a43583f::t_3c2d728317d208 4,10-13,20-23
+  h_f430e2ee00957b 1-3,5-9,14,16-19,24-25,27-31,40-47,83,85-89,93,108,124,126-162,164-184,186-189,194-285
+  s_6ac2de8da1331c::t_352800f67cbe4f 26,32-38
+  s_1934fddd99a7ad::t_eb6470b153bbfd 111-115,117,119-123
+  s_8bb2d3c0146b90::t_9a595b4cf14511 49
+openspec/changes/add-calendar-grid/tasks.md
+  s_8bb2d3c0146b90::t_7067a7f0b2573e 94
+  s_8bb2d3c0146b90::t_6c1fcf4844c445 90
+  s_1625a54990ea7d::t_0fbf456b8af22e 42
+  s_8bb2d3c0146b90::t_2dc6954648e8a5 93
+  s_8bb2d3c0146b90::t_28235f7ac7e345 69
+  s_8bb2d3c0146b90::t_06fdf2b70d29bc 62
+  s_8bb2d3c0146b90::t_cf76039e298010 51
+  s_1625a54990ea7d::t_23a6d16c6c4e26 29
+  s_8bb2d3c0146b90::t_ef923d2a608b52 56
+  s_8bb2d3c0146b90::t_cc7f687f656cf3 48
+  s_1625a54990ea7d::t_988246f646b113 24
+  s_8bb2d3c0146b90::t_81123495a3ad93 50
+  s_1625a54990ea7d::t_66293fda609637 76
+  s_6ac2de8da1331c::t_814fc282f6b9b2 96
+  s_6ac2de8da1331c::t_8281b9b4a2a208 97-98
+  s_f29a5b7a43583f::t_6d2a51f7c388a7 35
+  s_6ac2de8da1331c::t_04150a184479d6 95
+  s_1625a54990ea7d::t_301fc75bcfcc83 12
+  s_f29a5b7a43583f::t_e832a8f9b2f2bd 16
+  s_f29a5b7a43583f::t_d10b4debf4f224 70-71
+  s_8bb2d3c0146b90::t_9164721443fb02 30
+  s_f29a5b7a43583f::t_6d1bbd1329e672 68
+  s_8bb2d3c0146b90::t_aa06c58dd22598 92
+  s_8bb2d3c0146b90::t_855f0a6a55a5a0 63
+  s_8bb2d3c0146b90::t_a957077c2f8858 52
+  s_8bb2d3c0146b90::t_d2eec56d81d3a7 89
+  s_8bb2d3c0146b90::t_5df95e322e9ed9 85
+  s_f29a5b7a43583f::t_0b5cae44c5102d 41
+  h_f430e2ee00957b 1-11,13-15,17-23,27-28,31-34,38-40,43-46,53-55,59-61,64-67,72-75,77-84,86-88
+  s_f29a5b7a43583f::t_010f61adf6c056 47
+  s_8bb2d3c0146b90::t_e41c9cf39e727f 49
+  s_f29a5b7a43583f::t_28b309d9d5f6cf 25-26
+  s_f29a5b7a43583f::t_f70ce6363664a9 36-37
+  s_8bb2d3c0146b90::t_0bfbb746c9d16d 91
+  s_8bb2d3c0146b90::t_847e0d3fa04f9b 57-58
+openspec/changes/add-calendar-grid/.openspec.yaml
+  h_f430e2ee00957b 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "67e80eb5f59ac13b939ec45d9af59f4ac9e6761b",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_1625a54990ea7d": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "0ad0d985-4410-4aa0-b9d7-a7c1b99c63f7",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_1934fddd99a7ad": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "abf98e32-e043-43b5-bab4-31d8c633767b",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_6ac2de8da1331c": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "2128743e-a708-4167-9481-f12739f4859c",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_7e5d6cad96babe": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "30f95b73-d8de-4cf9-ab6a-8945898add47",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_8bb2d3c0146b90": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "672b26f5-bf4e-4b21-b778-e67e496069cb",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_f29a5b7a43583f": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "46b3f1e8-b195-4f2b-9941-14bd4b27cc55",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
