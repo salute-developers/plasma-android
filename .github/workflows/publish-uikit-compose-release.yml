@@ -1,7 +1,11 @@
-name: 'Publish UIKit Compose Release'
+name: Publish UIKit Compose Release
+
+defaults:
+  run:
+    shell: bash
 
 permissions:
-  contents: write
+  contents: read
 
 on:
   repository_dispatch:
@@ -9,67 +13,111 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Тэг для релиза"
+        description: Тег релиза
         required: true
+        type: string
 
 concurrency:
-  # New commit on branch cancels running workflows of the same branch
-  group: ${{ github.workflow }}-${{ github.head_ref }}
-  cancel-in-progress: true
+  group: publish-compose-uikit-${{ inputs.tag || github.event.client_payload.tag }}
+  cancel-in-progress: false
 
 jobs:
   publish-uikit:
-    name: Generate uikit compose distribution zip
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
     runs-on: macos-latest
+    outputs:
+      tag: ${{ steps.release.outputs.tag }}
+      sha: ${{ steps.release.outputs.sha }}
+      version: ${{ steps.release.outputs.version }}
+      deployment: ${{ steps.central.outputs.deployment }}
     steps:
-      - name: Checkout the code
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          ref: main
-
-      - name: Prepare environment
-        uses: ./.github/actions/prepare-android-env
-
-      - name: Determine tag
-        id: inputs
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Resolve release tag
+        id: release
+        env:
+          TAG: ${{ inputs.tag || github.event.client_payload.tag }}
         run: |
-          if [[ "${{ github.event_name }}" == "repository_dispatch" ]]; then
-            TAG="${{ github.event.client_payload.tag }}"
-          else
-            TAG="${{ github.event.inputs.tag }}"
-          fi
-          echo "tag=$TAG" >> $GITHUB_OUTPUT   
-
+          [[ "$TAG" =~ ^release-[0-9]{2}-[0-9]{2}-[0-9]{4}$ ]] || exit 1
+          sha=$(git rev-parse --verify "refs/tags/$TAG^{commit}")
+          git merge-base --is-ancestor "$sha" refs/remotes/origin/main
+          git checkout --detach "$sha"
+          version=$(python3 -c 'from pathlib import Path; v=dict(line.split("=",1) for line in Path("sdds-core/uikit-compose/gradle.properties").read_text().splitlines() if "=" in line); print(".".join(v[k].strip() for k in ["versionMajor","versionMinor","versionPatch"]))')
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          {
+            echo "tag=$TAG"
+            echo "sha=$sha"
+            echo "version=$version"
+          } >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/prepare-android-env
       - name: Wait for internal Maven dependencies
         env:
           MAVEN_CHECK_ATTEMPTS: 45
           MAVEN_CHECK_INTERVAL_SECONDS: 20
-        run: |
-          bash .github/scripts/verify-maven-dependencies.sh \
-            ":sdds-core:uikit-compose" \
-            --require-available
-
-      - name: Generate distribution zip
+        run: bash .github/scripts/verify-maven-dependencies.sh ':sdds-core:uikit-compose' --require-available
+      - name: Generate the signed distribution ZIP
         env:
           OSS_SIGNING_KEY_ID: ${{ secrets.OSS_SIGNING_KEY_ID }}
           OSS_SIGNING_KEY: ${{ secrets.OSS_SIGNING_KEY }}
           OSS_SIGNING_PASSWORD: ${{ secrets.OSS_SIGNING_PASSWORD }}
-          PP_AUTH_TOKEN: ${{ secrets.PP_AUTH_TOKEN }}
-        run: ./gradlew :sdds-core:uikit-compose:mavenPublish --info -PbranchName=main
-
-      - name: Upload distribution
-        uses: actions/upload-artifact@v4
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          ./gradlew :sdds-core:uikit-compose:generateDistributionZip -PbranchName=main
+          archive="sdds-core/uikit-compose/build/distributions/sdds-uikit-compose-v$VERSION.zip"
+          unzip -Z1 "$archive" | grep -Fx "io/github/salute-developers/sdds-uikit-compose/$VERSION/sdds-uikit-compose-$VERSION.pom"
+      - uses: actions/upload-artifact@v4
         with:
-          name: distribution
+          name: distribution-${{ github.run_attempt }}
           path: sdds-core/uikit-compose/build/distributions/*.zip
-
+          if-no-files-found: error
       - name: Create or Update Release
         uses: ncipollo/release-action@v1
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          tag: ${{ steps.inputs.outputs.tag }}
+          token: ${{ github.token }}
+          tag: ${{ steps.release.outputs.tag }}
           draft: true
           allowUpdates: true
           omitBody: true
           generateReleaseNotes: true
           artifacts: sdds-core/uikit-compose/build/distributions/*.zip
+      - name: Upload to Central Portal
+        id: central
+        env:
+          PP_AUTH_TOKEN: ${{ secrets.PP_AUTH_TOKEN }}
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          archive="sdds-core/uikit-compose/build/distributions/sdds-uikit-compose-v$VERSION.zip"
+          deployment=$(bash .github/scripts/compose-central-release.sh upload "$archive")
+          echo "deployment=$deployment" >> "$GITHUB_OUTPUT"
+
+  confirm-central:
+    needs: publish-uikit
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish-uikit.outputs.sha }}
+          persist-credentials: false
+      - name: Confirm exact Compose UIKit publication
+        env:
+          PP_AUTH_TOKEN: ${{ secrets.PP_AUTH_TOKEN }}
+          DEPLOYMENT: ${{ needs.publish-uikit.outputs.deployment }}
+          VERSION: ${{ needs.publish-uikit.outputs.version }}
+        run: bash .github/scripts/compose-central-release.sh wait "$DEPLOYMENT" "$VERSION"
+
+  publish-preview:
+    needs: [publish-uikit, confirm-central]
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: ./.github/workflows/publish-preview-plugin.yml
+    secrets: inherit
+    with:
+      release_tag: ${{ needs.publish-uikit.outputs.tag }}
+      release_sha: ${{ needs.publish-uikit.outputs.sha }}
+      release_version: ${{ needs.publish-uikit.outputs.version }}

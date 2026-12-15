@@ -1,42 +1,92 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync, mkdtempSync, rmSync} from 'node:fs';
+import {readFileSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {spawnSync} from 'node:child_process';
-// Execute the actual preparation shell, so tests cannot drift from workflow behavior.
+import {fileURLToPath} from 'node:url';
+
 const workflow = readFileSync(new URL('../../../../.github/workflows/publish-preview-plugin.yml', import.meta.url), 'utf8');
-const script = workflow.split('        run: |\n')[1].split('\n  publish:')[0]
+const release = readFileSync(new URL('../../../../.github/workflows/publish-uikit-compose-release.yml', import.meta.url), 'utf8');
+const centralScript = fileURLToPath(new URL('../../../../.github/scripts/compose-central-release.sh', import.meta.url));
+const prepareScript = workflow.split('        run: |\n')[1].split('\n  build:')[0]
     .split('\n').map(line => line.startsWith('          ') ? line.slice(10) : line).join('\n');
-const prepare = (patch = {}) => {
-    const directory = mkdtempSync(join(tmpdir(), 'core-workflow-'));
-    const output = join(directory, 'output');
+const sha = 'a'.repeat(40);
+const prSha = 'b'.repeat(40);
+const deployment = '28570f16-da32-4c14-bd2e-c1acc0782365';
+
+function temporary(run) {
+    const directory = mkdtempSync(join(tmpdir(), 'compose-preview-workflow-'));
     try {
-        const result = spawnSync('bash', ['-e', '-c', script], {encoding: 'utf8', env: {...process.env,
-            EVENT:'push', GITHUB_SHA:'a'.repeat(40), GITHUB_OUTPUT:output, CORE_RELEASE_CLI:'cli-v1.2.3',
-            DEV_ENABLED:'true', PROM_ENABLED:'true', INPUT_TARGET:'', INPUT_REF:'', INPUT_APPLY:'',
-            INPUT_CHANNEL:'', INPUT_CORE_VERSION:'', DISPATCH_TAG:'', ...patch}});
-        return {...result, values: result.status === 0 ? Object.fromEntries(readFileSync(output,'utf8').trim().split('\n').map(line => line.split('='))) : {}};
-    } finally {rmSync(directory,{recursive:true,force:true});}
-};
-test('push uses dev and actual checkout; no compatible CLI disables every publication', () => {
-    assert.deepEqual(prepare().values, {target:'dev',ref:'a'.repeat(40),apply:'true',enabled:'true',channel:'dev',core_version:''});
-    assert.equal(prepare({CORE_RELEASE_CLI:''}).values.enabled, 'false');
-    assert.equal(prepare({DEV_ENABLED:''}).values.enabled, 'false');
-});
-test('dispatch uses stable tag, independently of backend target', () => {
-    const result = prepare({EVENT:'repository_dispatch',DISPATCH_TAG:'release-11-11-2026'});
-    assert.equal(result.status, 0, result.stderr);
-    assert.equal(result.values.ref, 'refs/tags/release-11-11-2026');
-    assert.equal(result.values.channel, 'stable');
-    assert.notEqual(prepare({EVENT:'repository_dispatch'}).status, 0);
-});
-test('manual channel is explicit and stable requires version plus confirmed tag', () => {
-    const manual = {EVENT:'workflow_dispatch',INPUT_TARGET:'dev',INPUT_APPLY:'false',INPUT_CHANNEL:'stable',
-        INPUT_REF:'refs/tags/release-11-11-2026',INPUT_CORE_VERSION:'0.56.0'};
-    assert.equal(prepare(manual).values.channel, 'stable');
-    assert.equal(prepare({...manual,INPUT_CHANNEL:'dev',INPUT_REF:'develop'}).values.channel, 'dev');
-    for (const patch of [{INPUT_CORE_VERSION:''},{INPUT_REF:'develop'},{INPUT_CHANNEL:''}]) {
-        assert.notEqual(prepare({...manual,...patch}).status,0);
+        return run(directory);
+    } finally {
+        rmSync(directory, {recursive: true, force: true});
     }
+}
+
+const prepare = (patch = {}, pr = {state: 'OPEN', isCrossRepository: false, headRefOid: prSha}) => temporary(directory => {
+    const output = join(directory, 'output');
+    writeFileSync(join(directory, 'gh'), '#!/bin/sh\nprintf "%s\\n" "$MOCK_PR"\n', {mode: 0o755});
+    const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', prepareScript], {
+        encoding: 'utf8', env: {...process.env, PATH: `${directory}:${process.env.PATH}`, MOCK_PR: JSON.stringify(pr),
+            GITHUB_EVENT_NAME: 'push', GITHUB_REF: 'refs/heads/develop', GITHUB_SHA: sha, GITHUB_OUTPUT: output,
+            GITHUB_REPOSITORY: 'salute-developers/plasma-android', CLI_VERSION: 'cli-v1.2.3', DEV_ENABLED: 'true',
+            PROM_ENABLED: '', PR: '', INPUT_APPLY: '', RELEASE_TAG: '', RELEASE_SHA: '', RELEASE_VERSION: '', ...patch},
+    });
+    return {...result, values: result.status === 0 ? Object.fromEntries(readFileSync(output, 'utf8').trim()
+        .split('\n').map(line => line.split('='))) : {}};
+});
+
+test('develop publishes the pinned checkout only to dev', () => {
+    assert.deepEqual(prepare().values, {source: 'develop', sha, channel: 'dev', pull_request: '', apply: 'true', targets: '["dev"]'});
+    assert.equal(prepare({DEV_ENABLED: ''}).values.targets, '[]');
+    assert.notEqual(prepare({CLI_VERSION: ''}).status, 0);
+});
+
+test('manual publication pins an open same-repository PR and can only target dev', () => {
+    const input = {GITHUB_EVENT_NAME: 'workflow_dispatch', PR: '42', INPUT_APPLY: 'false', PROM_ENABLED: 'true'};
+    assert.deepEqual(prepare(input).values, {
+        source: 'pull-request', sha: prSha, channel: 'dev', pull_request: '42', apply: 'false', targets: '["dev"]',
+    });
+    assert.notEqual(prepare({...input, GITHUB_REF: 'refs/heads/topic'}).status, 0);
+    assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: true, headRefOid: prSha}).status, 0);
+    assert.notEqual(prepare(input, {state: 'CLOSED', isCrossRepository: false, headRefOid: prSha}).status, 0);
+});
+
+test('the confirmed release can target both environments with one SHA', () => {
+    const input = {GITHUB_EVENT_NAME: 'repository_dispatch', RELEASE_TAG: 'release-11-11-2026', RELEASE_SHA: sha,
+        RELEASE_VERSION: '0.58.0', PROM_ENABLED: 'true'};
+    assert.equal(prepare(input).values.targets, '["dev","prom"]');
+    assert.equal(prepare(input).values.channel, 'stable');
+    assert.equal(prepare({...input, DEV_ENABLED: ''}).values.targets, '["prom"]');
+    assert.notEqual(prepare({...input, RELEASE_TAG: 'develop'}).status, 0);
+    assert.match(release, /needs: \[publish-uikit, confirm-central\]/);
+    assert.match(release, /release_sha: \$\{\{ needs\.publish-uikit\.outputs\.sha \}\}/);
+    assert.match(workflow, /fail-fast: false/);
+    assert.match(workflow, /artifact-ids: \$\{\{ needs\.build\.outputs\.artifact_id \}\}/);
+    assert.doesNotMatch(workflow.split('\n  publish:')[0], /secrets\./);
+});
+
+const central = (args, response, code = 0) => temporary(directory => {
+    writeFileSync(join(directory, 'curl'), '#!/bin/sh\nprintf "%s\\n" "$MOCK_RESPONSE"\nexit "$MOCK_CODE"\n', {mode: 0o755});
+    return spawnSync('bash', [centralScript, ...args], {encoding: 'utf8', env: {
+        ...process.env, PATH: `${directory}:${process.env.PATH}`, PP_AUTH_TOKEN: 'test-token', MOCK_RESPONSE: response,
+        MOCK_CODE: String(code),
+    }});
+});
+
+test('a successful Central upload returns a deployment ID and rejects failures', () => {
+    assert.equal(central(['upload', 'bundle.zip'], deployment).stdout.trim(), deployment);
+    assert.notEqual(central(['upload', 'bundle.zip'], deployment, 22).status, 0);
+    assert.notEqual(central(['upload', 'bundle.zip'], '{}').status, 0);
+});
+
+test('Central must report PUBLISHED for the expected deployment and exact UIKit coordinates', () => {
+    const coordinate = 'pkg:maven/io.github.salute-developers/sdds-uikit-compose@0.58.0';
+    const args = ['wait', deployment, '0.58.0'];
+    const status = (deploymentState, purl, deploymentId = deployment) => JSON.stringify({deploymentState, deploymentId, purls: [purl]});
+    assert.equal(central(args, status('PUBLISHED', coordinate)).status, 0);
+    assert.notEqual(central(args, status('PUBLISHED', `${coordinate}-dev`)).status, 0);
+    assert.notEqual(central(args, status('PUBLISHED', coordinate, 'different-deployment')).status, 0);
+    assert.notEqual(central(args, status('FAILED', coordinate)).status, 0);
 });
