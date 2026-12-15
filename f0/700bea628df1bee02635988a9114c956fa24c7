@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "f0700bea628df1bee02635988a9114c956fa24c7",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
