@@ -1,0 +1,43 @@
+tokens/plasma.giga.compose/src/main/kotlin/com/sdds/plasma/giga/motion/productmodal/ProductModalMotionStyle.kt
+  s_3eff6409995440::t_9a2cd7db5961b3 102,110-119
+  s_3eff6409995440::t_183792986ff18c 11
+  s_3eff6409995440::t_93b2ca3b35191b 64,68-70
+  s_3eff6409995440::t_39f14f380204a0 144
+  s_3eff6409995440::t_550221e032e72d 9-10
+  s_3eff6409995440::t_92e17a335cf290 61-63
+  s_3eff6409995440::t_cbe14a1335f0e5 65-67
+  s_3eff6409995440::t_6da8b4f7ef0208 101
+  s_3eff6409995440::t_94bb8bfd20c543 143
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/modal/ModalMotionStyle.kt
+  s_3eff6409995440::t_b1748bc081c2d1 8-87,89
+  s_3eff6409995440::t_35c95d2ee23568 5-7
+  s_3eff6409995440::t_02f796319e90c3 88
+  s_3eff6409995440::t_4a62350760298f 90-91
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Modal.kt
+  s_3eff6409995440::t_853e43b22ad3e8 55-56
+  s_3eff6409995440::t_cad35657a7a3c4 160,203-206
+  s_3eff6409995440::t_816fc0018bd943 362
+  s_3eff6409995440::t_0d5feb8d04dc5d 223
+  s_3eff6409995440::t_deed9ba2bd3fc7 54
+  s_3eff6409995440::t_a95b143bb21a83 51-53
+  s_3eff6409995440::t_e831dfba6879c3 57-59
+  s_3eff6409995440::t_51b37c429cb613 157-159
+  s_3eff6409995440::t_4601c9093bd049 161-163
+  s_3eff6409995440::t_68f8b22c81fd67 202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "3a2bb5f7f147f788d20c6eb2da59bc4a30372b61",
+  "prompts": {},
+  "sessions": {
+    "s_3eff6409995440": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "3c423c98-23ff-4f7a-be5a-c6bba6576385",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
