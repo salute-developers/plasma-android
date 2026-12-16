@@ -62,7 +62,7 @@ object BasicButtonStory : ComposeBaseStory<ButtonUiState, ButtonStyle>(
         }
         Button(
             modifier = widthModifier,
-            label = state.label,
+            label = "[PR] ${state.label}",
             value = state.value,
             style = style,
             enabled = state.enabled,
