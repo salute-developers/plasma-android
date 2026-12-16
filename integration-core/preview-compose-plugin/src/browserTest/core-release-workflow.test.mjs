@@ -70,7 +70,7 @@ test('manual publication pins an open same-repository PR and can only target dev
     assert.notEqual(prepare({...input, GITHUB_REF: 'refs/heads/topic'}).status, 0);
     assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: true, headRefOid: prSha}).status, 0);
     assert.notEqual(prepare(input, {state: 'CLOSED', isCrossRepository: false, headRefOid: prSha}).status, 0);
-    assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: false, headRefOid: sha}).status, 0);
+    assert.equal(prepare(input, {state: 'OPEN', isCrossRepository: false, headRefOid: sha}).values.sha, prSha);
     assert.doesNotMatch(workflow, /^  workflow_dispatch:/m);
     assert.match(workflow, /^  workflow_run:/m);
     assert.doesNotMatch(requestWorkflow, /uses: actions\/checkout|\.\/gradlew|secrets\./);

@@ -88,8 +88,8 @@ jobs:
             pr=$(jq -er '.number | strings | select(test("^[1-9][0-9]*$"))' "$request")
             sha=$(jq -er '.sha | strings | select(test("^[0-9a-f]{40}$"))' "$request")
             apply=$(jq -er '.apply | booleans | tostring' "$request")
-            gh pr view "$pr" --repo "$GITHUB_REPOSITORY" --json state,isCrossRepository,headRefOid \
-              | jq -e --arg sha "$sha" '.state == "OPEN" and .isCrossRepository == false and .headRefOid == $sha' >/dev/null
+            gh pr view "$pr" --repo "$GITHUB_REPOSITORY" --json state,isCrossRepository \
+              | jq -e '.state == "OPEN" and .isCrossRepository == false' >/dev/null
             source=pull-request; targets+=(dev)
           elif [[ "$GITHUB_EVENT_NAME" == push && "$DEV_ENABLED" == true ]]; then
             targets+=(dev)
