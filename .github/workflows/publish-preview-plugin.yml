@@ -1,193 +1,269 @@
-name: 'Publish Compose preview plugin'
-
-# Собирает Compose preview plugin и отправляет его на бэкенд design-system-builder командой CLI `dsbuilder`.
-# В хранилище пишет бэкенд, а не этот репозиторий: он же импортирует мету из архива и ведёт версии.
-#
-#   push в develop                       -> dev-бэкенд (включается переменной репозитория DSB_PUBLISH_DEV_ENABLED=true)
-#   repository_dispatch (publish-release) -> prom-бэкенд, источник - релизный тег (DSB_PUBLISH_PROM_ENABLED=true)
-#   workflow_dispatch                     -> выбранное окружение и ref
-permissions:
-  contents: read
+name: Build and publish Compose preview plugin
 
 on:
   push:
-    branches:
-      - develop
+    branches: [develop]
     paths:
-      - 'integration-core/preview-compose-plugin/**'
-      - 'integration-core/preview-contract/**'
-      - 'integration-core/preview-sdk-compose/**'
-      - 'integration-core/sandbox-core/**'
-      - 'integration-core/uikit-compose-fixtures/**'
-      - 'sdds-core/uikit-compose/**'
+      - 'integration-core/**'
+      - 'sdds-core/**'
       - 'build-system/**'
-      - 'gradle/libs.versions.toml'
+      - 'third-party/sdds-haze/**'
+      - 'gradle/**'
+      - 'gradlew'
+      - 'gradle.properties'
+      - '.github/actions/prepare-android-env/**'
+      - '.github/scripts/check-preview-contract.sh'
       - '.github/workflows/publish-preview-plugin.yml'
-  repository_dispatch:
-    types: [publish-preview-plugin]
-  workflow_dispatch:
-    inputs:
-      target:
-        description: 'Окружение бэкенда DSB'
-        type: choice
-        options:
-          - dev
-          - prom
-        default: dev
-        required: true
-      ref:
-        description: 'Ветка, тэг или коммит (по умолчанию выбранный ref запуска)'
-        required: false
-      core_channel:
-        description: 'Канал Core (не зависит от окружения DS Builder)'
-        type: choice
-        options: [dev, stable]
-        required: true
-        default: dev
-      core_version:
-        description: 'Версия Core: обязательна для stable, dev по умолчанию baseVersion-dev.fullSHA'
-        required: false
-      apply:
-        description: 'Записать билд (без этого выполняется только пробная отправка)'
-        type: boolean
-        default: false
+  workflow_run:
+    workflows: [Publish Compose preview plugin, Publish UIKit Compose Release]
+    types: [completed]
+    branches: [main, develop]
 
-env:
-  # Версия CLI закрепляется осознанно: релиз `cli-vX.Y.Z` репозитория design-system-builder.
-  DSB_CLI_VERSION: ${{ vars.DSB_CORE_RELEASE_CLI_VERSION }}
-  DSB_CLI_REPOSITORY: salute-developers/design-system-builder
+defaults:
+  run:
+    shell: bash
+
+permissions:
+  contents: read
+  pull-requests: read
 
 jobs:
   prepare:
-    name: Определить окружение
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       ((github.event.workflow_run.path == '.github/workflows/request-preview-plugin.yml' &&
+         github.event.workflow_run.event == 'workflow_dispatch') ||
+        (github.event.workflow_run.path == '.github/workflows/publish-uikit-compose-release.yml' &&
+         github.event.workflow_run.head_branch == 'main' &&
+         (github.event.workflow_run.event == 'workflow_dispatch' || github.event.workflow_run.event == 'repository_dispatch'))))
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
     outputs:
-      target: ${{ steps.target.outputs.target }}
-      ref: ${{ steps.target.outputs.ref }}
-      apply: ${{ steps.target.outputs.apply }}
-      enabled: ${{ steps.target.outputs.enabled }}
-      channel: ${{ steps.target.outputs.channel }}
-      core_version: ${{ steps.target.outputs.core_version }}
+      source: ${{ steps.source.outputs.source }}
+      sha: ${{ steps.source.outputs.sha }}
+      channel: ${{ steps.source.outputs.channel }}
+      pull_request: ${{ steps.source.outputs.pull_request }}
+      apply: ${{ steps.source.outputs.apply }}
+      targets: ${{ steps.source.outputs.targets }}
+      release_version: ${{ steps.source.outputs.release_version }}
     steps:
-      - name: Выбрать окружение, ref и режим записи
-        id: target
+      - uses: actions/download-artifact@v5
+        if: github.event_name == 'workflow_run'
+        with:
+          name: compose-preview-request-${{ github.event.workflow_run.run_attempt }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compose-preview-request
+      - name: Resolve publication source
+        id: source
         env:
-          EVENT: ${{ github.event_name }}
-          DISPATCH_TAG: ${{ github.event.client_payload.tag }}
-          INPUT_TARGET: ${{ inputs.target }}
-          INPUT_REF: ${{ inputs.ref }}
-          INPUT_APPLY: ${{ inputs.apply }}
-          INPUT_CHANNEL: ${{ inputs.core_channel }}
-          INPUT_CORE_VERSION: ${{ inputs.core_version }}
-          CORE_RELEASE_CLI: ${{ vars.DSB_CORE_RELEASE_CLI_VERSION }}
-          PROM_ENABLED: ${{ vars.DSB_PUBLISH_PROM_ENABLED }}
+          GH_TOKEN: ${{ github.token }}
+          UPSTREAM_WORKFLOW: ${{ github.event.workflow_run.path }}
           DEV_ENABLED: ${{ vars.DSB_PUBLISH_DEV_ENABLED }}
+          PROM_ENABLED: ${{ vars.DSB_PUBLISH_PROM_ENABLED }}
+          CLI_VERSION: ${{ vars.DSB_CORE_RELEASE_CLI_VERSION }}
         run: |
-          case "$EVENT" in
-            push)
-              target=dev; ref="$GITHUB_SHA"; apply=true; channel=dev ;;
-            repository_dispatch)
-              [ -n "$DISPATCH_TAG" ] || { echo "Требуется релизный тег UIKit"; exit 1; }
-              target=prom; ref="refs/tags/${DISPATCH_TAG#refs/tags/}"; apply=true; channel=stable ;;
-            *)
-              target="$INPUT_TARGET"; ref="${INPUT_REF:-$GITHUB_SHA}"; apply="$INPUT_APPLY"; channel="$INPUT_CHANNEL" ;;
-          esac
-          enabled=true
-          # Старый CLI не поддерживает Core-релизы. До выпуска совместимого CLI отправка выключена.
-          if [ -z "$CORE_RELEASE_CLI" ]; then enabled=false; fi
-          case "$channel" in dev|stable) ;; *) echo 'Требуется явный канал Core'; exit 1 ;; esac
-          if [ "$EVENT" = "workflow_dispatch" ] && [ "$channel" = "stable" ] && [ -z "$INPUT_CORE_VERSION" ]; then
-            echo 'Для ручной stable-поставки задайте core_version'; exit 1
+          source=develop
+          sha="$GITHUB_SHA"
+          channel=dev
+          apply=true
+          pr=
+          release_version=
+          targets=()
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run && "$UPSTREAM_WORKFLOW" == .github/workflows/publish-uikit-compose-release.yml ]]; then
+            request="$RUNNER_TEMP/compose-preview-request/request.json"
+            jq -e '.tag | strings | test("^release-[0-9]{2}-[0-9]{2}-[0-9]{4}$")' "$request" >/dev/null
+            sha=$(jq -er '.sha | strings | select(test("^[0-9a-f]{40}$"))' "$request")
+            release_version=$(jq -er '.version | strings | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' "$request")
+            source=release; channel=stable
+            if [[ "$DEV_ENABLED" == true ]]; then targets+=(dev); fi
+            if [[ "$PROM_ENABLED" == true ]]; then targets+=(prom); fi
+          elif [[ "$GITHUB_EVENT_NAME" == workflow_run ]]; then
+            request="$RUNNER_TEMP/compose-preview-request/request.json"
+            pr=$(jq -er '.number | strings | select(test("^[1-9][0-9]*$"))' "$request")
+            sha=$(jq -er '.sha | strings | select(test("^[0-9a-f]{40}$"))' "$request")
+            apply=$(jq -er '.apply | booleans | tostring' "$request")
+            gh pr view "$pr" --repo "$GITHUB_REPOSITORY" --json state,isCrossRepository \
+              | jq -e '.state == "OPEN" and .isCrossRepository == false' >/dev/null
+            source=pull-request; targets+=(dev)
+          elif [[ "$GITHUB_EVENT_NAME" == push && "$DEV_ENABLED" == true ]]; then
+            targets+=(dev)
           fi
-          if [ "$channel" = "stable" ] && [[ "$ref" != refs/tags/* ]]; then
-            echo 'Stable Core требует refs/tags/<UIKit release>'; exit 1
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          if [[ ${#targets[@]} != 0 && ! "$CLI_VERSION" =~ ^cli-v[0-9]+\.[0-9]+\.[0-9]+([.-][A-Za-z0-9.-]+)?$ ]]; then
+            echo 'Set DSB_CORE_RELEASE_CLI_VERSION to a published CLI release tag' >&2
+            exit 1
           fi
-          # Пока бэкенд prom не выкатил публикацию, шаг для prom выключен переменной репозитория.
-          if [ "$target" = "prom" ] && [ "$PROM_ENABLED" != "true" ]; then enabled=false; fi
-          # Автоматическая публикация на dev по push в develop выключена, пока не заданы секреты и релиз CLI;
-          # ручной запуск (workflow_dispatch) этой переменной не ограничен, им можно проверить пробную отправку.
-          if [ "$EVENT" = "push" ] && [ "$DEV_ENABLED" != "true" ]; then enabled=false; fi
+          target_json=$(jq -cn '$ARGS.positional' --args "${targets[@]}")
           {
-            echo "target=$target"
-            echo "ref=$ref"
-            echo "apply=$apply"
-            echo "enabled=$enabled"
+            echo "source=$source"
+            echo "sha=$sha"
             echo "channel=$channel"
-            echo "core_version=$INPUT_CORE_VERSION"
+            echo "pull_request=$pr"
+            echo "apply=$apply"
+            echo "targets=$target_json"
+            echo "release_version=$release_version"
           } >> "$GITHUB_OUTPUT"
 
-  publish:
-    name: Собрать и отправить на ${{ needs.prepare.outputs.target }}
+  build:
     needs: prepare
-    if: needs.prepare.outputs.enabled == 'true'
+    if: needs.prepare.outputs.targets != '[]'
     runs-on: ubuntu-latest
-    # Публикации в одно окружение выполняются последовательно и не отменяют друг друга.
-    concurrency:
-      group: publish-preview-plugin-${{ needs.prepare.outputs.target }}
-      cancel-in-progress: false
-    env:
-      TARGET: ${{ needs.prepare.outputs.target }}
-      APPLY: ${{ needs.prepare.outputs.apply }}
-      CORE_CHANNEL: ${{ needs.prepare.outputs.channel }}
-      CORE_VERSION: ${{ needs.prepare.outputs.core_version }}
-      CORE_SOURCE_REF: ${{ needs.prepare.outputs.ref }}
-      DSB_API_URL: ${{ needs.prepare.outputs.target == 'prom' && secrets.DSB_API_URL_PROM || secrets.DSB_API_URL_DEV }}
-      DSBUILDER_CLIENT_ID: ${{ needs.prepare.outputs.target == 'prom' && secrets.DSB_CLIENT_ID_PROM || secrets.DSB_CLIENT_ID_DEV }}
-      DSBUILDER_CLIENT_SECRET: ${{ needs.prepare.outputs.target == 'prom' && secrets.DSB_CLIENT_SECRET_PROM || secrets.DSB_CLIENT_SECRET_DEV }}
+    # PR builds use workflow_run, and this job also opts out of cache reads.
+    cache-mode: none
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      sha256: ${{ steps.identity.outputs.sha256 }}
+      version: ${{ steps.identity.outputs.version }}
     steps:
-      - name: Checkout the code
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          ref: ${{ needs.prepare.outputs.ref }}
-          fetch-depth: 0
-
-      - name: Prepare environment
-        uses: ./.github/actions/prepare-android-env
-
-      - name: Check the preview contract
-        # На релизном теге расхождение копии контракта с каноническим останавливает публикацию.
+          ref: ${{ needs.prepare.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Check preview contract
         env:
-          MODE: ${{ needs.prepare.outputs.target == 'prom' && 'error' || 'warn' }}
+          MODE: ${{ needs.prepare.outputs.channel == 'stable' && 'error' || 'warn' }}
         run: .github/scripts/check-preview-contract.sh
-
-      - name: Build and verify the plugin artifact
-        run: |
-          base_version=$(python3 -c 'from pathlib import Path; v=dict(line.split("=",1) for line in Path("sdds-core/uikit-compose/gradle.properties").read_text().splitlines() if "=" in line); print(".".join(v[k].strip() for k in ["versionMajor","versionMinor","versionPatch"]))')
-          if [ "$CORE_CHANNEL" = "dev" ]; then
-            core_version="${CORE_VERSION:-$base_version-dev.$(git rev-parse HEAD)}"
-          else
-            core_version="${CORE_VERSION:-$base_version}"
-            [ "$core_version" = "$base_version" ] || { echo 'Stable version must match UIKit'; exit 1; }
-            [[ "$CORE_SOURCE_REF" =~ ^refs/tags/release-[0-9]{2}-[0-9]{2}-[0-9]{4}$ ]] || { echo 'Stable requires UIKit release tag'; exit 1; }
-          fi
-          ./gradlew -p integration-core \
-            -PcoreVersion="$core_version" \
-            :preview-compose-plugin:jvmTest \
-            :preview-compose-plugin:previewPluginArtifact \
-            :preview-compose-plugin:previewPluginBrowserTest \
-            -PpreviewChromePath="$(command -v google-chrome)"
-
-      - name: Install the dsbuilder CLI
+      - name: Build and verify ZIP
+        id: identity
         env:
-          # Для закрытого репозитория DSB нужен токен чтения релизов.
-          GH_TOKEN: ${{ secrets.DSB_CLI_READ_TOKEN || github.token }}
+          SOURCE: ${{ needs.prepare.outputs.source }}
+          SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
+          PR: ${{ needs.prepare.outputs.pull_request }}
+          RELEASE_VERSION: ${{ needs.prepare.outputs.release_version }}
         run: |
-          mkdir -p "$RUNNER_TEMP/dsbuilder"
-          gh release download "$DSB_CLI_VERSION" --repo "$DSB_CLI_REPOSITORY" \
-            --pattern dsbuilder-cli-jvm.zip --dir "$RUNNER_TEMP/dsbuilder"
-          unzip -q "$RUNNER_TEMP/dsbuilder/dsbuilder-cli-jvm.zip" -d "$RUNNER_TEMP/dsbuilder"
-          echo "$RUNNER_TEMP/dsbuilder/cli-jvm/bin" >> "$GITHUB_PATH"
+          [[ "$(git rev-parse HEAD)" == "$SOURCE_SHA" ]] || exit 1
+          base_version=$(python3 -c 'from pathlib import Path; v=dict(line.split("=",1) for line in Path("sdds-core/uikit-compose/gradle.properties").read_text().splitlines() if "=" in line); print(".".join(v[k].strip() for k in ["versionMajor","versionMinor","versionPatch"]))')
+          case "$SOURCE" in
+            develop) version="$base_version-dev.$SOURCE_SHA" ;;
+            pull-request) version="$base_version-pr.$PR.$SOURCE_SHA" ;;
+            release) [[ "$RELEASE_VERSION" == "$base_version" ]] || exit 1; version="$base_version" ;;
+            *) exit 1 ;;
+          esac
+          ./gradlew -p integration-core -PcoreVersion="$version" \
+            :preview-compose-plugin:jvmTest :preview-compose-plugin:previewPluginArtifact \
+            :preview-compose-plugin:previewPluginBrowserTest -PpreviewChromePath="$(command -v google-chrome)"
+          archive=integration-core/preview-compose-plugin/build/distributions/preview-compose-plugin.zip
+          echo "sha256=$(sha256sum "$archive" | cut -d ' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        id: upload
+        with:
+          name: compose-preview-${{ github.run_attempt }}
+          path: integration-core/preview-compose-plugin/build/distributions/preview-compose-plugin.zip
+          if-no-files-found: error
 
-      - name: Dry run
-        # Пробная отправка проверяет архив, мету и учётные данные до записи.
+  publish:
+    needs: [prepare, build]
+    if: needs.prepare.outputs.targets != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        target: ${{ fromJSON(needs.prepare.outputs.targets) }}
+    runs-on: ubuntu-latest
+    environment: preview-${{ matrix.target }}
+    permissions:
+      actions: read
+      contents: read
+    concurrency:
+      group: preview-publish-${{ matrix.target }}
+      queue: max
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          merge-multiple: true
+      - name: Verify the artifact against the selected commit
+        id: archive
+        env:
+          ZIP_SHA256: ${{ needs.build.outputs.sha256 }}
+          CORE_VERSION: ${{ needs.build.outputs.version }}
+          SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
         run: |
-          dsbuilder preview-plugin publish --platform compose \
-            --from integration-core/preview-compose-plugin/build/distributions/preview-compose-plugin.zip \
-            --api-url "$DSB_API_URL" --channel "$CORE_CHANNEL"
-
-      - name: Publish
-        if: env.APPLY == 'true'
+          archive=preview-compose-plugin.zip
+          printf '%s  %s\n' "$ZIP_SHA256" "$archive" | sha256sum --check --strict
+          manifest=$(unzip -p "$archive" preview-plugin.json)
+          jq -e --arg sha "$SOURCE_SHA" --arg version "$CORE_VERSION" \
+            '.commit == $sha and .coreRelease == {libraryId:"uikit-compose",platform:"compose",version:$version}' \
+            <<< "$manifest" >/dev/null
+          build_id=$(jq -er '.version | select(test("^[0-9a-f]{12}$"))' <<< "$manifest")
+          meta_sha=$(unzip -p "$archive" api-meta.json | sha256sum | cut -d ' ' -f1)
+          jq -e --arg meta_sha "$meta_sha" '.apiMetaSha256 == $meta_sha' <<< "$manifest" >/dev/null
+          echo "build_id=$build_id" >> "$GITHUB_OUTPUT"
+          echo "meta_sha=$meta_sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install pinned dsbuilder CLI
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLI_VERSION: ${{ vars.DSB_CORE_RELEASE_CLI_VERSION }}
         run: |
-          dsbuilder preview-plugin publish --platform compose \
-            --from integration-core/preview-compose-plugin/build/distributions/preview-compose-plugin.zip \
-            --api-url "$DSB_API_URL" --channel "$CORE_CHANNEL" --apply
+          cli_dir="$RUNNER_TEMP/dsbuilder"
+          mkdir -p "$cli_dir"
+          gh release download "$CLI_VERSION" --repo salute-developers/design-system-builder \
+            --pattern dsbuilder-cli-jvm.zip --dir "$cli_dir"
+          unzip -q "$cli_dir/dsbuilder-cli-jvm.zip" -d "$cli_dir"
+          echo "$cli_dir/cli-jvm/bin" >> "$GITHUB_PATH"
+      # Compare push runs after entering the queue. An unrelated push has no preview run.
+      - name: Skip superseded develop builds
+        id: freshness
+        if: needs.prepare.outputs.source == 'develop'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish-preview-plugin.yml/runs?branch=develop&event=push&per_page=100" |
+            jq -er '.workflow_runs | map(.run_number) | max | select(type == "number")')
+          if (( latest > GITHUB_RUN_NUMBER )); then
+            echo "A newer develop push triggered run #$latest. Skipping publication." >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif (( latest < GITHUB_RUN_NUMBER )); then
+            echo "Cannot confirm current develop run #$GITHUB_RUN_NUMBER" >&2
+            exit 1
+          fi
+      - name: Dry run and publish
+        if: steps.freshness.outputs.skip != 'true'
+        env:
+          DSB_API_URL: ${{ secrets.DSB_API_URL }}
+          DSBUILDER_CLIENT_ID: ${{ secrets.DSB_CLIENT_ID }}
+          DSBUILDER_CLIENT_SECRET: ${{ secrets.DSB_CLIENT_SECRET }}
+          APPLY: ${{ needs.prepare.outputs.apply }}
+          SOURCE: ${{ needs.prepare.outputs.source }}
+          SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
+          PR: ${{ needs.prepare.outputs.pull_request }}
+          CHANNEL: ${{ needs.prepare.outputs.channel }}
+        run: |
+          : "${DSB_API_URL:?Missing DS Builder API URL}"
+          : "${DSBUILDER_CLIENT_ID:?Missing DS Builder client ID}"
+          : "${DSBUILDER_CLIENT_SECRET:?Missing DS Builder client secret}"
+          args=(preview-plugin publish --platform compose --from preview-compose-plugin.zip
+            --api-url "$DSB_API_URL" --channel "$CHANNEL" --source "$SOURCE")
+          if [[ "$SOURCE" == pull-request ]]; then args+=(--pull-request "$PR" --source-commit "$SOURCE_SHA"); fi
+          dsbuilder "${args[@]}"
+          if [[ "$APPLY" == true ]]; then dsbuilder "${args[@]}" --apply; fi
+      - name: Record published coordinates
+        if: steps.freshness.outputs.skip != 'true'
+        env:
+          TARGET: ${{ matrix.target }}
+          SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
+          SOURCE: ${{ needs.prepare.outputs.source }}
+          PR: ${{ needs.prepare.outputs.pull_request }}
+          CHANNEL: ${{ needs.prepare.outputs.channel }}
+          CORE_VERSION: ${{ needs.build.outputs.version }}
+          BUILD_ID: ${{ steps.archive.outputs.build_id }}
+          META_SHA: ${{ steps.archive.outputs.meta_sha }}
+          APPLY: ${{ needs.prepare.outputs.apply }}
+        run: |
+          printf 'Compose preview · %s / %s\n\nSource: %s\n\nPR: %s\n\nCommit: `%s`\n\nCore: `%s`\n\nBuild: `%s`\n\nMeta SHA-256: `%s`\n\nApplied: %s\n' \
+            "$TARGET" "$CHANNEL" "$SOURCE" "${PR:--}" "$SOURCE_SHA" "$CORE_VERSION" "$BUILD_ID" "$META_SHA" "$APPLY" \
+            >> "$GITHUB_STEP_SUMMARY"
