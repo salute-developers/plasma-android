@@ -110,14 +110,16 @@ jobs:
           VERSION: ${{ needs.publish-uikit.outputs.version }}
         run: bash .github/scripts/compose-central-release.sh wait "$DEPLOYMENT" "$VERSION"
 
-  publish-preview:
-    needs: [publish-uikit, confirm-central]
-    permissions:
-      actions: read
-      contents: read
-      pull-requests: read
-    uses: ./.github/workflows/publish-preview-plugin.yml
-    with:
-      release_tag: ${{ needs.publish-uikit.outputs.tag }}
-      release_sha: ${{ needs.publish-uikit.outputs.sha }}
-      release_version: ${{ needs.publish-uikit.outputs.version }}
+      - name: Record the confirmed release for preview publication
+        env:
+          TAG: ${{ needs.publish-uikit.outputs.tag }}
+          SHA: ${{ needs.publish-uikit.outputs.sha }}
+          VERSION: ${{ needs.publish-uikit.outputs.version }}
+        run: |
+          jq -cn --arg tag "$TAG" --arg sha "$SHA" --arg version "$VERSION" \
+            '{tag:$tag, sha:$sha, version:$version}' > "$RUNNER_TEMP/request.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compose-preview-request-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/request.json
+          if-no-files-found: error

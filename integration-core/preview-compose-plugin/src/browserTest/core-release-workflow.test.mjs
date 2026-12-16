@@ -34,16 +34,18 @@ const prepare = (patch = {}, pr = {state: 'OPEN', isCrossRepository: false, head
         GITHUB_EVENT_NAME: 'push', GITHUB_REF: 'refs/heads/develop', GITHUB_SHA: sha, GITHUB_OUTPUT: output,
         GITHUB_REPOSITORY: 'salute-developers/plasma-android', CLI_VERSION: 'cli-v1.2.3', DEV_ENABLED: 'true',
         PROM_ENABLED: '', PR: request.number, APPLY: String(request.apply), RUNNER_TEMP: directory,
-        RELEASE_TAG: '', RELEASE_SHA: '', RELEASE_VERSION: '', ...patch};
+        UPSTREAM_WORKFLOW: '.github/workflows/request-preview-plugin.yml', ...patch};
     if (env.GITHUB_EVENT_NAME === 'workflow_run') {
         const receiver = join(directory, 'compose-preview-request');
-        const pinScript = requestWorkflow.split('        run: |\n')[1].split('\n      - uses:')[0]
-            .split('\n').map(line => line.slice(10)).join('\n');
-        const pin = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', pinScript], {encoding: 'utf8', env});
-        if (pin.status !== 0) return {...pin, values: {}};
-        assert.deepEqual(JSON.parse(readFileSync(join(directory, 'request.json'), 'utf8')), {
-            number: request.number, sha: pr.headRefOid, apply: request.apply,
-        });
+        if (env.UPSTREAM_WORKFLOW === '.github/workflows/request-preview-plugin.yml') {
+            const pinScript = requestWorkflow.split('        run: |\n')[1].split('\n      - uses:')[0]
+                .split('\n').map(line => line.slice(10)).join('\n');
+            const pin = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', pinScript], {encoding: 'utf8', env});
+            if (pin.status !== 0) return {...pin, values: {}};
+            assert.deepEqual(JSON.parse(readFileSync(join(directory, 'request.json'), 'utf8')), {
+                number: request.number, sha: pr.headRefOid, apply: request.apply,
+            });
+        }
         mkdirSync(receiver);
         writeFileSync(join(receiver, 'request.json'), JSON.stringify(request));
     }
@@ -53,7 +55,9 @@ const prepare = (patch = {}, pr = {state: 'OPEN', isCrossRepository: false, head
 });
 
 test('develop publishes the pinned checkout only to dev', () => {
-    assert.deepEqual(prepare().values, {source: 'develop', sha, channel: 'dev', pull_request: '', apply: 'true', targets: '["dev"]'});
+    assert.deepEqual(prepare().values, {
+        source: 'develop', sha, channel: 'dev', pull_request: '', apply: 'true', targets: '["dev"]', release_version: '',
+    });
     assert.equal(prepare({DEV_ENABLED: ''}).values.targets, '[]');
     assert.notEqual(prepare({CLI_VERSION: ''}).status, 0);
 });
@@ -61,7 +65,7 @@ test('develop publishes the pinned checkout only to dev', () => {
 test('manual publication pins an open same-repository PR and can only target dev', () => {
     const input = {GITHUB_EVENT_NAME: 'workflow_run', PROM_ENABLED: 'true'};
     assert.deepEqual(prepare(input).values, {
-        source: 'pull-request', sha: prSha, channel: 'dev', pull_request: '42', apply: 'false', targets: '["dev"]',
+        source: 'pull-request', sha: prSha, channel: 'dev', pull_request: '42', apply: 'false', targets: '["dev"]', release_version: '',
     });
     assert.notEqual(prepare({...input, GITHUB_REF: 'refs/heads/topic'}).status, 0);
     assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: true, headRefOid: prSha}).status, 0);
@@ -75,14 +79,19 @@ test('manual publication pins an open same-repository PR and can only target dev
 });
 
 test('the confirmed release can target both environments with one SHA', () => {
-    const input = {GITHUB_EVENT_NAME: 'repository_dispatch', RELEASE_TAG: 'release-11-11-2026', RELEASE_SHA: sha,
-        RELEASE_VERSION: '0.58.0', PROM_ENABLED: 'true'};
-    assert.equal(prepare(input).values.targets, '["dev","prom"]');
-    assert.equal(prepare(input).values.channel, 'stable');
-    assert.equal(prepare({...input, DEV_ENABLED: ''}).values.targets, '["prom"]');
-    assert.notEqual(prepare({...input, RELEASE_TAG: 'develop'}).status, 0);
-    assert.match(release, /needs: \[publish-uikit, confirm-central\]/);
-    assert.match(release, /release_sha: \$\{\{ needs\.publish-uikit\.outputs\.sha \}\}/);
+    const input = {GITHUB_EVENT_NAME: 'workflow_run', UPSTREAM_WORKFLOW: '.github/workflows/publish-uikit-compose-release.yml',
+        PROM_ENABLED: 'true'};
+    const request = {tag: 'release-11-11-2026', sha, version: '0.58.0'};
+    assert.deepEqual(prepare(input, undefined, request).values, {
+        source: 'release', sha, channel: 'stable', pull_request: '', apply: 'true', targets: '["dev","prom"]',
+        release_version: '0.58.0',
+    });
+    assert.equal(prepare({...input, DEV_ENABLED: ''}, undefined, request).values.targets, '["prom"]');
+    assert.notEqual(prepare(input, undefined, {...request, tag: 'develop'}).status, 0);
+    assert.notEqual(prepare(input, undefined, {...request, version: '0.58.0-dev'}).status, 0);
+    assert.match(release, /compose-central-release\.sh wait[\s\S]*Record the confirmed release for preview publication/);
+    assert.match(release, /SHA: \$\{\{ needs\.publish-uikit\.outputs\.sha \}\}/);
+    assert.doesNotMatch(workflow, /^  workflow_call:/m);
     assert.match(workflow, /fail-fast: false/);
     assert.match(workflow, /artifact-ids: \$\{\{ needs\.build\.outputs\.artifact_id \}\}/);
     assert.doesNotMatch(workflow.split('\n  publish:')[0], /secrets\./);
@@ -95,7 +104,7 @@ test('publication reads only the named secrets from the target environment', () 
         'DSB_API_URL', 'DSB_CLIENT_ID', 'DSB_CLIENT_SECRET',
     ]);
     assert.doesNotMatch(workflow, /secrets\s*\[/);
-    assert.doesNotMatch(release.split('\n  publish-preview:')[1], /secrets:/);
+    assert.doesNotMatch(release, /secrets:\s*inherit/);
 });
 
 const central = (args, response, code = 0) => temporary(directory => {

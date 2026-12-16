@@ -15,20 +15,9 @@ on:
       - '.github/scripts/check-preview-contract.sh'
       - '.github/workflows/publish-preview-plugin.yml'
   workflow_run:
-    workflows: [Publish Compose preview plugin]
+    workflows: [Publish Compose preview plugin, Publish UIKit Compose Release]
     types: [completed]
     branches: [main, develop]
-  workflow_call:
-    inputs:
-      release_tag:
-        type: string
-        required: true
-      release_sha:
-        type: string
-        required: true
-      release_version:
-        type: string
-        required: true
 
 defaults:
   run:
@@ -43,9 +32,12 @@ jobs:
     if: >-
       github.event_name != 'workflow_run' ||
       (github.event.workflow_run.conclusion == 'success' &&
-       github.event.workflow_run.event == 'workflow_dispatch' &&
        github.event.workflow_run.head_repository.full_name == github.repository &&
-       github.event.workflow_run.path == '.github/workflows/request-preview-plugin.yml')
+       ((github.event.workflow_run.path == '.github/workflows/request-preview-plugin.yml' &&
+         github.event.workflow_run.event == 'workflow_dispatch') ||
+        (github.event.workflow_run.path == '.github/workflows/publish-uikit-compose-release.yml' &&
+         github.event.workflow_run.head_branch == 'main' &&
+         (github.event.workflow_run.event == 'workflow_dispatch' || github.event.workflow_run.event == 'repository_dispatch'))))
     runs-on: ubuntu-latest
     permissions:
       actions: read
@@ -58,6 +50,7 @@ jobs:
       pull_request: ${{ steps.source.outputs.pull_request }}
       apply: ${{ steps.source.outputs.apply }}
       targets: ${{ steps.source.outputs.targets }}
+      release_version: ${{ steps.source.outputs.release_version }}
     steps:
       - uses: actions/download-artifact@v5
         if: github.event_name == 'workflow_run'
@@ -70,9 +63,7 @@ jobs:
         id: source
         env:
           GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ inputs.release_tag }}
-          RELEASE_SHA: ${{ inputs.release_sha }}
-          RELEASE_VERSION: ${{ inputs.release_version }}
+          UPSTREAM_WORKFLOW: ${{ github.event.workflow_run.path }}
           DEV_ENABLED: ${{ vars.DSB_PUBLISH_DEV_ENABLED }}
           PROM_ENABLED: ${{ vars.DSB_PUBLISH_PROM_ENABLED }}
           CLI_VERSION: ${{ vars.DSB_CORE_RELEASE_CLI_VERSION }}
@@ -82,11 +73,14 @@ jobs:
           channel=dev
           apply=true
           pr=
+          release_version=
           targets=()
-          if [[ -n "$RELEASE_SHA" ]]; then
-            [[ "$RELEASE_TAG" =~ ^release-[0-9]{2}-[0-9]{2}-[0-9]{4}$ ]] || exit 1
-            [[ "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ && "$RELEASE_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
-            source=release; sha="$RELEASE_SHA"; channel=stable
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run && "$UPSTREAM_WORKFLOW" == .github/workflows/publish-uikit-compose-release.yml ]]; then
+            request="$RUNNER_TEMP/compose-preview-request/request.json"
+            jq -e '.tag | strings | test("^release-[0-9]{2}-[0-9]{2}-[0-9]{4}$")' "$request" >/dev/null
+            sha=$(jq -er '.sha | strings | select(test("^[0-9a-f]{40}$"))' "$request")
+            release_version=$(jq -er '.version | strings | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' "$request")
+            source=release; channel=stable
             if [[ "$DEV_ENABLED" == true ]]; then targets+=(dev); fi
             if [[ "$PROM_ENABLED" == true ]]; then targets+=(prom); fi
           elif [[ "$GITHUB_EVENT_NAME" == workflow_run ]]; then
@@ -113,6 +107,7 @@ jobs:
             echo "pull_request=$pr"
             echo "apply=$apply"
             echo "targets=$target_json"
+            echo "release_version=$release_version"
           } >> "$GITHUB_OUTPUT"
 
   build:
@@ -144,7 +139,7 @@ jobs:
           SOURCE: ${{ needs.prepare.outputs.source }}
           SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
           PR: ${{ needs.prepare.outputs.pull_request }}
-          RELEASE_VERSION: ${{ inputs.release_version }}
+          RELEASE_VERSION: ${{ needs.prepare.outputs.release_version }}
         run: |
           [[ "$(git rev-parse HEAD)" == "$SOURCE_SHA" ]] || exit 1
           base_version=$(python3 -c 'from pathlib import Path; v=dict(line.split("=",1) for line in Path("sdds-core/uikit-compose/gradle.properties").read_text().splitlines() if "=" in line); print(".".join(v[k].strip() for k in ["versionMajor","versionMinor","versionPatch"]))')
