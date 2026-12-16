@@ -130,3 +130,49 @@ test('Central must report PUBLISHED for the expected deployment and exact UIKit 
     assert.notEqual(central(args, status('PUBLISHED', coordinate, 'different-deployment')).status, 0);
     assert.notEqual(central(args, status('FAILED', coordinate)).status, 0);
 });
+
+const publishJob = workflow.split('\n  publish:\n')[1];
+const freshnessScript = publishJob.split('        id: freshness\n')[1].split('        run: |\n')[1]
+    .split('\n      - name:')[0].split('\n').map(line => line.slice(10)).join('\n');
+
+function checkFreshness(numbers, code = 0) {
+    return temporary(directory => {
+        const output = join(directory, 'output');
+        const summary = join(directory, 'summary');
+        writeFileSync(output, '');
+        writeFileSync(summary, '');
+        writeFileSync(join(directory, 'gh'), `#!/bin/sh
+test "$1" = api || exit 2
+test "$2" = "repos/org/repo/actions/workflows/publish-preview-plugin.yml/runs?branch=develop&event=push&per_page=100" || exit 3
+echo "$MOCK_RESPONSE"
+exit "$MOCK_CODE"
+`, {mode: 0o755});
+        const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', freshnessScript], {
+            encoding: 'utf8',
+            env: {...process.env, PATH: `${directory}:${process.env.PATH}`, GITHUB_RUN_NUMBER: '42',
+                GITHUB_REPOSITORY: 'org/repo', GITHUB_OUTPUT: output, GITHUB_STEP_SUMMARY: summary,
+                MOCK_RESPONSE: JSON.stringify({workflow_runs: numbers.map(run_number => ({run_number}))}),
+                MOCK_CODE: String(code)},
+        });
+        return {status: result.status, output: readFileSync(output, 'utf8'), summary: readFileSync(summary, 'utf8')};
+    });
+}
+
+test('publish queues per environment and only develop skips superseded pushes', () => {
+    assert.match(publishJob, /concurrency:\n      group: preview-publish-\$\{\{ matrix.target \}\}\n      queue: max/);
+    assert.match(publishJob, /id: freshness\n        if: needs.prepare.outputs.source == 'develop'/);
+    for (const step of ['Dry run and publish', 'Record published coordinates']) {
+        assert.ok(publishJob.includes(`- name: ${step}\n        if: steps.freshness.outputs.skip != 'true'`));
+    }
+    assert.deepEqual(checkFreshness([42, 41]), {status: 0, output: '', summary: ''});
+    const old = checkFreshness([42, 43, 41]);
+    assert.equal(old.status, 0);
+    assert.equal(old.output, 'skip=true\n');
+    assert.match(old.summary, /#43/);
+});
+
+test('develop publication fails closed when the run list is unavailable or stale', () => {
+    assert.notEqual(checkFreshness([]).status, 0);
+    assert.notEqual(checkFreshness([41]).status, 0);
+    assert.notEqual(checkFreshness([42], 1).status, 0);
+});

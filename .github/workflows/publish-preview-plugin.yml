@@ -171,8 +171,14 @@ jobs:
         target: ${{ fromJSON(needs.prepare.outputs.targets) }}
     runs-on: ubuntu-latest
     environment: preview-${{ matrix.target }}
+    permissions:
+      actions: read
+      contents: read
+    concurrency:
+      group: preview-publish-${{ matrix.target }}
+      queue: max
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v5
         with:
           artifact-ids: ${{ needs.build.outputs.artifact_id }}
           merge-multiple: true
@@ -209,7 +215,24 @@ jobs:
             --pattern dsbuilder-cli-jvm.zip --dir "$cli_dir"
           unzip -q "$cli_dir/dsbuilder-cli-jvm.zip" -d "$cli_dir"
           echo "$cli_dir/cli-jvm/bin" >> "$GITHUB_PATH"
+      # Compare push runs after entering the queue. An unrelated push has no preview run.
+      - name: Skip superseded develop builds
+        id: freshness
+        if: needs.prepare.outputs.source == 'develop'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish-preview-plugin.yml/runs?branch=develop&event=push&per_page=100" |
+            jq -er '.workflow_runs | map(.run_number) | max | select(type == "number")')
+          if (( latest > GITHUB_RUN_NUMBER )); then
+            echo "A newer develop push triggered run #$latest. Skipping publication." >> "$GITHUB_STEP_SUMMARY"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif (( latest < GITHUB_RUN_NUMBER )); then
+            echo "Cannot confirm current develop run #$GITHUB_RUN_NUMBER" >&2
+            exit 1
+          fi
       - name: Dry run and publish
+        if: steps.freshness.outputs.skip != 'true'
         env:
           DSB_API_URL: ${{ secrets.DSB_API_URL }}
           DSBUILDER_CLIENT_ID: ${{ secrets.DSB_CLIENT_ID }}
@@ -229,6 +252,7 @@ jobs:
           dsbuilder "${args[@]}"
           if [[ "$APPLY" == true ]]; then dsbuilder "${args[@]}" --apply; fi
       - name: Record published coordinates
+        if: steps.freshness.outputs.skip != 'true'
         env:
           TARGET: ${{ matrix.target }}
           SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
