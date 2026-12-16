@@ -27,6 +27,7 @@ data class TabItemUiState(
     val selected: Boolean = false,
     val enabled: Boolean = true,
     val startIcon: Boolean = false,
+    val action: Boolean = false,
 ) : UiState {
     override fun updateVariant(appearance: String, variant: String): UiState {
         return copy(appearance = appearance, variant = variant)
@@ -55,6 +56,11 @@ object TabItemStory : ComposeBaseStory<TabItemUiState, TabItemStyle>(
                 { Icon(painter = rememberVectorPainter(SddsIcons.Plasma24), contentDescription = "") }
             } else {
                 null
+            },
+            action = style.actionIconSource?.takeIf { state.action }?.let { source ->
+                {
+                    Icon(source = source, contentDescription = "")
+                }
             },
             content = { Text(state.label) },
         )

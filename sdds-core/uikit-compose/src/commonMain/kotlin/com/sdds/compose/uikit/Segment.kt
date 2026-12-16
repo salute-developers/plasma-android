@@ -5,9 +5,12 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
@@ -16,6 +19,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.takeOrElse
 import com.sdds.compose.uikit.graphics.brush.asBrush
 import com.sdds.compose.uikit.interactions.getValueAsState
 import com.sdds.compose.uikit.internal.segment.getSegmentDpAsState
@@ -113,7 +117,8 @@ fun SegmentHorizontal(
                 top = paddingTop,
                 bottom = paddingBottom,
             )
-            .then(stretchModifier),
+            .then(stretchModifier)
+            .height(IntrinsicSize.Min),
         horizontalArrangement = Arrangement.spacedBy(gap.toArrangementSpacing()),
     ) {
         CompositionLocalProvider(
@@ -128,8 +133,8 @@ fun SegmentHorizontal(
                     is SegmentItem.Divider -> {
                         Box(
                             Modifier.padding(
-                                top = dividerPaddingStart,
-                                bottom = dividerPaddingEnd,
+                                top = dividerPaddingStart.takeOrElse { 0.dp },
+                                bottom = dividerPaddingEnd.takeOrElse { 0.dp },
                             ),
                         ) {
                             item.content.invoke()
@@ -230,7 +235,8 @@ fun SegmentVertical(
                 end = paddingEnd,
                 top = paddingTop,
                 bottom = paddingBottom,
-            ),
+            )
+            .width(IntrinsicSize.Max),
         verticalArrangement = Arrangement.spacedBy(gap.toArrangementSpacing()),
     ) {
         CompositionLocalProvider(
@@ -244,8 +250,8 @@ fun SegmentVertical(
                     is SegmentItem.Divider -> {
                         Box(
                             Modifier.padding(
-                                start = dividerPaddingStart,
-                                end = dividerPaddingEnd,
+                                start = dividerPaddingStart.takeOrElse { 0.dp },
+                                end = dividerPaddingEnd.takeOrElse { 0.dp },
                             ),
                         ) {
                             item.content.invoke()
