@@ -1,4 +1,4 @@
-name: Publish Compose preview plugin
+name: Build and publish Compose preview plugin
 
 on:
   push:
@@ -14,16 +14,10 @@ on:
       - '.github/actions/prepare-android-env/**'
       - '.github/scripts/check-preview-contract.sh'
       - '.github/workflows/publish-preview-plugin.yml'
-  workflow_dispatch:
-    inputs:
-      pull_request:
-        description: Номер открытого PR из этого репозитория
-        type: number
-        required: true
-      apply:
-        description: Опубликовать сборку после пробной отправки
-        type: boolean
-        default: false
+  workflow_run:
+    workflows: [Publish Compose preview plugin]
+    types: [completed]
+    branches: [main, develop]
   workflow_call:
     inputs:
       release_tag:
@@ -46,7 +40,17 @@ permissions:
 
 jobs:
   prepare:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'workflow_dispatch' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.path == '.github/workflows/request-preview-plugin.yml')
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
     outputs:
       source: ${{ steps.source.outputs.source }}
       sha: ${{ steps.source.outputs.sha }}
@@ -55,12 +59,17 @@ jobs:
       apply: ${{ steps.source.outputs.apply }}
       targets: ${{ steps.source.outputs.targets }}
     steps:
+      - uses: actions/download-artifact@v5
+        if: github.event_name == 'workflow_run'
+        with:
+          name: compose-preview-request-${{ github.event.workflow_run.run_attempt }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compose-preview-request
       - name: Resolve publication source
         id: source
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ inputs.pull_request }}
-          INPUT_APPLY: ${{ inputs.apply }}
           RELEASE_TAG: ${{ inputs.release_tag }}
           RELEASE_SHA: ${{ inputs.release_sha }}
           RELEASE_VERSION: ${{ inputs.release_version }}
@@ -72,6 +81,7 @@ jobs:
           sha="$GITHUB_SHA"
           channel=dev
           apply=true
+          pr=
           targets=()
           if [[ -n "$RELEASE_SHA" ]]; then
             [[ "$RELEASE_TAG" =~ ^release-[0-9]{2}-[0-9]{2}-[0-9]{4}$ ]] || exit 1
@@ -79,12 +89,14 @@ jobs:
             source=release; sha="$RELEASE_SHA"; channel=stable
             if [[ "$DEV_ENABLED" == true ]]; then targets+=(dev); fi
             if [[ "$PROM_ENABLED" == true ]]; then targets+=(prom); fi
-          elif [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
-            [[ "$GITHUB_REF" == refs/heads/main || "$GITHUB_REF" == refs/heads/develop ]] || exit 1
-            [[ "$PR" =~ ^[1-9][0-9]*$ ]] || exit 1
-            sha=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json state,isCrossRepository,headRefOid \
-              | jq -er 'select(.state == "OPEN" and .isCrossRepository == false).headRefOid')
-            source=pull-request; apply="$INPUT_APPLY"; targets+=(dev)
+          elif [[ "$GITHUB_EVENT_NAME" == workflow_run ]]; then
+            request="$RUNNER_TEMP/compose-preview-request/request.json"
+            pr=$(jq -er '.number | strings | select(test("^[1-9][0-9]*$"))' "$request")
+            sha=$(jq -er '.sha | strings | select(test("^[0-9a-f]{40}$"))' "$request")
+            apply=$(jq -er '.apply | booleans | tostring' "$request")
+            gh pr view "$pr" --repo "$GITHUB_REPOSITORY" --json state,isCrossRepository,headRefOid \
+              | jq -e --arg sha "$sha" '.state == "OPEN" and .isCrossRepository == false and .headRefOid == $sha' >/dev/null
+            source=pull-request; targets+=(dev)
           elif [[ "$GITHUB_EVENT_NAME" == push && "$DEV_ENABLED" == true ]]; then
             targets+=(dev)
           fi
@@ -98,7 +110,7 @@ jobs:
             echo "source=$source"
             echo "sha=$sha"
             echo "channel=$channel"
-            echo "pull_request=$PR"
+            echo "pull_request=$pr"
             echo "apply=$apply"
             echo "targets=$target_json"
           } >> "$GITHUB_OUTPUT"
@@ -107,7 +119,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.targets != '[]'
     runs-on: ubuntu-latest
-    # This job can execute PR code in a run dispatched from the default branch.
+    # PR builds use workflow_run, and this job also opts out of cache reads.
     cache-mode: none
     outputs:
       artifact_id: ${{ steps.upload.outputs.artifact-id }}

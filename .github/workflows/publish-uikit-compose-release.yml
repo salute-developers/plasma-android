@@ -113,6 +113,7 @@ jobs:
   publish-preview:
     needs: [publish-uikit, confirm-central]
     permissions:
+      actions: read
       contents: read
       pull-requests: read
     uses: ./.github/workflows/publish-preview-plugin.yml

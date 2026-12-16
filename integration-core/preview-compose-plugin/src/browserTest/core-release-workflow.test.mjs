@@ -1,12 +1,13 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import {readFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 
 const workflow = readFileSync(new URL('../../../../.github/workflows/publish-preview-plugin.yml', import.meta.url), 'utf8');
+const requestWorkflow = readFileSync(new URL('../../../../.github/workflows/request-preview-plugin.yml', import.meta.url), 'utf8');
 const release = readFileSync(new URL('../../../../.github/workflows/publish-uikit-compose-release.yml', import.meta.url), 'utf8');
 const centralScript = fileURLToPath(new URL('../../../../.github/scripts/compose-central-release.sh', import.meta.url));
 const prepareScript = workflow.split('        run: |\n')[1].split('\n  build:')[0]
@@ -24,15 +25,29 @@ function temporary(run) {
     }
 }
 
-const prepare = (patch = {}, pr = {state: 'OPEN', isCrossRepository: false, headRefOid: prSha}) => temporary(directory => {
+const prepare = (patch = {}, pr = {state: 'OPEN', isCrossRepository: false, headRefOid: prSha}, request = {
+    number: '42', sha: prSha, apply: false,
+}) => temporary(directory => {
     const output = join(directory, 'output');
     writeFileSync(join(directory, 'gh'), '#!/bin/sh\nprintf "%s\\n" "$MOCK_PR"\n', {mode: 0o755});
-    const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', prepareScript], {
-        encoding: 'utf8', env: {...process.env, PATH: `${directory}:${process.env.PATH}`, MOCK_PR: JSON.stringify(pr),
-            GITHUB_EVENT_NAME: 'push', GITHUB_REF: 'refs/heads/develop', GITHUB_SHA: sha, GITHUB_OUTPUT: output,
-            GITHUB_REPOSITORY: 'salute-developers/plasma-android', CLI_VERSION: 'cli-v1.2.3', DEV_ENABLED: 'true',
-            PROM_ENABLED: '', PR: '', INPUT_APPLY: '', RELEASE_TAG: '', RELEASE_SHA: '', RELEASE_VERSION: '', ...patch},
-    });
+    const env = {...process.env, PATH: `${directory}:${process.env.PATH}`, MOCK_PR: JSON.stringify(pr),
+        GITHUB_EVENT_NAME: 'push', GITHUB_REF: 'refs/heads/develop', GITHUB_SHA: sha, GITHUB_OUTPUT: output,
+        GITHUB_REPOSITORY: 'salute-developers/plasma-android', CLI_VERSION: 'cli-v1.2.3', DEV_ENABLED: 'true',
+        PROM_ENABLED: '', PR: request.number, APPLY: String(request.apply), RUNNER_TEMP: directory,
+        RELEASE_TAG: '', RELEASE_SHA: '', RELEASE_VERSION: '', ...patch};
+    if (env.GITHUB_EVENT_NAME === 'workflow_run') {
+        const receiver = join(directory, 'compose-preview-request');
+        const pinScript = requestWorkflow.split('        run: |\n')[1].split('\n      - uses:')[0]
+            .split('\n').map(line => line.slice(10)).join('\n');
+        const pin = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', pinScript], {encoding: 'utf8', env});
+        if (pin.status !== 0) return {...pin, values: {}};
+        assert.deepEqual(JSON.parse(readFileSync(join(directory, 'request.json'), 'utf8')), {
+            number: request.number, sha: pr.headRefOid, apply: request.apply,
+        });
+        mkdirSync(receiver);
+        writeFileSync(join(receiver, 'request.json'), JSON.stringify(request));
+    }
+    const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', prepareScript], {encoding: 'utf8', env});
     return {...result, values: result.status === 0 ? Object.fromEntries(readFileSync(output, 'utf8').trim()
         .split('\n').map(line => line.split('='))) : {}};
 });
@@ -44,13 +59,17 @@ test('develop publishes the pinned checkout only to dev', () => {
 });
 
 test('manual publication pins an open same-repository PR and can only target dev', () => {
-    const input = {GITHUB_EVENT_NAME: 'workflow_dispatch', PR: '42', INPUT_APPLY: 'false', PROM_ENABLED: 'true'};
+    const input = {GITHUB_EVENT_NAME: 'workflow_run', PROM_ENABLED: 'true'};
     assert.deepEqual(prepare(input).values, {
         source: 'pull-request', sha: prSha, channel: 'dev', pull_request: '42', apply: 'false', targets: '["dev"]',
     });
     assert.notEqual(prepare({...input, GITHUB_REF: 'refs/heads/topic'}).status, 0);
     assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: true, headRefOid: prSha}).status, 0);
     assert.notEqual(prepare(input, {state: 'CLOSED', isCrossRepository: false, headRefOid: prSha}).status, 0);
+    assert.notEqual(prepare(input, {state: 'OPEN', isCrossRepository: false, headRefOid: sha}).status, 0);
+    assert.doesNotMatch(workflow, /^  workflow_dispatch:/m);
+    assert.match(workflow, /^  workflow_run:/m);
+    assert.doesNotMatch(requestWorkflow, /uses: actions\/checkout|\.\/gradlew|secrets\./);
     const build = workflow.split('\n  build:\n')[1].split('\n  publish:\n')[0];
     assert.match(build, /^    cache-mode: none$/m);
 });
