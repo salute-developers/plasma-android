@@ -8,7 +8,10 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import com.sdds.api.info.compose.ApiInfo
+import com.sdds.compose.uikit.graphics.brush.asStatefulBrush
+import com.sdds.compose.uikit.interactions.InteractiveColor
 import com.sdds.compose.uikit.interactions.StatefulValue
+import com.sdds.compose.uikit.interactions.asStatefulBrush
 import com.sdds.compose.uikit.interactions.asStatefulValue
 import com.sdds.compose.uikit.style.Style
 import com.sdds.compose.uikit.style.StyleBuilder
@@ -75,7 +78,14 @@ interface OverlayColorBuilder {
      * @see OverlayColors.backgroundColor
      */
     fun backgroundColor(backgroundColor: Color): OverlayColorBuilder =
-        backgroundColor(SolidColor(backgroundColor).asStatefulValue())
+        backgroundColor(backgroundColor.asStatefulBrush())
+
+    /**
+     * Устанавливает цвет [backgroundColor] фона компонента.
+     * @see OverlayColors.backgroundColor
+     */
+    fun backgroundColor(backgroundColor: InteractiveColor): OverlayColorBuilder =
+        backgroundColor(backgroundColor.asStatefulBrush())
 
     /**
      * Устанавливает цвет [backgroundColor] фона компонента.

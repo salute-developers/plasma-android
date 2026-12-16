@@ -6,8 +6,12 @@ import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
-import com.sdds.compose.uikit.interactions.getValue
-import com.sdds.compose.uikit.internal.common.background
+import com.sdds.compose.uikit.graphics.backgroundBrush
+import com.sdds.compose.uikit.motion.Motion
+import com.sdds.compose.uikit.motion.components.overlay.OverlayMotionStyle
+import com.sdds.compose.uikit.motion.components.overlay.rememberOverlayMotion
+import com.sdds.compose.uikit.motion.getBrushAsState
+import com.sdds.compose.uikit.motion.rememberMotionContext
 
 /**
  * Компонент Overlay.
@@ -26,9 +30,37 @@ fun Overlay(
     alpha: () -> Float = { 1f },
     content: @Composable BoxScope.() -> Unit = {},
 ) {
+    Overlay(
+        motion = rememberOverlayMotion(motionContext = rememberMotionContext(interactionSource)),
+        modifier = modifier,
+        style = style,
+        alpha = alpha,
+        content = content,
+    )
+}
+
+/**
+ * Компонент Overlay.
+ * Представляет собой стилизованный контейнер.
+ *
+ * @param motion объект анимаций
+ * @param modifier модификатор
+ * @param style стиль компонента
+ * @param alpha непрозрачность
+ * @param content контент
+ */
+@Composable
+fun Overlay(
+    motion: Motion<OverlayMotionStyle>,
+    modifier: Modifier = Modifier,
+    style: OverlayStyle = LocalOverlayStyle.current,
+    alpha: () -> Float = { 1f },
+    content: @Composable BoxScope.() -> Unit = {},
+) {
+    val bg = style.colors.backgroundColor.getBrushAsState(motion.context, motion.style.backgroundColor)
     Box(
         modifier = modifier
-            .background(style.colors.backgroundColor.getValue(interactionSource), alpha = alpha),
+            .backgroundBrush({ bg.value }, alphaProducer = alpha),
         content = content,
     )
 }
