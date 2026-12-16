@@ -1,0 +1,41 @@
+name: Publish Compose preview plugin
+
+on:
+  workflow_dispatch:
+    inputs:
+      pull_request:
+        description: Номер открытого PR из этого репозитория
+        type: number
+        required: true
+      apply:
+        description: Опубликовать сборку после пробной отправки
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  request:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pin the PR head
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pull_request }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          [[ "$GITHUB_REF" == refs/heads/main || "$GITHUB_REF" == refs/heads/develop ]] || exit 1
+          [[ "$PR" =~ ^[1-9][0-9]*$ && "$APPLY" =~ ^(true|false)$ ]] || exit 1
+          sha=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json state,isCrossRepository,headRefOid \
+            | jq -er 'select(.state == "OPEN" and .isCrossRepository == false).headRefOid')
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          jq -cn --arg number "$PR" --arg sha "$sha" --argjson apply "$APPLY" \
+            '{number:$number, sha:$sha, apply:$apply}' > "$RUNNER_TEMP/request.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compose-preview-request-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/request.json
+          if-no-files-found: error
