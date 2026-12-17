@@ -48,6 +48,10 @@
           "type": "string",
           "minLength": 1
         },
+        "configuration": {
+          "type": "string",
+          "minLength": 1
+        },
         "variations": {
           "type": "object",
           "additionalProperties": {
