@@ -1,0 +1,21 @@
+tokens/sdds.serv.compose/src/androidUnitTest/kotlin/com/sdds/serv/AvatarGroupMeasureTest.kt
+  s_6ac83df02af99e::t_87e33817e23981 1-31,33-71,73,75,78-81,85-95,97,99,102-105,109-114,117,119-120
+  s_6ac83df02af99e::t_3bc857b09beea6 72,74,76-77,82-84,96,98,100-101,106-108,115-116,118
+  s_6ac83df02af99e::t_2c72dacac881ac 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "7259f12b9ebabf98939f1cd838879b75e8570bd6",
+  "prompts": {},
+  "sessions": {
+    "s_6ac83df02af99e": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "2bd61503-4c8d-48dc-9f92-ec650be58cfc",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
