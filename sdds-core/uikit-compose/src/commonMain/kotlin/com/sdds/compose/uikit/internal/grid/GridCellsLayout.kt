@@ -17,8 +17,10 @@ import androidx.compose.ui.unit.dp
  *
  * Ширина ячейки считается делением ширины контейнера на [columns] с учётом зазоров, поэтому
  * все ячейки гарантированно равны (важно для стыковки фона диапазона). Если ширина не
- * ограничена, делить нечего: ячейки измеряются свободно, общая ширина берётся у самой широкой,
- * а горизонтальный зазор отбрасывается — колонки встают вплотную.
+ * ограничена, делить нечего: она берётся максимальной из intrinsic-ширин содержимого ячеек
+ * при предложенной высоте, а горизонтальный зазор отбрасывается — колонки встают вплотную.
+ * Отсюда требование к содержимому: оно обязано отвечать на intrinsic-измерения (обёртки вроде
+ * `BoxWithConstraints` intrinsic'ов не имеют).
  *
  * Тем, откуда берётся высота рядов, управляет [rowsHeight]:
  * - [GridRowsHeight.ByContent] — высота ячейки собственная, высота ряда — максимальная в ряду,
@@ -247,11 +249,14 @@ private class GridCellsMeasurePolicy(
         }
     }
 
+    // Натуральная ширина запрашивается через intrinsic'ы, а не пробным измерением: повторный
+    // вызов measure() на том же Measurable в одном проходе раскладки роняет процесс
+    // (IllegalStateException в MeasurePassDelegate.trackMeasurementByParent).
     private fun MeasureScope.looseCellWidth(
         measurables: List<Measurable>,
         constraints: Constraints,
     ): Int {
-        val loose = constraints.copy(minWidth = 0, minHeight = 0)
-        return measurables.maxOf { it.measure(loose).width }
+        val probeHeight = if (constraints.hasBoundedHeight) constraints.maxHeight else 0
+        return measurables.maxOf { it.maxIntrinsicWidth(probeHeight) }.coerceAtLeast(0)
     }
 }

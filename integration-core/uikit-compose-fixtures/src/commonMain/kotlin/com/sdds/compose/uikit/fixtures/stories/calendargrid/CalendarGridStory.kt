@@ -22,7 +22,9 @@ import com.sdds.compose.uikit.calendar.DaySelection
 import com.sdds.compose.uikit.fixtures.stories.CalendarGridUiStatePropertiesProducer
 import com.sdds.compose.uikit.fixtures.stories.CalendarGridUiStateTransformer
 import com.sdds.sandbox.ComponentKey
+import com.sdds.sandbox.StateValueTransformer
 import com.sdds.sandbox.Story
+import com.sdds.sandbox.StoryProperty
 import com.sdds.sandbox.StoryUiState
 import com.sdds.sandbox.UiState
 
@@ -43,7 +45,9 @@ import com.sdds.sandbox.UiState
 data class CalendarGridUiState(
     override val variant: String = "",
     override val appearance: String = "",
+    @StoryProperty(transformedBy = CalendarGridYearTransformer::class)
     val year: Int = 2026,
+    @StoryProperty(transformedBy = CalendarGridMonthTransformer::class)
     val month: Int = 11,
     val weekStartDay: DayOfWeek = DayOfWeek.MONDAY,
     val withToday: Boolean = true,
@@ -127,6 +131,23 @@ private fun nextDemoSelection(
     }
 }
 
+/**
+ * Ограничивает год, введённый в панели настроек.
+ *
+ * Границы уже, чем диапазон [DayDate] (1..9999), ровно на год с каждого края: сетка всегда
+ * 6×7 и добирает ряды днями соседей, поэтому январю 1-го года при неделе не с понедельника
+ * нужен нулевой год, а декабрю 9999-го — 10000-й, которые [DayDate] отвергает. Внутри
+ * 2..9998 произвольный месяц построим при любом начале недели.
+ */
+internal object CalendarGridYearTransformer : StateValueTransformer<Int, Int> {
+    override fun transform(input: Int): Int = input.coerceIn(MIN_SAFE_YEAR, MAX_SAFE_YEAR)
+}
+
+/** Ограничивает месяц, введённый в панели настроек: [CalendarMonth.of] принимает только 1..12. */
+internal object CalendarGridMonthTransformer : StateValueTransformer<Int, Int> {
+    override fun transform(input: Int): Int = input.coerceIn(MIN_MONTH, MAX_MONTH)
+}
+
 // Высота должна быть ограничена: строки сетки делят предложенное пространство шестью равными
 // долями, а токена размера ячейки в стиле нет. Значения ширины — как стилевой токен календаря.
 private val GRID_WIDTH = 336.dp
@@ -136,3 +157,9 @@ private val TODAY = DayDate(2026, 11, 19)
 
 // Диапазон для карточки компонента: в кадре остаются начало, середина и конец пояса.
 private val PREVIEW_RANGE = DaySelection.Range(DayDate(2026, 11, 19), DayDate(2026, 11, 25))
+
+// Годы, внутри которых любой месяц построим при любом начале недели (см. CalendarGridYearTransformer).
+private const val MIN_SAFE_YEAR = 2
+private const val MAX_SAFE_YEAR = 9998
+private const val MIN_MONTH = 1
+private const val MAX_MONTH = 12

@@ -40,6 +40,27 @@ internal val CalendarType.columnCount: Int
     }
 
 /**
+ * Дата-якорь для пересчёта страницы при смене уровня: [storedAnchor], если она всё ещё лежит на
+ * показанной странице [pageKey] уровня [displayedType], иначе первая дата этой страницы.
+ *
+ * Память нужна возврату с окна годов (design.md, Decision 17): страница окна несёт только
+ * двенадцатилетний интервал и исходный месяц не помнит, поэтому без якоря из памяти возврат
+ * показал бы начало окна вместо месяца, с которого поднимались. Пригодность сохранённой даты
+ * проверяется тем же ключом страницы, что и вся арифметика листания: «своя» дата — это ровно та,
+ * которая видна на текущей странице.
+ */
+internal fun levelSwitchAnchor(
+    displayedType: CalendarType,
+    pageKey: Int,
+    storedAnchor: DayDate?,
+): DayDate {
+    val pageStart = periodPageStart(pageKey, displayedType)
+    val remembered = storedAnchor ?: return pageStart
+    val onShownPage = periodPageKey(monthOrdinalOf(remembered), displayedType) == pageKey
+    return if (onShownPage) remembered else pageStart
+}
+
+/**
  * Область видимости ячейки дня: подпись — номер дня, чужеродность страницы берётся из
  * [CalendarDay.isOutOfMonth].
  */

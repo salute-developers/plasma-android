@@ -33,6 +33,7 @@ import androidx.compose.ui.unit.dp
 import com.sdds.compose.sandbox.ComposeBaseStory
 import com.sdds.compose.sandbox.styles.bottomsheet.Default
 import com.sdds.compose.sandbox.styles.bottomsheet.ModalBottomSheet
+import com.sdds.compose.sandbox.theme.SddsSandboxTheme
 import com.sdds.compose.uikit.Calendar
 import com.sdds.compose.uikit.CalendarSelectionMode
 import com.sdds.compose.uikit.CalendarStyle
@@ -84,6 +85,11 @@ import kotlinx.coroutines.launch
  * Настройка `seedSelection` задаёт выбор до первого тапа ([CalendarDemoSeedSelection]): без неё нельзя
  * увидеть, что [CalendarSelectionMode.None] запрещает только переходы по тапу и не отнимает заданный
  * снаружи выбор — переключение режима пересоздаёт состояние, и свой выбор к этому моменту уже потерян.
+ *
+ * Настройка `blockedDays` включает и выключает недоступные дни (`BLOCKED_DAYS_OF_MONTH` — 14-е и 15-е
+ * число). Она намеренно НЕ входит в `key(...)`: состояние остаётся прежним, поэтому доступность
+ * меняется на показанной странице и с сохранённым выбором — ровно тот сценарий, где предикат обязан
+ * быть наблюдаемым (design.md, Decision 23).
  */
 @StoryUiState
 data class CalendarUiState(
@@ -91,6 +97,7 @@ data class CalendarUiState(
     override val appearance: String = "",
     val withToday: Boolean = true,
     val limitedRange: Boolean = false,
+    val blockedDays: Boolean = true,
     val weekStartDay: DayOfWeek = DayOfWeek.MONDAY,
     val selectionMode: CalendarSelectionMode = CalendarSelectionMode.Single,
     val seedSelection: CalendarDemoSeedSelection = CalendarDemoSeedSelection.None,
@@ -137,8 +144,10 @@ object CalendarStory : ComposeBaseStory<CalendarUiState, CalendarStyle>(
                 initialSelection = state.seedSelection.selectionOf(currentMonth),
                 // Недоступные дни заданы числом месяца, а не полной датой: события и метки тоже
                 // привязаны к числу, иначе вне ноябрьской страницы недоступных дней не видно.
+                // Настройка переключается без пересоздания состояния — предикат обязан обновить
+                // приглушение и кликабельность дней на уже показанной странице.
                 isDayEnabled = { day ->
-                    day.dayOfMonth !in BLOCKED_DAYS_OF_MONTH
+                    !state.blockedDays || day.dayOfMonth !in BLOCKED_DAYS_OF_MONTH
                 },
             )
             val eventsByDay = state.events.eventsByDay(currentMonth)
@@ -457,7 +466,7 @@ private fun EventsSheet(
 ) {
     val bsStyle = ModalBottomSheet.Default.modify {
         colors {
-            backgroundColor(Color.White)
+            backgroundColor(SddsSandboxTheme.colors.surfaceDefaultSolidCard)
         }
     }.style()
     ModalBottomSheet(
@@ -478,6 +487,7 @@ private fun EventsSheet(
         },
     ) {
         Column(modifier = Modifier.navigationBarsPadding()) {
+            val color = SddsSandboxTheme.colors.textDefaultPrimary
             if (events.isEmpty()) {
                 Text(
                     text = "Событий нет",
@@ -487,6 +497,7 @@ private fun EventsSheet(
                         end = SHEET_HORIZONTAL_PADDING,
                         bottom = SHEET_VERTICAL_PADDING,
                     ),
+                    color = { color },
                 )
             } else {
                 events.forEach { event ->
@@ -505,7 +516,11 @@ private fun EventsSheet(
                                 .background(SolidColor(event.color), CircleShape),
                         )
                         Spacer(Modifier.width(SHEET_DOT_GAP))
-                        Text(text = event.title, maxLines = 1)
+                        Text(
+                            text = event.title,
+                            maxLines = 1,
+                            color = { color },
+                        )
                     }
                 }
             }
