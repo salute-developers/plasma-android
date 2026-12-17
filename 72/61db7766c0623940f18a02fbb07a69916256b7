@@ -1,0 +1,125 @@
+openspec/changes/add-calendar-grid/design.md
+  s_e4f552fb8114ab::t_db935923315c8d 283
+  s_e4f552fb8114ab::t_a8e7dd520ce1ef 282
+  s_e4f552fb8114ab::t_2382c47ad9ee62 536
+  s_e4f552fb8114ab::t_6af5550d143f99 537
+  s_e4f552fb8114ab::t_26adc5fb2001b9 525-526
+  s_e4f552fb8114ab::t_f4748bee18bf80 281
+  s_e4f552fb8114ab::t_afe9c61081c244 529-532
+  s_e4f552fb8114ab::t_16b397f0b0fd3a 550
+  s_e4f552fb8114ab::t_ebec9f490d357a 575
+  s_e4f552fb8114ab::t_1fa0fdeca71c1c 556
+  s_e4f552fb8114ab::t_de6b23f2828cfc 306-308
+  s_e4f552fb8114ab::t_25f92d7746f81f 400
+  s_e4f552fb8114ab::t_2621ccd370fde0 548-549,551-553
+  s_e4f552fb8114ab::t_ade9c9c298395e 545-547
+  s_e4f552fb8114ab::t_98db52767d5f2f 520-521,527-528,533-535,538-544,554-555,557-574,576
+  s_e4f552fb8114ab::t_bb7d49865518d5 524
+  s_d1063c341f694c::t_6b1cba6d210fdb 278-279
+  s_d1063c341f694c::t_cbfcc952847d90 280
+  s_e4f552fb8114ab::t_f5aff76a0353e2 408
+  s_e4f552fb8114ab::t_b02cb2bc359cc8 522-523
+sdds-core/uikit-compose/src/androidUnitTest/kotlin/com/sdds/compose/uikit/CalendarLevelAnchorTest.kt
+  s_d1063c341f694c::t_6e3b8579af442a 1-13,16,19-23,26-29,32-35,37-40,44-49,53,56-57,59-62,65-66,68-71,74-78,80-82,85,87-97
+  s_d1063c341f694c::t_bd74c9a2985489 14-15,17-18,24-25,30-31,36,41-43,50-52,54-55,58,63-64,67,72-73,79,83-84,86
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/calendar/CalendarUtils.kt
+  s_d1063c341f694c::t_63cf1572190d0b 42
+  s_d1063c341f694c::t_ee4993b85bf7ef 43-62
+openspec/changes/add-calendar-grid/tasks.md
+  s_e4f552fb8114ab::t_ca24672d6eaa32 99
+  s_e4f552fb8114ab::t_112e317d442c96 103
+  s_e4f552fb8114ab::t_da01c5f83b8eba 72
+  s_e4f552fb8114ab::t_ad740e66275149 106
+  s_e4f552fb8114ab::t_12b96de34c2c94 104
+  s_e4f552fb8114ab::t_547056fa681ae8 102
+  s_e4f552fb8114ab::t_e80cbf5a4ece85 105
+  s_e4f552fb8114ab::t_f147f97adea208 107
+  s_e4f552fb8114ab::t_90f993d0afa830 101
+  s_e4f552fb8114ab::t_865da1164903fc 100
+integration-core/uikit-compose-fixtures/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/stories/calendargrid/CalendarGridStory.kt
+  s_e4f552fb8114ab::t_8f0df4ce79eaf2 48,50
+  s_e4f552fb8114ab::t_f700a586be82c4 139-147
+  s_e4f552fb8114ab::t_774bf3a2e470e1 134-138
+  s_e4f552fb8114ab::t_25ba53c246a456 25,27
+  s_e4f552fb8114ab::t_e89b365840cc22 148-150
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Calendar.kt
+  s_e4f552fb8114ab::t_b84700cca88484 335-340
+openspec/changes/add-calendar-grid/specs/calendar/spec.md
+  s_e4f552fb8114ab::t_4592d72900b8ba 98-101
+  s_e4f552fb8114ab::t_d8e74042829923 294-295,297-305,307,309-312
+  s_e4f552fb8114ab::t_cfda24103623a1 296,306,308
+  s_e4f552fb8114ab::t_dfdf10aeb1e42a 83-86
+  s_e4f552fb8114ab::t_7c1cedb8d0dcc0 49
+  s_e4f552fb8114ab::t_2ace9d5acd64d4 88
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/calendar/CalendarState.kt
+  s_e4f552fb8114ab::t_abdc354c5f0f60 135-138
+  s_e4f552fb8114ab::t_a71f6745a83b14 339
+  s_e4f552fb8114ab::t_9c92447fdff040 49-54
+  s_d1063c341f694c::t_e476878b6a045f 105,108,114
+  s_d1063c341f694c::t_5530675074c3ab 104,192-196,199
+  s_d1063c341f694c::t_11046e3effa54a 21
+  s_e4f552fb8114ab::t_98299215048bf9 296
+  s_e4f552fb8114ab::t_6e83eba7205abd 388-390
+  s_e4f552fb8114ab::t_0742effa53802b 11-12
+  s_e4f552fb8114ab::t_020d17de97697d 387,391-394
+  s_e4f552fb8114ab::t_23e1d403514790 96-99,101-103
+  s_d1063c341f694c::t_362cfee04b157c 164-169,173-175
+  s_e4f552fb8114ab::t_1c6938bd7d496b 132-134,140-146
+  s_e4f552fb8114ab::t_d12b01a8b47730 352-386,395
+  s_e4f552fb8114ab::t_a0698a093081ab 281-283
+  s_e4f552fb8114ab::t_732845f0e1a783 297-299
+  s_e4f552fb8114ab::t_26883e3a8ac2a8 346,350-351
+  s_e4f552fb8114ab::t_0c9455fa2dc6b7 300-317,322-323,327,332-333
+  s_e4f552fb8114ab::t_51b9f7ea525f8d 268-270
+  s_e4f552fb8114ab::t_28895d77a9ebcb 82-89,106-107,109-113
+  s_e4f552fb8114ab::t_b42b29236bd041 100
+  s_e4f552fb8114ab::t_def77d50b90b65 396-398
+integration-core/uikit-compose-fixtures/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/stories/calendar/CalendarStory.kt
+  s_e4f552fb8114ab::t_db8a7693d16e91 147-148,150
+  s_e4f552fb8114ab::t_f7d6eef95fff6a 88-92
+  s_e4f552fb8114ab::t_fbbe167b64f2f7 100
+openspec/changes/add-calendar-grid/code-map.md
+  s_e4f552fb8114ab::t_d36d9f45aa0801 4
+  s_d1063c341f694c::t_81324c198cb611 38
+  s_e4f552fb8114ab::t_fadbcb97b3f5d9 186
+  s_e4f552fb8114ab::t_3ba1d024008759 188-189
+  s_e4f552fb8114ab::t_a27309bf7d36b9 296
+  s_d1063c341f694c::t_0ff2d2e9f876a2 225
+  s_e4f552fb8114ab::t_5789bd922ae7b5 17-18
+  s_e4f552fb8114ab::t_cfde424b96a5d6 8
+  s_d1063c341f694c::t_f96246f36cf23b 223-224,226
+  s_d1063c341f694c::t_830c1f0873894c 270
+  s_e4f552fb8114ab::t_adbfc7e32aa385 302
+  s_e4f552fb8114ab::t_a0a2a15d7da94a 185,187,190-191
+  s_e4f552fb8114ab::t_5baf25c9086c9d 179-184
+  s_e4f552fb8114ab::t_ccfa964d048051 20-23
+  s_d1063c341f694c::t_5d45287a8f9ce6 293
+  s_e4f552fb8114ab::t_af5b08790953d9 297,299-300
+  s_e4f552fb8114ab::t_8e470ed28819de 298
+  s_d1063c341f694c::t_91522d8051c74a 168-171
+  s_e4f552fb8114ab::t_825e36f12d3f96 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "7261db7766c0623940f18a02fbb07a69916256b7",
+  "prompts": {},
+  "sessions": {
+    "s_d1063c341f694c": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "7f110c13-1213-45ce-a07c-affcbeceeeb1",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_e4f552fb8114ab": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "f9f0ccb1-16ec-4354-9e96-05baea0b35e1",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
