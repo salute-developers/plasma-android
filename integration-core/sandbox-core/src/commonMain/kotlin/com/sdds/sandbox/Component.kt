@@ -73,6 +73,9 @@ data class ComponentKey(
 
         val Cell = ComponentKey(CoreComponentName.CELL)
 
+        val Calendar = ComponentKey(CoreComponentName.CALENDAR)
+        val CalendarGrid = ComponentKey(CoreComponentName.CALENDAR_GRID)
+
         val CheckBox = ComponentKey(CoreComponentName.CHECKBOX)
         val CheckBoxGroup = ComponentKey(CoreComponentName.CHECKBOX_GROUP)
 
@@ -184,6 +187,9 @@ private enum class CoreComponentName(displayName: String? = null) {
     CARD,
 
     CELL,
+
+    CALENDAR,
+    CALENDAR_GRID,
 
     CHECKBOX,
     CHECKBOX_GROUP,
@@ -336,6 +342,8 @@ private fun CoreComponentName.group(): ComponentGroup {
         CoreComponentName.SWITCH,
         CoreComponentName.WHEEL,
         CoreComponentName.MASK,
+        CoreComponentName.CALENDAR,
+        CoreComponentName.CALENDAR_GRID,
         CoreComponentName.AUTOCOMPLETE,
         CoreComponentName.SLIDER,
         CoreComponentName.FILE,

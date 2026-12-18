@@ -4,6 +4,17 @@ import com.google.devtools.ksp.symbol.KSFile
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.Transient
 
+/**
+ * API компонента для генерации стилей.
+ *
+ * @property stateEnum единственный набор состояний компонента. Устаревшее поле формы меты
+ *  `stateEnums`; пишется равным первому набору из [stateEnums], чтобы мету читали и плагины,
+ *  которые про список ещё не знают.
+ * @property stateEnums все наборы состояний компонента, объявленные через `@ApiStateSet`.
+ *  Пусто — состояний нет. Ключ пишется всегда (значения по умолчанию у поля нет), пустым — как
+ *  `[]`; мета до появления поля остаётся читаемой: новый плагин считает отсутствие набора пустым
+ *  списком, а старый плагин незнакомый ключ игнорирует и работает по [stateEnum].
+ */
 @Serializable
 internal data class ComposeComponentMeta(
     val componentName: String,
@@ -11,6 +22,7 @@ internal data class ComposeComponentMeta(
     val resolvedTypes: List<String>,
     val params: List<ComposeParameterMeta>,
     val stateEnum: ComposeStateEnum?,
+    val stateEnums: List<ComposeStateEnum>?,
     val packageName: String = "",
     val styleQualifiedName: String = "",
     val builderFunName: String = "",

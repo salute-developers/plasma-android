@@ -8,10 +8,10 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 import com.sdds.plugin.themebuilder.internal.universal.compose.ImportCollector
 
 internal class IconPropertyMapper(
-    stateEnum: ComposeStateEnum?,
+    stateEnums: List<ComposeStateEnum>?,
     private val importCollector: ImportCollector? = null,
     private val multiplatform: Boolean = false,
-) : PropertyMapper<String, ComposeIconPropertyMeta, StringState, Value>(stateEnum) {
+) : PropertyMapper<String, ComposeIconPropertyMeta, StringState, Value>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

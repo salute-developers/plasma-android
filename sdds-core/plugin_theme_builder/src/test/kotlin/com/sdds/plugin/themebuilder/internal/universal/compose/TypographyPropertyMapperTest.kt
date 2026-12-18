@@ -11,7 +11,7 @@ class TypographyPropertyMapperTest {
     @Test
     fun `возвращает ссылку на типографику без состояний`() {
         val underTest = TypographyPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             themeClassName = "TestTheme",
         )
 
@@ -27,7 +27,7 @@ class TypographyPropertyMapperTest {
     @Test
     fun `возвращает ссылку на типографику с состояниями`() {
         val underTest = TypographyPropertyMapper(
-            stateEnum = null,
+            stateEnums = emptyList(),
             themeClassName = "TestTheme",
         )
 
@@ -54,10 +54,12 @@ class TypographyPropertyMapperTest {
     @Test
     fun `возвращает ссылку на типографику с кастомным stateEnum`() {
         val underTest = TypographyPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.TextState",
-                simpleName = "TextState",
-                values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.TextState",
+                    simpleName = "TextState",
+                    values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+                ),
             ),
             themeClassName = "TestTheme",
         )

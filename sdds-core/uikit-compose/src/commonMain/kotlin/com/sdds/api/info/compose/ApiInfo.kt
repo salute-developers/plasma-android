@@ -24,6 +24,11 @@ annotation class ApiInfo(
  *
  * @param components компоненты, для которых применим данный стэйт сет.
  * Если не указан, имя компонента выводится из имени enum-класса (MyStates → My, MyState → My, MyStateSet → My).
+ *
+ * Компонент можно разметить несколькими стэйт-сетами: у `CalendarGrid` роли ячейки (`GridItemRole`)
+ * и её независимые от выбора состояния (`GridItemExtraState`) объявлены разными enum'ами. Состояния
+ * всех наборов доступны стилям одновременно; если два набора одного компонента объявили одно имя в
+ * конфиге, генерация берёт значение из первого набора, а процессор API-меты сообщает о коллизии.
  */
 @Target(allowedTargets = [AnnotationTarget.CLASS])
 @Retention(AnnotationRetention.SOURCE)
