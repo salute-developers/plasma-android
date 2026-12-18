@@ -2741,6 +2741,7 @@ public final class com/sdds/compose/uikit/ComposableSingletons$OverlayKt {
 	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$OverlayKt;
 	public fun <init> ()V
 	public final fun getLambda-1$uikit_compose ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda-2$uikit_compose ()Lkotlin/jvm/functions/Function3;
 }
 
 public final class com/sdds/compose/uikit/ContentBeforeVerticalArrangement : java/lang/Enum {
@@ -5135,6 +5136,7 @@ public final class com/sdds/compose/uikit/ModalBottomSheetStyleKt {
 public abstract interface class com/sdds/compose/uikit/ModalColors {
 	public static final field Companion Lcom/sdds/compose/uikit/ModalColors$Companion;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCloseBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getCloseColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -5144,25 +5146,39 @@ public final class com/sdds/compose/uikit/ModalColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/ModalColorsBuilder {
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/ModalColors;
+	public abstract fun closeColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun closeColor-8_81llA (J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalColorsBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/ModalColorsBuilder;J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public static fun closeColor-8_81llA (Lcom/sdds/compose/uikit/ModalColorsBuilder;J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 }
 
 public abstract interface class com/sdds/compose/uikit/ModalDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/ModalDimensions$Companion;
 	public abstract fun getBackgroundBlurRadius-D9Ej5fM ()F
+	public abstract fun getBackgroundBlurRadiusValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getCloseSize-D9Ej5fM ()F
+	public abstract fun getCloseSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingBottom-D9Ej5fM ()F
+	public abstract fun getPaddingBottomValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingEnd-D9Ej5fM ()F
+	public abstract fun getPaddingEndValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingStart-D9Ej5fM ()F
+	public abstract fun getPaddingStartValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingTop-D9Ej5fM ()F
+	public abstract fun getPaddingTopValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ModalDimensions$Companion {
@@ -5170,13 +5186,28 @@ public final class com/sdds/compose/uikit/ModalDimensions$Companion {
 }
 
 public abstract interface class com/sdds/compose/uikit/ModalDimensionsBuilder {
+	public abstract fun backgroundBlurRadius (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun backgroundBlurRadius-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/ModalDimensions;
+	public abstract fun closeSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun closeSize-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingBottom (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingBottom-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingEnd (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingEnd-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingStart (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingStart-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingTop (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingTop-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/ModalDimensionsBuilder$DefaultImpls {
+	public static fun backgroundBlurRadius-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun closeSize-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingBottom-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingEnd-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingStart-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingTop-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalGravity : java/lang/Enum {
@@ -5195,6 +5226,7 @@ public final class com/sdds/compose/uikit/ModalGravity : java/lang/Enum {
 }
 
 public final class com/sdds/compose/uikit/ModalKt {
+	public static final fun Modal (Lcom/sdds/compose/uikit/motion/Motion;ZZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ModalStyle;Lcom/sdds/compose/uikit/ModalGravity;Landroidx/compose/ui/window/DialogProperties;ZZLandroidx/compose/ui/graphics/painter/Painter;ZLcom/sdds/compose/uikit/ModalAnimations;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
 	public static final fun Modal (ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ModalStyle;Landroidx/compose/ui/window/DialogProperties;ZLandroidx/compose/ui/graphics/painter/Painter;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 	public static final fun Modal (ZZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ModalStyle;Lcom/sdds/compose/uikit/ModalGravity;Landroidx/compose/ui/window/DialogProperties;ZZLandroidx/compose/ui/graphics/painter/Painter;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/sdds/compose/uikit/ModalAnimations;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
 }
@@ -5206,6 +5238,7 @@ public abstract interface class com/sdds/compose/uikit/ModalStyle : com/sdds/com
 	public abstract fun getOverlayStyle ()Lcom/sdds/compose/uikit/OverlayStyle;
 	public abstract fun getShadow-zavtQnM ()Ljava/util/List;
 	public abstract fun getShape ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public abstract fun getShapes ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ModalStyle$Companion {
@@ -5219,10 +5252,12 @@ public abstract interface class com/sdds/compose/uikit/ModalStyleBuilder : com/s
 	public abstract fun overlayStyle (Lcom/sdds/compose/uikit/OverlayStyle;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 	public abstract fun shadow-1ib5Xmc (Ljava/util/List;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 	public abstract fun shape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
+	public abstract fun shape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/ModalStyleBuilder;)Ljava/lang/Object;
+	public static fun shape (Lcom/sdds/compose/uikit/ModalStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalStyleKt {
@@ -6395,6 +6430,7 @@ public final class com/sdds/compose/uikit/NotificationStyleKt {
 public abstract interface class com/sdds/compose/uikit/OverlayColorBuilder {
 	public static final field Companion Lcom/sdds/compose/uikit/OverlayColorBuilder$Companion;
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/OverlayColors;
@@ -6406,6 +6442,7 @@ public final class com/sdds/compose/uikit/OverlayColorBuilder$Companion {
 
 public final class com/sdds/compose/uikit/OverlayColorBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/OverlayColorBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/OverlayColorBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/OverlayColorBuilder;J)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 }
 
@@ -6415,6 +6452,7 @@ public abstract interface class com/sdds/compose/uikit/OverlayColors {
 
 public final class com/sdds/compose/uikit/OverlayKt {
 	public static final fun Overlay (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/OverlayStyle;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Overlay (Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/OverlayStyle;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 }
 
 public abstract interface class com/sdds/compose/uikit/OverlayStyle : com/sdds/compose/uikit/style/Style {
@@ -10321,7 +10359,7 @@ public final class com/sdds/compose/uikit/WheelItemData {
 }
 
 public final class com/sdds/compose/uikit/WheelKt {
-	public static final fun Wheel (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/WheelStyle;IZILcom/sdds/compose/uikit/WheelSeparator;Lcom/sdds/compose/uikit/WheelAlignment;Lcom/sdds/compose/uikit/WheelConstraints;Lcom/sdds/compose/uikit/DataEdgePlacement;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
+	public static final synthetic fun Wheel (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/WheelStyle;IZILcom/sdds/compose/uikit/WheelSeparator;Lcom/sdds/compose/uikit/WheelAlignment;Lcom/sdds/compose/uikit/WheelConstraints;Lcom/sdds/compose/uikit/DataEdgePlacement;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
 	public static final fun Wheel (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/WheelStyle;IZILcom/sdds/compose/uikit/WheelSeparator;Lcom/sdds/compose/uikit/WheelAlignment;Lcom/sdds/compose/uikit/WheelWidthMode;Lcom/sdds/compose/uikit/WheelConstraints;Lcom/sdds/compose/uikit/DataEdgePlacement;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
 }
 
@@ -11267,7 +11305,9 @@ public final class com/sdds/compose/uikit/fs/FocusSelectorSettingsKt {
 
 public final class com/sdds/compose/uikit/graphics/BackgroundKt {
 	public static final fun backgroundBrush (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;)Landroidx/compose/ui/Modifier;
+	public static final fun backgroundBrush (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
 	public static synthetic fun backgroundBrush$default (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+	public static synthetic fun backgroundBrush$default (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
 	public static final fun backgroundColor (Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/ColorProducer;Landroidx/compose/ui/graphics/Shape;)Landroidx/compose/ui/Modifier;
 	public static synthetic fun backgroundColor$default (Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/ColorProducer;Landroidx/compose/ui/graphics/Shape;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
 }
@@ -12807,6 +12847,30 @@ public final class com/sdds/compose/uikit/motion/components/list/ListMotionStyle
 	public static final fun getLocalListMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
+public final class com/sdds/compose/uikit/motion/components/modal/ModalMotionKt {
+	public static final fun rememberModalMotion (Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getOverlayMotionStyle ()Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder;
+	public abstract fun overlayMotionStyle (Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle;)Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder;
+	public abstract fun style ()Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyleKt {
+	public static final fun getLocalModalMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
 public final class com/sdds/compose/uikit/motion/components/navigationbar/NavigationBarMotionKt {
 	public static final fun rememberNavigationBarMotion (Lcom/sdds/compose/uikit/motion/components/navigationbar/NavigationBarMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
 }
@@ -12961,6 +13025,27 @@ public abstract interface class com/sdds/compose/uikit/motion/components/note/No
 
 public final class com/sdds/compose/uikit/motion/components/note/NoteMotionStyleKt {
 	public static final fun getLocalNoteMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionKt {
+	public static final fun rememberOverlayMotion (Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleKt {
+	public static final fun getLocalOverlayMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
 public final class com/sdds/compose/uikit/motion/components/popover/PopoverMotionKt {

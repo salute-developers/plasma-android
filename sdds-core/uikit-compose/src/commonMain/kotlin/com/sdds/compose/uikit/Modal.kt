@@ -10,7 +10,6 @@ import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.rememberTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Box
@@ -29,6 +28,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.layout.layout
@@ -41,11 +41,23 @@ import androidx.compose.ui.unit.constrainHeight
 import androidx.compose.ui.unit.constrainWidth
 import androidx.compose.ui.window.DialogProperties
 import com.sdds.compose.uikit.graphics.LocalIndication
+import com.sdds.compose.uikit.graphics.backgroundBrush
 import com.sdds.compose.uikit.interactions.getValue
+import com.sdds.compose.uikit.interactions.getValueAsState
 import com.sdds.compose.uikit.internal.clickableWithoutIndication
 import com.sdds.compose.uikit.internal.heightOrZero
 import com.sdds.compose.uikit.internal.modal.EdgeToEdgeDialog
 import com.sdds.compose.uikit.internal.widthOrZero
+import com.sdds.compose.uikit.motion.Motion
+import com.sdds.compose.uikit.motion.components.modal.ModalMotionStyle
+import com.sdds.compose.uikit.motion.components.modal.rememberModalMotion
+import com.sdds.compose.uikit.motion.components.overlay.LocalOverlayMotionStyle
+import com.sdds.compose.uikit.motion.components.overlay.OverlayMotionStyle
+import com.sdds.compose.uikit.motion.components.overlay.rememberOverlayMotion
+import com.sdds.compose.uikit.motion.getBrushAsState
+import com.sdds.compose.uikit.motion.rememberMotionContext
+import com.sdds.compose.uikit.motion.rememberStateSnapshot
+import com.sdds.compose.uikit.shadow.ShadowAppearance
 import com.sdds.compose.uikit.shadow.getShadowSafePaddings
 import com.sdds.compose.uikit.shadow.shadow
 
@@ -108,7 +120,7 @@ fun Modal(
  * @param useNativeBlackout использовать нативное затемнение фона вокруг [Modal].
  * Работает только при [dimBackground] == true
  * @param interactionSource источник взаимодействий
- * @param animations настройки анимаций модального окна
+ * @param animations настройки анимаций появления/исчезновения модального окна
  * @param content контент Modal
  */
 @Composable
@@ -128,18 +140,77 @@ fun Modal(
     animations: ModalAnimations = ModalAnimations(),
     content: @Composable BoxScope.() -> Unit,
 ) {
+    Modal(
+        show = show,
+        dimBackground = dimBackground,
+        onDismissRequest = onDismissRequest,
+        motion = rememberModalMotion(
+            motionContext = rememberMotionContext(interactionSource = interactionSource),
+        ),
+        modifier = modifier,
+        style = style,
+        gravity = gravity,
+        dialogProperties = dialogProperties,
+        edgeToEdge = edgeToEdge,
+        hasClose = hasClose,
+        closeIcon = closeIcon,
+        useNativeBlackout = useNativeBlackout,
+        animations = animations,
+        content = content,
+    )
+}
+
+/**
+ * Компонент Modal
+ *
+ * @param motion объект анимаций стиля компонента
+ * @param show будет ли показан Modal
+ * @param dimBackground нужно ли затемнять фон
+ * @param onDismissRequest колбэк, который будет вызван при нажатии вне Modal
+ * @param modifier модификатор для контента [content]
+ * @param style стиль компонента
+ * @param gravity расположение контента в окне
+ * @param dialogProperties свойства [DialogProperties]
+ * @param hasClose должна ли показываться иконка закрытия в правом верхнем углу контента [content]
+ * @param closeIcon иконка закрытия
+ * @param useNativeBlackout использовать нативное затемнение фона вокруг [Modal].
+ * Работает только при [dimBackground] == true
+ * @param animations настройки анимаций модального окна
+ * @param content контент Modal
+ */
+@Composable
+fun Modal(
+    motion: Motion<ModalMotionStyle>,
+    show: Boolean,
+    dimBackground: Boolean,
+    onDismissRequest: () -> Unit,
+    modifier: Modifier = Modifier,
+    style: ModalStyle = LocalModalStyle.current,
+    gravity: ModalGravity = ModalGravity.Center,
+    dialogProperties: DialogProperties = DefaultOverlayDialogProperties,
+    edgeToEdge: Boolean = true,
+    hasClose: Boolean = true,
+    closeIcon: Painter? = null,
+    useNativeBlackout: Boolean = false,
+    animations: ModalAnimations = ModalAnimations(),
+    content: @Composable BoxScope.() -> Unit,
+) {
     val visibleState = remember { MutableTransitionState(false) }
     visibleState.targetState = show
 
     if (!show && !visibleState.currentState) return
-
+    val bgRadius by style.dimensions.backgroundBlurRadiusValues.getValueAsState(motion.context)
+    val overlayMotion = rememberOverlayMotion(
+        style = motion.style.overlayMotionStyle ?: LocalOverlayMotionStyle.current,
+        motionContext = motion.context,
+    )
     EdgeToEdgeDialog(
         onDismissRequest = onDismissRequest,
         dialogProperties = dialogProperties,
         edgeToEdge = edgeToEdge,
         useNativeBlackout = dimBackground && useNativeBlackout,
         lightAppearance = false,
-        blurRadius = style.dimensions.backgroundBlurRadius,
+        blurRadius = bgRadius,
     ) {
         val transition = rememberTransition(visibleState, null)
         OverlayOrBox(
@@ -149,6 +220,7 @@ fun Modal(
             onDismissRequest = onDismissRequest,
             animations = animations,
             transition = transition,
+            motion = overlayMotion,
         ) {
             val shadowPaddings = style.shadow.getShadowSafePaddings()
             val shadowOffset = getShadowOffset(shadowPaddings, gravity, useNativeBlackout)
@@ -158,20 +230,19 @@ fun Modal(
                 enter = animations.contentEnterTransition,
                 exit = animations.contentExitTransition,
             ) {
+                val bg = style.colors.backgroundColor.getBrushAsState(motion.context, motion.style.backgroundColor)
+                val shape by style.shapes.getValueAsState(motion.context)
                 Box(
                     modifier = Modifier
-                        .modalShadow(useNativeBlackout, shadowPaddings, style)
+                        .modalShadow(useNativeBlackout, shadowPaddings, style.shadow, shape)
                         .then(modifier)
                         .clickable(enabled = false) {}
-                        .background(
-                            brush = style.colors.backgroundColor.getValue(interactionSource),
-                            shape = style.shape,
+                        .backgroundBrush(
+                            brushProducer = { bg.value },
+                            shape = shape,
                         )
                         .padding(
-                            start = style.dimensions.paddingStart,
-                            end = style.dimensions.paddingEnd,
-                            top = style.dimensions.paddingTop,
-                            bottom = style.dimensions.paddingBottom,
+                            modalPaddingValues(style.dimensions, motion),
                         ),
                 ) {
                     content.invoke(this)
@@ -241,14 +312,15 @@ private fun Modifier.alignModal(gravity: ModalGravity, shadowOffset: () -> IntOf
 private fun Modifier.modalShadow(
     useNativeBlackout: Boolean,
     shadowPaddings: PaddingValues,
-    style: ModalStyle,
+    shadow: ShadowAppearance,
+    shape: Shape,
 ): Modifier {
     return if (useNativeBlackout) {
         this
     } else {
         this
             .padding(shadowPaddings)
-            .shadow(style.shadow, style.shape)
+            .shadow(shadow, shape)
     }
 }
 
@@ -287,6 +359,7 @@ private fun OverlayOrBox(
     onDismissRequest: () -> Unit,
     transition: Transition<Boolean>,
     animations: ModalAnimations,
+    motion: Motion<OverlayMotionStyle>,
     modalContent: @Composable BoxScope.() -> Unit,
 ) {
     val outsideClickableModifier = if (dialogProperties.dismissOnClickOutside) {
@@ -312,6 +385,7 @@ private fun OverlayOrBox(
                 .graphicsLayer { this.alpha = overlayAlpha },
             style = style.overlayStyle,
             content = modalContent,
+            motion = motion,
         )
     } else {
         Box(
@@ -327,8 +401,9 @@ private fun BoxScope.IconClose(
     onDismissRequest: () -> Unit,
     closeIcon: Painter,
 ) {
-    val size = style.dimensions.closeSize
     val closeInteractionSource = remember { MutableInteractionSource() }
+    val closeColor = style.colors.closeBrush.getValueAsState(closeInteractionSource)
+    val size by style.dimensions.closeSizeValues.getValueAsState(closeInteractionSource)
     Icon(
         modifier = Modifier
             .size(size)
@@ -340,8 +415,30 @@ private fun BoxScope.IconClose(
             ) { onDismissRequest.invoke() },
         painter = closeIcon,
         contentDescription = "",
-        tint = style.colors.closeColor.colorForInteraction(closeInteractionSource),
+        brush = { closeColor.value },
     )
+}
+
+@Composable
+private fun modalPaddingValues(
+    dimensions: ModalDimensions,
+    motion: Motion<ModalMotionStyle>,
+): PaddingValues {
+    val start = dimensions.paddingStartValues
+    val top = dimensions.paddingTopValues
+    val end = dimensions.paddingEndValues
+    val bottom = dimensions.paddingBottomValues
+    val values = remember(start, top, end, bottom) { listOf(start, top, end, bottom) }
+    val snapshot = motion.context.rememberStateSnapshot(values)
+    val paddings = remember(snapshot, start, top, end, bottom) {
+        PaddingValues(
+            start = start.getValue(snapshot.target),
+            end = end.getValue(snapshot.target),
+            top = top.getValue(snapshot.target),
+            bottom = bottom.getValue(snapshot.target),
+        )
+    }
+    return paddings
 }
 
 private val DefaultDialogProperties = DialogProperties()
