@@ -74,7 +74,7 @@ interface IconTextMotionStyleBuilder : MotionStyleBuilder<IconTextMotionStyle> {
     fun labelStyle(label: MotionProperty<TextStyle>): IconTextMotionStyleBuilder
 
     /**
-     * Устанавливает анимационное свойство цвета начального контента.
+     * Устанавливает анимационное свойство цвета начального и конечного контента.
      */
     fun contentColor(content: MotionProperty<Brush>): IconTextMotionStyleBuilder
 
@@ -129,8 +129,8 @@ private class IconTextMotionStyleImpl(
             return IconTextMotionStyleImpl(
                 labelColor = label ?: noMotion(),
                 contentColor = content ?: noMotion(),
-                startContentColor = startContent ?: noMotion(),
-                endContentColor = endContent ?: noMotion(),
+                startContentColor = startContent ?: content ?: noMotion(),
+                endContentColor = endContent ?: content ?: noMotion(),
                 labelStyle = labelStyle ?: noMotion(),
             )
         }

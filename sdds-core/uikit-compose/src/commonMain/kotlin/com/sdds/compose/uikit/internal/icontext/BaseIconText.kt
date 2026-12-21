@@ -37,6 +37,7 @@ import com.sdds.compose.uikit.graphics.brush.asStatefulBrush
 import com.sdds.compose.uikit.interactions.StatefulValue
 import com.sdds.compose.uikit.interactions.asStatefulValue
 import com.sdds.compose.uikit.interactions.getValue
+import com.sdds.compose.uikit.interactions.getValueAsState
 import com.sdds.compose.uikit.motion.Motion
 import com.sdds.compose.uikit.motion.components.common.IconTextMotionStyle
 import com.sdds.compose.uikit.motion.components.common.rememberIconTextMotion
@@ -64,9 +65,12 @@ internal fun BaseIconText(
     ),
 ) {
     val measurePolicy = remember { IconTextMeasurePolicy() }
-    val height = dimensionsSet.height?.getValue(interactionSource)
-    val startPadding = dimensionsSet.startPadding.getValue(interactionSource)
-    val endPadding = dimensionsSet.endPadding.getValue(interactionSource)
+    val height = dimensionsSet.height?.getValue(
+        motion.context.interactionSource,
+        motion.context.semanticStateSource,
+    )
+    val startPadding by dimensionsSet.startPadding.getValueAsState(motion.context)
+    val endPadding by dimensionsSet.endPadding.getValueAsState(motion.context)
     Layout(
         modifier = modifier
             .then(height?.let { Modifier.height(it) } ?: Modifier)
@@ -108,9 +112,12 @@ internal fun BaseIconText(
         motionContext = rememberMotionContext(interactionSource),
     ),
 ) {
-    val height = dimensionsSet.height?.getValue(interactionSource)
-    val startPadding = dimensionsSet.startPadding.getValue(interactionSource)
-    val endPadding = dimensionsSet.endPadding.getValue(interactionSource)
+    val height = dimensionsSet.height?.getValue(
+        motion.context.interactionSource,
+        motion.context.semanticStateSource,
+    )
+    val startPadding by dimensionsSet.startPadding.getValueAsState(motion.context)
+    val endPadding by dimensionsSet.endPadding.getValueAsState(motion.context)
     val measurePolicy = remember { IconTextMeasurePolicy() }
     Layout(
         modifier = modifier

@@ -59,7 +59,7 @@ interface ChipMotionStyleBuilder : IconTextMotionStyleBuilder {
     override fun labelStyle(label: MotionProperty<TextStyle>): ChipMotionStyleBuilder
 
     /**
-     * Устанавливает анимационное свойство цвета начального контента.
+     * Устанавливает анимационное свойство цвета начального и конечного контента.
      */
     override fun contentColor(content: MotionProperty<Brush>): ChipMotionStyleBuilder
 
@@ -123,8 +123,8 @@ private class ChipMotionStyleImpl(
                 backgroundColor = background ?: noMotion(),
                 labelColor = label ?: noMotion(),
                 contentColor = content ?: noMotion(),
-                startContentColor = startContent ?: noMotion(),
-                endContentColor = endContent ?: noMotion(),
+                startContentColor = startContent ?: content ?: noMotion(),
+                endContentColor = endContent ?: content ?: noMotion(),
                 labelStyle = labelStyle ?: noMotion(),
             )
         }
