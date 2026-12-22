@@ -6,6 +6,7 @@ import androidx.compose.animation.core.TwoWayConverter
 import androidx.compose.animation.core.VectorConverter
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateValue
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
 import androidx.compose.runtime.derivedStateOf
@@ -294,5 +295,53 @@ internal fun <T> StatefulValue<T>.evaluateTransition(
             }
             evaluator.evaluate(from, to, fraction)
         }
+    }
+}
+
+/**
+ * Возвращает [PaddingValues], разрешённые из [start], [top], [end], [bottom] для текущего
+ * снимка состояний.
+ *
+ * Значения читаются дискретно по [MotionStateSnapshot.target] и не анимируются. Если падинг
+ * описан как [MotionProperty] в стиле движения компонента, используйте [getDpAsState].
+ */
+@Composable
+internal fun resolveStatefulPaddingValues(
+    start: StatefulValue<Dp>,
+    top: StatefulValue<Dp>,
+    end: StatefulValue<Dp>,
+    bottom: StatefulValue<Dp>,
+    motionContext: MotionContext,
+): PaddingValues {
+    val values = remember(start, top, end, bottom) {
+        listOf(start, top, end, bottom)
+    }
+    val snapshot = motionContext.rememberStateSnapshot(values)
+    return resolveStatefulPaddingValues(start, top, end, bottom, snapshot)
+}
+
+/**
+ * Возвращает [PaddingValues], разрешённые для готового снимка [snapshot].
+ *
+ * Применяется, когда компонент читает несколько групп падингов: один [MotionStateSnapshot]
+ * на компонент дешевле отдельной подписки на состояния для каждой группы. Все значения,
+ * читаемые через [MotionStateSnapshot.target], обязаны входить в список, переданный
+ * в [rememberStateSnapshot].
+ */
+@Composable
+internal fun resolveStatefulPaddingValues(
+    start: StatefulValue<Dp>,
+    top: StatefulValue<Dp>,
+    end: StatefulValue<Dp>,
+    bottom: StatefulValue<Dp>,
+    snapshot: MotionStateSnapshot,
+): PaddingValues {
+    return remember(snapshot, start, top, end, bottom) {
+        PaddingValues(
+            start = start.getValue(snapshot.target),
+            end = end.getValue(snapshot.target),
+            top = top.getValue(snapshot.target),
+            bottom = bottom.getValue(snapshot.target),
+        )
     }
 }

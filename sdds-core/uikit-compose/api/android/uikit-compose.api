@@ -6551,6 +6551,7 @@ public final class com/sdds/compose/uikit/NotificationCloseAlignment : java/lang
 public abstract interface class com/sdds/compose/uikit/NotificationColors {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationColors$Companion;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCloseBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getCloseColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -6560,14 +6561,22 @@ public final class com/sdds/compose/uikit/NotificationColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/NotificationColorsBuilder {
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationColors;
+	public abstract fun closeColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun closeColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationColorsBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/NotificationColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public static fun closeColor-8_81llA (Lcom/sdds/compose/uikit/NotificationColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 }
 
@@ -6585,8 +6594,11 @@ public abstract interface class com/sdds/compose/uikit/NotificationContentButton
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentColors {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationContentColors$Companion;
+	public abstract fun getIconBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getTextBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getTitleBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTitleColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -6596,37 +6608,64 @@ public final class com/sdds/compose/uikit/NotificationContentColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentColorsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationContentColors;
+	public abstract fun iconColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun iconColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun iconColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun iconColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun textColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun textColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun titleColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun titleColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun titleColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun titleColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentColorsBuilder$DefaultImpls {
+	public static fun iconColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun iconColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public static fun iconColor-8_81llA (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public static fun textColor-8_81llA (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun titleColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun titleColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public static fun titleColor-8_81llA (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 }
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationContentDimensions$Companion;
 	public abstract fun getButtonGroupBottomPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupBottomPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getButtonGroupEndPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getButtonGroupStartPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getButtonGroupTopPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupTopPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentBottomPadding-D9Ej5fM ()F
+	public abstract fun getContentBottomPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentEndPadding-D9Ej5fM ()F
+	public abstract fun getContentEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartPadding-D9Ej5fM ()F
+	public abstract fun getContentStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentTopPadding-D9Ej5fM ()F
+	public abstract fun getContentTopPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconMargin-D9Ej5fM ()F
+	public abstract fun getIconMarginValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconSize-D9Ej5fM ()F
+	public abstract fun getIconSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxBottomPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxBottomPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxEndPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxStartPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxTopPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxTopPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextPadding-D9Ej5fM ()F
+	public abstract fun getTextPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentDimensions$Companion {
@@ -6635,21 +6674,54 @@ public final class com/sdds/compose/uikit/NotificationContentDimensions$Companio
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentDimensionsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationContentDimensions;
+	public abstract fun buttonGroupBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun buttonGroupEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun buttonGroupStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun buttonGroupTopPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupTopPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentTopPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentTopPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun iconMargin (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun iconMargin-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun iconSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun iconSize-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxTopPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxTopPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/NotificationContentDimensionsBuilder$DefaultImpls {
+	public static fun buttonGroupBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun buttonGroupEndPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun buttonGroupStartPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun buttonGroupTopPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentEndPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentStartPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentTopPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun iconMargin-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun iconSize-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxEndPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxStartPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxTopPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentIconPlacement : java/lang/Enum {
@@ -6663,6 +6735,7 @@ public final class com/sdds/compose/uikit/NotificationContentIconPlacement : jav
 
 public final class com/sdds/compose/uikit/NotificationContentKt {
 	public static final fun NotificationContent (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationContentStyle;Ljava/lang/String;Ljava/lang/String;Lcom/sdds/compose/uikit/ImageSource;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+	public static final fun NotificationContent (Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationContentStyle;Ljava/lang/String;Ljava/lang/String;Lcom/sdds/compose/uikit/ImageSource;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 }
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentStyle : com/sdds/compose/uikit/style/Style {
@@ -6675,7 +6748,9 @@ public abstract interface class com/sdds/compose/uikit/NotificationContentStyle 
 	public abstract fun getIconPlacement ()Lcom/sdds/compose/uikit/NotificationContentIconPlacement;
 	public abstract fun getIconSource ()Lcom/sdds/compose/uikit/ImageSource;
 	public abstract fun getTextStyle ()Landroidx/compose/ui/text/TextStyle;
+	public abstract fun getTextStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTitleStyle ()Landroidx/compose/ui/text/TextStyle;
+	public abstract fun getTitleStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentStyle$Companion {
@@ -6697,12 +6772,16 @@ public abstract interface class com/sdds/compose/uikit/NotificationContentStyleB
 	public abstract fun icon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 	public abstract fun iconPlacement (Lcom/sdds/compose/uikit/NotificationContentIconPlacement;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 	public abstract fun textStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 	public abstract fun titleStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public abstract fun titleStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;)Ljava/lang/Object;
 	public static fun icon (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;I)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public static fun textStyle (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public static fun titleStyle (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentStyleKt {
@@ -6716,10 +6795,15 @@ public final class com/sdds/compose/uikit/NotificationContent_androidKt {
 public abstract interface class com/sdds/compose/uikit/NotificationDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationDimensions$Companion;
 	public abstract fun getCloseSize-D9Ej5fM ()F
+	public abstract fun getCloseSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingBottom-D9Ej5fM ()F
+	public abstract fun getPaddingBottomValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingEnd-D9Ej5fM ()F
+	public abstract fun getPaddingEndValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingStart-D9Ej5fM ()F
+	public abstract fun getPaddingStartValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingTop-D9Ej5fM ()F
+	public abstract fun getPaddingTopValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationDimensions$Companion {
@@ -6728,15 +6812,29 @@ public final class com/sdds/compose/uikit/NotificationDimensions$Companion {
 
 public abstract interface class com/sdds/compose/uikit/NotificationDimensionsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationDimensions;
+	public abstract fun closeSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun closeSize-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingBottom (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingBottom-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingEnd (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingEnd-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingStart (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingStart-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingTop (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingTop-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/NotificationDimensionsBuilder$DefaultImpls {
+	public static fun closeSize-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingBottom-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingEnd-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingStart-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingTop-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationKt {
 	public static final fun Notification (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationStyle;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Notification (Lcom/sdds/compose/uikit/motion/Motion;Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationStyle;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 	public static final fun Notification (Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationStyle;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 }
 
@@ -6748,6 +6846,7 @@ public abstract interface class com/sdds/compose/uikit/NotificationStyle : com/s
 	public abstract fun getNotificationContentStyle ()Lcom/sdds/compose/uikit/NotificationContentStyle;
 	public abstract fun getShadow-zavtQnM ()Ljava/util/List;
 	public abstract fun getShape ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public abstract fun getShapes ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationStyle$Companion {
@@ -6762,10 +6861,12 @@ public abstract interface class com/sdds/compose/uikit/NotificationStyleBuilder 
 	public abstract fun notificationContentStyle (Lcom/sdds/compose/uikit/NotificationContentStyle;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 	public abstract fun shadow-1ib5Xmc (Ljava/util/List;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 	public abstract fun shape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
+	public abstract fun shape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/NotificationStyleBuilder;)Ljava/lang/Object;
+	public static fun shape (Lcom/sdds/compose/uikit/NotificationStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationStyleKt {
@@ -13692,6 +13793,58 @@ public abstract interface class com/sdds/compose/uikit/motion/components/note/No
 
 public final class com/sdds/compose/uikit/motion/components/note/NoteMotionStyleKt {
 	public static final fun getLocalNoteMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionKt {
+	public static final fun rememberNotificationContentMotion (Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle$Companion;
+	public abstract fun getIconColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTitleColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTitleStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun iconColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun titleColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun titleStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleKt {
+	public static final fun getLocalNotificationContentMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationMotionKt {
+	public static final fun rememberNotificationMotion (Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getNotificationContentMotionStyle ()Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder;
+	public abstract fun notificationContentMotionStyle (Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleKt {
+	public static final fun getLocalNotificationMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
 public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionKt {
