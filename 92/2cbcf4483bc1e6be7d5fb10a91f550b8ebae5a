@@ -1,0 +1,14 @@
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Modal.kt
+  h_f430e2ee00957b 250,403,406-407,419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "922cbcf4483bc1e6be7d5fb10a91f550b8ebae5a",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
