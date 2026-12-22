@@ -247,7 +247,7 @@ fun Modal(
                 ) {
                     content.invoke(this)
                     if (hasClose && closeIcon != null) {
-                        IconClose(style, onDismissRequest, closeIcon)
+                        IconClose(style, onDismissRequest, closeIcon, motion)
                     }
                 }
             }
@@ -400,10 +400,11 @@ private fun BoxScope.IconClose(
     style: ModalStyle,
     onDismissRequest: () -> Unit,
     closeIcon: Painter,
+    motion: Motion<ModalMotionStyle>,
 ) {
     val closeInteractionSource = remember { MutableInteractionSource() }
-    val closeColor = style.colors.closeBrush.getValueAsState(closeInteractionSource)
-    val size by style.dimensions.closeSizeValues.getValueAsState(closeInteractionSource)
+    val closeColor = style.colors.closeBrush.getValue(closeInteractionSource, motion.context.semanticStateSource)
+    val size = style.dimensions.closeSizeValues.getValue(closeInteractionSource, motion.context.semanticStateSource)
     Icon(
         modifier = Modifier
             .size(size)
@@ -415,7 +416,7 @@ private fun BoxScope.IconClose(
             ) { onDismissRequest.invoke() },
         painter = closeIcon,
         contentDescription = "",
-        brush = { closeColor.value },
+        brush = { closeColor },
     )
 }
 
