@@ -1,0 +1,59 @@
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/NotificationContent.kt
+  s_60cbeba0e76928::t_51f023fc20f03a 33-34,47-50
+  s_60cbeba0e76928::t_f4cbfd6feffcdc 16-22
+  s_60cbeba0e76928::t_33b2805ddeca91 215
+  s_60cbeba0e76928::t_c9f71963e2a908 246
+  s_60cbeba0e76928::t_0983a7250b3026 80-99,104-110,116-117,126-131,204
+  s_60cbeba0e76928::t_2975c60aa841ea 14-15
+  s_60cbeba0e76928::t_390d324a211006 23
+  s_60cbeba0e76928::t_fbbd7c90bddb50 51-53,77-79
+  s_60cbeba0e76928::t_06f2657ddc97a1 132
+  s_60cbeba0e76928::t_311273d6862641 202-203
+  s_60cbeba0e76928::t_69adcde7c9ef3f 214
+  s_60cbeba0e76928::t_35a1da76908e74 243-245
+  s_60cbeba0e76928::t_bedefa37b95d36 247
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Notification.kt
+  s_60cbeba0e76928::t_2792546f251b4b 21,27
+  s_60cbeba0e76928::t_be2436dc5b35d9 22
+  s_60cbeba0e76928::t_a22ce93fa86338 101-102
+  s_60cbeba0e76928::t_f8b4dc90040017 140
+  s_60cbeba0e76928::t_cb7a3ab5b43cf9 18-20
+  s_60cbeba0e76928::t_e4e4e5fcdb7b3b 23-26
+  s_60cbeba0e76928::t_ef6b86d268845b 98-100
+  s_60cbeba0e76928::t_c16bb25cdb0f4f 103-105
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle.kt
+  s_60cbeba0e76928::t_dc47fe2bc70da9 26,28,54,56,58-90,92
+  s_60cbeba0e76928::t_0dd29feb0dae69 31-39
+  s_60cbeba0e76928::t_1f0ae1a958915a 23-25
+  s_60cbeba0e76928::t_4d4baa14b9cb90 27
+  s_60cbeba0e76928::t_bea51d4f23bbe3 29-30
+  s_60cbeba0e76928::t_ce3e2339f3e216 40-42,51-53
+  s_60cbeba0e76928::t_1d57fba05c14ae 55
+  s_60cbeba0e76928::t_514373bb1df8ee 57
+  s_60cbeba0e76928::t_9a9ab063c7eaac 91
+  s_60cbeba0e76928::t_24de3b8338d3fe 93-94
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/motion/StatefulValueMotion.kt
+  s_60cbeba0e76928::t_eee54cc424f638 301,304,307-313,315,320-339,347
+  s_60cbeba0e76928::t_ded46431fcc35e 300
+  s_60cbeba0e76928::t_6e26b6771b2a16 302-303
+  s_60cbeba0e76928::t_a0f8237a5bdf04 305-306
+  s_60cbeba0e76928::t_95fad078be9803 314
+  s_60cbeba0e76928::t_db637388a70367 316-319
+  s_60cbeba0e76928::t_97ba5e35ac5315 340-342,344-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "fbdcb270aa203b5d957cbdb977297708eb1b1ad5",
+  "prompts": {},
+  "sessions": {
+    "s_60cbeba0e76928": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "6211ff00-c648-4bdf-9523-692983b53316",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
