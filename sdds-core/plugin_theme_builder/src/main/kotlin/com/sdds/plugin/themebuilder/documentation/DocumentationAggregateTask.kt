@@ -146,14 +146,23 @@ abstract class DocumentationAggregateTask : DefaultTask() {
                 core.templates[relativePath] = zip.getInputStream(entry).reader().use { it.readText() }
             }
             relativePath.startsWith(EXAMPLES_PREFIX) -> {
-                copyZipEntryChecked(zip, entry, checkedTarget(output, relativePath, entry.name))
+                copyZipEntryChecked(
+                    zip,
+                    entry,
+                    checkedTarget(output, relativePath, entry.name, "Core documentation example"),
+                )
             }
             relativePath.startsWith("meta/") || relativePath.startsWith("assets/") -> Unit
             else -> {
                 copyZipEntry(
                     zip,
                     entry,
-                    checkedTarget(output, "assets/examples/kotlin/$relativePath", entry.name),
+                    checkedTarget(
+                        output,
+                        "assets/examples/kotlin/$relativePath",
+                        entry.name,
+                        "Core documentation example",
+                    ),
                 )
             }
         }
@@ -176,14 +185,6 @@ abstract class DocumentationAggregateTask : DefaultTask() {
         }
         target.parentFile.mkdirs()
         target.writeBytes(bytes)
-    }
-
-    private fun checkedTarget(output: File, relativePath: String, source: String): File {
-        val target = output.resolve(relativePath).canonicalFile
-        if (!target.toPath().startsWith(output.canonicalFile.toPath())) {
-            throw GradleException("Invalid Core documentation entry: $source")
-        }
-        return target
     }
 
     private fun copyTree(source: File, target: File) {
@@ -240,11 +241,16 @@ abstract class DocumentationAggregateTask : DefaultTask() {
             val templatePath = "$TEMPLATES_PREFIX$pagePath"
             val template = core.templates[templatePath]
                 ?: throw GradleException("Core documentation template does not exist: $pagePath")
-            val target = checkedTarget(output, "content/core/$pagePath", templatePath)
+            val target = checkedTarget(output, "content/core/$pagePath", templatePath, "Core documentation page")
             target.parentFile.mkdirs()
             target.writeText(enrichTemplate(template, "core", pagePath, output, styleApis))
         }
-        val structureTarget = checkedTarget(output, "structure-core.json", STRUCTURE_PATH)
+        val structureTarget = checkedTarget(
+            output,
+            "structure-core.json",
+            STRUCTURE_PATH,
+            "Core documentation structure",
+        )
         structureTarget.parentFile.mkdirs()
         structureTarget.writeText(GSON.toJson(structure))
         enrichUserDocumentation(publicPaths, output)
@@ -298,11 +304,11 @@ abstract class DocumentationAggregateTask : DefaultTask() {
                 }
                 throw GradleException(message)
             }
-            val target = checkedTarget(output, "content/user/${page.path}", source.path)
+            val target = checkedTarget(output, "content/user/${page.path}", source.path, "User documentation page")
             target.parentFile.mkdirs()
             target.writeText(enrichTemplate(source.readText(), "user", page.path, output, styleApis))
         }
-        checkedTarget(output, "structure-user.json", structureFile.path)
+        checkedTarget(output, "structure-user.json", structureFile.path, "User documentation structure")
             .writeText(GSON.toJson(structure))
     }
 
@@ -398,16 +404,6 @@ abstract class DocumentationAggregateTask : DefaultTask() {
                 "Documentation sample '$reference' referenced from $layer page '$logicalPath' does not exist",
             )
         return sample.readText().trim()
-    }
-
-    private fun normalizeRelativePath(path: String, description: String): String {
-        val normalized = path.replace('\\', '/')
-        val parts = normalized.split('/').filter(String::isNotEmpty)
-        val hasInvalidSegment = parts.any { it == "." || it == ".." }
-        if (normalized.startsWith("/") || parts.isEmpty() || hasInvalidSegment) {
-            throw GradleException("$description has an invalid relative path: $path")
-        }
-        return parts.joinToString("/")
     }
 
     private fun normalizeSamplePath(sample: JsonObject): JsonObject {

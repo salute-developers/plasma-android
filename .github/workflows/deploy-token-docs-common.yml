@@ -19,6 +19,11 @@ on:
         description: 'True если workflow вызван через repository_dispatch'
         required: false
         default: false
+      trustedRef:
+        type: string
+        description: 'Доверенный коммит (база PR), из которого берётся каталог .github. Обязателен при вызове из pull_request.'
+        required: false
+        default: ''
 
 jobs:
   changelog:
@@ -32,6 +37,31 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
           fetch-depth: 0
+
+      - name: Require trusted CI code for pull requests
+        if: inputs.trustedRef == '' && github.event_name == 'pull_request'
+        shell: bash
+        run: |
+          echo "::error::Вход trustedRef обязателен при запуске из pull_request, иначе составные экшены возьмутся из кода PR"
+          exit 1
+
+      # Составной экшен с относительным путём раннер читает из рабочего дерева, поэтому для недоверенного
+      # ref подменяем .github содержимым доверенного коммита
+      - name: Checkout the trusted CI code
+        if: inputs.trustedRef != ''
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.trustedRef }}
+          path: .ci-trusted
+          persist-credentials: false
+
+      - name: Use the trusted CI code
+        if: inputs.trustedRef != ''
+        shell: bash
+        run: |
+          rm -rf .github
+          cp -a .ci-trusted/.github .github
+          rm -rf .ci-trusted
 
       - name: Build Changelog
         id: build-changelog
@@ -53,12 +83,38 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
 
-      - name: Create release-changelog.md
+      - name: Require trusted CI code for pull requests
+        if: inputs.trustedRef == '' && github.event_name == 'pull_request'
         shell: bash
         run: |
-          cat > "${{ github.workspace }}/tokens/release-changelog.md" <<EOF
-          ${{ needs.changelog.outputs.content }}
-          EOF
+          echo "::error::Вход trustedRef обязателен при запуске из pull_request, иначе составные экшены возьмутся из кода PR"
+          exit 1
+
+      # Составной экшен с относительным путём раннер читает из рабочего дерева, поэтому для недоверенного
+      # ref подменяем .github содержимым доверенного коммита
+      - name: Checkout the trusted CI code
+        if: inputs.trustedRef != ''
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.trustedRef }}
+          path: .ci-trusted
+          persist-credentials: false
+
+      - name: Use the trusted CI code
+        if: inputs.trustedRef != ''
+        shell: bash
+        run: |
+          rm -rf .github
+          cp -a .ci-trusted/.github .github
+          rm -rf .ci-trusted
+
+      - name: Create release-changelog.md
+        shell: bash
+        env:
+          CHANGELOG_CONTENT: ${{ needs.changelog.outputs.content }}
+          CHANGELOG_FILE: ${{ github.workspace }}/tokens/release-changelog.md
+        run: |
+          printf '%s\n' "$CHANGELOG_CONTENT" > "$CHANGELOG_FILE"
 
       - name: Install s3cmd
         run: |
@@ -71,11 +127,13 @@ jobs:
       - name: Extract branch name
         id: extract_branch
         shell: bash
+        env:
+          IS_REPOSITORY_DISPATCH: ${{ inputs.is_repository_dispatch }}
         run: |
-          if [[ "${{ inputs.is_repository_dispatch }}" == "true" ]]; then
-            echo "branch=main" >> $GITHUB_OUTPUT
+          if [[ "$IS_REPOSITORY_DISPATCH" == "true" ]]; then
+            echo "branch=main" >> "$GITHUB_OUTPUT"
           else
-            echo "branch=${GITHUB_HEAD_REF:-${GITHUB_REF#refs/heads/}}" >> $GITHUB_OUTPUT
+            echo "branch=${GITHUB_HEAD_REF:-${GITHUB_REF#refs/heads/}}" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Run deploy docusaurus and collect result
@@ -86,7 +144,9 @@ jobs:
           S3_ENDPOINT: ${{ secrets.S3_ENDPOINT }}
           S3_REGION: ${{ secrets.S3_REGION }}
           S3_BUCKET: ${{ secrets.S3_BUCKET }}
-        run: ./gradlew ${{ matrix.module }}:docs:docusaurusDeploy --info -PbranchName=${{ steps.extract_branch.outputs.branch }}
+          MODULE: ${{ matrix.module }}
+          BRANCH_NAME: ${{ steps.extract_branch.outputs.branch }}
+        run: ./gradlew "${MODULE}:docs:docusaurusDeploy" --info "-PbranchName=${BRANCH_NAME}"
 
       - name: Run deploy changelog
         env:
@@ -95,13 +155,17 @@ jobs:
           S3_ENDPOINT: ${{ secrets.S3_ENDPOINT }}
           S3_REGION: ${{ secrets.S3_REGION }}
           S3_BUCKET: ${{ secrets.S3_BUCKET }}
-        run: ./gradlew ${{ matrix.module }}:docs:changelogDeploy --info -PbranchName=${{ steps.extract_branch.outputs.branch }}
+          MODULE: ${{ matrix.module }}
+          BRANCH_NAME: ${{ steps.extract_branch.outputs.branch }}
+        run: ./gradlew "${MODULE}:docs:changelogDeploy" --info "-PbranchName=${BRANCH_NAME}"
 
       - name: Prepare deploy artifacts
         if: success()
         shell: bash
+        env:
+          MODULE: ${{ matrix.module }}
         run: |
-          module="${{ matrix.module }}"
+          module="$MODULE"
           module="${module#:}"
           safe_path="${module//:/\/}"
           artifact_name="docusaurus-${module//:/_}-result"

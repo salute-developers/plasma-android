@@ -31,6 +31,7 @@ jobs:
     with:
       modules: ${{ needs.detect_changes.outputs.changed_tokens }}
       ref: ${{ github.head_ref }}
+      trustedRef: ${{ github.event.pull_request.base.sha }}
 
   deploy_uikit:
     name: Deploy uikit docs
@@ -42,6 +43,7 @@ jobs:
     with:
       modules: '[":sdds-core:uikit", ":sdds-core:uikit-compose"]'
       ref: ${{ github.head_ref }}
+      trustedRef: ${{ github.event.pull_request.base.sha }}
 
   create_comment:
     name: Attach deploy summary comment

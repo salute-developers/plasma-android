@@ -14,6 +14,11 @@ on:
         type: string
         description: 'Название ветки, тэга или хэш коммита'
         required: true
+      trustedRef:
+        type: string
+        description: 'Доверенный коммит (база PR), из которого берётся каталог .github. Обязателен при вызове из pull_request.'
+        required: false
+        default: ''
 
 jobs:
   deploy:
@@ -29,6 +34,31 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: ${{ inputs.ref }}
+
+      - name: Require trusted CI code for pull requests
+        if: inputs.trustedRef == '' && github.event_name == 'pull_request'
+        shell: bash
+        run: |
+          echo "::error::Вход trustedRef обязателен при запуске из pull_request, иначе составные экшены возьмутся из кода PR"
+          exit 1
+
+      # Составной экшен с относительным путём раннер читает из рабочего дерева, поэтому для недоверенного
+      # ref подменяем .github содержимым доверенного коммита
+      - name: Checkout the trusted CI code
+        if: inputs.trustedRef != ''
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.trustedRef }}
+          path: .ci-trusted
+          persist-credentials: false
+
+      - name: Use the trusted CI code
+        if: inputs.trustedRef != ''
+        shell: bash
+        run: |
+          rm -rf .github
+          cp -a .ci-trusted/.github .github
+          rm -rf .ci-trusted
 
       - name: Prepare environment
         uses: ./.github/actions/prepare-android-env
@@ -50,13 +80,17 @@ jobs:
           S3_ENDPOINT: ${{ secrets.S3_ENDPOINT }}
           S3_REGION: ${{ secrets.S3_REGION }}
           S3_BUCKET: ${{ secrets.S3_BUCKET }}
-        run: ./gradlew ${{ matrix.module }}:dokkaDeploy --info -PbranchName=${{ steps.extract_branch.outputs.branch }}
+          MODULE: ${{ matrix.module }}
+          BRANCH_NAME: ${{ steps.extract_branch.outputs.branch }}
+        run: ./gradlew "${MODULE}:dokkaDeploy" --info "-PbranchName=${BRANCH_NAME}"
 
       - name: Prepare deploy artifacts
         if: success()
         shell: bash
+        env:
+          MODULE: ${{ matrix.module }}
         run: |
-          module="${{ matrix.module }}"
+          module="$MODULE"
           module="${module#:}"
           safe_path="${module//:/\/}"
           artifact_name="dokka-${module//:/_}-result"

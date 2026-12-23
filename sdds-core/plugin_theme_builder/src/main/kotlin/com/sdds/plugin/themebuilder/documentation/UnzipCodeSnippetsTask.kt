@@ -49,23 +49,26 @@ abstract class UnzipCodeSnippetsTask : DefaultTask() {
         snippetsOut: File,
     ) {
         ZipFile(artifact).use { zip ->
-            zip.entries().asSequence().forEach { entry ->
-                when {
-                    entry.name.startsWith("META-INF/sdds-docs/") -> {
-                        val relative = entry.name.removePrefix("META-INF/sdds-docs/")
-                        val target = File(snippetsOut, relative)
+            zip.entries().asSequence()
+                .filter { it.name.startsWith(DOCS_PREFIX) }
+                .forEach { entry ->
+                    val relative = entry.name.removePrefix(DOCS_PREFIX)
+                    if (relative.isEmpty()) return@forEach
+                    val target = checkedTarget(snippetsOut, relative, entry.name, "Documentation snippet")
 
-                        if (entry.isDirectory) {
-                            target.mkdirs()
-                        } else {
-                            target.parentFile.mkdirs()
-                            target.outputStream().use { out ->
-                                zip.getInputStream(entry).copyTo(out)
-                            }
+                    if (entry.isDirectory) {
+                        target.mkdirs()
+                    } else {
+                        target.parentFile.mkdirs()
+                        zip.getInputStream(entry).use { input ->
+                            target.outputStream().use(input::copyTo)
                         }
                     }
                 }
-            }
         }
+    }
+
+    private companion object {
+        const val DOCS_PREFIX = "META-INF/sdds-docs/"
     }
 }
