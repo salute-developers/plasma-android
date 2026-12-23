@@ -75,6 +75,7 @@ plugin-mavenpublish = "0.29.0"
 
 [libraries]
 base-android-material = { module = "com.google.android.material:material", version.ref = "android-material" }
+base-androidX-annotation = { module = "androidx.annotation:annotation", version = "1.9.1" }
 base-androidX-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidX-appcompat" }
 base-androidX-constraintLayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "androidX-constraintLayout" }
 base-androidX-core = { module = "androidx.core:core-ktx", version.ref = "androidX-core" }

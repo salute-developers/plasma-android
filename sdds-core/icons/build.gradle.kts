@@ -9,3 +9,7 @@ group = "sdds-core"
 android {
     namespace = "com.sdds.icons"
 }
+
+dependencies {
+    compileOnly(libs.base.androidX.annotation)
+}
