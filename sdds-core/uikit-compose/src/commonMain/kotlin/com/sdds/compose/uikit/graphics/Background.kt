@@ -22,6 +22,23 @@ import com.sdds.compose.uikit.graphics.brush.BrushProducer
 fun Modifier.backgroundBrush(
     brushProducer: BrushProducer,
     shape: Shape = RectangleShape,
+): Modifier = this.backgroundBrush(
+    brushProducer = brushProducer,
+    shape = shape,
+    alphaProducer = { 1.0f },
+)
+
+/**
+ * Рисует фон с использованием [BrushProducer].
+ *
+ * @param brushProducer поставщик кисти [Brush]
+ * @param shape форма фона
+ * @param alphaProducer непрозрачность
+ */
+fun Modifier.backgroundBrush(
+    brushProducer: BrushProducer,
+    shape: Shape = RectangleShape,
+    alphaProducer: () -> Float = { 1f },
 ): Modifier = this.drawWithCache {
     val outline = if (shape != RectangleShape) {
         shape.createOutline(size, layoutDirection, this)
@@ -30,7 +47,8 @@ fun Modifier.backgroundBrush(
     }
     onDrawBehind {
         val brush = brushProducer.invoke()
-        drawFillBrush(brush, outline)
+        val alpha = alphaProducer.invoke()
+        drawFillBrush(brush, outline, alpha)
     }
 }
 
