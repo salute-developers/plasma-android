@@ -121,6 +121,10 @@ jobs:
       - name: Prepare environment
         uses: ./.github/actions/prepare-android-env
 
+      - name: Test SDDS icon registry and iOS contract
+        if: startsWith(github.head_ref, 'release/icons-')
+        run: ./gradlew -p sdds-core :icons:testReleaseUnitTest
+
       - name: Run tests
         run: ./.github/scripts/run_task.sh test '${{ needs.detect_changes.outputs.changed }}' --ignore-modules=:tokens --continue
 

@@ -24,6 +24,9 @@ jobs:
       - name: Prepare environment
         uses: ./.github/actions/prepare-android-env
 
+      - name: Test SDDS icon registry and iOS contract
+        run: ./gradlew -p sdds-core :icons:testReleaseUnitTest
+
       - name: Generate distribution zip
         env:
           OSS_SIGNING_KEY_ID: ${{ secrets.OSS_SIGNING_KEY_ID }}
