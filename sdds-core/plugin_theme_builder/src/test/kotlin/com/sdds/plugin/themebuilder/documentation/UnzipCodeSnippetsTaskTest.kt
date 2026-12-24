@@ -74,7 +74,8 @@ class UnzipCodeSnippetsTaskTest {
             "zip-slip.jar",
             "META-INF/sdds-docs/../../evil.txt" to "evil",
         )
-        val output = temporaryFolder.newFolder("output")
+        // Два перехода вверх из output должны попадать внутрь temporaryFolder.root, где проверяется evil.txt
+        val output = temporaryFolder.newFolder("nested", "output")
         task.docsArtifacts.from(artifact)
         task.snippetsOutDir.set(output)
 
@@ -116,7 +117,8 @@ class UnzipCodeSnippetsTaskTest {
             "zip-slip-backslash.jar",
             "META-INF/sdds-docs/..\\..\\evil.txt" to "evil",
         )
-        val output = temporaryFolder.newFolder("output")
+        // После нормализации обратных слэшей путь тоже содержит два перехода вверх из output
+        val output = temporaryFolder.newFolder("nested", "output")
         task.docsArtifacts.from(artifact)
         task.snippetsOutDir.set(output)
 

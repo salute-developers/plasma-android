@@ -27,24 +27,68 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ref: ${{ steps.prepare.outputs.ref }}
+      tag: ${{ steps.prepare.outputs.tag }}
       modules: ${{ steps.prepare.outputs.modules }}
 
     steps:
-      - name: Prepare modules and tag
+      - name: Checkout the default branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      # Значения события и ручные входы передаются в скрипт только через env, а наружу отдаётся
+      # проверенный SHA: недоверенное имя ref не должно доходить до checkout и changelog
+      - name: Resolve and verify the release tag
         id: prepare
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PAYLOAD_TAG: ${{ github.event.client_payload.tag }}
+          PAYLOAD_MODULES: ${{ toJson(github.event.client_payload.modules) }}
+          INPUT_TAG: ${{ github.event.inputs.tag }}
+          INPUT_MODULES: ${{ github.event.inputs.modules }}
         run: |
-          if [[ "${{ github.event_name }}" == "repository_dispatch" ]]; then
+          set -euo pipefail
+
+          if [ "$EVENT_NAME" = "repository_dispatch" ]; then
             echo "Using modules and tag from repository_dispatch event"
-            # Ensure modules is a JSON string for downstream fromJson()
-            echo "modules=${{ toJson(github.event.client_payload.modules) }}" >> $GITHUB_OUTPUT
-            echo "ref=${{ github.event.client_payload.tag }}" >> $GITHUB_OUTPUT
-            echo "Debug: modules (json) -> ${{ toJson(github.event.client_payload.modules) }}"
+            tag="$PAYLOAD_TAG"
+            modules="$PAYLOAD_MODULES"
           else
             echo "Using modules and tag from workflow_dispatch input"
-            echo "Input modules ${{ github.event.inputs.modules }}"
-            echo "modules=${{ github.event.inputs.modules }}" >> $GITHUB_OUTPUT
-            echo "ref=${{ github.event.inputs.tag }}" >> $GITHUB_OUTPUT
+            tag="$INPUT_TAG"
+            modules="$INPUT_MODULES"
           fi
+
+          if [ -z "$tag" ]; then
+            echo "::error::Не задан релизный тэг"
+            exit 1
+          fi
+
+          case "$tag" in
+            *[!A-Za-z0-9._~+-]*|-*)
+              echo "::error::Недопустимое имя релизного тэга"
+              exit 1
+              ;;
+          esac
+
+          sha="$(git rev-parse --verify "${tag}^{commit}" 2>/dev/null || true)"
+          if [ -z "$sha" ]; then
+            echo "::error::Релизный тэг $tag не найден в репозитории"
+            exit 1
+          fi
+
+          # Релизные тэги ставятся только в main, поэтому любой другой коммит считается недоверенным
+          if ! git merge-base --is-ancestor "$sha" origin/main; then
+            echo "::error::Коммит тэга $tag не достижим из origin/main — публикация запрещена"
+            exit 1
+          fi
+
+          echo "ref=$sha" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          printf 'modules=%s\n' "$modules" >> "$GITHUB_OUTPUT"
+          printf 'Debug: modules (json) -> %s\n' "$modules"
+          printf 'Debug: resolved sha -> %s\n' "$sha"
 
   deploy:
     name: Deploy docs
@@ -54,4 +98,5 @@ jobs:
     with:
       modules: ${{ needs.state.outputs.modules }}
       ref: ${{ needs.state.outputs.ref }}
+      changelogTag: ${{ needs.state.outputs.tag }}
       is_repository_dispatch: ${{ github.event_name == 'repository_dispatch' }}

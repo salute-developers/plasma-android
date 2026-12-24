@@ -12,8 +12,13 @@ on:
         required: true
       ref:
         type: string
-        description: 'Название ветки, тэга или хэш коммита'
+        description: 'Коммит для выкладки; вызывающий workflow передаёт SHA, проверенный на достижимость из main'
         required: true
+      changelogTag:
+        type: string
+        description: 'Имя релизного тэга для changelog. Checkout берётся из ref, поэтому имя тега передаётся отдельно'
+        required: false
+        default: ''
       is_repository_dispatch:
         type: boolean
         description: 'True если workflow вызван через repository_dispatch'
@@ -67,7 +72,9 @@ jobs:
         id: build-changelog
         uses: ./.github/actions/release-changelog
         with:
-          toTag: ${{ inputs.ref }}
+          # release-changelog-builder сравнивает коммиты по имени тэга, поэтому передаём именно tag,
+          # а не ref: ref может быть SHA, и тогда диапазон changelog получился бы пустым
+          toTag: ${{ inputs.changelogTag || inputs.ref }}
   deploy:
     name: Deploy docs
     needs: changelog

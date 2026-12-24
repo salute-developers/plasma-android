@@ -24,17 +24,57 @@ jobs:
     outputs:
       ref: ${{ steps.prepare.outputs.ref }}
     steps:
-      - name: Prepare modules
+      - name: Checkout the default branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      # Значения события и ручные входы передаются в скрипт только через env, а наружу отдаётся
+      # проверенный SHA: недоверенное имя ref не должно доходить до checkout
+      - name: Resolve and verify the release tag
         id: prepare
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PAYLOAD_TAG: ${{ github.event.client_payload.tag }}
+          INPUT_TAG: ${{ github.event.inputs.tag }}
         run: |
-          if [[ "${{ github.event_name }}" == "repository_dispatch" ]]; then
-            echo "Using ref from repository_dispatch event"
-            echo "ref=${{ github.event.client_payload.tag }}" >> $GITHUB_OUTPUT
+          set -euo pipefail
+
+          if [ "$EVENT_NAME" = "repository_dispatch" ]; then
+            echo "Using tag from repository_dispatch event"
+            tag="$PAYLOAD_TAG"
           else
-            echo "Using ref from workflow_dispatch input"
-            echo "ref=${{ github.event.inputs.tag }}" >> $GITHUB_OUTPUT
+            echo "Using tag from workflow_dispatch input"
+            tag="$INPUT_TAG"
           fi
-          
+
+          if [ -z "$tag" ]; then
+            echo "::error::Не задан релизный тэг"
+            exit 1
+          fi
+
+          case "$tag" in
+            *[!A-Za-z0-9._~+-]*|-*)
+              echo "::error::Недопустимое имя релизного тэга"
+              exit 1
+              ;;
+          esac
+
+          sha="$(git rev-parse --verify "${tag}^{commit}" 2>/dev/null || true)"
+          if [ -z "$sha" ]; then
+            echo "::error::Релизный тэг $tag не найден в репозитории"
+            exit 1
+          fi
+
+          # Релизные тэги ставятся только в main, поэтому любой другой коммит считается недоверенным
+          if ! git merge-base --is-ancestor "$sha" origin/main; then
+            echo "::error::Коммит тэга $tag не достижим из origin/main — публикация запрещена"
+            exit 1
+          fi
+
+          echo "ref=$sha" >> "$GITHUB_OUTPUT"
+          printf 'Debug: resolved sha -> %s\n' "$sha"
 
   deploy:
     name: Deploy docs

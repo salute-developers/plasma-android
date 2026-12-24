@@ -1,0 +1,65 @@
+name: 'Publish docs artifact to S3'
+
+description: >-
+  Публикует уже собранный артефакт документации в S3, не запуская сборку.
+  Ключи доступа берутся из переменных окружения job: S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY,
+  S3_ENDPOINT, S3_REGION, S3_BUCKET.
+
+inputs:
+  sourceDir:
+    description: 'Каталог со собранной документацией, выкладывается как есть'
+    required: true
+  targetPath:
+    description: 'Путь внутри бакета, начинается и заканчивается на /'
+    required: true
+  requiredPrefix:
+    description: 'targetPath обязан начинаться с этого доверенного префикса'
+    required: true
+
+runs:
+  using: "composite"
+  steps:
+    # targetPath приезжает из артефакта, собранного кодом пул-реквеста, поэтому принимается только узкая форма
+    - name: Validate the publish target
+      shell: bash
+      env:
+        SOURCE_DIR: ${{ inputs.sourceDir }}
+        TARGET_PATH: ${{ inputs.targetPath }}
+        REQUIRED_PREFIX: ${{ inputs.requiredPrefix }}
+      run: |
+        if [ ! -d "$SOURCE_DIR" ]; then
+          echo "::error::Каталог собранной документации '$SOURCE_DIR' отсутствует"
+          exit 1
+        fi
+
+        if [[ "$TARGET_PATH" == *..* ]] || [[ ! "$TARGET_PATH" =~ ^/[A-Za-z0-9._~/+-]+/$ ]]; then
+          echo "::error::Некорректный путь выкладки '$TARGET_PATH'"
+          exit 1
+        fi
+
+        if [[ "$TARGET_PATH" != "$REQUIRED_PREFIX"* ]]; then
+          echo "::error::Путь выкладки '$TARGET_PATH' вне разрешённого префикса '$REQUIRED_PREFIX'"
+          exit 1
+        fi
+
+    - name: Install s3cmd
+      shell: bash
+      run: |
+        command -v s3cmd > /dev/null || { sudo apt-get update && sudo apt-get install -y s3cmd; }
+
+    - name: Upload documentation to S3
+      shell: bash
+      env:
+        SOURCE_DIR: ${{ inputs.sourceDir }}
+        TARGET_PATH: ${{ inputs.targetPath }}
+      run: |
+        s3cmd \
+          "--access_key=$S3_ACCESS_KEY_ID" \
+          "--secret_key=$S3_SECRET_ACCESS_KEY" \
+          "--host=$S3_ENDPOINT" \
+          "--host-bucket=$S3_ENDPOINT" \
+          "--bucket-location=$S3_REGION" \
+          --signature-v2 \
+          --delete-removed \
+          --no-mime-magic \
+          sync "${SOURCE_DIR%/}/" "s3://${S3_BUCKET}${TARGET_PATH}"

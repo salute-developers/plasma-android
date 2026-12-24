@@ -27,25 +27,29 @@ runs:
   steps:
     - name: Compute envs
       shell: bash
+      env:
+        INPUT_FROM_TAG: ${{ inputs.fromTag }}
+        INPUT_TO_TAG: ${{ inputs.toTag }}
+        WORKSPACE: ${{ github.workspace }}
       run: |
-        if [ -z "${{ inputs.fromTag }}" ]; then
+        if [ -z "$INPUT_FROM_TAG" ]; then
           FROM_TAG=$(git tag --sort=-creatordate | grep '^release-' | sed -n '2p')
         else
-          FROM_TAG="${{ inputs.fromTag }}"
+          FROM_TAG="$INPUT_FROM_TAG"
         fi
 
-        if [ -z "${{ inputs.toTag }}" ]; then
+        if [ -z "$INPUT_TO_TAG" ]; then
           TO_TAG=$(git tag --sort=-creatordate | grep '^release-' | sed -n '1p')
         else
-          TO_TAG="${{ inputs.toTag }}"
+          TO_TAG="$INPUT_TO_TAG"
         fi
 
-        echo "FROM_TAG=$FROM_TAG" >> $GITHUB_ENV
-        echo "TO_TAG=$TO_TAG" >> $GITHUB_ENV
+        echo "FROM_TAG=$FROM_TAG" >> "$GITHUB_ENV"
+        echo "TO_TAG=$TO_TAG" >> "$GITHUB_ENV"
         echo "FROM_TAG = $FROM_TAG and TO_TAG = $TO_TAG"
         DATE=$(date +'%d.%m.%Y')
-        echo "DATE=$DATE" >> $GITHUB_ENV
-        echo "FILE=${{ github.workspace }}/changelog_artifacts.md" >> $GITHUB_ENV
+        echo "DATE=$DATE" >> "$GITHUB_ENV"
+        printf 'FILE=%s\n' "$WORKSPACE/changelog_artifacts.md" >> "$GITHUB_ENV"
 
     - name: Build Changelog
       id: github_release
@@ -70,16 +74,16 @@ runs:
 
     - name: Create "changelog_artifacts.md"
       shell: bash
+      env:
+        CHANGELOG_CONTENT: ${{ steps.changelog.outputs.changelog }}
       run: |
-        cat > "${{ env.FILE }}" <<EOF
-        ${{ steps.changelog.outputs.changelog }}
-        EOF   
+        printf '%s\n' "$CHANGELOG_CONTENT" > "$FILE"
 
     - name: Debug print changelog_artifacts.md
       shell: bash
       run: |
         echo "🔍 Contents of changelog_artifacts.md:"
-        cat "${{ env.FILE }}"
+        cat "$FILE"
 
     - name: Upload "changelog_artifacts.md"
       if: false
