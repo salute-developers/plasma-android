@@ -172,6 +172,7 @@
         window.__galleryRenderWithChanges = async (componentId, changes = {}) => {
             const payload = galleryPayload(fixture, metaByName[componentId], metaByName, "regression-" + (++renderCount));
             for (const [name, base] of Object.entries(changes.properties || {})) payload.component.properties[name] = {base};
+            for (const name of changes.omitProperties || []) delete payload.component.properties[name];
             payload.example.props = {...payload.example.props, ...changes.example};
             payload.theme["shadow.test"] = {type: "shadow", layers: [{x: 0, y: 8, blur: 12, spread: 4, color: "#000000CC"}]};
             for (const [name, properties] of Object.entries(changes.nested || {})) {

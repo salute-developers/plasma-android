@@ -229,7 +229,8 @@ private fun avatarGroupMeasurePolicy(itemOffset: Dp, itemSpacing: Dp) =
                     maxWidth = if (maxWidth == Constraints.Infinity) {
                         Constraints.Infinity
                     } else {
-                        maxWidth - occupiedWidth
+                        // occupiedWidth может превышать доступную ширину, maxWidth не может быть < minWidth
+                        (maxWidth - occupiedWidth).coerceAtLeast(0)
                     },
                 ),
             )

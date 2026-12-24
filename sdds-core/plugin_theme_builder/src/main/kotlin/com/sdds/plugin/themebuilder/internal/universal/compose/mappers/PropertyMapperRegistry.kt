@@ -4,6 +4,7 @@ import com.sdds.plugin.themebuilder.DimensionsConfig
 import com.sdds.plugin.themebuilder.internal.dimens.DimensAggregator
 import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeComponentMeta
 import com.sdds.plugin.themebuilder.internal.universal.compose.ImportCollector
+import com.sdds.plugin.themebuilder.internal.universal.compose.allStateEnums
 import com.sdds.plugin.themebuilder.internal.utils.ResourceReferenceProvider
 
 internal class PropertyMapperRegistry(
@@ -33,20 +34,20 @@ internal class PropertyMapperRegistry(
     )
 
     fun createMappers(importCollector: ImportCollector): Mappers {
-        val stateEnum = componentMeta.stateEnum
+        val stateEnums = componentMeta.allStateEnums
         return Mappers(
-            colorMapper = ColorPropertyMapper(stateEnum, themeClassName),
+            colorMapper = ColorPropertyMapper(stateEnums, themeClassName),
             dimensionMapper = DimensionPropertyMapper(
                 componentName = componentName,
                 dimensAggregator = dimensAggregator,
                 dimensionsConfig = dimensionsConfig,
                 resourceReferenceProvider = resourceReferenceProvider,
                 componentXmlPrefix = componentXmlPrefix,
-                stateEnum = stateEnum,
+                stateEnums = stateEnums,
             ),
-            typographyMapper = TypographyPropertyMapper(stateEnum, themeClassName),
+            typographyMapper = TypographyPropertyMapper(stateEnums, themeClassName),
             shapeMapper = ShapePropertyMapper(
-                stateEnum = stateEnum,
+                stateEnums = stateEnums,
                 importCollector = importCollector,
                 themeClassName = themeClassName,
                 dimensAggregator = dimensAggregator,
@@ -54,13 +55,13 @@ internal class PropertyMapperRegistry(
                 resourceReferenceProvider = resourceReferenceProvider,
                 componentXmlPrefix = componentXmlPrefix,
             ),
-            shadowMapper = ShadowPropertyMapper(stateEnum, themeClassName),
-            booleanMapper = BooleanPropertyMapper(stateEnum),
-            integerMapper = IntegerPropertyMapper(stateEnum),
-            floatMapper = FloatPropertyMapper(stateEnum),
-            iconMapper = IconPropertyMapper(stateEnum, importCollector, multiplatform),
-            componentStyleMapper = ComponentStyleMapper(stateEnum, importCollector, themeStylesPackage, packageLookup),
-            valueMapper = ValuePropertyMapper(stateEnum, importCollector),
+            shadowMapper = ShadowPropertyMapper(stateEnums, themeClassName),
+            booleanMapper = BooleanPropertyMapper(stateEnums),
+            integerMapper = IntegerPropertyMapper(stateEnums),
+            floatMapper = FloatPropertyMapper(stateEnums),
+            iconMapper = IconPropertyMapper(stateEnums, importCollector, multiplatform),
+            componentStyleMapper = ComponentStyleMapper(stateEnums, importCollector, themeStylesPackage, packageLookup),
+            valueMapper = ValuePropertyMapper(stateEnums, importCollector),
         )
     }
 }

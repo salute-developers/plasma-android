@@ -115,7 +115,7 @@ class ApiInfoProcessor(
 
     private fun processStyleBuilder(
         classDeclaration: KSClassDeclaration,
-        stateEnumsByComponent: Map<String, ComposeStateEnum>,
+        stateEnumsByComponent: Map<String, List<ComposeStateEnum>>,
     ): List<ComposeComponentMeta> {
         val qualifiedName = classDeclaration.qualifiedName?.asString() ?: return emptyList()
 
@@ -167,11 +167,13 @@ class ApiInfoProcessor(
         val propagatedParams = params.propagateDeprecated()
         val styleQualifiedName = classDeclaration.styleBuilderTypeArgQualifiedName()
         return componentNames.map { componentName ->
+            val stateEnums = stateEnumsByComponent[componentName].orEmpty()
             ComposeComponentMeta(
                 componentName = componentName,
                 qualifiedName = qualifiedName,
                 resolvedTypes = resolvedTypes,
-                stateEnum = stateEnumsByComponent[componentName],
+                stateEnum = stateEnums.firstOrNull(),
+                stateEnums = stateEnums,
                 params = propagatedParams,
                 packageName = packageName,
                 styleQualifiedName = styleQualifiedName,
@@ -181,7 +183,12 @@ class ApiInfoProcessor(
         }
     }
 
-    private fun collectStateEnumsByComponent(resolver: Resolver): Map<String, ComposeStateEnum> =
+    /**
+     * Собирает наборы состояний по именам компонентов. Компонент может быть размечен несколькими
+     * `@ApiStateSet`: у `CalendarGrid` роли ячейки и её дополнительные состояния живут в разных
+     * enum'ах и оба адресуют одни и те же свойства стиля.
+     */
+    private fun collectStateEnumsByComponent(resolver: Resolver): Map<String, List<ComposeStateEnum>> =
         resolver
             .getSymbolsWithAnnotation(STATE_SET_INFO_ANNOTATION)
             .filterIsInstance<KSClassDeclaration>()
@@ -193,9 +200,35 @@ class ApiInfoProcessor(
                 enumDeclaration.stateSetComponentNames()
                     .ifEmpty { listOf(enumDeclaration.defaultComponentNameFromStateEnum()) }
                     .filter { it.isNotBlank() }
+                    .distinct()
                     .map { componentName -> componentName to stateEnum }
             }
-            .toMap()
+            .groupBy(keySelector = { it.first }, valueTransform = { it.second })
+            .also(::warnOnAmbiguousStateNames)
+
+    /**
+     * Имя состояния из конфига должно указывать ровно на одно значение: если два набора одного
+     * компонента объявили одно `configName`, генератор не сможет выбрать между ними (побеждает
+     * первый набор), поэтому показываем коллизию явно.
+     */
+    private fun warnOnAmbiguousStateNames(stateEnumsByComponent: Map<String, List<ComposeStateEnum>>) {
+        stateEnumsByComponent.forEach { (componentName, stateEnums) ->
+            stateEnums.ownersByConfigName()
+                .filterValues { owners -> owners.size > 1 }
+                .forEach { (configName, owners) ->
+                    logger.warn(
+                        "Component \"$componentName\": state \"$configName\" is declared by " +
+                            "${owners.distinct().joinToString { owner -> "\"$owner\"" }} — " +
+                            "config value is ambiguous, the first state set wins",
+                    )
+                }
+        }
+    }
+
+    private fun List<ComposeStateEnum>.ownersByConfigName(): Map<String, List<String>> =
+        flatMap { stateEnum ->
+            stateEnum.values.map { value -> value.configName.lowercase() to stateEnum.simpleName }
+        }.groupBy(keySelector = { it.first }, valueTransform = { it.second })
 
     private fun KSClassDeclaration.toStateEnum(): ComposeStateEnum {
         val qualifiedName = qualifiedName?.asString().orEmpty()

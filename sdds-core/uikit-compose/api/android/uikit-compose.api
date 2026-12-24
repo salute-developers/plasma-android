@@ -988,6 +988,274 @@ public final class com/sdds/compose/uikit/Button_androidKt {
 	public static final fun IconButton (ILcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lcom/sdds/compose/uikit/ButtonStyle;ZZLandroidx/compose/foundation/Indication;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
 }
 
+public abstract interface class com/sdds/compose/uikit/CalendarColors {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarColors$Companion;
+	public abstract fun getHeaderTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getPeriodSelectorIconColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWeekDaysTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarColors$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarColorsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarColors;
+	public abstract fun headerTextColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun headerTextColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun headerTextColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun headerTextColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarColorsBuilder$DefaultImpls {
+	public static fun headerTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun headerTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun headerTextColor-8_81llA (Lcom/sdds/compose/uikit/CalendarColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun periodSelectorIconColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun periodSelectorIconColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun periodSelectorIconColor-8_81llA (Lcom/sdds/compose/uikit/CalendarColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun weekDaysTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun weekDaysTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun weekDaysTextColor-8_81llA (Lcom/sdds/compose/uikit/CalendarColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarDimensions {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarDimensions$Companion;
+	public abstract fun getHeaderBottomGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getHeight ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWeekDaysBottomGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWeekDaysHeight ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWidth ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarDimensions$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarDimensionsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarDimensions;
+	public abstract fun headerBottomGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun headerBottomGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun height (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun height-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysBottomGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysBottomGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysHeight (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysHeight-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun width (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun width-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarDimensionsBuilder$DefaultImpls {
+	public static fun headerBottomGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun height-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun weekDaysBottomGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun weekDaysHeight-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun width-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridColors {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarGridColors$Companion;
+	public abstract fun getCellBackground ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellStrokeColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridColors$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridColorsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarGridColors;
+	public abstract fun cellBackground (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellBackground (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellBackground (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellBackground-8_81llA (J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridColorsBuilder$DefaultImpls {
+	public static fun cellBackground (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellBackground (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellBackground-8_81llA (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellStrokeColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellStrokeColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellStrokeColor-8_81llA (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellTextColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellTextColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellTextColor-8_81llA (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridDimensions {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarGridDimensions$Companion;
+	public abstract fun getCellStrokeWidth ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getHorizontalGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getIndicatorBottomPadding ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getIndicatorGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getIndicatorSize ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getVerticalGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridDimensions$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridDimensionsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarGridDimensions;
+	public abstract fun cellStrokeWidth (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun cellStrokeWidth-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun horizontalGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun horizontalGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorSize-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun verticalGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun verticalGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridDimensionsBuilder$DefaultImpls {
+	public static fun cellStrokeWidth-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun horizontalGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun indicatorBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun indicatorGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun indicatorSize-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun verticalGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridKt {
+	public static final fun CalendarGrid (Lcom/sdds/compose/uikit/calendar/CalendarMonth;Lcom/sdds/compose/uikit/calendar/DaySelection;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/calendar/DayDate;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lcom/sdds/compose/uikit/CalendarGridStyle;Lcom/sdds/compose/uikit/motion/Motion;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridStyle : com/sdds/compose/uikit/style/Style {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarGridStyle$Companion;
+	public abstract fun getCellExternalShape ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellInternalShape ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellTextStyle ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getColors ()Lcom/sdds/compose/uikit/CalendarGridColors;
+	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/CalendarGridDimensions;
+	public abstract fun getDisabledAlpha ()F
+}
+
+public final class com/sdds/compose/uikit/CalendarGridStyle$Companion {
+	public final fun builder (Ljava/lang/Object;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static synthetic fun builder$default (Lcom/sdds/compose/uikit/CalendarGridStyle$Companion;Ljava/lang/Object;ILjava/lang/Object;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridStyleBuilder : com/sdds/compose/uikit/style/StyleBuilder {
+	public abstract fun cellExternalShape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellExternalShape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellInternalShape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellInternalShape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellTextStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellTextStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun disabledAlpha (F)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridStyleBuilder$DefaultImpls {
+	public static fun cellExternalShape (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static fun cellInternalShape (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static fun cellTextStyle (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static fun getReceiver (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;)Ljava/lang/Object;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridStyleKt {
+	public static final fun getLocalCalendarGridStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/CalendarKt {
+	public static final fun Calendar (Lcom/sdds/compose/uikit/calendar/CalendarState;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/CalendarStyle;Lcom/sdds/compose/uikit/motion/Motion;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+}
+
+public final class com/sdds/compose/uikit/CalendarSelectionMode : java/lang/Enum {
+	public static final field None Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static final field Range Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static final field Single Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static fun values ()[Lcom/sdds/compose/uikit/CalendarSelectionMode;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarStyle : com/sdds/compose/uikit/style/Style {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarStyle$Companion;
+	public abstract fun getColors ()Lcom/sdds/compose/uikit/CalendarColors;
+	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/CalendarDimensions;
+	public abstract fun getGridStyle ()Lcom/sdds/compose/uikit/CalendarGridStyle;
+	public abstract fun getHeaderTextStyle ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getNextPeriodIcon ()Lcom/sdds/compose/uikit/ImageSource;
+	public abstract fun getPeriodButtonStyle ()Lcom/sdds/compose/uikit/ButtonStyle;
+	public abstract fun getPeriodSelectorAlign ()Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public abstract fun getPeriodSelectorIcon ()Lcom/sdds/compose/uikit/ImageSource;
+	public abstract fun getPrevPeriodIcon ()Lcom/sdds/compose/uikit/ImageSource;
+	public abstract fun getWeekDaysTextStyle ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyle$Companion {
+	public final fun builder (Ljava/lang/Object;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public static synthetic fun builder$default (Lcom/sdds/compose/uikit/CalendarStyle$Companion;Ljava/lang/Object;ILjava/lang/Object;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyle$DefaultImpls {
+	public static fun getNextPeriodIcon (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/ImageSource;
+	public static fun getPeriodSelectorAlign (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static fun getPeriodSelectorIcon (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/ImageSource;
+	public static fun getPrevPeriodIcon (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/ImageSource;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarStyleBuilder : com/sdds/compose/uikit/style/StyleBuilder {
+	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun gridStyle (Lcom/sdds/compose/uikit/CalendarGridStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun headerTextStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun headerTextStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun nextPeriodIcon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun periodButtonStyle (Lcom/sdds/compose/uikit/ButtonStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun periodSelectorAlign (Lcom/sdds/compose/uikit/PeriodSelectorAlign;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun periodSelectorIcon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun prevPeriodIcon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun weekDaysTextStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun weekDaysTextStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyleBuilder$DefaultImpls {
+	public static fun getReceiver (Lcom/sdds/compose/uikit/CalendarStyleBuilder;)Ljava/lang/Object;
+	public static fun headerTextStyle (Lcom/sdds/compose/uikit/CalendarStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public static fun weekDaysTextStyle (Lcom/sdds/compose/uikit/CalendarStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyleKt {
+	public static final fun getLocalCalendarStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/CalendarType : java/lang/Enum {
+	public static final field Days Lcom/sdds/compose/uikit/CalendarType;
+	public static final field Months Lcom/sdds/compose/uikit/CalendarType;
+	public static final field Quarters Lcom/sdds/compose/uikit/CalendarType;
+	public static final field Years Lcom/sdds/compose/uikit/CalendarType;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/CalendarType;
+	public static fun values ()[Lcom/sdds/compose/uikit/CalendarType;
+}
+
 public abstract interface class com/sdds/compose/uikit/CardColors {
 	public abstract fun getBackgroundBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
@@ -2741,6 +3009,18 @@ public final class com/sdds/compose/uikit/ComboBoxTextField_androidKt {
 	public static final fun ComboBoxTextField (Lcom/sdds/compose/uikit/ComboBoxScope;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/TextFieldStyle;Ljava/lang/Integer;Ljava/lang/Integer;ZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lcom/sdds/compose/uikit/TextFieldAnimation;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;Landroidx/compose/ui/text/input/VisualTransformation;Lcom/sdds/compose/uikit/fs/FocusSelectorSettings;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;IIII)V
 }
 
+public final class com/sdds/compose/uikit/ComposableSingletons$CalendarGridKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$CalendarGridKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose_release ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class com/sdds/compose/uikit/ComposableSingletons$CalendarKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$CalendarKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose_release ()Lkotlin/jvm/functions/Function3;
+}
+
 public final class com/sdds/compose/uikit/ComposableSingletons$NoteCompactKt {
 	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$NoteCompactKt;
 	public fun <init> ()V
@@ -2759,6 +3039,7 @@ public final class com/sdds/compose/uikit/ComposableSingletons$OverlayKt {
 	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$OverlayKt;
 	public fun <init> ()V
 	public final fun getLambda-1$uikit_compose_release ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda-2$uikit_compose_release ()Lkotlin/jvm/functions/Function3;
 }
 
 public final class com/sdds/compose/uikit/ContentBeforeVerticalArrangement : java/lang/Enum {
@@ -4149,6 +4430,25 @@ public final class com/sdds/compose/uikit/FormType : java/lang/Enum {
 	public static fun values ()[Lcom/sdds/compose/uikit/FormType;
 }
 
+public final class com/sdds/compose/uikit/GridItemExtraState : java/lang/Enum, com/sdds/compose/uikit/interactions/ValueState {
+	public static final field Current Lcom/sdds/compose/uikit/GridItemExtraState;
+	public static final field OutOfPeriod Lcom/sdds/compose/uikit/GridItemExtraState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/GridItemExtraState;
+	public static fun values ()[Lcom/sdds/compose/uikit/GridItemExtraState;
+}
+
+public final class com/sdds/compose/uikit/GridItemRole : java/lang/Enum, com/sdds/compose/uikit/interactions/ValueState {
+	public static final field None Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field RangeEnd Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field RangeMiddle Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field RangeStart Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field Single Lcom/sdds/compose/uikit/GridItemRole;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/GridItemRole;
+	public static fun values ()[Lcom/sdds/compose/uikit/GridItemRole;
+}
+
 public abstract interface class com/sdds/compose/uikit/IconBadgeColorsBuilder {
 	public static final field Companion Lcom/sdds/compose/uikit/IconBadgeColorsBuilder$Companion;
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/IconBadgeColorsBuilder;
@@ -5169,6 +5469,7 @@ public final class com/sdds/compose/uikit/ModalBottomSheetStyleKt {
 public abstract interface class com/sdds/compose/uikit/ModalColors {
 	public static final field Companion Lcom/sdds/compose/uikit/ModalColors$Companion;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCloseBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getCloseColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -5178,25 +5479,39 @@ public final class com/sdds/compose/uikit/ModalColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/ModalColorsBuilder {
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/ModalColors;
+	public abstract fun closeColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public abstract fun closeColor-8_81llA (J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalColorsBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/ModalColorsBuilder;J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/ModalColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 	public static fun closeColor-8_81llA (Lcom/sdds/compose/uikit/ModalColorsBuilder;J)Lcom/sdds/compose/uikit/ModalColorsBuilder;
 }
 
 public abstract interface class com/sdds/compose/uikit/ModalDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/ModalDimensions$Companion;
 	public abstract fun getBackgroundBlurRadius-D9Ej5fM ()F
+	public abstract fun getBackgroundBlurRadiusValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getCloseSize-D9Ej5fM ()F
+	public abstract fun getCloseSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingBottom-D9Ej5fM ()F
+	public abstract fun getPaddingBottomValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingEnd-D9Ej5fM ()F
+	public abstract fun getPaddingEndValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingStart-D9Ej5fM ()F
+	public abstract fun getPaddingStartValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingTop-D9Ej5fM ()F
+	public abstract fun getPaddingTopValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ModalDimensions$Companion {
@@ -5204,13 +5519,28 @@ public final class com/sdds/compose/uikit/ModalDimensions$Companion {
 }
 
 public abstract interface class com/sdds/compose/uikit/ModalDimensionsBuilder {
+	public abstract fun backgroundBlurRadius (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun backgroundBlurRadius-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/ModalDimensions;
+	public abstract fun closeSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun closeSize-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingBottom (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingBottom-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingEnd (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingEnd-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingStart (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingStart-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public abstract fun paddingTop (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 	public abstract fun paddingTop-0680j_4 (F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/ModalDimensionsBuilder$DefaultImpls {
+	public static fun backgroundBlurRadius-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun closeSize-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingBottom-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingEnd-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingStart-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
+	public static fun paddingTop-0680j_4 (Lcom/sdds/compose/uikit/ModalDimensionsBuilder;F)Lcom/sdds/compose/uikit/ModalDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalGravity : java/lang/Enum {
@@ -5229,6 +5559,7 @@ public final class com/sdds/compose/uikit/ModalGravity : java/lang/Enum {
 }
 
 public final class com/sdds/compose/uikit/ModalKt {
+	public static final fun Modal (Lcom/sdds/compose/uikit/motion/Motion;ZZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ModalStyle;Lcom/sdds/compose/uikit/ModalGravity;Landroidx/compose/ui/window/DialogProperties;ZZLandroidx/compose/ui/graphics/painter/Painter;ZLcom/sdds/compose/uikit/ModalAnimations;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
 	public static final fun Modal (ZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ModalStyle;Landroidx/compose/ui/window/DialogProperties;ZLandroidx/compose/ui/graphics/painter/Painter;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 	public static final fun Modal (ZZLkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ModalStyle;Lcom/sdds/compose/uikit/ModalGravity;Landroidx/compose/ui/window/DialogProperties;ZZLandroidx/compose/ui/graphics/painter/Painter;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Lcom/sdds/compose/uikit/ModalAnimations;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
 }
@@ -5240,6 +5571,7 @@ public abstract interface class com/sdds/compose/uikit/ModalStyle : com/sdds/com
 	public abstract fun getOverlayStyle ()Lcom/sdds/compose/uikit/OverlayStyle;
 	public abstract fun getShadow-zavtQnM ()Ljava/util/List;
 	public abstract fun getShape ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public abstract fun getShapes ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ModalStyle$Companion {
@@ -5253,10 +5585,12 @@ public abstract interface class com/sdds/compose/uikit/ModalStyleBuilder : com/s
 	public abstract fun overlayStyle (Lcom/sdds/compose/uikit/OverlayStyle;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 	public abstract fun shadow-1ib5Xmc (Ljava/util/List;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 	public abstract fun shape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
+	public abstract fun shape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/ModalStyleBuilder;)Ljava/lang/Object;
+	public static fun shape (Lcom/sdds/compose/uikit/ModalStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ModalStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ModalStyleKt {
@@ -6217,6 +6551,7 @@ public final class com/sdds/compose/uikit/NotificationCloseAlignment : java/lang
 public abstract interface class com/sdds/compose/uikit/NotificationColors {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationColors$Companion;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCloseBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getCloseColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -6226,14 +6561,22 @@ public final class com/sdds/compose/uikit/NotificationColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/NotificationColorsBuilder {
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationColors;
+	public abstract fun closeColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public abstract fun closeColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public abstract fun closeColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationColorsBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/NotificationColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
+	public static fun closeColor (Lcom/sdds/compose/uikit/NotificationColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 	public static fun closeColor-8_81llA (Lcom/sdds/compose/uikit/NotificationColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationColorsBuilder;
 }
 
@@ -6251,8 +6594,11 @@ public abstract interface class com/sdds/compose/uikit/NotificationContentButton
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentColors {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationContentColors$Companion;
+	public abstract fun getIconBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getTextBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getTitleBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTitleColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -6262,37 +6608,64 @@ public final class com/sdds/compose/uikit/NotificationContentColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentColorsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationContentColors;
+	public abstract fun iconColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun iconColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun iconColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun iconColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun textColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun textColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun titleColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun titleColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public abstract fun titleColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public abstract fun titleColor-8_81llA (J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentColorsBuilder$DefaultImpls {
+	public static fun iconColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun iconColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public static fun iconColor-8_81llA (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public static fun textColor-8_81llA (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun titleColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
+	public static fun titleColor (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 	public static fun titleColor-8_81llA (Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;J)Lcom/sdds/compose/uikit/NotificationContentColorsBuilder;
 }
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationContentDimensions$Companion;
 	public abstract fun getButtonGroupBottomPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupBottomPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getButtonGroupEndPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getButtonGroupStartPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getButtonGroupTopPadding-D9Ej5fM ()F
+	public abstract fun getButtonGroupTopPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentBottomPadding-D9Ej5fM ()F
+	public abstract fun getContentBottomPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentEndPadding-D9Ej5fM ()F
+	public abstract fun getContentEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartPadding-D9Ej5fM ()F
+	public abstract fun getContentStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentTopPadding-D9Ej5fM ()F
+	public abstract fun getContentTopPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconMargin-D9Ej5fM ()F
+	public abstract fun getIconMarginValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getIconSize-D9Ej5fM ()F
+	public abstract fun getIconSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxBottomPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxBottomPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxEndPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxStartPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextBoxTopPadding-D9Ej5fM ()F
+	public abstract fun getTextBoxTopPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextPadding-D9Ej5fM ()F
+	public abstract fun getTextPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentDimensions$Companion {
@@ -6301,21 +6674,54 @@ public final class com/sdds/compose/uikit/NotificationContentDimensions$Companio
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentDimensionsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationContentDimensions;
+	public abstract fun buttonGroupBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun buttonGroupEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun buttonGroupStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun buttonGroupTopPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun buttonGroupTopPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun contentTopPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun contentTopPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun iconMargin (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun iconMargin-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun iconSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun iconSize-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textBoxTopPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textBoxTopPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public abstract fun textPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 	public abstract fun textPadding-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/NotificationContentDimensionsBuilder$DefaultImpls {
+	public static fun buttonGroupBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun buttonGroupEndPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun buttonGroupStartPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun buttonGroupTopPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentEndPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentStartPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun contentTopPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun iconMargin-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun iconSize-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxEndPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxStartPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textBoxTopPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
+	public static fun textPadding-0680j_4 (Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationContentDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentIconPlacement : java/lang/Enum {
@@ -6329,6 +6735,7 @@ public final class com/sdds/compose/uikit/NotificationContentIconPlacement : jav
 
 public final class com/sdds/compose/uikit/NotificationContentKt {
 	public static final fun NotificationContent (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationContentStyle;Ljava/lang/String;Ljava/lang/String;Lcom/sdds/compose/uikit/ImageSource;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+	public static final fun NotificationContent (Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationContentStyle;Ljava/lang/String;Ljava/lang/String;Lcom/sdds/compose/uikit/ImageSource;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 }
 
 public abstract interface class com/sdds/compose/uikit/NotificationContentStyle : com/sdds/compose/uikit/style/Style {
@@ -6341,7 +6748,9 @@ public abstract interface class com/sdds/compose/uikit/NotificationContentStyle 
 	public abstract fun getIconPlacement ()Lcom/sdds/compose/uikit/NotificationContentIconPlacement;
 	public abstract fun getIconSource ()Lcom/sdds/compose/uikit/ImageSource;
 	public abstract fun getTextStyle ()Landroidx/compose/ui/text/TextStyle;
+	public abstract fun getTextStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTitleStyle ()Landroidx/compose/ui/text/TextStyle;
+	public abstract fun getTitleStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentStyle$Companion {
@@ -6363,12 +6772,16 @@ public abstract interface class com/sdds/compose/uikit/NotificationContentStyleB
 	public abstract fun icon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 	public abstract fun iconPlacement (Lcom/sdds/compose/uikit/NotificationContentIconPlacement;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 	public abstract fun textStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 	public abstract fun titleStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public abstract fun titleStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;)Ljava/lang/Object;
 	public static fun icon (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;I)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public static fun textStyle (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
+	public static fun titleStyle (Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/NotificationContentStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationContentStyleKt {
@@ -6382,10 +6795,15 @@ public final class com/sdds/compose/uikit/NotificationContent_androidKt {
 public abstract interface class com/sdds/compose/uikit/NotificationDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/NotificationDimensions$Companion;
 	public abstract fun getCloseSize-D9Ej5fM ()F
+	public abstract fun getCloseSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingBottom-D9Ej5fM ()F
+	public abstract fun getPaddingBottomValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingEnd-D9Ej5fM ()F
+	public abstract fun getPaddingEndValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingStart-D9Ej5fM ()F
+	public abstract fun getPaddingStartValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingTop-D9Ej5fM ()F
+	public abstract fun getPaddingTopValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationDimensions$Companion {
@@ -6394,15 +6812,29 @@ public final class com/sdds/compose/uikit/NotificationDimensions$Companion {
 
 public abstract interface class com/sdds/compose/uikit/NotificationDimensionsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/NotificationDimensions;
+	public abstract fun closeSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun closeSize-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingBottom (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingBottom-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingEnd (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingEnd-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingStart (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingStart-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public abstract fun paddingTop (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 	public abstract fun paddingTop-0680j_4 (F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/NotificationDimensionsBuilder$DefaultImpls {
+	public static fun closeSize-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingBottom-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingEnd-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingStart-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
+	public static fun paddingTop-0680j_4 (Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;F)Lcom/sdds/compose/uikit/NotificationDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationKt {
 	public static final fun Notification (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationStyle;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Notification (Lcom/sdds/compose/uikit/motion/Motion;Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationStyle;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 	public static final fun Notification (Ljava/lang/String;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/NotificationStyle;ZLandroidx/compose/ui/graphics/painter/Painter;Lkotlin/jvm/functions/Function0;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 }
 
@@ -6414,6 +6846,7 @@ public abstract interface class com/sdds/compose/uikit/NotificationStyle : com/s
 	public abstract fun getNotificationContentStyle ()Lcom/sdds/compose/uikit/NotificationContentStyle;
 	public abstract fun getShadow-zavtQnM ()Ljava/util/List;
 	public abstract fun getShape ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public abstract fun getShapes ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/NotificationStyle$Companion {
@@ -6428,10 +6861,12 @@ public abstract interface class com/sdds/compose/uikit/NotificationStyleBuilder 
 	public abstract fun notificationContentStyle (Lcom/sdds/compose/uikit/NotificationContentStyle;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 	public abstract fun shadow-1ib5Xmc (Ljava/util/List;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 	public abstract fun shape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
+	public abstract fun shape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/NotificationStyleBuilder;)Ljava/lang/Object;
+	public static fun shape (Lcom/sdds/compose/uikit/NotificationStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/NotificationStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/NotificationStyleKt {
@@ -6441,6 +6876,7 @@ public final class com/sdds/compose/uikit/NotificationStyleKt {
 public abstract interface class com/sdds/compose/uikit/OverlayColorBuilder {
 	public static final field Companion Lcom/sdds/compose/uikit/OverlayColorBuilder$Companion;
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/OverlayColors;
@@ -6452,6 +6888,7 @@ public final class com/sdds/compose/uikit/OverlayColorBuilder$Companion {
 
 public final class com/sdds/compose/uikit/OverlayColorBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/OverlayColorBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/OverlayColorBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/OverlayColorBuilder;J)Lcom/sdds/compose/uikit/OverlayColorBuilder;
 }
 
@@ -6461,6 +6898,7 @@ public abstract interface class com/sdds/compose/uikit/OverlayColors {
 
 public final class com/sdds/compose/uikit/OverlayKt {
 	public static final fun Overlay (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/OverlayStyle;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Overlay (Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/OverlayStyle;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
 }
 
 public abstract interface class com/sdds/compose/uikit/OverlayStyle : com/sdds/compose/uikit/style/Style {
@@ -6569,6 +7007,14 @@ public final class com/sdds/compose/uikit/PaginationDotsStyleBuilder$DefaultImpl
 
 public final class com/sdds/compose/uikit/PaginationDotsStyleKt {
 	public static final fun getLocalPaginationDotsStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/PeriodSelectorAlign : java/lang/Enum {
+	public static final field Center Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static final field Start Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static fun values ()[Lcom/sdds/compose/uikit/PeriodSelectorAlign;
 }
 
 public final class com/sdds/compose/uikit/PopoverAlignment : java/lang/Enum {
@@ -9801,8 +10247,11 @@ public final class com/sdds/compose/uikit/TitleAlignment : java/lang/Enum {
 public abstract interface class com/sdds/compose/uikit/ToastColors {
 	public static final field Companion Lcom/sdds/compose/uikit/ToastColors$Companion;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getContentEndBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentEndColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getContentStartBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getTextBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -9812,33 +10261,57 @@ public final class com/sdds/compose/uikit/ToastColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/ToastColorsBuilder {
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/ToastColors;
+	public abstract fun contentEndColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentEndColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun contentEndColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentEndColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun contentStartColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentStartColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun contentStartColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentStartColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun textColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun textColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastColorsBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentEndColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentEndColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public static fun contentEndColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentStartColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentStartColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public static fun contentStartColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public static fun textColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 }
 
 public abstract interface class com/sdds/compose/uikit/ToastDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/ToastDimensions$Companion;
 	public abstract fun getContentEndPadding-D9Ej5fM ()F
+	public abstract fun getContentEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentEndSize-D9Ej5fM ()F
+	public abstract fun getContentEndSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartPadding-D9Ej5fM ()F
+	public abstract fun getContentStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartSize-D9Ej5fM ()F
+	public abstract fun getContentStartSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingBottom-D9Ej5fM ()F
+	public abstract fun getPaddingBottomValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingEnd-D9Ej5fM ()F
+	public abstract fun getPaddingEndValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingStart-D9Ej5fM ()F
+	public abstract fun getPaddingStartValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingTop-D9Ej5fM ()F
+	public abstract fun getPaddingTopValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ToastDimensions$Companion {
@@ -9847,19 +10320,39 @@ public final class com/sdds/compose/uikit/ToastDimensions$Companion {
 
 public abstract interface class com/sdds/compose/uikit/ToastDimensionsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/ToastDimensions;
+	public abstract fun contentEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun contentEndSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentEndSize-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun contentStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun contentStartSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentStartSize-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingBottom (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingBottom-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingEnd (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingEnd-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingStart (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingStart-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingTop (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingTop-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/ToastDimensionsBuilder$DefaultImpls {
+	public static fun contentEndPadding-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun contentEndSize-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun contentStartPadding-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun contentStartSize-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingBottom-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingEnd-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingStart-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingTop-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastKt {
 	public static final fun Toast (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ToastStyle;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V
 	public static final fun Toast (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ToastStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Toast (Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ToastStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
 
 public abstract interface class com/sdds/compose/uikit/ToastStyle : com/sdds/compose/uikit/style/Style {
@@ -9867,7 +10360,9 @@ public abstract interface class com/sdds/compose/uikit/ToastStyle : com/sdds/com
 	public abstract fun getColors ()Lcom/sdds/compose/uikit/ToastColors;
 	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/ToastDimensions;
 	public abstract fun getShape ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public abstract fun getShapes ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextStyle ()Landroidx/compose/ui/text/TextStyle;
+	public abstract fun getTextStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ToastStyle$Companion {
@@ -9879,11 +10374,15 @@ public abstract interface class com/sdds/compose/uikit/ToastStyleBuilder : com/s
 	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 	public abstract fun shape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
+	public abstract fun shape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 	public abstract fun textStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/ToastStyleBuilder;)Ljava/lang/Object;
+	public static fun shape (Lcom/sdds/compose/uikit/ToastStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
+	public static fun textStyle (Lcom/sdds/compose/uikit/ToastStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastStyleKt {
@@ -10388,7 +10887,7 @@ public final class com/sdds/compose/uikit/WheelItemData {
 }
 
 public final class com/sdds/compose/uikit/WheelKt {
-	public static final fun Wheel (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/WheelStyle;IZILcom/sdds/compose/uikit/WheelSeparator;Lcom/sdds/compose/uikit/WheelAlignment;Lcom/sdds/compose/uikit/WheelConstraints;Lcom/sdds/compose/uikit/DataEdgePlacement;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
+	public static final synthetic fun Wheel (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/WheelStyle;IZILcom/sdds/compose/uikit/WheelSeparator;Lcom/sdds/compose/uikit/WheelAlignment;Lcom/sdds/compose/uikit/WheelConstraints;Lcom/sdds/compose/uikit/DataEdgePlacement;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
 	public static final fun Wheel (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/WheelStyle;IZILcom/sdds/compose/uikit/WheelSeparator;Lcom/sdds/compose/uikit/WheelAlignment;Lcom/sdds/compose/uikit/WheelWidthMode;Lcom/sdds/compose/uikit/WheelConstraints;Lcom/sdds/compose/uikit/DataEdgePlacement;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
 }
 
@@ -11260,6 +11759,178 @@ public abstract interface annotation class com/sdds/compose/uikit/annotations/In
 public abstract interface annotation class com/sdds/compose/uikit/annotations/StringRes : java/lang/annotation/Annotation {
 }
 
+public final class com/sdds/compose/uikit/calendar/CalendarCellScope {
+	public static final field $stable I
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDate ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getRole ()Lcom/sdds/compose/uikit/GridItemRole;
+	public final fun getType ()Lcom/sdds/compose/uikit/CalendarType;
+	public fun hashCode ()I
+	public final fun isOutOfPeriod ()Z
+	public final fun isToday ()Z
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarCellScopeKt {
+	public static final fun DefaultCellContent (Lcom/sdds/compose/uikit/calendar/CalendarCellScope;Landroidx/compose/runtime/Composer;I)V
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarDay {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;Z)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun component2 ()Z
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;Z)Lcom/sdds/compose/uikit/calendar/CalendarDay;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/CalendarDay;Lcom/sdds/compose/uikit/calendar/DayDate;ZILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/CalendarDay;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDate ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getDayOfMonth ()I
+	public fun hashCode ()I
+	public final fun isInMonth ()Z
+	public final fun isOutOfMonth ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarEventIndicatorsKt {
+	public static final field DEFAULT_CALENDAR_INDICATOR_LIMIT I
+	public static final fun calendarEventIndicators-Cxxc4bg (Landroidx/compose/ui/Modifier;Ljava/util/List;FFFILandroidx/compose/runtime/Composer;II)Landroidx/compose/ui/Modifier;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarMonth : java/lang/Comparable {
+	public static final field $stable I
+	public static final field CELL_COUNT I
+	public static final field COLUMN_COUNT I
+	public static final field Companion Lcom/sdds/compose/uikit/calendar/CalendarMonth$Companion;
+	public static final field ROW_COUNT I
+	public synthetic fun <init> (IILcom/sdds/compose/uikit/calendar/DayOfWeek;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun compareTo (Lcom/sdds/compose/uikit/calendar/CalendarMonth;)I
+	public synthetic fun compareTo (Ljava/lang/Object;)I
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDays ()Ljava/util/List;
+	public final fun getFirstDay ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getLeadingDaysCount ()I
+	public final fun getMonth ()I
+	public final fun getMonthLength ()I
+	public final fun getOrdinal ()I
+	public final fun getTrailingDaysCount ()I
+	public final fun getWeekDays ()Ljava/util/List;
+	public final fun getWeekStartDay ()Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public final fun getYear ()I
+	public fun hashCode ()I
+	public final fun nextMonth ()Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun plusMonths (I)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun previousMonth ()Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarMonth$Companion {
+	public final fun fromOrdinal (ILcom/sdds/compose/uikit/calendar/DayOfWeek;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public static synthetic fun fromOrdinal$default (Lcom/sdds/compose/uikit/calendar/CalendarMonth$Companion;ILcom/sdds/compose/uikit/calendar/DayOfWeek;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun of (IILcom/sdds/compose/uikit/calendar/DayOfWeek;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public static synthetic fun of$default (Lcom/sdds/compose/uikit/calendar/CalendarMonth$Companion;IILcom/sdds/compose/uikit/calendar/DayOfWeek;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarState {
+	public static final field $stable I
+	public final fun expandUp ()V
+	public final fun getCanExpandUp ()Z
+	public final fun getCurrentMonth ()Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun getDisplayedType ()Lcom/sdds/compose/uikit/CalendarType;
+	public final fun getMode ()Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public final fun getPagerState ()Landroidx/compose/foundation/pager/PagerState;
+	public final fun getSelection ()Lcom/sdds/compose/uikit/calendar/DaySelection;
+	public final fun getType ()Lcom/sdds/compose/uikit/CalendarType;
+	public final fun setSelection (Lcom/sdds/compose/uikit/calendar/DaySelection;)V
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarStateKt {
+	public static final fun rememberCalendarState (Lcom/sdds/compose/uikit/calendar/CalendarMonth;Lkotlin/ranges/ClosedRange;Lcom/sdds/compose/uikit/CalendarType;Lcom/sdds/compose/uikit/CalendarSelectionMode;Lcom/sdds/compose/uikit/calendar/DaySelection;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/calendar/CalendarState;
+}
+
+public final class com/sdds/compose/uikit/calendar/DayDate : java/lang/Comparable {
+	public static final field $stable I
+	public static final field Companion Lcom/sdds/compose/uikit/calendar/DayDate$Companion;
+	public fun <init> (III)V
+	public fun compareTo (Lcom/sdds/compose/uikit/calendar/DayDate;)I
+	public synthetic fun compareTo (Ljava/lang/Object;)I
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (III)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DayDate;IIIILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDayOfMonth ()I
+	public final fun getDayOfWeek ()Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public final fun getLengthOfMonth ()I
+	public final fun getMonth ()I
+	public final fun getYear ()I
+	public fun hashCode ()I
+	public final fun nextDay ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun plusDays (I)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun previousDay ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/DayDate$Companion {
+	public final fun daysInMonth (II)I
+	public final fun firstOfMonth (II)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun isLeapYear (I)Z
+}
+
+public final class com/sdds/compose/uikit/calendar/DayOfWeek : java/lang/Enum {
+	public static final field FRIDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field MONDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field SATURDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field SUNDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field THURSDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field TUESDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field WEDNESDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static fun values ()[Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+}
+
+public abstract interface class com/sdds/compose/uikit/calendar/DaySelection {
+}
+
+public final class com/sdds/compose/uikit/calendar/DaySelection$PendingRange : com/sdds/compose/uikit/calendar/DaySelection {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;)Lcom/sdds/compose/uikit/calendar/DaySelection$PendingRange;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DaySelection$PendingRange;Lcom/sdds/compose/uikit/calendar/DayDate;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DaySelection$PendingRange;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getStart ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/DaySelection$Range : com/sdds/compose/uikit/calendar/DaySelection {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/calendar/DayDate;)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun component2 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/calendar/DayDate;)Lcom/sdds/compose/uikit/calendar/DaySelection$Range;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DaySelection$Range;Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/calendar/DayDate;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DaySelection$Range;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnd ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getStart ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/DaySelection$Single : com/sdds/compose/uikit/calendar/DaySelection {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;)Lcom/sdds/compose/uikit/calendar/DaySelection$Single;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DaySelection$Single;Lcom/sdds/compose/uikit/calendar/DayDate;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DaySelection$Single;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDate ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
 public abstract interface class com/sdds/compose/uikit/fs/FocusSelectorBorder {
 	public abstract fun applyBorderToModifier (Landroidx/compose/ui/Modifier;FLandroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
 	public abstract fun copy-qQh39rQ (Landroidx/compose/ui/graphics/Shape;FFF)Lcom/sdds/compose/uikit/fs/FocusSelectorBorder;
@@ -11334,7 +12005,9 @@ public final class com/sdds/compose/uikit/fs/FocusSelectorSettingsKt {
 
 public final class com/sdds/compose/uikit/graphics/BackgroundKt {
 	public static final fun backgroundBrush (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;)Landroidx/compose/ui/Modifier;
+	public static final fun backgroundBrush (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
 	public static synthetic fun backgroundBrush$default (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+	public static synthetic fun backgroundBrush$default (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/graphics/brush/BrushProducer;Landroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function0;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
 	public static final fun backgroundColor (Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/ColorProducer;Landroidx/compose/ui/graphics/Shape;)Landroidx/compose/ui/Modifier;
 	public static synthetic fun backgroundColor$default (Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/ColorProducer;Landroidx/compose/ui/graphics/Shape;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
 }
@@ -11608,6 +12281,18 @@ public abstract interface class com/sdds/compose/uikit/interactions/ValueState {
 
 public final class com/sdds/compose/uikit/internal/ComposableSingletons$BaseButtonKt {
 	public static final field INSTANCE Lcom/sdds/compose/uikit/internal/ComposableSingletons$BaseButtonKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose_release ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class com/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodGridKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodGridKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose_release ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class com/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodPagerKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodPagerKt;
 	public fun <init> ()V
 	public final fun getLambda-1$uikit_compose_release ()Lkotlin/jvm/functions/Function2;
 }
@@ -12411,6 +13096,62 @@ public final class com/sdds/compose/uikit/motion/components/button/LinkButtonMot
 	public static final fun getLocalLinkButtonMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionKt {
+	public static final fun rememberCalendarCellMotion (Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getStrokeColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+	public abstract fun strokeColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleKt {
+	public static final fun getLocalCalendarCellMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionKt {
+	public static final fun rememberCalendarMotion (Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle$Companion;
+	public abstract fun getCellMotionStyle ()Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle;
+	public abstract fun getHeaderTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getHeaderTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getWeekDaysTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getWeekDaysTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun cellMotionStyle (Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun headerTextColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun headerTextStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun weekDaysTextColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun weekDaysTextStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleKt {
+	public static final fun getLocalCalendarMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
 public final class com/sdds/compose/uikit/motion/components/cell/CellMotionKt {
 	public static final fun rememberCellMotion (Lcom/sdds/compose/uikit/motion/components/cell/CellMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
 }
@@ -12874,6 +13615,30 @@ public final class com/sdds/compose/uikit/motion/components/list/ListMotionStyle
 	public static final fun getLocalListMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
+public final class com/sdds/compose/uikit/motion/components/modal/ModalMotionKt {
+	public static final fun rememberModalMotion (Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getOverlayMotionStyle ()Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder;
+	public abstract fun overlayMotionStyle (Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle;)Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyleBuilder;
+	public abstract fun style ()Lcom/sdds/compose/uikit/motion/components/modal/ModalMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/modal/ModalMotionStyleKt {
+	public static final fun getLocalModalMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
 public final class com/sdds/compose/uikit/motion/components/navigationbar/NavigationBarMotionKt {
 	public static final fun rememberNavigationBarMotion (Lcom/sdds/compose/uikit/motion/components/navigationbar/NavigationBarMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
 }
@@ -13028,6 +13793,79 @@ public abstract interface class com/sdds/compose/uikit/motion/components/note/No
 
 public final class com/sdds/compose/uikit/motion/components/note/NoteMotionStyleKt {
 	public static final fun getLocalNoteMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionKt {
+	public static final fun rememberNotificationContentMotion (Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle$Companion;
+	public abstract fun getIconColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTitleColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTitleStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun iconColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun titleColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+	public abstract fun titleStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyleKt {
+	public static final fun getLocalNotificationContentMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationMotionKt {
+	public static final fun rememberNotificationMotion (Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getNotificationContentMotionStyle ()Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder;
+	public abstract fun notificationContentMotionStyle (Lcom/sdds/compose/uikit/motion/components/notification/NotificationContentMotionStyle;)Lcom/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/notification/NotificationMotionStyleKt {
+	public static final fun getLocalNotificationMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionKt {
+	public static final fun rememberOverlayMotion (Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/overlay/OverlayMotionStyleKt {
+	public static final fun getLocalOverlayMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
 public final class com/sdds/compose/uikit/motion/components/popover/PopoverMotionKt {
@@ -13579,6 +14417,33 @@ public abstract interface class com/sdds/compose/uikit/motion/components/textfie
 
 public final class com/sdds/compose/uikit/motion/components/textfield/TextFieldMotionStyleKt {
 	public static final fun getLocalTextFieldMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/toast/ToastMotionKt {
+	public static final fun rememberToastMotion (Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyle : com/sdds/compose/uikit/motion/components/common/IconTextMotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder : com/sdds/compose/uikit/motion/components/common/IconTextMotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun contentColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun endContentColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun labelColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun labelStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun startContentColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun style ()Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyleKt {
+	public static final fun getLocalToastMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
 public final class com/sdds/compose/uikit/motion/components/toolbar/ToolBarMotionKt {

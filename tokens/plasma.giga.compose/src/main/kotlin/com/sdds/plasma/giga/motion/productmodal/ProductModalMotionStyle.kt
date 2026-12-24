@@ -6,8 +6,9 @@ import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.TextStyle
 import com.sdds.compose.uikit.motion.MotionProperty
-import com.sdds.compose.uikit.motion.MotionStyle
-import com.sdds.compose.uikit.motion.MotionStyleBuilder
+import com.sdds.compose.uikit.motion.components.modal.ModalMotionStyle
+import com.sdds.compose.uikit.motion.components.modal.ModalMotionStyleBuilder
+import com.sdds.compose.uikit.motion.components.overlay.OverlayMotionStyle
 import com.sdds.compose.uikit.motion.noMotion
 
 /**
@@ -22,7 +23,7 @@ val LocalProductModalMotionStyle = compositionLocalOf { ProductModalMotionStyle.
  * при различных состояниях (например, выбран, нажат и т.д.).
  */
 @Stable
-interface ProductModalMotionStyle : MotionStyle {
+interface ProductModalMotionStyle : ModalMotionStyle {
 
     /**
      * Анимационное свойство стиля текста в header ProductModal.
@@ -56,7 +57,17 @@ interface ProductModalMotionStyle : MotionStyle {
  * Билдер для поэтапной конфигурации [ProductModalMotionStyle].
  */
 @Stable
-interface ProductModalMotionStyleBuilder : MotionStyleBuilder<ProductModalMotionStyle> {
+interface ProductModalMotionStyleBuilder : ModalMotionStyleBuilder {
+
+    /**
+     * Устанавливает анимационное свойство цвета фона.
+     */
+    override fun backgroundColor(color: MotionProperty<Brush>): ProductModalMotionStyleBuilder
+
+    /**
+     * Устанавливает анимационный стиль затемняющего оверлея.
+     */
+    override fun overlayMotionStyle(style: OverlayMotionStyle): ProductModalMotionStyleBuilder
 
     /**
      * Устанавливает анимационное свойство цвета текста в header.
@@ -77,6 +88,8 @@ interface ProductModalMotionStyleBuilder : MotionStyleBuilder<ProductModalMotion
      * Устанавливает анимационное свойство стиля текста в footer.
      */
     fun footerTextStyle(style: MotionProperty<TextStyle>): ProductModalMotionStyleBuilder
+
+    override fun style(): ProductModalMotionStyle
 }
 
 @Immutable
@@ -85,6 +98,8 @@ private class ProductModalMotionStyleImpl(
     override val headerTextStyle: MotionProperty<TextStyle>,
     override val headerTextColor: MotionProperty<Brush>,
     override val footerTextStyle: MotionProperty<TextStyle>,
+    override val backgroundColor: MotionProperty<Brush>,
+    override val overlayMotionStyle: OverlayMotionStyle?,
 ) : ProductModalMotionStyle {
 
     class Builder : ProductModalMotionStyleBuilder {
@@ -92,6 +107,16 @@ private class ProductModalMotionStyleImpl(
         private var footerTextColor: MotionProperty<Brush>? = null
         private var footerTextStyle: MotionProperty<TextStyle>? = null
         private var headerTextStyle: MotionProperty<TextStyle>? = null
+        private var backgroundColor: MotionProperty<Brush>? = null
+        private var overlayMotionStyle: OverlayMotionStyle? = null
+
+        override fun backgroundColor(color: MotionProperty<Brush>): ProductModalMotionStyleBuilder = apply {
+            this.backgroundColor = color
+        }
+
+        override fun overlayMotionStyle(style: OverlayMotionStyle): ProductModalMotionStyleBuilder = apply {
+            this.overlayMotionStyle = style
+        }
 
         override fun headerTextColor(color: MotionProperty<Brush>): ProductModalMotionStyleBuilder = apply {
             this.headerTextColor = color
@@ -115,6 +140,8 @@ private class ProductModalMotionStyleImpl(
                 footerTextStyle = footerTextStyle ?: noMotion(),
                 footerTextColor = footerTextColor ?: noMotion(),
                 headerTextStyle = headerTextStyle ?: noMotion(),
+                backgroundColor = backgroundColor ?: noMotion(),
+                overlayMotionStyle = overlayMotionStyle,
             )
         }
     }

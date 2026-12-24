@@ -25,6 +25,7 @@ import com.sdds.compose.uikit.ProvideTextStyle
 import com.sdds.compose.uikit.Text
 import com.sdds.compose.uikit.graphics.brush.BrushProducer
 import com.sdds.compose.uikit.interactions.getValue
+import com.sdds.compose.uikit.interactions.getValueAsState
 import com.sdds.compose.uikit.motion.Motion
 import com.sdds.compose.uikit.motion.getBrushAsState
 import com.sdds.compose.uikit.motion.getTextStyleAsState
@@ -87,11 +88,12 @@ fun ProductModal(
     footerText: (@Composable ColumnScope.() -> Unit)? = null,
     motion: Motion<ProductModalMotionStyle> = rememberProductModalMotion(),
 ) {
+    val shape by style.modalStyle.shapes.getValueAsState(motion.context)
     Modal(
         show = show,
         dimBackground = dimBackground,
         onDismissRequest = onDismissRequest,
-        modifier = modifier.clip(style.modalStyle.shape),
+        modifier = modifier.clip(shape),
         style = style.modalStyle,
         gravity = gravity,
         dialogProperties = dialogProperties,
@@ -99,7 +101,7 @@ fun ProductModal(
         hasClose = false,
         closeIcon = null,
         useNativeBlackout = useNativeBlackout,
-        interactionSource = motion.context.interactionSource,
+        motion = motion,
         animations = animations,
     ) {
         val columnContent: @Composable ColumnScope.() -> Unit = {

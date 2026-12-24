@@ -286,6 +286,99 @@ async function runGallery(socket, port) {
             issues.push(`${component}: действие не передало ожидаемые аргументы ${JSON.stringify(expected)}; ${JSON.stringify(changes)}`);
         }
     }
+    // Размер поперёк элементов не должен определяться fillMaxHeight/fillMaxWidth разделителя.
+    const segmentBounds = (shot) => {
+        const image = decodePng(shot);
+        let left = image.width, top = image.height, right = -1, bottom = -1;
+        for (let y = 0; y < image.height; y++) {
+            for (let x = 0; x < image.width; x++) {
+                const at = (y * image.width + x) * image.channels;
+                if (image.pixels[at] !== 42 || image.pixels[at + 1] !== 114 || image.pixels[at + 2] !== 229) continue;
+                left = Math.min(left, x); right = Math.max(right, x);
+                top = Math.min(top, y); bottom = Math.max(bottom, y);
+            }
+        }
+        if (right < left) throw new Error("Segment fixture background is not visible");
+        return {width: right - left + 1, height: bottom - top + 1};
+    };
+    if (!only || only.includes("Segment")) {
+        for (const orientation of ["Horizontal", "Vertical"]) {
+            // SDDS Serv не задаёт ни стиль разделителя, ни его отступы.
+            const example = {orientation, hasDivider: true, endContent: "NONE"};
+            const absent = await renderChanged("Segment", {
+                example, omitProperties: ["dividerPaddingStart", "dividerPaddingEnd", "dividerStyle"],
+            }, `Segment-${orientation}-divider-unspecified`);
+            const zero = await renderChanged("Segment", {
+                example, omitProperties: ["dividerStyle"],
+                properties: {dividerPaddingStart: literal(0), dividerPaddingEnd: literal(0)},
+            }, `Segment-${orientation}-divider-zero`);
+            if (!absent.equals(zero)) issues.push(`Segment ${orientation}: незаданные отступы отличаются от нулевых`);
+            const withoutDivider = await renderChanged("Segment", {
+                example: {...example, hasDivider: false, stretch: false},
+                omitProperties: ["dividerPaddingStart", "dividerPaddingEnd", "dividerStyle"],
+            }, `Segment-${orientation}-divider-off`);
+            const before = segmentBounds(withoutDivider), after = segmentBounds(absent);
+            const axis = orientation === "Horizontal" ? "height" : "width";
+            if (Math.abs(after[axis] - before[axis]) > 2) issues.push(`Segment ${orientation}: divider растягивает ${axis} с ${before[axis]} до ${after[axis]}`);
+            const counterBounds = [];
+            for (const hasDivider of [false, true]) {
+                counterBounds.push(segmentBounds(await renderChanged("Segment", {
+                    example: {...example, hasDivider, endContent: "COUNTER", count: "1"},
+                    omitProperties: ["dividerPaddingStart", "dividerPaddingEnd", "dividerStyle"],
+                }, `Segment-${orientation}-counter-divider-${hasDivider ? "on" : "off"}`)));
+            }
+            if (Math.abs(counterBounds[1][axis] - counterBounds[0][axis]) > 2) issues.push(`Segment ${orientation}: divider растягивает ${axis} со счётчиком`);
+            if (orientation === "Vertical") {
+                const longLabel = segmentBounds(await renderChanged("Segment", {
+                    example: {...example, label: "Label with several words"},
+                    omitProperties: ["dividerPaddingStart", "dividerPaddingEnd", "dividerStyle"],
+                }, "Segment-Vertical-long-label"));
+                if (longLabel.width <= after.width + 30) issues.push("Segment: колонка сужает многословную метку");
+            }
+            if (orientation === "Horizontal") {
+                const stretchedOff = segmentBounds(await renderChanged("Segment", {
+                    example: {...example, hasDivider: false, stretch: true},
+                    omitProperties: ["dividerPaddingStart", "dividerPaddingEnd", "dividerStyle"],
+                }, "Segment-Horizontal-stretch-divider-off"));
+                const stretchedOn = segmentBounds(await renderChanged("Segment", {
+                    example: {...example, stretch: true},
+                    omitProperties: ["dividerPaddingStart", "dividerPaddingEnd", "dividerStyle"],
+                }, "Segment-Horizontal-stretch-divider-on"));
+                if (stretchedOff.width <= before.width + 2 || Math.abs(stretchedOn.width - stretchedOff.width) > 2) {
+                    issues.push("Segment: stretch не сохраняет ширину ряда при включении divider");
+                }
+                if (Math.abs(stretchedOn.height - stretchedOff.height) > 2) issues.push("Segment: divider растягивает высоту при stretch");
+            }
+            const padded = await renderChanged("Segment", {
+                example, properties: {dividerPaddingStart: literal(12), dividerPaddingEnd: literal(12)},
+                nested: {dividerStyle: {backgroundColor: "#202124FF", size: 2, thickness: 2}},
+            }, `Segment-${orientation}-divider-padded`);
+            const unpadded = await renderChanged("Segment", {
+                example, properties: {dividerPaddingStart: literal(0), dividerPaddingEnd: literal(0)},
+                nested: {dividerStyle: {backgroundColor: "#202124FF", size: 2, thickness: 2}},
+            }, `Segment-${orientation}-divider-unpadded`);
+            if (padded.equals(unpadded)) issues.push(`Segment ${orientation}: явные отступы разделителя не меняют кадр`);
+        }
+    }
+    for (const component of ["TabItem", "IconTabItem"]) {
+        if (only && !only.includes(component)) continue;
+        const properties = {actionIcon: literal("disclosure.down.fill.16"), actionBrush: literal("#202124FF")};
+        const off = await renderChanged(component, {properties, example: {action: false}}, `${component}-action-off`);
+        const on = await renderChanged(component, {properties, example: {action: true}}, `${component}-action-on`);
+        const darkPixels = (shot) => {
+            const image = decodePng(shot);
+            let count = 0;
+            for (let at = 0; at < image.pixels.length; at += image.channels) {
+                if (image.pixels[at] < 80 && image.pixels[at + 1] < 80 && image.pixels[at + 2] < 80) count++;
+            }
+            return count;
+        };
+        if (darkPixels(on) <= darkPixels(off) + 5) issues.push(`${component}: иконка действия не видна`);
+        const missing = await renderChanged(component, {
+            properties: {actionBrush: literal("#202124FF")}, omitProperties: ["actionIcon"], example: {action: true},
+        }, `${component}-action-missing`);
+        if (!off.equals(missing)) issues.push(`${component}: пример подменяет отсутствующую иконку действия`);
+    }
     if (!only || only.includes("FormItem")) {
         const none = await renderChanged("FormItem", {properties: {titlePlacement: literal("title-none")}}, "FormItem-title-none");
         const top = await renderChanged("FormItem", {properties: {titlePlacement: literal("title-top")}}, "FormItem-title-top");

@@ -71,6 +71,6 @@ class StoryRegistryEntriesTest {
 
     @Test
     fun `all stories with a component id are registered`() {
-        assertEquals(79, StoryRegistry.previewEntries().size)
+        assertEquals(81, StoryRegistry.previewEntries().size)
     }
 }

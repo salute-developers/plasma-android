@@ -6,8 +6,8 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeFloatPrope
 import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 
 internal class FloatPropertyMapper(
-    stateEnum: ComposeStateEnum?,
-) : PropertyMapper<Float, ComposeFloatPropertyMeta, FloatState, FloatValue>(stateEnum) {
+    stateEnums: List<ComposeStateEnum>?,
+) : PropertyMapper<Float, ComposeFloatPropertyMeta, FloatState, FloatValue>(stateEnums) {
 
     override fun getTokenRef(
         value: Float,
