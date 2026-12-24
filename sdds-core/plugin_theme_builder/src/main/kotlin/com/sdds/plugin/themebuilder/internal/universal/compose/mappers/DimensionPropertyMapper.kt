@@ -16,8 +16,8 @@ internal class DimensionPropertyMapper(
     private val dimensionsConfig: DimensionsConfig,
     private val resourceReferenceProvider: ResourceReferenceProvider,
     private val componentXmlPrefix: String,
-    stateEnum: ComposeStateEnum?,
-) : PropertyMapper<Float, ComposeDimensionPropertyMeta, FloatState, Dimension>(stateEnum) {
+    stateEnums: List<ComposeStateEnum>?,
+) : PropertyMapper<Float, ComposeDimensionPropertyMeta, FloatState, Dimension>(stateEnums) {
 
     private val camelComponentName: String = componentName
         .split(".", "-", "_")

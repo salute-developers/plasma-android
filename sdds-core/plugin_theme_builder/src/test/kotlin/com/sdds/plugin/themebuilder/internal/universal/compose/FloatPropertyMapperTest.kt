@@ -47,10 +47,12 @@ class FloatPropertyMapperTest {
     @Test
     fun `возвращает вызов билдера с кастомным stateEnum`() {
         val underTest = FloatPropertyMapper(
-            stateEnum = ComposeStateEnum(
-                qualifiedName = "com.test.SliderState",
-                simpleName = "SliderState",
-                values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+            stateEnums = listOf(
+                ComposeStateEnum(
+                    qualifiedName = "com.test.SliderState",
+                    simpleName = "SliderState",
+                    values = listOf(ComposeEnumValueInfo(name = "Active", configName = "active")),
+                ),
             ),
         )
 

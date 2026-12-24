@@ -36,6 +36,8 @@
         {"title": "BasicButton", "path": "components/BasicButtonUsage.md"},
         {"title": "BottomSheet", "path": "components/BottomSheetUsage.md"},
         {"title": "ButtonGroup", "path": "components/ButtonGroupUsage.md"},
+        {"title": "Calendar", "path": "components/CalendarUsage.md"},
+        {"title": "CalendarGrid", "path": "components/CalendarGridUsage.md"},
         {"title": "Card", "path": "components/CardUsage.md"},
         {"title": "Carousel", "path": "components/CarouselUsage.md"},
         {"title": "Cell", "path": "components/CellUsage.md"},

@@ -6,8 +6,8 @@ import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeBooleanPro
 import com.sdds.plugin.themebuilder.internal.universal.compose.ComposeStateEnum
 
 internal class BooleanPropertyMapper(
-    stateEnum: ComposeStateEnum?,
-) : PropertyMapper<String, ComposeBooleanPropertyMeta, StringState, Value>(stateEnum) {
+    stateEnums: List<ComposeStateEnum>?,
+) : PropertyMapper<String, ComposeBooleanPropertyMeta, StringState, Value>(stateEnums) {
 
     override fun getTokenRef(
         value: String,

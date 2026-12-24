@@ -15,7 +15,7 @@ class ComponentStyleMapperTest {
     @Test
     fun `возвращает Default стиль если вариация не указана`() {
         val underTest = ComponentStyleMapper(
-            stateEnum = null,
+            stateEnums = null,
             importCollector = importCollector,
             themeStylesPackage = "com.test.theme.styles",
         )
@@ -38,7 +38,7 @@ class ComponentStyleMapperTest {
     @Test
     fun `возвращает стиль с вариациями`() {
         val underTest = ComponentStyleMapper(
-            stateEnum = null,
+            stateEnums = null,
             importCollector = importCollector,
             themeStylesPackage = "com.test.theme.styles",
         )
@@ -62,7 +62,7 @@ class ComponentStyleMapperTest {
     @Test
     fun `возвращает стиль с состояниями`() {
         val underTest = ComponentStyleMapper(
-            stateEnum = null,
+            stateEnums = null,
             importCollector = importCollector,
             themeStylesPackage = "com.test.theme.styles",
         )

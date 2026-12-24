@@ -979,6 +979,274 @@ public abstract interface class com/sdds/compose/uikit/ButtonStyle : com/sdds/co
 public final class com/sdds/compose/uikit/ButtonStyle$Companion {
 }
 
+public abstract interface class com/sdds/compose/uikit/CalendarColors {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarColors$Companion;
+	public abstract fun getHeaderTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getPeriodSelectorIconColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWeekDaysTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarColors$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarColorsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarColors;
+	public abstract fun headerTextColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun headerTextColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun headerTextColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun headerTextColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun periodSelectorIconColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public abstract fun weekDaysTextColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarColorsBuilder$DefaultImpls {
+	public static fun headerTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun headerTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun headerTextColor-8_81llA (Lcom/sdds/compose/uikit/CalendarColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun periodSelectorIconColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun periodSelectorIconColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun periodSelectorIconColor-8_81llA (Lcom/sdds/compose/uikit/CalendarColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun weekDaysTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun weekDaysTextColor (Lcom/sdds/compose/uikit/CalendarColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+	public static fun weekDaysTextColor-8_81llA (Lcom/sdds/compose/uikit/CalendarColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarDimensions {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarDimensions$Companion;
+	public abstract fun getHeaderBottomGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getHeight ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWeekDaysBottomGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWeekDaysHeight ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getWidth ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarDimensions$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarDimensionsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarDimensions;
+	public abstract fun headerBottomGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun headerBottomGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun height (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun height-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysBottomGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysBottomGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysHeight (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun weekDaysHeight-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun width (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public abstract fun width-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarDimensionsBuilder$DefaultImpls {
+	public static fun headerBottomGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun height-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun weekDaysBottomGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun weekDaysHeight-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+	public static fun width-0680j_4 (Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarDimensionsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridColors {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarGridColors$Companion;
+	public abstract fun getCellBackground ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellStrokeColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellTextColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridColors$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridColorsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarGridColors;
+	public abstract fun cellBackground (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellBackground (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellBackground (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellBackground-8_81llA (J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellStrokeColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public abstract fun cellTextColor-8_81llA (J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridColorsBuilder$DefaultImpls {
+	public static fun cellBackground (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellBackground (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellBackground-8_81llA (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellStrokeColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellStrokeColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellStrokeColor-8_81llA (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellTextColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellTextColor (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+	public static fun cellTextColor-8_81llA (Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;J)Lcom/sdds/compose/uikit/CalendarGridColorsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridDimensions {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarGridDimensions$Companion;
+	public abstract fun getCellStrokeWidth ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getHorizontalGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getIndicatorBottomPadding ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getIndicatorGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getIndicatorSize ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getVerticalGap ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridDimensions$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridDimensionsBuilder {
+	public abstract fun build ()Lcom/sdds/compose/uikit/CalendarGridDimensions;
+	public abstract fun cellStrokeWidth (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun cellStrokeWidth-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun horizontalGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun horizontalGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorBottomPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorBottomPadding-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun indicatorSize-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun verticalGap (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public abstract fun verticalGap-0680j_4 (F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridDimensionsBuilder$DefaultImpls {
+	public static fun cellStrokeWidth-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun horizontalGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun indicatorBottomPadding-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun indicatorGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun indicatorSize-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+	public static fun verticalGap-0680j_4 (Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;F)Lcom/sdds/compose/uikit/CalendarGridDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridKt {
+	public static final fun CalendarGrid (Lcom/sdds/compose/uikit/calendar/CalendarMonth;Lcom/sdds/compose/uikit/calendar/DaySelection;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/calendar/DayDate;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lcom/sdds/compose/uikit/CalendarGridStyle;Lcom/sdds/compose/uikit/motion/Motion;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridStyle : com/sdds/compose/uikit/style/Style {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarGridStyle$Companion;
+	public abstract fun getCellExternalShape ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellInternalShape ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getCellTextStyle ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getColors ()Lcom/sdds/compose/uikit/CalendarGridColors;
+	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/CalendarGridDimensions;
+	public abstract fun getDisabledAlpha ()F
+}
+
+public final class com/sdds/compose/uikit/CalendarGridStyle$Companion {
+	public final fun builder (Ljava/lang/Object;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static synthetic fun builder$default (Lcom/sdds/compose/uikit/CalendarGridStyle$Companion;Ljava/lang/Object;ILjava/lang/Object;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarGridStyleBuilder : com/sdds/compose/uikit/style/StyleBuilder {
+	public abstract fun cellExternalShape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellExternalShape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellInternalShape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellInternalShape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellTextStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun cellTextStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public abstract fun disabledAlpha (F)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridStyleBuilder$DefaultImpls {
+	public static fun cellExternalShape (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static fun cellInternalShape (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static fun cellTextStyle (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;
+	public static fun getReceiver (Lcom/sdds/compose/uikit/CalendarGridStyleBuilder;)Ljava/lang/Object;
+}
+
+public final class com/sdds/compose/uikit/CalendarGridStyleKt {
+	public static final fun getLocalCalendarGridStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/CalendarKt {
+	public static final fun Calendar (Lcom/sdds/compose/uikit/calendar/CalendarState;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/CalendarStyle;Lcom/sdds/compose/uikit/motion/Motion;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+}
+
+public final class com/sdds/compose/uikit/CalendarSelectionMode : java/lang/Enum {
+	public static final field None Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static final field Range Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static final field Single Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public static fun values ()[Lcom/sdds/compose/uikit/CalendarSelectionMode;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarStyle : com/sdds/compose/uikit/style/Style {
+	public static final field Companion Lcom/sdds/compose/uikit/CalendarStyle$Companion;
+	public abstract fun getColors ()Lcom/sdds/compose/uikit/CalendarColors;
+	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/CalendarDimensions;
+	public abstract fun getGridStyle ()Lcom/sdds/compose/uikit/CalendarGridStyle;
+	public abstract fun getHeaderTextStyle ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getNextPeriodIcon ()Lcom/sdds/compose/uikit/ImageSource;
+	public abstract fun getPeriodButtonStyle ()Lcom/sdds/compose/uikit/ButtonStyle;
+	public abstract fun getPeriodSelectorAlign ()Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public abstract fun getPeriodSelectorIcon ()Lcom/sdds/compose/uikit/ImageSource;
+	public abstract fun getPrevPeriodIcon ()Lcom/sdds/compose/uikit/ImageSource;
+	public abstract fun getWeekDaysTextStyle ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyle$Companion {
+	public final fun builder (Ljava/lang/Object;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public static synthetic fun builder$default (Lcom/sdds/compose/uikit/CalendarStyle$Companion;Ljava/lang/Object;ILjava/lang/Object;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyle$DefaultImpls {
+	public static fun getNextPeriodIcon (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/ImageSource;
+	public static fun getPeriodSelectorAlign (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static fun getPeriodSelectorIcon (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/ImageSource;
+	public static fun getPrevPeriodIcon (Lcom/sdds/compose/uikit/CalendarStyle;)Lcom/sdds/compose/uikit/ImageSource;
+}
+
+public abstract interface class com/sdds/compose/uikit/CalendarStyleBuilder : com/sdds/compose/uikit/style/StyleBuilder {
+	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun gridStyle (Lcom/sdds/compose/uikit/CalendarGridStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun headerTextStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun headerTextStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun nextPeriodIcon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun periodButtonStyle (Lcom/sdds/compose/uikit/ButtonStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun periodSelectorAlign (Lcom/sdds/compose/uikit/PeriodSelectorAlign;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun periodSelectorIcon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun prevPeriodIcon (Lcom/sdds/compose/uikit/ImageSource;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun weekDaysTextStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public abstract fun weekDaysTextStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyleBuilder$DefaultImpls {
+	public static fun getReceiver (Lcom/sdds/compose/uikit/CalendarStyleBuilder;)Ljava/lang/Object;
+	public static fun headerTextStyle (Lcom/sdds/compose/uikit/CalendarStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+	public static fun weekDaysTextStyle (Lcom/sdds/compose/uikit/CalendarStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/CalendarStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/CalendarStyleKt {
+	public static final fun getLocalCalendarStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/CalendarType : java/lang/Enum {
+	public static final field Days Lcom/sdds/compose/uikit/CalendarType;
+	public static final field Months Lcom/sdds/compose/uikit/CalendarType;
+	public static final field Quarters Lcom/sdds/compose/uikit/CalendarType;
+	public static final field Years Lcom/sdds/compose/uikit/CalendarType;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/CalendarType;
+	public static fun values ()[Lcom/sdds/compose/uikit/CalendarType;
+}
+
 public abstract interface class com/sdds/compose/uikit/CardColors {
 	public abstract fun getBackgroundBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
@@ -2723,6 +2991,18 @@ public final class com/sdds/compose/uikit/ComboBoxTextFieldKt {
 	public static final fun ComboBoxTextField (Lcom/sdds/compose/uikit/ComboBoxScope;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/TextFieldStyle;Lcom/sdds/compose/uikit/ImageSource;Lcom/sdds/compose/uikit/ImageSource;ZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lcom/sdds/compose/uikit/TextFieldAnimation;Landroidx/compose/foundation/text/KeyboardOptions;Landroidx/compose/foundation/text/KeyboardActions;Landroidx/compose/ui/text/input/VisualTransformation;Lcom/sdds/compose/uikit/fs/FocusSelectorSettings;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;IIII)V
 }
 
+public final class com/sdds/compose/uikit/ComposableSingletons$CalendarGridKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$CalendarGridKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class com/sdds/compose/uikit/ComposableSingletons$CalendarKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$CalendarKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose ()Lkotlin/jvm/functions/Function3;
+}
+
 public final class com/sdds/compose/uikit/ComposableSingletons$NoteCompactKt {
 	public static final field INSTANCE Lcom/sdds/compose/uikit/ComposableSingletons$NoteCompactKt;
 	public fun <init> ()V
@@ -4126,6 +4406,25 @@ public final class com/sdds/compose/uikit/FormType : java/lang/Enum {
 	public static fun getEntries ()Lkotlin/enums/EnumEntries;
 	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/FormType;
 	public static fun values ()[Lcom/sdds/compose/uikit/FormType;
+}
+
+public final class com/sdds/compose/uikit/GridItemExtraState : java/lang/Enum, com/sdds/compose/uikit/interactions/ValueState {
+	public static final field Current Lcom/sdds/compose/uikit/GridItemExtraState;
+	public static final field OutOfPeriod Lcom/sdds/compose/uikit/GridItemExtraState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/GridItemExtraState;
+	public static fun values ()[Lcom/sdds/compose/uikit/GridItemExtraState;
+}
+
+public final class com/sdds/compose/uikit/GridItemRole : java/lang/Enum, com/sdds/compose/uikit/interactions/ValueState {
+	public static final field None Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field RangeEnd Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field RangeMiddle Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field RangeStart Lcom/sdds/compose/uikit/GridItemRole;
+	public static final field Single Lcom/sdds/compose/uikit/GridItemRole;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/GridItemRole;
+	public static fun values ()[Lcom/sdds/compose/uikit/GridItemRole;
 }
 
 public abstract interface class com/sdds/compose/uikit/IconBadgeColorsBuilder {
@@ -6561,6 +6860,14 @@ public final class com/sdds/compose/uikit/PaginationDotsStyleBuilder$DefaultImpl
 
 public final class com/sdds/compose/uikit/PaginationDotsStyleKt {
 	public static final fun getLocalPaginationDotsStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/PeriodSelectorAlign : java/lang/Enum {
+	public static final field Center Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static final field Start Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/PeriodSelectorAlign;
+	public static fun values ()[Lcom/sdds/compose/uikit/PeriodSelectorAlign;
 }
 
 public final class com/sdds/compose/uikit/PopoverAlignment : java/lang/Enum {
@@ -11284,6 +11591,178 @@ public abstract interface annotation class com/sdds/compose/uikit/annotations/In
 public abstract interface annotation class com/sdds/compose/uikit/annotations/StringRes : java/lang/annotation/Annotation {
 }
 
+public final class com/sdds/compose/uikit/calendar/CalendarCellScope {
+	public static final field $stable I
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDate ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getRole ()Lcom/sdds/compose/uikit/GridItemRole;
+	public final fun getType ()Lcom/sdds/compose/uikit/CalendarType;
+	public fun hashCode ()I
+	public final fun isOutOfPeriod ()Z
+	public final fun isToday ()Z
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarCellScopeKt {
+	public static final fun DefaultCellContent (Lcom/sdds/compose/uikit/calendar/CalendarCellScope;Landroidx/compose/runtime/Composer;I)V
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarDay {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;Z)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun component2 ()Z
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;Z)Lcom/sdds/compose/uikit/calendar/CalendarDay;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/CalendarDay;Lcom/sdds/compose/uikit/calendar/DayDate;ZILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/CalendarDay;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDate ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getDayOfMonth ()I
+	public fun hashCode ()I
+	public final fun isInMonth ()Z
+	public final fun isOutOfMonth ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarEventIndicatorsKt {
+	public static final field DEFAULT_CALENDAR_INDICATOR_LIMIT I
+	public static final fun calendarEventIndicators-Cxxc4bg (Landroidx/compose/ui/Modifier;Ljava/util/List;FFFILandroidx/compose/runtime/Composer;II)Landroidx/compose/ui/Modifier;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarMonth : java/lang/Comparable {
+	public static final field $stable I
+	public static final field CELL_COUNT I
+	public static final field COLUMN_COUNT I
+	public static final field Companion Lcom/sdds/compose/uikit/calendar/CalendarMonth$Companion;
+	public static final field ROW_COUNT I
+	public synthetic fun <init> (IILcom/sdds/compose/uikit/calendar/DayOfWeek;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun compareTo (Lcom/sdds/compose/uikit/calendar/CalendarMonth;)I
+	public synthetic fun compareTo (Ljava/lang/Object;)I
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDays ()Ljava/util/List;
+	public final fun getFirstDay ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getLeadingDaysCount ()I
+	public final fun getMonth ()I
+	public final fun getMonthLength ()I
+	public final fun getOrdinal ()I
+	public final fun getTrailingDaysCount ()I
+	public final fun getWeekDays ()Ljava/util/List;
+	public final fun getWeekStartDay ()Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public final fun getYear ()I
+	public fun hashCode ()I
+	public final fun nextMonth ()Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun plusMonths (I)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun previousMonth ()Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarMonth$Companion {
+	public final fun fromOrdinal (ILcom/sdds/compose/uikit/calendar/DayOfWeek;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public static synthetic fun fromOrdinal$default (Lcom/sdds/compose/uikit/calendar/CalendarMonth$Companion;ILcom/sdds/compose/uikit/calendar/DayOfWeek;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun of (IILcom/sdds/compose/uikit/calendar/DayOfWeek;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public static synthetic fun of$default (Lcom/sdds/compose/uikit/calendar/CalendarMonth$Companion;IILcom/sdds/compose/uikit/calendar/DayOfWeek;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarState {
+	public static final field $stable I
+	public final fun expandUp ()V
+	public final fun getCanExpandUp ()Z
+	public final fun getCurrentMonth ()Lcom/sdds/compose/uikit/calendar/CalendarMonth;
+	public final fun getDisplayedType ()Lcom/sdds/compose/uikit/CalendarType;
+	public final fun getMode ()Lcom/sdds/compose/uikit/CalendarSelectionMode;
+	public final fun getPagerState ()Landroidx/compose/foundation/pager/PagerState;
+	public final fun getSelection ()Lcom/sdds/compose/uikit/calendar/DaySelection;
+	public final fun getType ()Lcom/sdds/compose/uikit/CalendarType;
+	public final fun setSelection (Lcom/sdds/compose/uikit/calendar/DaySelection;)V
+}
+
+public final class com/sdds/compose/uikit/calendar/CalendarStateKt {
+	public static final fun rememberCalendarState (Lcom/sdds/compose/uikit/calendar/CalendarMonth;Lkotlin/ranges/ClosedRange;Lcom/sdds/compose/uikit/CalendarType;Lcom/sdds/compose/uikit/CalendarSelectionMode;Lcom/sdds/compose/uikit/calendar/DaySelection;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/calendar/CalendarState;
+}
+
+public final class com/sdds/compose/uikit/calendar/DayDate : java/lang/Comparable {
+	public static final field $stable I
+	public static final field Companion Lcom/sdds/compose/uikit/calendar/DayDate$Companion;
+	public fun <init> (III)V
+	public fun compareTo (Lcom/sdds/compose/uikit/calendar/DayDate;)I
+	public synthetic fun compareTo (Ljava/lang/Object;)I
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (III)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DayDate;IIIILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDayOfMonth ()I
+	public final fun getDayOfWeek ()Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public final fun getLengthOfMonth ()I
+	public final fun getMonth ()I
+	public final fun getYear ()I
+	public fun hashCode ()I
+	public final fun nextDay ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun plusDays (I)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun previousDay ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/DayDate$Companion {
+	public final fun daysInMonth (II)I
+	public final fun firstOfMonth (II)Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun isLeapYear (I)Z
+}
+
+public final class com/sdds/compose/uikit/calendar/DayOfWeek : java/lang/Enum {
+	public static final field FRIDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field MONDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field SATURDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field SUNDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field THURSDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field TUESDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static final field WEDNESDAY Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+	public static fun values ()[Lcom/sdds/compose/uikit/calendar/DayOfWeek;
+}
+
+public abstract interface class com/sdds/compose/uikit/calendar/DaySelection {
+}
+
+public final class com/sdds/compose/uikit/calendar/DaySelection$PendingRange : com/sdds/compose/uikit/calendar/DaySelection {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;)Lcom/sdds/compose/uikit/calendar/DaySelection$PendingRange;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DaySelection$PendingRange;Lcom/sdds/compose/uikit/calendar/DayDate;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DaySelection$PendingRange;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getStart ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/DaySelection$Range : com/sdds/compose/uikit/calendar/DaySelection {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/calendar/DayDate;)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun component2 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/calendar/DayDate;)Lcom/sdds/compose/uikit/calendar/DaySelection$Range;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DaySelection$Range;Lcom/sdds/compose/uikit/calendar/DayDate;Lcom/sdds/compose/uikit/calendar/DayDate;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DaySelection$Range;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEnd ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun getStart ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/sdds/compose/uikit/calendar/DaySelection$Single : com/sdds/compose/uikit/calendar/DaySelection {
+	public static final field $stable I
+	public fun <init> (Lcom/sdds/compose/uikit/calendar/DayDate;)V
+	public final fun component1 ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public final fun copy (Lcom/sdds/compose/uikit/calendar/DayDate;)Lcom/sdds/compose/uikit/calendar/DaySelection$Single;
+	public static synthetic fun copy$default (Lcom/sdds/compose/uikit/calendar/DaySelection$Single;Lcom/sdds/compose/uikit/calendar/DayDate;ILjava/lang/Object;)Lcom/sdds/compose/uikit/calendar/DaySelection$Single;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDate ()Lcom/sdds/compose/uikit/calendar/DayDate;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
 public abstract interface class com/sdds/compose/uikit/fs/FocusSelectorBorder {
 	public abstract fun applyBorderToModifier (Landroidx/compose/ui/Modifier;FLandroidx/compose/ui/graphics/Shape;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/Modifier;
 	public abstract fun copy-qQh39rQ (Landroidx/compose/ui/graphics/Shape;FFF)Lcom/sdds/compose/uikit/fs/FocusSelectorBorder;
@@ -11634,6 +12113,18 @@ public abstract interface class com/sdds/compose/uikit/interactions/ValueState {
 
 public final class com/sdds/compose/uikit/internal/ComposableSingletons$BaseButtonKt {
 	public static final field INSTANCE Lcom/sdds/compose/uikit/internal/ComposableSingletons$BaseButtonKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class com/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodGridKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodGridKt;
+	public fun <init> ()V
+	public final fun getLambda-1$uikit_compose ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class com/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodPagerKt {
+	public static final field INSTANCE Lcom/sdds/compose/uikit/internal/calendar/ComposableSingletons$PeriodPagerKt;
 	public fun <init> ()V
 	public final fun getLambda-1$uikit_compose ()Lkotlin/jvm/functions/Function2;
 }
@@ -12435,6 +12926,62 @@ public abstract interface class com/sdds/compose/uikit/motion/components/button/
 
 public final class com/sdds/compose/uikit/motion/components/button/LinkButtonMotionStyleKt {
 	public static final fun getLocalLinkButtonMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionKt {
+	public static final fun rememberCalendarCellMotion (Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getStrokeColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+	public abstract fun strokeColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyleKt {
+	public static final fun getLocalCalendarCellMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionKt {
+	public static final fun rememberCalendarMotion (Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle : com/sdds/compose/uikit/motion/MotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle$Companion;
+	public abstract fun getCellMotionStyle ()Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle;
+	public abstract fun getHeaderTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getHeaderTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getWeekDaysTextColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+	public abstract fun getWeekDaysTextStyle ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder : com/sdds/compose/uikit/motion/MotionStyleBuilder {
+	public abstract fun cellMotionStyle (Lcom/sdds/compose/uikit/motion/components/calendar/CalendarCellMotionStyle;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun headerTextColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun headerTextStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun weekDaysTextColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+	public abstract fun weekDaysTextStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleBuilder;
+}
+
+public final class com/sdds/compose/uikit/motion/components/calendar/CalendarMotionStyleKt {
+	public static final fun getLocalCalendarMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
 public final class com/sdds/compose/uikit/motion/components/cell/CellMotionKt {

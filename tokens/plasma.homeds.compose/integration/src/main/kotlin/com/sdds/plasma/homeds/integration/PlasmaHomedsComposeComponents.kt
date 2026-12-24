@@ -135,6 +135,18 @@ object PlasmaHomedsComposeComponents : ComponentProvider() {
                 ),
             ),
             Component(
+                ComponentKey.Calendar,
+                mapOf(
+                    "Calendar" to PlasmaHomedsCalendarVariationsCompose,
+                ),
+            ),
+            Component(
+                ComponentKey.CalendarGrid,
+                mapOf(
+                    "CalendarGrid" to PlasmaHomedsCalendarGridVariationsCompose,
+                ),
+            ),
+            Component(
                 ComponentKey.Cell,
                 mapOf(
                     "Cell" to PlasmaHomedsCellVariationsCompose,
