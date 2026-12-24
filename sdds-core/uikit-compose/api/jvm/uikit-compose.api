@@ -9772,8 +9772,11 @@ public final class com/sdds/compose/uikit/TitleAlignment : java/lang/Enum {
 public abstract interface class com/sdds/compose/uikit/ToastColors {
 	public static final field Companion Lcom/sdds/compose/uikit/ToastColors$Companion;
 	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
+	public abstract fun getContentEndBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentEndColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getContentStartBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
+	public abstract fun getTextBrush ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextColor ()Lcom/sdds/compose/uikit/interactions/InteractiveColor;
 }
 
@@ -9783,33 +9786,57 @@ public final class com/sdds/compose/uikit/ToastColors$Companion {
 
 public abstract interface class com/sdds/compose/uikit/ToastColorsBuilder {
 	public abstract fun backgroundColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun backgroundColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun build ()Lcom/sdds/compose/uikit/ToastColors;
+	public abstract fun contentEndColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentEndColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun contentEndColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentEndColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun contentStartColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentStartColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun contentStartColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun contentStartColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun textColor (Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public abstract fun textColor (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public abstract fun textColor-8_81llA (J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastColorsBuilder$DefaultImpls {
 	public static fun backgroundColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun backgroundColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun backgroundColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentEndColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentEndColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public static fun contentEndColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentStartColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun contentStartColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public static fun contentStartColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Landroidx/compose/ui/graphics/Brush;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
+	public static fun textColor (Lcom/sdds/compose/uikit/ToastColorsBuilder;Lcom/sdds/compose/uikit/interactions/InteractiveColor;)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 	public static fun textColor-8_81llA (Lcom/sdds/compose/uikit/ToastColorsBuilder;J)Lcom/sdds/compose/uikit/ToastColorsBuilder;
 }
 
 public abstract interface class com/sdds/compose/uikit/ToastDimensions {
 	public static final field Companion Lcom/sdds/compose/uikit/ToastDimensions$Companion;
 	public abstract fun getContentEndPadding-D9Ej5fM ()F
+	public abstract fun getContentEndPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentEndSize-D9Ej5fM ()F
+	public abstract fun getContentEndSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartPadding-D9Ej5fM ()F
+	public abstract fun getContentStartPaddingValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getContentStartSize-D9Ej5fM ()F
+	public abstract fun getContentStartSizeValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingBottom-D9Ej5fM ()F
+	public abstract fun getPaddingBottomValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingEnd-D9Ej5fM ()F
+	public abstract fun getPaddingEndValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingStart-D9Ej5fM ()F
+	public abstract fun getPaddingStartValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getPaddingTop-D9Ej5fM ()F
+	public abstract fun getPaddingTopValues ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ToastDimensions$Companion {
@@ -9818,19 +9845,39 @@ public final class com/sdds/compose/uikit/ToastDimensions$Companion {
 
 public abstract interface class com/sdds/compose/uikit/ToastDimensionsBuilder {
 	public abstract fun build ()Lcom/sdds/compose/uikit/ToastDimensions;
+	public abstract fun contentEndPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentEndPadding-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun contentEndSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentEndSize-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun contentStartPadding (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentStartPadding-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun contentStartSize (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun contentStartSize-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingBottom (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingBottom-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingEnd (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingEnd-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingStart (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingStart-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public abstract fun paddingTop (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 	public abstract fun paddingTop-0680j_4 (F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+}
+
+public final class com/sdds/compose/uikit/ToastDimensionsBuilder$DefaultImpls {
+	public static fun contentEndPadding-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun contentEndSize-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun contentStartPadding-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun contentStartSize-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingBottom-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingEnd-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingStart-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
+	public static fun paddingTop-0680j_4 (Lcom/sdds/compose/uikit/ToastDimensionsBuilder;F)Lcom/sdds/compose/uikit/ToastDimensionsBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastKt {
 	public static final fun Toast (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ToastStyle;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/runtime/Composer;II)V
 	public static final fun Toast (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ToastStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+	public static final fun Toast (Lcom/sdds/compose/uikit/motion/Motion;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/ToastStyle;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
 
 public abstract interface class com/sdds/compose/uikit/ToastStyle : com/sdds/compose/uikit/style/Style {
@@ -9838,7 +9885,9 @@ public abstract interface class com/sdds/compose/uikit/ToastStyle : com/sdds/com
 	public abstract fun getColors ()Lcom/sdds/compose/uikit/ToastColors;
 	public abstract fun getDimensions ()Lcom/sdds/compose/uikit/ToastDimensions;
 	public abstract fun getShape ()Landroidx/compose/foundation/shape/CornerBasedShape;
+	public abstract fun getShapes ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 	public abstract fun getTextStyle ()Landroidx/compose/ui/text/TextStyle;
+	public abstract fun getTextStyles ()Lcom/sdds/compose/uikit/interactions/StatefulValue;
 }
 
 public final class com/sdds/compose/uikit/ToastStyle$Companion {
@@ -9850,11 +9899,15 @@ public abstract interface class com/sdds/compose/uikit/ToastStyleBuilder : com/s
 	public abstract fun colors (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 	public abstract fun dimensions (Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 	public abstract fun shape (Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
+	public abstract fun shape (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 	public abstract fun textStyle (Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
+	public abstract fun textStyle (Lcom/sdds/compose/uikit/interactions/StatefulValue;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastStyleBuilder$DefaultImpls {
 	public static fun getReceiver (Lcom/sdds/compose/uikit/ToastStyleBuilder;)Ljava/lang/Object;
+	public static fun shape (Lcom/sdds/compose/uikit/ToastStyleBuilder;Landroidx/compose/foundation/shape/CornerBasedShape;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
+	public static fun textStyle (Lcom/sdds/compose/uikit/ToastStyleBuilder;Landroidx/compose/ui/text/TextStyle;)Lcom/sdds/compose/uikit/ToastStyleBuilder;
 }
 
 public final class com/sdds/compose/uikit/ToastStyleKt {
@@ -13597,6 +13650,33 @@ public abstract interface class com/sdds/compose/uikit/motion/components/textfie
 
 public final class com/sdds/compose/uikit/motion/components/textfield/TextFieldMotionStyleKt {
 	public static final fun getLocalTextFieldMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/sdds/compose/uikit/motion/components/toast/ToastMotionKt {
+	public static final fun rememberToastMotion (Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyle;Lcom/sdds/compose/uikit/motion/MotionContext;Landroidx/compose/runtime/Composer;II)Lcom/sdds/compose/uikit/motion/Motion;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyle : com/sdds/compose/uikit/motion/components/common/IconTextMotionStyle {
+	public static final field Companion Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyle$Companion;
+	public abstract fun getBackgroundColor ()Lcom/sdds/compose/uikit/motion/MotionProperty;
+}
+
+public final class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyle$Companion {
+	public final fun builder ()Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+}
+
+public abstract interface class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder : com/sdds/compose/uikit/motion/components/common/IconTextMotionStyleBuilder {
+	public abstract fun backgroundColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun contentColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun endContentColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun labelColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun labelStyle (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun startContentColor (Lcom/sdds/compose/uikit/motion/MotionProperty;)Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyleBuilder;
+	public abstract fun style ()Lcom/sdds/compose/uikit/motion/components/toast/ToastMotionStyle;
+}
+
+public final class com/sdds/compose/uikit/motion/components/toast/ToastMotionStyleKt {
+	public static final fun getLocalToastMotionStyle ()Landroidx/compose/runtime/ProvidableCompositionLocal;
 }
 
 public final class com/sdds/compose/uikit/motion/components/toolbar/ToolBarMotionKt {
