@@ -1,0 +1,56 @@
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/documentation/DocumentationAggregateTask.kt
+  s_b77b5a4138ae7d::t_8348004883c720 244
+  s_b77b5a4138ae7d::t_061e7486ea6d29 149-153,160-165
+  s_b77b5a4138ae7d::t_7da891b78bb27a 248-253
+  s_b77b5a4138ae7d::t_df45e1a0eff0e6 307,311
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/documentation/ZipEntryPaths.kt
+  s_b77b5a4138ae7d::t_97329f518058f0 8,10-54
+  s_b77b5a4138ae7d::t_e3353454721f97 5-7
+  s_b77b5a4138ae7d::t_432ad430c9a568 9
+sdds-core/plugin_theme_builder/src/main/kotlin/com/sdds/plugin/themebuilder/documentation/UnzipCodeSnippetsTask.kt
+  s_b77b5a4138ae7d::t_954f67c4e34c4c 57
+  s_b77b5a4138ae7d::t_5daf329e8a6b6c 54-56
+.github/workflows/deploy-dokka-common.yml
+  s_b77b5a4138ae7d::t_dfe032783de58b 17-21,38-61
+  s_b77b5a4138ae7d::t_92a2ff50048614 83-85,90-91,93
+  s_b77b5a4138ae7d::t_4a9ba9148377ef 62
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/documentation/UnzipCodeSnippetsTaskTest.kt
+  s_b77b5a4138ae7d::t_201696d1e82de3 117
+  s_b77b5a4138ae7d::t_1aa4dc911dfee6 46,48-52,57-60,62,64-65,67,69-73,76-79,81,83-86,88-116,118-130
+  s_b77b5a4138ae7d::t_509761da564435 47
+  s_b77b5a4138ae7d::t_3e0ccb3d33415b 53-56
+  s_b77b5a4138ae7d::t_e2e6c12446f31d 61
+  s_b77b5a4138ae7d::t_a2ae1646fad32d 63
+  s_b77b5a4138ae7d::t_e6bd91aafb658c 66
+  s_b77b5a4138ae7d::t_5c3a30775fb661 68
+  s_b77b5a4138ae7d::t_e621f012f479b5 74-75
+  s_b77b5a4138ae7d::t_7de915dd31703d 80
+  s_b77b5a4138ae7d::t_6da81506a18380 82
+  s_b77b5a4138ae7d::t_deaf9977886930 87
+.github/actions/prepare-android-env/action.yml
+  s_b77b5a4138ae7d::t_dca2d806c7c52e 19-35,42
+  s_b77b5a4138ae7d::t_3bb12bf51d31a5 16-18
+  s_b77b5a4138ae7d::t_e5a10586511a23 43-45
+.github/workflows/deploy-docs-pr.yml
+  s_b77b5a4138ae7d::t_209ba766589566 34,46
+.github/workflows/deploy-token-docs-common.yml
+  s_b77b5a4138ae7d::t_db9e000c826710 41-65
+  s_b77b5a4138ae7d::t_003ee68baa5aab 86-110
+  s_b77b5a4138ae7d::t_2b912c02c5c94a 22-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "846f74b316f9b0c405e224cf46a3ef06c11a900b",
+  "prompts": {},
+  "sessions": {
+    "s_b77b5a4138ae7d": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "b94f7b33-b0ba-4b45-962e-d215376e1261",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}

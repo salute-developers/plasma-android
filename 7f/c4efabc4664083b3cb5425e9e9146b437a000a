@@ -1,0 +1,58 @@
+.github/workflows/deploy-uikit-compose-docs.yml
+  s_8914503816b901::t_6f97a461ec47d8 27-35,37-40,42-46,48-67,69-77
+.github/actions/release-changelog/action.yml
+  s_8914503816b901::t_f3f30b2132ecf3 30-33,35,38,41,44,47-48,51-52
+  s_8914503816b901::t_bda3a050336157 77-78,80,86
+build-system/conventions/src/main/kotlin/convention.docusaurus.gradle.kts
+  s_8914503816b901::t_84e4446c0f8d13 209-226
+build-system/conventions/src/main/kotlin/convention.dokka.gradle.kts
+  s_8914503816b901::t_8e1bfce136b989 45-62
+.github/workflows/deploy-uikit-docs.yml
+  s_8914503816b901::t_ca10ce295d1b8b 27-35,37-40,42-46,48-67,70-77
+  s_8914503816b901::t_f6b0e4fdbdddbb 78
+.github/workflows/deploy-token-docs-common.yml
+  s_8914503816b901::t_beb52a6acca3ee 75-77
+  s_8914503816b901::t_cd2dae4aed34d8 15,17-21
+.github/workflows/publish-docs-preview.yml
+  s_8914503816b901::t_c43eed20cf46c4 1-85,97-127
+  s_8914503816b901::t_0889823132b70f 86-96
+.github/workflows/publish-release.yml
+  s_8914503816b901::t_d9b816ac247031 67-68,70,77-78
+  s_8914503816b901::t_6376112af5b809 96,99-100,109,116
+  s_8914503816b901::t_95776b53fa3a2b 39,43-44,47-48,52-53,56
+sdds-core/plugin_theme_builder/src/test/kotlin/com/sdds/plugin/themebuilder/documentation/UnzipCodeSnippetsTaskTest.kt
+  s_8914503816b901::t_89069ccdd1942c 77-78
+  s_8914503816b901::t_37e4ce1c821ad0 120-121
+.github/workflows/deploy-docs-pr.yml
+  s_8914503816b901::t_2f5694f99466c3 40
+  s_8914503816b901::t_3d70408a0d9da2 73
+  s_8914503816b901::t_8a597fc1884aae 25-27,30,34-35,37-39,41-56,59,61,63-69,76,79-82,89,91,94-100,102
+  s_8914503816b901::t_c38f9acd2be0ce 57
+.github/workflows/deploy-token-docs.yml
+  s_8914503816b901::t_d1798ca5737b6f 69
+  s_8914503816b901::t_f6adc307ce076a 30,34-42,44-49,51-53,55-56,59-68,70-78,81-92,101
+.github/actions/maven-publish/action.yml
+  s_8914503816b901::t_7f722bb0d4ef6f 25,28-32,37-38
+.github/actions/use-trusted-ci/action.yml
+  s_8914503816b901::t_443937b4ee8ebc 1-30
+.github/workflows/build-docs-preview.yml
+  s_8914503816b901::t_fa165bdd892729 1-184
+.github/actions/s3-docs-publish/action.yml
+  s_8914503816b901::t_60f2e8d60c7cac 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "7fc4efabc4664083b3cb5425e9e9146b437a000a",
+  "prompts": {},
+  "sessions": {
+    "s_8914503816b901": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "040a6e75-fb03-4976-912c-5e9429b35c9e",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
