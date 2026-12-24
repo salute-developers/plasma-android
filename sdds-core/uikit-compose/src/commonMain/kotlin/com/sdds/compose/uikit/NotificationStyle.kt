@@ -7,13 +7,14 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.sdds.api.info.compose.ApiInfo
+import com.sdds.compose.uikit.graphics.brush.asStatefulBrush
 import com.sdds.compose.uikit.interactions.InteractiveColor
 import com.sdds.compose.uikit.interactions.StatefulValue
 import com.sdds.compose.uikit.interactions.asInteractive
+import com.sdds.compose.uikit.interactions.asStatefulBrush
 import com.sdds.compose.uikit.interactions.asStatefulValue
 import com.sdds.compose.uikit.shadow.ShadowAppearance
 import com.sdds.compose.uikit.style.Style
@@ -33,7 +34,13 @@ interface NotificationStyle : Style {
     /**
      * Форма компонента
      */
+    @Deprecated("Use shapes", replaceWith = ReplaceWith("shapes"))
     val shape: CornerBasedShape
+
+    /**
+     * Форма компонента
+     */
+    val shapes: StatefulValue<CornerBasedShape>
 
     /**
      * Тень компонента
@@ -77,7 +84,13 @@ interface NotificationStyleBuilder : StyleBuilder<NotificationStyle> {
     /**
      * Устанавливает форму [shape] компонента
      */
-    fun shape(shape: CornerBasedShape): NotificationStyleBuilder
+    fun shape(shape: CornerBasedShape): NotificationStyleBuilder =
+        shape(shape.asStatefulValue())
+
+    /**
+     * Устанавливает форму [shape] компонента
+     */
+    fun shape(shape: StatefulValue<CornerBasedShape>): NotificationStyleBuilder
 
     /**
      * Устанавливает тень [shadow] компонента
@@ -108,24 +121,26 @@ interface NotificationStyleBuilder : StyleBuilder<NotificationStyle> {
 }
 
 private class DefaultNotificationStyle(
-    override val shape: CornerBasedShape,
     override val shadow: ShadowAppearance,
     override val dimensions: NotificationDimensions,
     override val colors: NotificationColors,
     override val closeAlignment: NotificationCloseAlignment,
     override val notificationContentStyle: NotificationContentStyle,
+    override val shapes: StatefulValue<CornerBasedShape>,
 ) : NotificationStyle {
 
+    @Deprecated("Use shapes", replaceWith = ReplaceWith("shapes"))
+    override val shape: CornerBasedShape = shapes.getDefaultValue()
     class Builder : NotificationStyleBuilder {
-        private var shape: CornerBasedShape? = null
+        private var shapes: StatefulValue<CornerBasedShape>? = null
         private var shadow: ShadowAppearance? = null
         private var closeAlignment: NotificationCloseAlignment? = null
         private val colorsBuilder = NotificationColors.builder()
         private val dimensionsBuilder = NotificationDimensions.builder()
         private var notificationContentStyle: NotificationContentStyle? = null
 
-        override fun shape(shape: CornerBasedShape) = apply {
-            this.shape = shape
+        override fun shape(shape: StatefulValue<CornerBasedShape>) = apply {
+            this.shapes = shape
         }
 
         override fun shadow(shadow: ShadowAppearance) = apply {
@@ -153,7 +168,7 @@ private class DefaultNotificationStyle(
 
         override fun style(): NotificationStyle {
             return DefaultNotificationStyle(
-                shape = shape ?: RoundedCornerShape(15),
+                shapes = shapes ?: RoundedCornerShape(15).asStatefulValue(),
                 shadow = shadow ?: ShadowAppearance(),
                 colors = colorsBuilder.build(),
                 dimensions = dimensionsBuilder.build(),
@@ -178,7 +193,13 @@ interface NotificationColors {
     /**
      * Цвет кнопки закрытия
      */
+    @Deprecated("Use closeBrush", replaceWith = ReplaceWith("closeBrush"))
     val closeColor: InteractiveColor
+
+    /**
+     * Кисти кнопки закрытия
+     */
+    val closeBrush: StatefulValue<Brush>
 
     companion object {
 
@@ -193,6 +214,19 @@ interface NotificationColors {
  * Builder для [NotificationColors]
  */
 interface NotificationColorsBuilder {
+
+    /**
+     * Устанавливает фон [backgroundColor] компонента.
+     */
+    fun backgroundColor(backgroundColor: Color): NotificationColorsBuilder =
+        backgroundColor(backgroundColor.asStatefulBrush())
+
+    /**
+     * Устанавливает фон [backgroundColor] компонента.
+     */
+    fun backgroundColor(backgroundColor: InteractiveColor): NotificationColorsBuilder =
+        backgroundColor(backgroundColor.asStatefulBrush())
+
     /**
      * Устанавливает фон [backgroundColor] компонента.
      */
@@ -208,12 +242,24 @@ interface NotificationColorsBuilder {
      * Устанавливает цвет кнопки закрытия [closeColor].
      */
     fun closeColor(closeColor: Color): NotificationColorsBuilder =
-        closeColor(closeColor.asInteractive())
+        closeColor(closeColor.asStatefulBrush())
 
     /**
      * Устанавливает цвет кнопки закрытия [closeColor].
      */
-    fun closeColor(closeColor: InteractiveColor): NotificationColorsBuilder
+    fun closeColor(closeColor: InteractiveColor): NotificationColorsBuilder =
+        closeColor(closeColor.asStatefulBrush())
+
+    /**
+     * Устанавливает цвет кнопки закрытия [closeColor].
+     */
+    fun closeColor(closeColor: Brush): NotificationColorsBuilder =
+        closeColor(closeColor.asStatefulValue())
+
+    /**
+     * Устанавливает цвет кнопки закрытия [closeColor].
+     */
+    fun closeColor(closeColor: StatefulValue<Brush>): NotificationColorsBuilder
 
     /**
      * Создает экземпляр [NotificationColors]
@@ -224,25 +270,28 @@ interface NotificationColorsBuilder {
 @Immutable
 private data class DefaultNotificationColors(
     override val backgroundColor: StatefulValue<Brush>,
-    override val closeColor: InteractiveColor,
+    override val closeBrush: StatefulValue<Brush>,
 ) : NotificationColors {
+
+    @Deprecated("Use closeBrush", replaceWith = ReplaceWith("closeBrush"))
+    override val closeColor: InteractiveColor = Color.Transparent.asInteractive()
 
     class Builder : NotificationColorsBuilder {
         private var backgroundColor: StatefulValue<Brush>? = null
-        private var closeColor: InteractiveColor? = null
+        private var closeBrush: StatefulValue<Brush>? = null
 
         override fun backgroundColor(backgroundColor: StatefulValue<Brush>) = apply {
             this.backgroundColor = backgroundColor
         }
 
-        override fun closeColor(closeColor: InteractiveColor) = apply {
-            this.closeColor = closeColor
+        override fun closeColor(closeColor: StatefulValue<Brush>) = apply {
+            this.closeBrush = closeColor
         }
 
         override fun build(): NotificationColors {
             return DefaultNotificationColors(
-                backgroundColor = backgroundColor ?: SolidColor(Color.White).asStatefulValue(),
-                closeColor = Color.DarkGray.asInteractive(),
+                backgroundColor = backgroundColor ?: Color.White.asStatefulBrush(),
+                closeBrush = closeBrush ?: Color.DarkGray.asStatefulBrush(),
             )
         }
     }
@@ -257,27 +306,57 @@ interface NotificationDimensions {
     /**
      * Размер иконки закрытия
      */
+    @Deprecated("Use closeSizeValues", replaceWith = ReplaceWith("closeSizeValues"))
     val closeSize: Dp
+
+    /**
+     * Размер иконки закрытия
+     */
+    val closeSizeValues: StatefulValue<Dp>
 
     /**
      * Отступ в начале
      */
+    @Deprecated("Use paddingStartValues", replaceWith = ReplaceWith("paddingStartValues"))
     val paddingStart: Dp
+
+    /**
+     * Отступ в начале
+     */
+    val paddingStartValues: StatefulValue<Dp>
 
     /**
      * Отступ в конце
      */
+    @Deprecated("Use paddingEndValues", replaceWith = ReplaceWith("paddingEndValues"))
     val paddingEnd: Dp
+
+    /**
+     * Отступ в конце
+     */
+    val paddingEndValues: StatefulValue<Dp>
 
     /**
      * Отступ сверху
      */
+    @Deprecated("Use paddingTopValues", replaceWith = ReplaceWith("paddingTopValues"))
     val paddingTop: Dp
+
+    /**
+     * Отступ сверху
+     */
+    val paddingTopValues: StatefulValue<Dp>
 
     /**
      * Отступ снизу
      */
+    @Deprecated("Use paddingBottomValues", replaceWith = ReplaceWith("paddingBottomValues"))
     val paddingBottom: Dp
+
+    /**
+     * Отступ снизу
+     */
+    val paddingBottomValues: StatefulValue<Dp>
 
     companion object {
         /**
@@ -294,27 +373,57 @@ interface NotificationDimensionsBuilder {
     /**
      * Устанавливает размер иконки закрытия [closeSize]
      */
-    fun closeSize(closeSize: Dp): NotificationDimensionsBuilder
+    fun closeSize(closeSize: Dp): NotificationDimensionsBuilder =
+        closeSize(closeSize.asStatefulValue())
+
+    /**
+     * Устанавливает размер иконки закрытия [closeSize]
+     */
+    fun closeSize(closeSize: StatefulValue<Dp>): NotificationDimensionsBuilder
 
     /**
      * Устанавливает отступ в начале [paddingStart]
      */
-    fun paddingStart(paddingStart: Dp): NotificationDimensionsBuilder
+    fun paddingStart(paddingStart: Dp): NotificationDimensionsBuilder =
+        paddingStart(paddingStart.asStatefulValue())
+
+    /**
+     * Устанавливает отступ в начале [paddingStart]
+     */
+    fun paddingStart(paddingStart: StatefulValue<Dp>): NotificationDimensionsBuilder
 
     /**
      * Устанавливает отступ в конце [paddingEnd]
      */
-    fun paddingEnd(paddingEnd: Dp): NotificationDimensionsBuilder
+    fun paddingEnd(paddingEnd: Dp): NotificationDimensionsBuilder =
+        paddingEnd(paddingEnd.asStatefulValue())
+
+    /**
+     * Устанавливает отступ в конце [paddingEnd]
+     */
+    fun paddingEnd(paddingEnd: StatefulValue<Dp>): NotificationDimensionsBuilder
 
     /**
      * Устанавливает отступ сверху [paddingTop]
      */
-    fun paddingTop(paddingTop: Dp): NotificationDimensionsBuilder
+    fun paddingTop(paddingTop: Dp): NotificationDimensionsBuilder =
+        paddingTop(paddingTop.asStatefulValue())
+
+    /**
+     * Устанавливает отступ сверху [paddingTop]
+     */
+    fun paddingTop(paddingTop: StatefulValue<Dp>): NotificationDimensionsBuilder
 
     /**
      * Устанавливает отступ снизу [paddingBottom]
      */
-    fun paddingBottom(paddingBottom: Dp): NotificationDimensionsBuilder
+    fun paddingBottom(paddingBottom: Dp): NotificationDimensionsBuilder =
+        paddingBottom(paddingBottom.asStatefulValue())
+
+    /**
+     * Устанавливает отступ снизу [paddingBottom]
+     */
+    fun paddingBottom(paddingBottom: StatefulValue<Dp>): NotificationDimensionsBuilder
 
     /**
      * Создает экземпляр [NotificationDimensions]
@@ -323,48 +432,62 @@ interface NotificationDimensionsBuilder {
 }
 
 private class DefaultNotificationDimensions(
-    override val paddingStart: Dp,
-    override val paddingEnd: Dp,
-    override val paddingTop: Dp,
-    override val paddingBottom: Dp,
-    override val closeSize: Dp,
+    override val paddingStartValues: StatefulValue<Dp>,
+    override val paddingEndValues: StatefulValue<Dp>,
+    override val paddingTopValues: StatefulValue<Dp>,
+    override val paddingBottomValues: StatefulValue<Dp>,
+    override val closeSizeValues: StatefulValue<Dp>,
 ) : NotificationDimensions {
+    @Deprecated("Use paddingStartValues", replaceWith = ReplaceWith("paddingStartValues"))
+    override val paddingStart: Dp = paddingStartValues.getDefaultValue()
+
+    @Deprecated("Use paddingEndValues", replaceWith = ReplaceWith("paddingEndValues"))
+    override val paddingEnd: Dp = paddingEndValues.getDefaultValue()
+
+    @Deprecated("Use paddingTopValues", replaceWith = ReplaceWith("paddingTopValues"))
+    override val paddingTop: Dp = paddingTopValues.getDefaultValue()
+
+    @Deprecated("Use paddingBottomValues", replaceWith = ReplaceWith("paddingBottomValues"))
+    override val paddingBottom: Dp = paddingBottomValues.getDefaultValue()
+
+    @Deprecated("Use closeSizeValues", replaceWith = ReplaceWith("closeSizeValues"))
+    override val closeSize: Dp = closeSizeValues.getDefaultValue()
 
     class Builder : NotificationDimensionsBuilder {
 
-        private var closeSize: Dp? = null
-        private var paddingStart: Dp? = null
-        private var paddingEnd: Dp? = null
-        private var paddingTop: Dp? = null
-        private var paddingBottom: Dp? = null
+        private var closeSize: StatefulValue<Dp>? = null
+        private var paddingStart: StatefulValue<Dp>? = null
+        private var paddingEnd: StatefulValue<Dp>? = null
+        private var paddingTop: StatefulValue<Dp>? = null
+        private var paddingBottom: StatefulValue<Dp>? = null
 
-        override fun closeSize(closeSize: Dp) = apply {
+        override fun closeSize(closeSize: StatefulValue<Dp>) = apply {
             this.closeSize = closeSize
         }
 
-        override fun paddingStart(paddingStart: Dp) = apply {
+        override fun paddingStart(paddingStart: StatefulValue<Dp>) = apply {
             this.paddingStart = paddingStart
         }
 
-        override fun paddingEnd(paddingEnd: Dp) = apply {
+        override fun paddingEnd(paddingEnd: StatefulValue<Dp>) = apply {
             this.paddingEnd = paddingEnd
         }
 
-        override fun paddingTop(paddingTop: Dp) = apply {
+        override fun paddingTop(paddingTop: StatefulValue<Dp>) = apply {
             this.paddingTop = paddingTop
         }
 
-        override fun paddingBottom(paddingBottom: Dp) = apply {
+        override fun paddingBottom(paddingBottom: StatefulValue<Dp>) = apply {
             this.paddingBottom = paddingBottom
         }
 
         override fun build(): NotificationDimensions {
             return DefaultNotificationDimensions(
-                paddingStart = paddingStart ?: 32.dp,
-                paddingEnd = paddingEnd ?: 32.dp,
-                paddingTop = paddingTop ?: 32.dp,
-                paddingBottom = paddingBottom ?: 32.dp,
-                closeSize = closeSize ?: 24.dp,
+                paddingStartValues = paddingStart ?: 32.dp.asStatefulValue(),
+                paddingEndValues = paddingEnd ?: 32.dp.asStatefulValue(),
+                paddingTopValues = paddingTop ?: 32.dp.asStatefulValue(),
+                paddingBottomValues = paddingBottom ?: 32.dp.asStatefulValue(),
+                closeSizeValues = closeSize ?: 24.dp.asStatefulValue(),
             )
         }
     }
