@@ -36,20 +36,24 @@ jobs:
       - name: Determine changed modules
         id: changed
         run: |
-          .github/scripts/changed-modules.sh "${{ env.FROM_TAG }}"
+          .github/scripts/changed-modules.sh "$FROM_TAG"
 
       - name: Verify release versions
         if: steps.changed.outputs.modules != ''
+        env:
+          MODULES: ${{ steps.changed.outputs.modules }}
         run: |
           bash .github/scripts/verify-release-versions.sh \
-            "${{ env.FROM_TAG }}" \
-            "${{ steps.changed.outputs.modules }}"
+            "$FROM_TAG" \
+            "$MODULES"
 
       - name: Verify internal Maven dependencies
         if: steps.changed.outputs.modules != ''
+        env:
+          MODULES: ${{ steps.changed.outputs.modules }}
         run: |
           bash .github/scripts/verify-maven-dependencies.sh \
-            "${{ steps.changed.outputs.modules }}"
+            "$MODULES"
 
       - name: Retrieve tag exists flag
         uses: mukunku/tag-exists-action@v1.0.0
@@ -60,16 +64,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
 
       - name: Verify tag not exists
+        env:
+          TAG_EXISTS: ${{ steps.checkTag.outputs.exists }}
         run: |
-          if [ ${{ steps.checkTag.outputs.exists }} == true ]; then exit 1; else exit 0; fi
+          if [ "$TAG_EXISTS" == true ]; then exit 1; else exit 0; fi
 
       - name: Create and push tag
         run: |
           git config --global user.email "salutedevs@gmail.com"
           git config --global user.name "Salute Android Team"
 
-          git tag -a $TAG -m "Release $TAG"
-          git push origin $TAG
+          git tag -a "$TAG" -m "Release $TAG"
+          git push origin "$TAG"
         env:
           TAG: ${{ github.event.inputs.tag_name }}
 
@@ -87,6 +93,24 @@ jobs:
         if: steps.changed.outputs.modules != ''
         run: |
           chmod +x .github/scripts/dispatch-publish.sh
-          .github/scripts/dispatch-publish.sh "${{ steps.changed.outputs.modules }}" "${{ github.event.inputs.tag_name }}"
+          .github/scripts/dispatch-publish.sh "$MODULES" "$TAG_NAME"
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          MODULES: ${{ steps.changed.outputs.modules }}
+          TAG_NAME: ${{ github.event.inputs.tag_name }}
+
+      - name: Dispatch the Compose preview plugin publication
+        # Модуль плагина исключён из списка изменённых модулей (.ignore-changed-modules), поэтому публикация
+        # плагина запускается на каждом релизном теге. Шаг выполняется только когда публикация на prom включена
+        # переменной репозитория; его сбой не должен ронять выпуск релиза, который к этому моменту уже создан.
+        if: ${{ vars.DSB_PUBLISH_PROM_ENABLED == 'true' }}
+        continue-on-error: true
+        run: |
+          curl --fail-with-body -sS -X POST "https://api.github.com/repos/$REPO/dispatches" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -d "{\"event_type\": \"publish-preview-plugin\", \"client_payload\": {\"tag\": \"${TAG}\"}}"
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          TAG: ${{ github.event.inputs.tag_name }}
+          REPO: ${{ github.repository }}

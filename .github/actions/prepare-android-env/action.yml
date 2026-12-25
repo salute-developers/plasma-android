@@ -2,17 +2,53 @@ name: 'Prepare Android environment'
 
 description: 'Setup gradle with cache'
 
+inputs:
+  cacheMode:
+    description: >-
+      Режим кэша Gradle: auto (read-only для pull_request, иначе write),
+      write (читать и писать общий кэш), read-only (сохранение только в собственный ключ).
+    required: false
+    default: 'auto'
+
 runs:
   using: "composite"
   steps:
-    - name: Set up JDK 17
+    - name: Resolve cache policy
+      id: cache_policy
+      shell: bash
+      env:
+        REQUESTED_MODE: ${{ inputs.cacheMode }}
+        EVENT_NAME: ${{ github.event_name }}
+      run: |
+        mode="$REQUESTED_MODE"
+        if [ "$mode" = "auto" ]; then
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            mode="read-only"
+          else
+            mode="write"
+          fi
+        fi
+        echo "mode=$mode" >> "$GITHUB_OUTPUT"
+        echo "Gradle cache mode: $mode"
+
+    - name: Set up JDK 17 with Gradle cache
+      if: steps.cache_policy.outputs.mode == 'write'
       uses: actions/setup-java@v4
       with:
         java-version: 17
         distribution: oracle
         cache: gradle
 
+    # setup-java сам пишет в общий кэш репозитория, поэтому на недоверенных запусках его кеширование выключено
+    - name: Set up JDK 17
+      if: steps.cache_policy.outputs.mode != 'write'
+      uses: actions/setup-java@v4
+      with:
+        java-version: 17
+        distribution: oracle
+
     - name: Cache Gradle
+      if: steps.cache_policy.outputs.mode == 'write'
       uses: actions/cache@v4
       with:
         path: |
@@ -20,6 +56,20 @@ runs:
           ~/.gradle/wrapper
         key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle.kts', '**/gradle-wrapper.properties', '**/gradle.properties') }}
         restore-keys: ${{ runner.os }}-gradle-
+
+    # Запись уходит в ключ с сегментом pr-<номер>, который не совпадает с ключом branch-сборок,
+    # поэтому содержимое, положенное из запуска PR, не будет восстановлено доверенным пайплайном.
+    - name: Restore Gradle cache
+      if: steps.cache_policy.outputs.mode != 'write'
+      uses: actions/cache@v4
+      with:
+        path: |
+          ~/.gradle/caches
+          ~/.gradle/wrapper
+        key: ${{ runner.os }}-gradle-pr-${{ github.event.pull_request.number || github.run_id }}-${{ hashFiles('**/*.gradle.kts', '**/gradle-wrapper.properties', '**/gradle.properties') }}
+        restore-keys: |
+          ${{ runner.os }}-gradle-pr-${{ github.event.pull_request.number || github.run_id }}-
+          ${{ runner.os }}-gradle-
 
     - name: Make Gradle executable
       shell: bash

@@ -1,0 +1,127 @@
+name: 'Publish docs preview'
+
+permissions:
+  contents: read
+
+# Публикация собранных артефактов. Код пул-реквеста здесь не скачивается и не запускается:
+# в бакет уходит только то, что собрал build-docs-preview.
+on:
+  workflow_call:
+    inputs:
+      kind:
+        type: string
+        description: 'Тип документации: docusaurus или dokka'
+        required: true
+      modules:
+        type: string
+        description: 'Модули в формате json, для которых публикуется документация'
+        required: true
+      allowedUrlPrefix:
+        type: string
+        description: 'Разрешённый префикс публичного URL документации'
+        required: true
+    secrets:
+      S3_ACCESS_KEY_ID:
+        required: true
+      S3_SECRET_ACCESS_KEY:
+        required: true
+      S3_ENDPOINT:
+        required: true
+      S3_REGION:
+        required: true
+      S3_BUCKET:
+        required: true
+
+jobs:
+  guard:
+    name: Check call context
+    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request' || (inputs.kind != 'docusaurus' && inputs.kind != 'dokka')
+    steps:
+      - name: Fail
+        shell: bash
+        run: |
+          echo "::error::Публикация превью доступна только из pull_request с kind=docusaurus или kind=dokka"
+          exit 1
+
+  publish:
+    name: Publish docs
+    needs: guard
+    runs-on: ubuntu-latest
+    if: inputs.modules != '' && inputs.modules != '[]'
+    env:
+      S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
+      S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
+      S3_ENDPOINT: ${{ secrets.S3_ENDPOINT }}
+      S3_REGION: ${{ secrets.S3_REGION }}
+      S3_BUCKET: ${{ secrets.S3_BUCKET }}
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJson(inputs.modules) }}
+    steps:
+      - name: Download documentation artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: preview-site-${{ inputs.kind }}-${{ replace(matrix.module, ':', '_') }}
+          path: docs-artifact
+
+      - name: Read the publish target
+        id: target
+        shell: bash
+        env:
+          MODULE: ${{ matrix.module }}
+          ALLOWED_URL_PREFIX: ${{ inputs.allowedUrlPrefix }}
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+
+          deploy_path=$(jq -er '.deployPath' docs-artifact/target.json)
+          deploy_url=$(jq -er '.deployUrl' docs-artifact/target.json)
+
+          # target.json собран кодом пул-реквеста, поэтому доверенный префикс считается здесь, из метаданных запуска
+          branch_slug="${HEAD_REF,,}"
+          branch_slug="${branch_slug//\//_}"
+
+          # сравниваем префикс буквально, а остаток проверяем на разрешённый набор символов
+          case "$deploy_url" in
+            "$ALLOWED_URL_PREFIX"*) ;;
+            *)
+              echo "::error::URL публикации '$deploy_url' вне разрешённого префикса '$ALLOWED_URL_PREFIX'"
+              exit 1
+              ;;
+          esac
+          url_rest="${deploy_url#"$ALLOWED_URL_PREFIX"}"
+          if [[ -n "$url_rest" && ! "$url_rest" =~ ^/[A-Za-z0-9._~/+-]+$ ]]; then
+            echo "::error::URL публикации '$deploy_url' содержит недопустимые символы"
+            exit 1
+          fi
+
+          echo "deploy_path=${deploy_path}" >> "$GITHUB_OUTPUT"
+          echo "deploy_url=${deploy_url}" >> "$GITHUB_OUTPUT"
+          echo "required_prefix=/pr/${branch_slug}/" >> "$GITHUB_OUTPUT"
+          echo "Публикуем ${MODULE} в ${deploy_path}"
+
+      - name: Publish documentation
+        uses: ./.github/actions/s3-docs-publish
+        with:
+          sourceDir: docs-artifact/site
+          targetPath: ${{ steps.target.outputs.deploy_path }}
+          requiredPrefix: ${{ steps.target.outputs.required_prefix }}
+
+      - name: Prepare publish result
+        shell: bash
+        env:
+          MODULE: ${{ matrix.module }}
+          DEPLOY_URL: ${{ steps.target.outputs.deploy_url }}
+        run: |
+          set -euo pipefail
+          mkdir -p result
+          jq -n --arg url "$DEPLOY_URL" --arg module "$MODULE" '{deployUrl: $url, module: $module}' > result/deploy.json
+
+      - name: Upload publish result
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.kind }}-${{ replace(matrix.module, ':', '_') }}-result
+          path: result/
+          if-no-files-found: error

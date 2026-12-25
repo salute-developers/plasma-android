@@ -22,15 +22,18 @@ inputs:
 runs:
   using: "composite"
   steps:
+    # Входные данные и токен передаются только через env и используются как переменные в кавычках
     - name: Upload distribution to Maven Central
       shell: bash
+      env:
+        P_TYPE: ${{ inputs.publishingType }}
+        P_NAME: ${{ inputs.publicationName }}
+        BUNDLE: ${{ inputs.bundle }}
+        PUBLICATION_TOKEN: ${{ inputs.publicationToken }}
       run: |
-        P_TYPE=${{ inputs.publishingType }}
-        P_NAME=${{ inputs.publicationName }}
-        BUNDLE=${{ inputs.bundle }}
         curl --request POST \
           --verbose \
           --fail-with-body \
-          --header 'Authorization: ${{ inputs.publicationToken }}' \
-          --form bundle=@$BUNDLE \
+          --header "Authorization: $PUBLICATION_TOKEN" \
+          --form "bundle=@$BUNDLE" \
           "https://central.sonatype.com/api/v1/publisher/upload?publishingType=$P_TYPE&name=$P_NAME"

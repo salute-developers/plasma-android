@@ -1,0 +1,30 @@
+name: 'Use trusted CI code'
+
+description: >-
+  Заменяет каталог .github копией из доверенного коммита. Составные экшены с относительным путём
+  раннер читает из рабочего дерева, поэтому после checkout недоверенного ref их нужно подменять.
+
+inputs:
+  trustedRef:
+    description: 'Коммит, которому принадлежит .github (обычно база PR). Пусто — текущее дерево уже доверенное.'
+    required: false
+    default: ''
+
+runs:
+  using: "composite"
+  steps:
+    - name: Checkout the trusted CI code
+      if: inputs.trustedRef != ''
+      uses: actions/checkout@v4
+      with:
+        ref: ${{ inputs.trustedRef }}
+        path: .ci-trusted
+        persist-credentials: false
+
+    - name: Replace CI code with trusted copy
+      if: inputs.trustedRef != ''
+      shell: bash
+      run: |
+        rm -rf .github
+        cp -a .ci-trusted/.github .github
+        rm -rf .ci-trusted

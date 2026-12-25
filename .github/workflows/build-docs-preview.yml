@@ -1,0 +1,184 @@
+name: 'Build docs preview'
+
+permissions:
+  contents: read
+
+# Workflow вызывает сборку из кода пул-реквеста, поэтому секреты сюда не передаются:
+# вызывающий job обязан вызвать его без блока secrets.
+on:
+  workflow_call:
+    inputs:
+      ref:
+        type: string
+        description: 'Ветка головы пул-реквеста, из которой собирается документация'
+        required: true
+      trustedRef:
+        type: string
+        description: 'Доверенный коммит (база PR), из которого берётся каталог .github'
+        required: true
+      tokenModules:
+        type: string
+        description: 'Модули токенов в формате json для сборки Docusaurus'
+        required: true
+      dokkaModules:
+        type: string
+        description: 'Модули в формате json для сборки Dokka'
+        required: true
+
+jobs:
+  guard:
+    name: Check call context
+    runs-on: ubuntu-latest
+    if: github.event_name != 'pull_request' || inputs.trustedRef == ''
+    steps:
+      - name: Fail
+        shell: bash
+        run: |
+          echo "::error::Workflow предназначен только для запуска из pull_request с переданным trustedRef"
+          exit 1
+
+  changelog:
+    name: Prepare changelog
+    needs: guard
+    runs-on: ubuntu-latest
+    outputs:
+      content: ${{ steps.build-changelog.outputs.changelog }}
+    steps:
+      - name: Checkout the code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+
+      - name: Use trusted CI code
+        uses: ./.github/actions/use-trusted-ci
+        with:
+          trustedRef: ${{ inputs.trustedRef }}
+
+      - name: Build Changelog
+        id: build-changelog
+        uses: ./.github/actions/release-changelog
+        with:
+          toTag: ${{ inputs.ref }}
+
+  build_tokens:
+    name: Build tokens docs
+    needs: [guard, changelog]
+    if: inputs.tokenModules != '' && inputs.tokenModules != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJson(inputs.tokenModules) }}
+    env:
+      MODULE_PATH: ${{ matrix.module }}
+    steps:
+      - name: Checkout the code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Use trusted CI code
+        uses: ./.github/actions/use-trusted-ci
+        with:
+          trustedRef: ${{ inputs.trustedRef }}
+
+      - name: Create release-changelog.md
+        shell: bash
+        env:
+          CHANGELOG_CONTENT: ${{ needs.changelog.outputs.content }}
+          CHANGELOG_FILE: ${{ github.workspace }}/tokens/release-changelog.md
+        run: printf '%s\n' "$CHANGELOG_CONTENT" > "$CHANGELOG_FILE"
+
+      - name: Prepare environment
+        uses: ./.github/actions/prepare-android-env
+        with:
+          cacheMode: read-only
+
+      - name: Build documentation
+        shell: bash
+        env:
+          BRANCH_NAME: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          module="${MODULE_PATH#:}"
+          module="${module//:/\/}"
+          ./gradlew "${MODULE_PATH}:docs:docusaurusBuild" "${MODULE_PATH}:docs:docusaurusDeployTarget" \
+            --info "-PbranchName=${BRANCH_NAME}"
+          test -d "${module}/docs/build/generated/docusaurus/build"
+          test -f "${module}/docs/build/docsDeploy/target.json"
+
+      - name: Stage documentation artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          module="${MODULE_PATH#:}"
+          module="${module//:/\/}"
+          mkdir -p staging/site
+          cp -a "${module}/docs/build/generated/docusaurus/build/." staging/site/
+          cp "${module}/docs/build/docsDeploy/target.json" staging/target.json
+
+      - name: Upload documentation artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-site-docusaurus-${{ replace(matrix.module, ':', '_') }}
+          path: staging/
+          if-no-files-found: error
+
+  build_dokka:
+    name: Build dokka docs
+    needs: guard
+    if: inputs.dokkaModules != '' && inputs.dokkaModules != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJson(inputs.dokkaModules) }}
+    steps:
+      - name: Checkout the code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Use trusted CI code
+        uses: ./.github/actions/use-trusted-ci
+        with:
+          trustedRef: ${{ inputs.trustedRef }}
+
+      - name: Prepare environment
+        uses: ./.github/actions/prepare-android-env
+        with:
+          cacheMode: read-only
+
+      - name: Build dokka
+        shell: bash
+        env:
+          MODULE: ${{ matrix.module }}
+          BRANCH_NAME: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          module="${MODULE#:}"
+          module="${module//:/\/}"
+          ./gradlew "${MODULE}:dokkaHtml" "${MODULE}:dokkaDeployTarget" \
+            --info "-PbranchName=${BRANCH_NAME}"
+          test -d "${module}/build/dokka"
+          test -f "${module}/build/docsDeploy/target.json"
+
+      - name: Stage dokka artifact
+        shell: bash
+        env:
+          MODULE: ${{ matrix.module }}
+        run: |
+          set -euo pipefail
+          module="${MODULE#:}"
+          module="${module//:/\/}"
+          mkdir -p staging/site
+          cp -a "${module}/build/dokka/." staging/site/
+          cp "${module}/build/docsDeploy/target.json" staging/target.json
+
+      - name: Upload dokka artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-site-dokka-${{ replace(matrix.module, ':', '_') }}
+          path: staging/
+          if-no-files-found: error

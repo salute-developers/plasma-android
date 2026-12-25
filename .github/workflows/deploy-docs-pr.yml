@@ -22,53 +22,84 @@ jobs:
     name: Detect changes
     uses: ./.github/workflows/detect-changes.yml
 
-  deploy_tokens:
-    name: Deploy tokens docs
+  # Сборка запускает код пул-реквеста (Gradle, конвенции, npm), поэтому секреты сюда не передаются
+  build_docs:
+    name: Build docs preview
     needs: detect_changes
     if: ${{ join(fromJson(needs.detect_changes.outputs.changed_tokens)) != '' }}
-    uses: ./.github/workflows/deploy-token-docs-common.yml
-    secrets: inherit
+    uses: ./.github/workflows/build-docs-preview.yml
     with:
-      modules: ${{ needs.detect_changes.outputs.changed_tokens }}
       ref: ${{ github.head_ref }}
+      trustedRef: ${{ github.event.pull_request.base.sha }}
+      tokenModules: ${{ needs.detect_changes.outputs.changed_tokens }}
+      dokkaModules: '[":sdds-core:uikit", ":sdds-core:uikit-compose"]'
 
-  deploy_uikit:
-    name: Deploy uikit docs
-    needs: detect_changes
-    # Запускаем деплой uikit только, если будет деплоится документация токенов
+  publish_tokens_docs:
+    name: Publish tokens docs
+    needs: [detect_changes, build_docs]
     if: ${{ join(fromJson(needs.detect_changes.outputs.changed_tokens)) != '' }}
-    uses: ./.github/workflows/deploy-dokka-common.yml
-    secrets: inherit
+    uses: ./.github/workflows/publish-docs-preview.yml
     with:
+      kind: docusaurus
+      modules: ${{ needs.detect_changes.outputs.changed_tokens }}
+      # Значение совпадает с BASE_DOC_URL в build-system/conventions/src/main/kotlin/utils/DocsProjectUtils.kt
+      allowedUrlPrefix: https://plasma.sberdevices.ru
+    secrets:
+      S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
+      S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
+      S3_ENDPOINT: ${{ secrets.S3_ENDPOINT }}
+      S3_REGION: ${{ secrets.S3_REGION }}
+      S3_BUCKET: ${{ secrets.S3_BUCKET }}
+
+  publish_uikit_docs:
+    name: Publish uikit docs
+    needs: [detect_changes, build_docs]
+    # Dokka собирается только вместе с превью токенов, поэтому условие совпадает с build_docs
+    if: ${{ join(fromJson(needs.detect_changes.outputs.changed_tokens)) != '' }}
+    uses: ./.github/workflows/publish-docs-preview.yml
+    with:
+      kind: dokka
       modules: '[":sdds-core:uikit", ":sdds-core:uikit-compose"]'
-      ref: ${{ github.head_ref }}
+      allowedUrlPrefix: https://plasma.sberdevices.ru
+    secrets:
+      S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
+      S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
+      S3_ENDPOINT: ${{ secrets.S3_ENDPOINT }}
+      S3_REGION: ${{ secrets.S3_REGION }}
+      S3_BUCKET: ${{ secrets.S3_BUCKET }}
 
   create_comment:
     name: Attach deploy summary comment
-    needs: [deploy_uikit, deploy_tokens]
-    runs-on: ubuntu-latest
+    needs: [publish_tokens_docs, publish_uikit_docs]
     if: always()
     steps:
-      - name: Download all deploy results
+      - name: Download publish results
         uses: actions/download-artifact@v4
         with:
+          patterns: |
+            docusaurus-*-result
+            dokka-*-result
+          pattern-artifact-process: no-error
           path: deploy-results
 
       - name: Collect deploy URLs and generate summary
         id: collect_summary
         shell: bash
         run: |
-          echo "📘Артефакты документации опубликованы:" >> $GITHUB_STEP_SUMMARY
+          echo "📘Артефакты документации опубликованы:" >> "$GITHUB_STEP_SUMMARY"
           if [ ! -d deploy-results ]; then
-            echo "No deploy results found." >> $GITHUB_STEP_SUMMARY
+            echo "No deploy results found." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          find deploy-results -name deploy.json | while read path; do
-            module=$(basename "$(dirname "$path")" | sed 's/^docusaurus-//' | sed 's/^dokka-//' | sed 's/-result$//' | sed 's|/|:|g')
-            url=$(jq -r '.deployUrl' "$path")
-            echo "- [$module]($url)" >> $GITHUB_STEP_SUMMARY
+          find deploy-results -name deploy.json -print0 | while IFS= read -r -d '' path; do
+            module=$(jq -r '.module // empty' "$path")
+            url=$(jq -r '.deployUrl // empty' "$path")
+            if [ -z "$module" ] || [ -z "$url" ]; then
+              continue
+            fi
+            echo "- [\`$module\`]($url)" >> "$GITHUB_STEP_SUMMARY"
           done
-          cp $GITHUB_STEP_SUMMARY docs-summary.md
+          cp "$GITHUB_STEP_SUMMARY" docs-summary.md
 
       - name: Attach comment
         if: success() && hashFiles('docs-summary.md') != ''

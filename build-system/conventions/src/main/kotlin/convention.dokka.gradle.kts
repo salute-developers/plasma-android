@@ -42,6 +42,24 @@ tasks.withType<DokkaTask>().configureEach {
     outputDirectory.set(outputDokkaDir)
 }
 
+tasks.register("dokkaDeployTarget") {
+    group = "documentation"
+    description = "Записывает путь выкладки и публичный URL документации для публикации из доверенного job"
+
+    val targetFile = buildDir.resolve("docsDeploy/target.json")
+    inputs.property("deployPath", docsDeployUrl)
+    inputs.property("deployUrl", "$docsUrl$docsBaseProdUrl")
+    outputs.file(targetFile)
+
+    doLast {
+        targetFile.parentFile.mkdirs()
+        val json = JsonObject()
+        json.addProperty("deployPath", docsDeployUrl)
+        json.addProperty("deployUrl", "$docsUrl$docsBaseProdUrl")
+        targetFile.writeText(GsonBuilder().setPrettyPrinting().create().toJson(json))
+    }
+}
+
 tasks.register<S3UploadTask>("dokkaDeploy") {
     group = "documentation"
     description = "Разворачивает документацию dokka на удаленном сервере"
