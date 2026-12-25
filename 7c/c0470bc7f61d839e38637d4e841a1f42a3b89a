@@ -1,0 +1,28 @@
+tokens/sdds-finai-compose/.sdds/config-info-compose.json
+  h_f430e2ee00957b 7025-7215
+tokens/sdds-finai-compose/gradle.properties
+  h_f430e2ee00957b 8
+tokens/sdds-finai-compose/integration/src/commonMain/kotlin/com/sdds/finai/integration/SddsFinaiComposeComponents.kt
+  h_f430e2ee00957b 116-121
+tokens/sdds-finai-compose/integration/src/commonMain/kotlin/com/sdds/finai/integration/SddsFinaiEditableVariationsCompose.kt
+  h_f430e2ee00957b 1-73
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/editable/Editable.kt
+  h_f430e2ee00957b 1-7
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/editable/EditableStyles.kt
+  h_f430e2ee00957b 1-247
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/editable/EditableStylesCollection.kt
+  h_f430e2ee00957b 1-108
+tokens/sdds-finai-compose/src/commonMain/kotlin/com/sdds/finai/styles/modal/ModalStyles.kt
+  h_f430e2ee00957b 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "7cc0470bc7f61d839e38637d4e841a1f42a3b89a",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
