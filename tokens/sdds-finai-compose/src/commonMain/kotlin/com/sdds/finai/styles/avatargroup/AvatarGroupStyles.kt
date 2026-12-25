@@ -15,7 +15,10 @@ import com.sdds.compose.uikit.style.BuilderWrapper
 import com.sdds.compose.uikit.style.style
 import com.sdds.compose.uikit.style.wrap
 import com.sdds.finai.styles.avatar.Avatar
+import com.sdds.finai.styles.avatar.L
+import com.sdds.finai.styles.avatar.M
 import com.sdds.finai.styles.avatar.S
+import com.sdds.finai.styles.avatar.Xxl
 import kotlin.Suppress
 import kotlin.jvm.JvmInline
 import kotlin.jvm.JvmName
@@ -30,6 +33,30 @@ public interface WrapperAvatarGroup : BuilderWrapper<AvatarGroupStyle, AvatarGro
  */
 @JvmInline
 public value class WrapperAvatarGroupS(
+    public override val builder: AvatarGroupStyleBuilder,
+) : WrapperAvatarGroup
+
+/**
+ * Обертка для вариации M
+ */
+@JvmInline
+public value class WrapperAvatarGroupM(
+    public override val builder: AvatarGroupStyleBuilder,
+) : WrapperAvatarGroup
+
+/**
+ * Обертка для вариации L
+ */
+@JvmInline
+public value class WrapperAvatarGroupL(
+    public override val builder: AvatarGroupStyleBuilder,
+) : WrapperAvatarGroup
+
+/**
+ * Обертка для вариации Xxl
+ */
+@JvmInline
+public value class WrapperAvatarGroupXxl(
     public override val builder: AvatarGroupStyleBuilder,
 ) : WrapperAvatarGroup
 
@@ -48,3 +75,39 @@ public val AvatarGroup.S: WrapperAvatarGroupS
             itemSpacing(2.0.dp)
         }
         .wrap(::WrapperAvatarGroupS)
+
+public val AvatarGroup.M: WrapperAvatarGroupM
+    @Composable
+    @JvmName("WrapperAvatarGroupM")
+    get() = AvatarGroupStyle.builder(this)
+        .invariantProps
+        .avatarStyle(Avatar.M.style())
+        .dimensionValues {
+            itemOffset(24.0.dp)
+            itemSpacing(3.0.dp)
+        }
+        .wrap(::WrapperAvatarGroupM)
+
+public val AvatarGroup.L: WrapperAvatarGroupL
+    @Composable
+    @JvmName("WrapperAvatarGroupL")
+    get() = AvatarGroupStyle.builder(this)
+        .invariantProps
+        .avatarStyle(Avatar.L.style())
+        .dimensionValues {
+            itemOffset(32.0.dp)
+            itemSpacing(4.0.dp)
+        }
+        .wrap(::WrapperAvatarGroupL)
+
+public val AvatarGroup.Xxl: WrapperAvatarGroupXxl
+    @Composable
+    @JvmName("WrapperAvatarGroupXxl")
+    get() = AvatarGroupStyle.builder(this)
+        .invariantProps
+        .avatarStyle(Avatar.Xxl.style())
+        .dimensionValues {
+            itemOffset(56.0.dp)
+            itemSpacing(6.0.dp)
+        }
+        .wrap(::WrapperAvatarGroupXxl)
