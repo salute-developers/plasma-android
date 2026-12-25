@@ -114,6 +114,12 @@ object SddsFinaiComposeComponents : ComponentProvider() {
                 ),
             ),
             Component(
+                ComponentKey.Editable,
+                mapOf(
+                    "Editable" to SddsFinaiEditableVariationsCompose,
+                ),
+            ),
+            Component(
                 ComponentKey.List,
                 mapOf(
                     "ListNormal" to SddsFinaiListNormalVariationsCompose,

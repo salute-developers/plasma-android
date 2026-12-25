@@ -7023,6 +7023,197 @@
          ]
       },
       {
+         "key": "editable",
+         "coreName": "Editable",
+         "styleName": "Editable",
+         "props": [
+            {
+               "name": "size",
+               "values": [
+                  "h1",
+                  "h2",
+                  "h3",
+                  "h4",
+                  "h5",
+                  "body-l",
+                  "body-m",
+                  "body-s",
+                  "body-xs",
+                  "body-xxs"
+               ],
+               "defaultValue": "h1"
+            }
+         ],
+         "styleApi": {
+            "packageName": "com.sdds.finai.styles.editable",
+            "stylesClassName": "EditableStyles",
+            "stylesClassQualifiedName": "com.sdds.finai.styles.editable.EditableStyles",
+            "receiverClassName": "EditableStyles.Companion",
+            "receiverClassQualifiedName": "com.sdds.finai.styles.editable.EditableStyles.Companion",
+            "returnTypeName": "EditableStyle",
+            "returnTypeQualifiedName": "com.sdds.compose.uikit.EditableStyle",
+            "modifyReceiverTypeName": "EditableStyleBuilder",
+            "modifyReceiverTypeQualifiedName": "com.sdds.compose.uikit.EditableStyleBuilder",
+            "params": [
+               {
+                  "name": "size",
+                  "type": "enum",
+                  "required": false,
+                  "typeName": "EditableSize",
+                  "typeQualifiedName": "com.sdds.finai.styles.editable.EditableSize",
+                  "defaultValue": {
+                     "value": "h1",
+                     "codeName": "H1"
+                  },
+                  "values": [
+                     {
+                        "value": "h1",
+                        "codeName": "H1"
+                     },
+                     {
+                        "value": "h2",
+                        "codeName": "H2"
+                     },
+                     {
+                        "value": "h3",
+                        "codeName": "H3"
+                     },
+                     {
+                        "value": "h4",
+                        "codeName": "H4"
+                     },
+                     {
+                        "value": "h5",
+                        "codeName": "H5"
+                     },
+                     {
+                        "value": "body-l",
+                        "codeName": "BodyL"
+                     },
+                     {
+                        "value": "body-m",
+                        "codeName": "BodyM"
+                     },
+                     {
+                        "value": "body-s",
+                        "codeName": "BodyS"
+                     },
+                     {
+                        "value": "body-xs",
+                        "codeName": "BodyXs"
+                     },
+                     {
+                        "value": "body-xxs",
+                        "codeName": "BodyXxs"
+                     }
+                  ]
+               }
+            ]
+         },
+         "variations": [
+            {
+               "name": "h1",
+               "composeReference": "Editable.H1",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "h1"
+                  }
+               ]
+            },
+            {
+               "name": "h2",
+               "composeReference": "Editable.H2",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "h2"
+                  }
+               ]
+            },
+            {
+               "name": "h3",
+               "composeReference": "Editable.H3",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "h3"
+                  }
+               ]
+            },
+            {
+               "name": "h4",
+               "composeReference": "Editable.H4",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "h4"
+                  }
+               ]
+            },
+            {
+               "name": "h5",
+               "composeReference": "Editable.H5",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "h5"
+                  }
+               ]
+            },
+            {
+               "name": "body-l",
+               "composeReference": "Editable.BodyL",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "body-l"
+                  }
+               ]
+            },
+            {
+               "name": "body-m",
+               "composeReference": "Editable.BodyM",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "body-m"
+                  }
+               ]
+            },
+            {
+               "name": "body-s",
+               "composeReference": "Editable.BodyS",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "body-s"
+                  }
+               ]
+            },
+            {
+               "name": "body-xs",
+               "composeReference": "Editable.BodyXs",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "body-xs"
+                  }
+               ]
+            },
+            {
+               "name": "body-xxs",
+               "composeReference": "Editable.BodyXxs",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "body-xxs"
+                  }
+               ]
+            }
+         ]
+      },
+      {
          "key": "list",
          "coreName": "List",
          "styleName": "ListNormal",
