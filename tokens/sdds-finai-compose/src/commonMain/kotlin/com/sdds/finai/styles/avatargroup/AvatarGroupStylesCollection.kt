@@ -26,6 +26,9 @@ public enum class AvatarGroupStyles(
     public val key: String,
 ) {
     AvatarGroupS("AvatarGroup.S"),
+    AvatarGroupM("AvatarGroup.M"),
+    AvatarGroupL("AvatarGroup.L"),
+    AvatarGroupXxl("AvatarGroup.Xxl"),
     ;
 
     /**
@@ -38,6 +41,9 @@ public enum class AvatarGroupStyles(
  * Возможные значения свойства size для avatar-group
  */
 public enum class AvatarGroupSize {
+    Xxl,
+    L,
+    M,
     S,
 }
 
@@ -48,6 +54,9 @@ public enum class AvatarGroupSize {
 public fun AvatarGroupStyles.style(modify: @Composable AvatarGroupStyleBuilder.() -> Unit = {}): AvatarGroupStyle {
     val builder = when (this) {
         AvatarGroupStyles.AvatarGroupS -> AvatarGroup.S
+        AvatarGroupStyles.AvatarGroupM -> AvatarGroup.M
+        AvatarGroupStyles.AvatarGroupL -> AvatarGroup.L
+        AvatarGroupStyles.AvatarGroupXxl -> AvatarGroup.Xxl
     }
     return builder.modify(modify).style()
 }
@@ -57,6 +66,9 @@ public fun AvatarGroupStyles.style(modify: @Composable AvatarGroupStyleBuilder.(
  */
 public fun AvatarGroupStyles.Companion.resolve(size: AvatarGroupSize = AvatarGroupSize.S): AvatarGroupStyles = when {
     size == AvatarGroupSize.S -> AvatarGroupStyles.AvatarGroupS
+    size == AvatarGroupSize.M -> AvatarGroupStyles.AvatarGroupM
+    size == AvatarGroupSize.L -> AvatarGroupStyles.AvatarGroupL
+    size == AvatarGroupSize.Xxl -> AvatarGroupStyles.AvatarGroupXxl
     else -> error("Unsupported avatar-group style combination")
 }
 

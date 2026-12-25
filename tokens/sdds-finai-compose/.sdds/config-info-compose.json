@@ -111,6 +111,9 @@
             {
                "name": "size",
                "values": [
+                  "xxl",
+                  "l",
+                  "m",
                   "s"
                ],
                "defaultValue": "s"
@@ -139,6 +142,18 @@
                   },
                   "values": [
                      {
+                        "value": "xxl",
+                        "codeName": "Xxl"
+                     },
+                     {
+                        "value": "l",
+                        "codeName": "L"
+                     },
+                     {
+                        "value": "m",
+                        "codeName": "M"
+                     },
+                     {
                         "value": "s",
                         "codeName": "S"
                      }
@@ -154,6 +169,36 @@
                   {
                      "name": "size",
                      "value": "s"
+                  }
+               ]
+            },
+            {
+               "name": "m",
+               "composeReference": "AvatarGroup.M",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "m"
+                  }
+               ]
+            },
+            {
+               "name": "l",
+               "composeReference": "AvatarGroup.L",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "l"
+                  }
+               ]
+            },
+            {
+               "name": "xxl",
+               "composeReference": "AvatarGroup.Xxl",
+               "props": [
+                  {
+                     "name": "size",
+                     "value": "xxl"
                   }
                ]
             }

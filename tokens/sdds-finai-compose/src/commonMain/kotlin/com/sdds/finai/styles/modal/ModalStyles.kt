@@ -12,7 +12,6 @@ import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.unit.dp
 import com.sdds.compose.uikit.ModalStyle
 import com.sdds.compose.uikit.ModalStyleBuilder
-import com.sdds.compose.uikit.interactions.asInteractive
 import com.sdds.compose.uikit.interactions.asStatefulValue
 import com.sdds.compose.uikit.style.BuilderWrapper
 import com.sdds.compose.uikit.style.style
@@ -46,7 +45,7 @@ public val Modal.Default: WrapperModalDefault
         .overlayStyle(Overlay.Default.style())
         .colors {
             backgroundColor(SolidColor(SddsFinAiTheme.colors.surfaceDefaultSolidCard).asStatefulValue())
-            closeColor(SddsFinAiTheme.colors.textDefaultSecondary.asInteractive())
+            closeColor(SolidColor(SddsFinAiTheme.colors.textDefaultSecondary).asStatefulValue())
         }
         .dimensions {
             closeSize(16.0.dp)
