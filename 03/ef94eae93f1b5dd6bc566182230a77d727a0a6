@@ -1,0 +1,31 @@
+.gigacode/tmp/probe3.swift
+  s_f7e80f9c323012::t_a7233ede2c6c1e 1-54
+.gigacode/tmp/frames.swift
+  s_f7e80f9c323012::t_a426e553c0a4c1 1-36
+.gigacode/tmp/frames3.swift
+  s_f7e80f9c323012::t_96df5b7b056ef7 1-32
+.gigacode/tmp/probe2.swift
+  s_f7e80f9c323012::t_518d49e4041816 1-36
+.gigacode/tmp/probe.swift
+  s_f7e80f9c323012::t_ec94433f099913 1-64
+.gigacode/tmp/probe4.swift
+  s_f7e80f9c323012::t_8c9566be60cede 1-48
+.gigacode/tmp/frames2.swift
+  s_f7e80f9c323012::t_7403794e70b35b 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "03ef94eae93f1b5dd6bc566182230a77d727a0a6",
+  "prompts": {},
+  "sessions": {
+    "s_f7e80f9c323012": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "2bd13b49-37ac-47da-9aab-763f30bcd59d",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
