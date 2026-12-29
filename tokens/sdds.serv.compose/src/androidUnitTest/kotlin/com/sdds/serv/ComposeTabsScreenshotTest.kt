@@ -5,6 +5,7 @@ import androidx.compose.ui.test.performClick
 import com.github.takahirom.roborazzi.ExperimentalRoborazziApi
 import com.github.takahirom.roborazzi.RobolectricDeviceQualifiers
 import com.github.takahirom.roborazzi.captureScreenRoboImage
+import com.sdds.compose.uikit.TabsIndicatorAlignment
 import com.sdds.compose.uikit.fixtures.RoborazziConfigCompose
 import com.sdds.compose.uikit.fixtures.SDK_NUMBER
 import com.sdds.compose.uikit.fixtures.testcases.IconTabsLHorizontalFiveHasActionScroll
@@ -88,6 +89,18 @@ class ComposeTabsScreenshotTest(
     fun testTabsLVerticalStretchFive() {
         composeTestRule.content {
             TabsLVerticalStretchFive(TabsDefault.L.Vertical.style())
+        }
+        composeTestRule.onNodeWithText("Tab2").performClick()
+    }
+
+    @Test
+    fun testTabsLVerticalStretchFiveIndicatorAlignmentEnd() {
+        composeTestRule.content {
+            TabsLVerticalStretchFive(
+                TabsDefault.L.Vertical.builder
+                    .indicatorAlignment(TabsIndicatorAlignment.End)
+                    .style(),
+            )
         }
         composeTestRule.onNodeWithText("Tab2").performClick()
     }

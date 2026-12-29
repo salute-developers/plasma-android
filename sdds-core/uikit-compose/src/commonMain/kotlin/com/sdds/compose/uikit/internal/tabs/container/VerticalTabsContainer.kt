@@ -146,6 +146,7 @@ private fun RegularColumn(
                 scrollState = scrollState,
                 orientation = TabsOrientation.Vertical,
                 clip = clip,
+                alignment = style.indicatorAlignment,
             )
             .clipModifier(clip, scrollState, enabled, canStretch),
     ) {
@@ -232,6 +233,7 @@ private fun AutoStretchScrollableColumn(
                         scrollState = scrollState,
                         orientation = TabsOrientation.Vertical,
                         clip = effectiveClip,
+                        alignment = style.indicatorAlignment,
                     )
                     .clipModifier(
                         clip = effectiveClip,
@@ -317,6 +319,7 @@ private fun ShowMoreColumn(
                 scrollState = scrollState,
                 orientation = TabsOrientation.Vertical,
                 clip = TabsClip.ShowMore,
+                alignment = style.indicatorAlignment,
             ),
         spacing = spacingDp,
         onOverflowIndex = { onOverflowTab?.invoke(it) },

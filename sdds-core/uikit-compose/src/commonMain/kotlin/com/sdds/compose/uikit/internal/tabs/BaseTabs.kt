@@ -99,10 +99,12 @@ internal fun BaseTabs(
                     end = style.dimensions.contentPaddingEnd,
                     bottom = style.dimensions.contentPaddingBottom,
                 ),
-            measurePolicy = remember(orientation) {
+            measurePolicy = remember(orientation, style.indicatorAlignment) {
                 when (orientation) {
                     TabsOrientation.Horizontal -> HorizontalMeasurePolicy()
-                    TabsOrientation.Vertical -> VerticalMeasurePolicy()
+                    TabsOrientation.Vertical -> VerticalMeasurePolicy(
+                        indicatorAlignment = style.indicatorAlignment,
+                    )
                 }
             },
             content = {

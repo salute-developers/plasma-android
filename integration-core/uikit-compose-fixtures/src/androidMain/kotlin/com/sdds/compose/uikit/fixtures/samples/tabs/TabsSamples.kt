@@ -15,6 +15,7 @@ import com.sdds.compose.uikit.Icon
 import com.sdds.compose.uikit.TabItem
 import com.sdds.compose.uikit.TabItemStyle
 import com.sdds.compose.uikit.Tabs
+import com.sdds.compose.uikit.TabsIndicatorAlignment
 import com.sdds.compose.uikit.TabsOrientation
 import com.sdds.compose.uikit.TabsStyle
 import com.sdds.compose.uikit.Text
@@ -108,6 +109,7 @@ fun Tabs_Style() {
                 minHeight(68.dp)
             }
             .orientation(TabsOrientation.Vertical)
+            .indicatorAlignment(TabsIndicatorAlignment.End)
             .dividerStyle(placeholder(DividerStyle.builder().style(), "/** Стиль компонента */"))
             .overflowNextIcon(resourceImageSource(R.drawable.ic_disclosure_right_outline_24))
             .overflowPrevIcon(resourceImageSource(R.drawable.ic_disclosure_left_outline_24))

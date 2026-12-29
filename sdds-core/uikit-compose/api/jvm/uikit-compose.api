@@ -9438,6 +9438,14 @@ public abstract interface class com/sdds/compose/uikit/TabsDimensionsBuilder {
 	public abstract fun minSpacing-0680j_4 (F)Lcom/sdds/compose/uikit/TabsDimensionsBuilder;
 }
 
+public final class com/sdds/compose/uikit/TabsIndicatorAlignment : java/lang/Enum {
+	public static final field End Lcom/sdds/compose/uikit/TabsIndicatorAlignment;
+	public static final field Start Lcom/sdds/compose/uikit/TabsIndicatorAlignment;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/sdds/compose/uikit/TabsIndicatorAlignment;
+	public static fun values ()[Lcom/sdds/compose/uikit/TabsIndicatorAlignment;
+}
+
 public final class com/sdds/compose/uikit/TabsKt {
 	public static final fun Tabs (Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/TabsStyle;ILkotlin/jvm/functions/Function1;Lcom/sdds/compose/uikit/TabsClip;ZZZZLcom/sdds/compose/uikit/TabsOrientation;Landroidx/compose/foundation/interaction/InteractionSource;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
 	public static final fun Tabs (Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/Modifier;Lcom/sdds/compose/uikit/TabsStyle;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lcom/sdds/compose/uikit/TabsClip;ZZZZLcom/sdds/compose/uikit/TabsOrientation;Lcom/sdds/compose/uikit/motion/Motion;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;III)V
@@ -9461,6 +9469,7 @@ public abstract interface class com/sdds/compose/uikit/TabsStyle : com/sdds/comp
 	public abstract fun getDividerEnabled ()Z
 	public abstract fun getDividerStyle ()Lcom/sdds/compose/uikit/DividerStyle;
 	public abstract fun getDropdownMenuStyle ()Lcom/sdds/compose/uikit/DropdownMenuStyle;
+	public abstract fun getIndicatorAlignment ()Lcom/sdds/compose/uikit/TabsIndicatorAlignment;
 	public abstract fun getIndicatorEnabled ()Z
 	public abstract fun getIndicatorShape ()Landroidx/compose/ui/graphics/Shape;
 	public abstract fun getOrientation ()Lcom/sdds/compose/uikit/TabsOrientation;
@@ -9480,6 +9489,7 @@ public final class com/sdds/compose/uikit/TabsStyle$Companion {
 public final class com/sdds/compose/uikit/TabsStyle$DefaultImpls {
 	public static fun getDisclosureIcon (Lcom/sdds/compose/uikit/TabsStyle;)Ljava/lang/Integer;
 	public static fun getDisclosureIconSource (Lcom/sdds/compose/uikit/TabsStyle;)Lcom/sdds/compose/uikit/ImageSource;
+	public static fun getIndicatorAlignment (Lcom/sdds/compose/uikit/TabsStyle;)Lcom/sdds/compose/uikit/TabsIndicatorAlignment;
 	public static fun getOverflowNextIcon (Lcom/sdds/compose/uikit/TabsStyle;)Ljava/lang/Integer;
 	public static fun getOverflowNextIconSource (Lcom/sdds/compose/uikit/TabsStyle;)Lcom/sdds/compose/uikit/ImageSource;
 	public static fun getOverflowPrevIcon (Lcom/sdds/compose/uikit/TabsStyle;)Ljava/lang/Integer;
@@ -9495,6 +9505,7 @@ public abstract interface class com/sdds/compose/uikit/TabsStyleBuilder : com/sd
 	public abstract fun dividerEnabled (Z)Lcom/sdds/compose/uikit/TabsStyleBuilder;
 	public abstract fun dividerStyle (Lcom/sdds/compose/uikit/DividerStyle;)Lcom/sdds/compose/uikit/TabsStyleBuilder;
 	public abstract fun dropdownMenuStyle (Lcom/sdds/compose/uikit/DropdownMenuStyle;)Lcom/sdds/compose/uikit/TabsStyleBuilder;
+	public abstract fun indicatorAlignment (Lcom/sdds/compose/uikit/TabsIndicatorAlignment;)Lcom/sdds/compose/uikit/TabsStyleBuilder;
 	public abstract fun indicatorEnabled (Z)Lcom/sdds/compose/uikit/TabsStyleBuilder;
 	public abstract fun indicatorShape (Landroidx/compose/ui/graphics/Shape;)Lcom/sdds/compose/uikit/TabsStyleBuilder;
 	public abstract fun orientation (Lcom/sdds/compose/uikit/TabsOrientation;)Lcom/sdds/compose/uikit/TabsStyleBuilder;

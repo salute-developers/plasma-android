@@ -32,6 +32,7 @@ import com.sdds.compose.uikit.TabItem
 import com.sdds.compose.uikit.TabScope
 import com.sdds.compose.uikit.Tabs
 import com.sdds.compose.uikit.TabsClip
+import com.sdds.compose.uikit.TabsIndicatorAlignment
 import com.sdds.compose.uikit.TabsOrientation
 import com.sdds.compose.uikit.TabsStyle
 import com.sdds.compose.uikit.Text
@@ -68,6 +69,7 @@ data class TabsUiState(
     val actionEnabled: Boolean = false,
     val dividerEnabled: Boolean = false,
     val indicatorEnabled: Boolean = true,
+    val indicatorAlignment: TabsIndicatorAlignment = TabsIndicatorAlignment.Start,
 ) : UiState {
 
     override fun updateVariant(
@@ -251,16 +253,25 @@ private fun CommonTabsContent(
     style: TabsStyle,
     tabs: TabScope.() -> Unit,
 ) {
-    val content = remember(state, style) {
+    // Песочница получает стиль готовым из коллекции стилей варианта, поэтому сторону
+    // переопределяем обёрткой над ним, а не параметром компонента.
+    val tabStyle = remember(style, state.indicatorAlignment) {
+        if (style.indicatorAlignment == state.indicatorAlignment) {
+            style
+        } else {
+            TabsAlignmentOverride(style, state.indicatorAlignment)
+        }
+    }
+    val content = remember(state, tabStyle) {
         movableContentOf {
             val sizeModifier = when {
-                style.orientation == TabsOrientation.Horizontal && state.stretch -> Modifier.fillMaxWidth()
-                style.orientation == TabsOrientation.Vertical && state.stretch -> Modifier.fillMaxHeight()
+                tabStyle.orientation == TabsOrientation.Horizontal && state.stretch -> Modifier.fillMaxWidth()
+                tabStyle.orientation == TabsOrientation.Vertical && state.stretch -> Modifier.fillMaxHeight()
                 else -> Modifier
             }
             Tabs(
                 modifier = sizeModifier,
-                style = style,
+                style = tabStyle,
                 enabled = state.enabled,
                 selectedTabIndexProvider = { pagerState.currentPage },
                 selectedTabOffset = { pagerState.currentPageOffsetFraction },
@@ -356,3 +367,8 @@ private fun startIcon(state: TabsUiState): (@Composable () -> Unit)? {
         null
     }
 }
+
+private class TabsAlignmentOverride(
+    private val base: TabsStyle,
+    override val indicatorAlignment: TabsIndicatorAlignment,
+) : TabsStyle by base
