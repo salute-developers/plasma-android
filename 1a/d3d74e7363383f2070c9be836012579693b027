@@ -1,0 +1,83 @@
+tokens/sdds.serv.compose/src/androidUnitTest/kotlin/com/sdds/serv/ComposeTabsScreenshotTest.kt
+  s_aff15f7121ea6e::t_aaf1b2c2c732a3 97-107
+  s_aff15f7121ea6e::t_ac6c7a6ee263ae 8
+  s_aff15f7121ea6e::t_14174efa229819 96
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/tabs/BaseTabs.kt
+  s_aff15f7121ea6e::t_e7d8aeb835ece3 105,107
+  s_aff15f7121ea6e::t_1e5b1521829024 102,106
+openspec/changes/archive/2026-12-29-add-tabs-vertical-indicator-alignment/design.md
+  s_0c224fc6b7c670::t_3aeaeebe50e31d 94
+  s_0c224fc6b7c670::t_aa0e509a79f5c8 41
+  s_0c224fc6b7c670::t_218edda62d6de1 139
+  s_0c224fc6b7c670::t_a455dfe96a5e7c 144-147
+  s_0c224fc6b7c670::t_5d94899cdcb55f 38-40
+  s_0c224fc6b7c670::t_e5867990496ba7 42-44,91-93
+  s_0c224fc6b7c670::t_ce2c01b1f397d0 95-97,136-138
+  s_0c224fc6b7c670::t_5413106d2e11fc 140-143
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/TabsStyle.kt
+  s_aff15f7121ea6e::t_5c83506292cde4 385
+  s_aff15f7121ea6e::t_b6378cd2d71835 83,88
+  s_aff15f7121ea6e::t_5b1dfccd78868a 298
+  s_aff15f7121ea6e::t_fc2c17a9bc485d 93-101
+  s_aff15f7121ea6e::t_fe5a1f38df8736 345-348
+  s_aff15f7121ea6e::t_8407f1da0ee8b5 199-202
+  s_aff15f7121ea6e::t_56e41fec3e9b19 276
+  s_aff15f7121ea6e::t_ca8750612fcdec 92
+  s_aff15f7121ea6e::t_180f2c7fff478c 198
+integration-core/uikit-compose-fixtures/src/androidMain/kotlin/com/sdds/compose/uikit/fixtures/samples/tabs/TabsSamples.kt
+  s_aff15f7121ea6e::t_58407bb86fa474 112
+  s_aff15f7121ea6e::t_6e8db7bd58e01d 18
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/tabs/TabIndicator.kt
+  s_aff15f7121ea6e::t_a8df754c684b1e 16,19,37
+  s_aff15f7121ea6e::t_5fe4c11c960c29 86
+  s_aff15f7121ea6e::t_eb528c172e2621 14
+  s_aff15f7121ea6e::t_70c26327ee84e6 122-152
+  s_aff15f7121ea6e::t_eff406d2a74548 66-78
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/Tabs.kt
+  s_aff15f7121ea6e::t_5fade93dfbed68 102-119
+  s_aff15f7121ea6e::t_958d598ad9cec4 101
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/tabs/container/VerticalTabsContainer.kt
+  s_aff15f7121ea6e::t_a93bbc49b29aa3 322
+  s_aff15f7121ea6e::t_705e192e39a2ef 149
+  s_aff15f7121ea6e::t_f5cdfc4b2b68b4 236
+openspec/specs/tabs-compose-vertical-alignment/spec.md
+  s_0c224fc6b7c670::t_435dc0f55febbc 1
+  s_0c224fc6b7c670::t_ee37fb2923f9ac 2-4
+sdds-core/uikit-compose/src/commonMain/kotlin/com/sdds/compose/uikit/internal/tabs/measure/VerticalMeasurePolicy.kt
+  s_aff15f7121ea6e::t_93d8420e370723 9,14-16,69,73,75-77,79
+  s_aff15f7121ea6e::t_658504be7c9fb0 66-68,70-72,74,78
+openspec/changes/archive/2026-12-29-add-tabs-vertical-indicator-alignment/tasks.md
+  s_0c224fc6b7c670::t_f1cd0c25828b97 51-57
+  s_0c224fc6b7c670::t_5c79d5cce45ca0 48-50
+build-system/docs-template/compose-template/docs/components/TabsUsage.md
+  s_aff15f7121ea6e::t_724b79cfecf553 27-32,34
+  s_aff15f7121ea6e::t_1f62f7c4cd2e6e 33
+integration-core/uikit-compose-fixtures/src/commonMain/kotlin/com/sdds/compose/uikit/fixtures/stories/tabs/TabsStory.kt
+  s_aff15f7121ea6e::t_e297b1261581e4 256,258-265,268-269,274
+  s_aff15f7121ea6e::t_e711919010b06a 257
+  s_aff15f7121ea6e::t_9a74c90648e3f1 370-374
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "1ad3d74e7363383f2070c9be836012579693b027",
+  "prompts": {},
+  "sessions": {
+    "s_0c224fc6b7c670": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "5fde0ea0-1250-4f66-9829-196e3313cea8",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    },
+    "s_aff15f7121ea6e": {
+      "agent_id": {
+        "tool": "gigacode_cli_agent",
+        "id": "550735ab-4cc3-4517-955f-b63dcd0696bb",
+        "model": "Qwen3.8-Flash-Next"
+      },
+      "human_author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
