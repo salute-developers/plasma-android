@@ -11,9 +11,12 @@ import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.drawOutline
 import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.util.lerp
 import com.sdds.compose.uikit.TabsClip
+import com.sdds.compose.uikit.TabsIndicatorAlignment
 import com.sdds.compose.uikit.TabsOrientation
 import kotlin.math.ceil
 import kotlin.math.floor
@@ -31,6 +34,7 @@ internal fun Modifier.tabIndicator(
     scrollState: ScrollState,
     orientation: TabsOrientation,
     clip: TabsClip,
+    alignment: TabsIndicatorAlignment = TabsIndicatorAlignment.Start,
     indicatorShape: Shape = RectangleShape,
 ): Modifier {
     return if (indicatorEnabled) {
@@ -59,12 +63,19 @@ internal fun Modifier.tabIndicator(
                     stop = tabSizes[toIndex].toFloat(),
                     fraction = fraction,
                 )
-                val indicatorCrossAxisSize =
-                    if (indicatorThickness != Dp.Unspecified) {
-                        indicatorThickness.toPx()
-                    } else {
-                        size.height
-                    }
+                val indicatorCrossAxisSize = resolveCrossAxisSize(
+                    indicatorThickness = indicatorThickness,
+                    orientation = orientation,
+                    size = size,
+                    density = this,
+                )
+                val indicatorCrossAxisOffset = resolveCrossAxisOffset(
+                    orientation = orientation,
+                    alignment = alignment,
+                    layoutDirection = layoutDirection,
+                    size = size,
+                    indicatorCrossAxisSize = indicatorCrossAxisSize,
+                )
                 val topStartOffset = when (orientation) {
                     TabsOrientation.Horizontal -> Offset(
                         indicatorMainAxisOffset,
@@ -72,7 +83,7 @@ internal fun Modifier.tabIndicator(
                     )
 
                     TabsOrientation.Vertical -> Offset(
-                        0f,
+                        indicatorCrossAxisOffset,
                         indicatorMainAxisOffset,
                     )
                 }
@@ -106,5 +117,36 @@ internal fun Modifier.tabIndicator(
         }
     } else {
         this
+    }
+}
+
+private fun resolveCrossAxisSize(
+    indicatorThickness: Dp,
+    orientation: TabsOrientation,
+    size: Size,
+    density: Density,
+): Float = with(density) {
+    when {
+        indicatorThickness != Dp.Unspecified -> indicatorThickness.toPx()
+        orientation == TabsOrientation.Horizontal -> size.height
+        else -> size.width
+    }
+}
+
+// drawOutline не зеркаляется вместе с layoutDirection, в отличие от placeRelative,
+// поэтому сторона для индикатора вычисляется явно.
+private fun resolveCrossAxisOffset(
+    orientation: TabsOrientation,
+    alignment: TabsIndicatorAlignment,
+    layoutDirection: LayoutDirection,
+    size: Size,
+    indicatorCrossAxisSize: Float,
+): Float {
+    val alignToCrossAxisEnd = (alignment == TabsIndicatorAlignment.End) xor
+        (layoutDirection == LayoutDirection.Rtl)
+    return if (orientation == TabsOrientation.Vertical && alignToCrossAxisEnd) {
+        (size.width - indicatorCrossAxisSize).coerceAtLeast(0f)
+    } else {
+        0f
     }
 }

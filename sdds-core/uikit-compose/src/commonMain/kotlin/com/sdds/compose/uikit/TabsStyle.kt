@@ -80,14 +80,24 @@ interface TabsStyle : Style {
     val orientation: TabsOrientation
 
     /**
-     * Включает разделитель [Divider]
+     * Включает разделитель [Divider], его сторону задаёт [indicatorAlignment]
      */
     val dividerEnabled: Boolean
 
     /**
-     * Включает индикатор выбранного таба
+     * Включает индикатор выбранного таба, его сторону задаёт [indicatorAlignment]
      */
     val indicatorEnabled: Boolean
+
+    /**
+     * Сторона, к которой прижаты разделитель [dividerStyle] и индикатор выбранного таба.
+     *
+     * Действует только при [TabsOrientation.Vertical]: там обе линии прижимаются к одному краю
+     * и лежат на одной вертикали, индикатор перекрывает разделитель.
+     * В горизонтальной ориентации значение игнорируется.
+     */
+    val indicatorAlignment: TabsIndicatorAlignment
+        get() = TabsIndicatorAlignment.Start
 
     /**
      * Форма компонента
@@ -186,6 +196,11 @@ interface TabsStyleBuilder : StyleBuilder<TabsStyle> {
     fun indicatorEnabled(indicatorEnabled: Boolean): TabsStyleBuilder
 
     /**
+     * Устанавливает сторону [indicatorAlignment] разделителя и индикатора выбранного таба
+     */
+    fun indicatorAlignment(indicatorAlignment: TabsIndicatorAlignment): TabsStyleBuilder
+
+    /**
      * Устанавливает оиентацию табов [orientation]
      */
     fun orientation(orientation: TabsOrientation): TabsStyleBuilder
@@ -258,6 +273,7 @@ private class DefaultTabsStyle(
     override val orientation: TabsOrientation,
     override val dividerEnabled: Boolean,
     override val indicatorEnabled: Boolean,
+    override val indicatorAlignment: TabsIndicatorAlignment,
     override val disclosureTextStyle: TextStyle,
     override val dividerStyle: DividerStyle,
     override val dropdownMenuStyle: DropdownMenuStyle,
@@ -279,6 +295,7 @@ private class DefaultTabsStyle(
         private var orientation: TabsOrientation? = null
         private var dividerEnabled: Boolean? = null
         private var indicatorEnabled: Boolean? = null
+        private var indicatorAlignment: TabsIndicatorAlignment? = null
         private var disclosureTextStyle: TextStyle? = null
         private var overflowPrevIconSource: ImageSource? = null
         private var colorsBuilder: TabsColorsBuilder = TabsColors.builder()
@@ -325,6 +342,10 @@ private class DefaultTabsStyle(
             this.indicatorEnabled = indicatorEnabled
         }
 
+        override fun indicatorAlignment(indicatorAlignment: TabsIndicatorAlignment) = apply {
+            this.indicatorAlignment = indicatorAlignment
+        }
+
         override fun orientation(orientation: TabsOrientation) = apply {
             this.orientation = orientation
         }
@@ -361,6 +382,7 @@ private class DefaultTabsStyle(
                 orientation = orientation ?: TabsOrientation.Horizontal,
                 dividerEnabled = dividerEnabled ?: true,
                 indicatorEnabled = indicatorEnabled ?: true,
+                indicatorAlignment = indicatorAlignment ?: TabsIndicatorAlignment.Start,
                 disclosureTextStyle = disclosureTextStyle ?: TextStyle.Default,
                 dropdownMenuStyle = dropdownMenuStyle ?: DropdownMenuStyle.builder().style(),
                 dividerStyle = dividerStyle ?: DividerStyle.builder().style(),

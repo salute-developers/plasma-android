@@ -6,11 +6,14 @@ import androidx.compose.ui.layout.MeasureResult
 import androidx.compose.ui.layout.MeasureScope
 import androidx.compose.ui.layout.layoutId
 import androidx.compose.ui.unit.Constraints
+import com.sdds.compose.uikit.TabsIndicatorAlignment
 import com.sdds.compose.uikit.internal.heightOrZero
 import com.sdds.compose.uikit.internal.tabs.Tabs
 import com.sdds.compose.uikit.internal.widthOrZero
 
-internal class VerticalMeasurePolicy : MeasurePolicy {
+internal class VerticalMeasurePolicy(
+    private val indicatorAlignment: TabsIndicatorAlignment = TabsIndicatorAlignment.Start,
+) : MeasurePolicy {
 
     override fun MeasureScope.measure(
         measurables: List<Measurable>,
@@ -60,22 +63,31 @@ internal class VerticalMeasurePolicy : MeasurePolicy {
         )
 
         return layout(width, height) {
+            val contentY = startButtonPlaceable.heightOrZero()
+            val contentX = (width - contentPlaceable.widthOrZero()) / 2
+
+            // Разделитель размещается раньше контента: он должен быть под табами,
+            // иначе перекрывает индикатор выбранного таба на свою толщину. На конце он
+            // идёт по правому краю табов, а не компонента: компонент бывает шире табов
+            // из-за кнопок перемотки.
+            val dividerX = if (indicatorAlignment == TabsIndicatorAlignment.End) {
+                contentX + contentPlaceable.widthOrZero() - dividerPlaceable.widthOrZero()
+            } else {
+                0
+            }
+            dividerPlaceable?.placeRelative(dividerX, contentY)
+
             // Размещаем левую кнопку
             val startButtonX = (width - startButtonPlaceable.widthOrZero()) / 2
             startButtonPlaceable?.placeRelative(startButtonX, 0)
 
             // Размещаем центральный контент
-            val contentY = startButtonPlaceable.heightOrZero()
-            val contentX = (width - contentPlaceable.widthOrZero()) / 2
             contentPlaceable?.placeRelative(contentX, contentY)
 
             // Размещаем правую кнопку
             val endButtonY = height - endButtonPlaceable.heightOrZero()
             val endButtonX = (width - endButtonPlaceable.widthOrZero()) / 2
             endButtonPlaceable?.placeRelative(endButtonX, endButtonY)
-
-            // Размешаем разделитель
-            dividerPlaceable?.placeRelative(0, startButtonPlaceable.heightOrZero())
         }
     }
 }
